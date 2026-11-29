@@ -1,0 +1,338 @@
+{
+  "id": "2026-11-29-spain-election-vote",
+  "date": "2026-11-29",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-11-29T08:04:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Spain votes today",
+      "text": "Spain has an election today. The prime minister is Pedro Sanchez. He called the vote early. His party is close to the main rival party, the PP. The PP may need help from a far-right party, Vox. Housing costs are the main issue. People can vote until 8 pm."
+    },
+    "2": {
+      "title": "Spaniards vote in a close general election",
+      "text": "Millions of people in Spain are voting today in an election that came eight months early. Prime Minister Pedro Sanchez called it after lawmakers rejected changes to housing laws.\n\nHis Socialist party, the PSOE, is slightly behind the conservative People's Party, led by Alberto Nunez Feijoo. The PP may need the far-right party Vox to form a government.\n\nThe cost of housing is the biggest topic of the campaign, followed by the cost of living and immigration. Corruption cases and two deadly train crashes have hurt Sanchez at home. Polls close at 8 pm, and first results should arrive an hour later."
+    },
+    "3": {
+      "title": "Spaniards vote in tight general election",
+      "text": "Polls have opened in Spain, where voters are taking part in a snap general election. Socialist Prime Minister Pedro Sanchez called the vote eight months early after parliament rejected planned changes to housing laws. Voting continues until 20:00 local time, and provisional results are expected about an hour after polls close.\n\nOpinion polls suggest Sanchez is trailing narrowly behind Alberto Nunez Feijoo of the conservative People's Party, although Sanchez told supporters on Friday that victory was still possible. A lack of affordable housing has dominated the campaign, followed by the cost of living and immigration.\n\nSanchez, in power since 2018, has gained attention abroad by opposing Israel's actions in Gaza and criticising US President Donald Trump. At home, however, corruption scandals and two deadly railway crashes have damaged him. Even if his party wins the most seats, he would struggle to build a left-wing coalition.\n\nIf Feijoo governs, he would need Vox, led by Santiago Abascal. The two parties already share power in four regions. Critics say the ideology of Vox echoes the Franco era, which Vox rejects."
+    }
+  },
+  "glossary": {
+    "spain": {
+      "pt": "Espanha"
+    },
+    "votes": {
+      "pt": "votos"
+    },
+    "election": {
+      "pt": "eleição"
+    },
+    "prime": {
+      "pt": "primeiro"
+    },
+    "minister": {
+      "pt": "ministro"
+    },
+    "pedro": {
+      "pt": "Pedro, nome do primeiro-ministro"
+    },
+    "sanchez": {
+      "pt": "Sanchez, primeiro-ministro da Espanha"
+    },
+    "vote": {
+      "pt": "voto, votar"
+    },
+    "party": {
+      "pt": "partido"
+    },
+    "rival": {
+      "pt": "rival",
+      "highlight": true
+    },
+    "pp": {
+      "pt": "PP, Partido Popular (conservador)"
+    },
+    "vox": {
+      "pt": "Vox, partido de extrema direita"
+    },
+    "housing": {
+      "pt": "moradia",
+      "highlight": true
+    },
+    "costs": {
+      "pt": "custos"
+    },
+    "issue": {
+      "pt": "tema"
+    },
+    "pm": {
+      "pt": "da tarde"
+    },
+    "spaniards": {
+      "pt": "espanhóis"
+    },
+    "general": {
+      "pt": "geral"
+    },
+    "voting": {
+      "pt": "votando"
+    },
+    "eight": {
+      "pt": "oito"
+    },
+    "lawmakers": {
+      "pt": "parlamentares"
+    },
+    "rejected": {
+      "pt": "rejeitou"
+    },
+    "laws": {
+      "pt": "leis"
+    },
+    "socialist": {
+      "pt": "socialista"
+    },
+    "psoe": {
+      "pt": "PSOE, partido socialista de Sanchez"
+    },
+    "slightly": {
+      "pt": "ligeiramente"
+    },
+    "conservative": {
+      "pt": "conservador"
+    },
+    "alberto": {
+      "pt": "Alberto, nome do líder do PP"
+    },
+    "nunez": {
+      "pt": "Nunez, sobrenome"
+    },
+    "feijoo": {
+      "pt": "Feijoo, líder do Partido Popular"
+    },
+    "form": {
+      "pt": "formar"
+    },
+    "cost": {
+      "pt": "custo"
+    },
+    "topic": {
+      "pt": "assunto"
+    },
+    "campaign": {
+      "pt": "campanha"
+    },
+    "followed": {
+      "pt": "seguido"
+    },
+    "living": {
+      "pt": "vida"
+    },
+    "immigration": {
+      "pt": "imigração"
+    },
+    "corruption": {
+      "pt": "corrupção",
+      "highlight": true
+    },
+    "cases": {
+      "pt": "casos"
+    },
+    "deadly": {
+      "pt": "fatal"
+    },
+    "train": {
+      "pt": "trem"
+    },
+    "crashes": {
+      "pt": "acidentes"
+    },
+    "hurt": {
+      "pt": "prejudicou"
+    },
+    "home": {
+      "pt": "casa"
+    },
+    "polls": {
+      "pt": "urnas, pesquisas"
+    },
+    "results": {
+      "pt": "resultados"
+    },
+    "arrive": {
+      "pt": "chegar"
+    },
+    "hour": {
+      "pt": "hora"
+    },
+    "tight": {
+      "pt": "apertado"
+    },
+    "opened": {
+      "pt": "abriram"
+    },
+    "voters": {
+      "pt": "eleitores"
+    },
+    "snap": {
+      "pt": "antecipada, de surpresa",
+      "highlight": true
+    },
+    "parliament": {
+      "pt": "parlamento"
+    },
+    "continues": {
+      "pt": "continua"
+    },
+    "local": {
+      "pt": "local"
+    },
+    "provisional": {
+      "pt": "provisório"
+    },
+    "expected": {
+      "pt": "esperado"
+    },
+    "opinion": {
+      "pt": "opinião"
+    },
+    "suggest": {
+      "pt": "indicam"
+    },
+    "trailing": {
+      "pt": "atrás",
+      "highlight": true
+    },
+    "narrowly": {
+      "pt": "por pouco",
+      "highlight": true
+    },
+    "supporters": {
+      "pt": "apoiadores"
+    },
+    "friday": {
+      "pt": "sexta-feira"
+    },
+    "victory": {
+      "pt": "vitória"
+    },
+    "possible": {
+      "pt": "possível"
+    },
+    "lack": {
+      "pt": "falta"
+    },
+    "affordable": {
+      "pt": "acessível",
+      "highlight": true
+    },
+    "dominated": {
+      "pt": "dominou"
+    },
+    "power": {
+      "pt": "poder"
+    },
+    "gained": {
+      "pt": "ganhou"
+    },
+    "attention": {
+      "pt": "atenção"
+    },
+    "abroad": {
+      "pt": "no exterior"
+    },
+    "opposing": {
+      "pt": "se opondo"
+    },
+    "israel's": {
+      "pt": "Israel"
+    },
+    "actions": {
+      "pt": "ações"
+    },
+    "gaza": {
+      "pt": "Gaza"
+    },
+    "criticising": {
+      "pt": "criticando"
+    },
+    "donald": {
+      "pt": "Donald, nome do presidente dos EUA"
+    },
+    "trump": {
+      "pt": "Trump, presidente dos EUA"
+    },
+    "scandals": {
+      "pt": "escândalos",
+      "highlight": true
+    },
+    "railway": {
+      "pt": "ferroviário"
+    },
+    "damaged": {
+      "pt": "prejudicou"
+    },
+    "wins": {
+      "pt": "vence"
+    },
+    "seats": {
+      "pt": "cadeiras"
+    },
+    "struggle": {
+      "pt": "ter dificuldade"
+    },
+    "build": {
+      "pt": "montar"
+    },
+    "wing": {
+      "pt": "ala"
+    },
+    "coalition": {
+      "pt": "coalizão",
+      "highlight": true
+    },
+    "governs": {
+      "pt": "governa"
+    },
+    "santiago": {
+      "pt": "Santiago, nome do líder do Vox"
+    },
+    "abascal": {
+      "pt": "Abascal, líder do Vox"
+    },
+    "parties": {
+      "pt": "partidos"
+    },
+    "share": {
+      "pt": "dividir"
+    },
+    "four": {
+      "pt": "quatro"
+    },
+    "regions": {
+      "pt": "regiões"
+    },
+    "critics": {
+      "pt": "críticos"
+    },
+    "ideology": {
+      "pt": "ideologia"
+    },
+    "echoes": {
+      "pt": "lembra"
+    },
+    "franco": {
+      "pt": "Franco, ditador espanhol"
+    },
+    "era": {
+      "pt": "era"
+    },
+    "rejects": {
+      "pt": "rejeita"
+    }
+  }
+}

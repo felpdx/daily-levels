@@ -1,0 +1,288 @@
+{
+  "id": "2026-11-29-iea-energy-prices-winter",
+  "date": "2026-11-29",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-11-29T08:54:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Energy prices may go higher",
+      "text": "The head of the IEA says energy prices may go higher. He spoke to the BBC. The Iran war made gas and oil more expensive. A cold winter in Europe could push prices up again. In the UK, energy bills will rise 26% in January. He also said there are more cyber attacks on energy systems."
+    },
+    "2": {
+      "title": "IEA chief warns that energy prices could rise even more",
+      "text": "Fatih Birol, the head of the International Energy Agency, told the BBC that energy prices could go \"even higher\" if Europe has a harsh winter. He said the Iran war is the largest energy security threat in history, and that the world's energy system will not go back to how it was before the war.\n\nIn the UK, energy bills will rise by 26% in January because gas prices went up after the war began in February. A typical bill will be about 37 pounds higher each month.\n\nBirol said prices depend on whether the Strait of Hormuz opens again in a way that markets trust. He does not expect shortages. He also said that attempted cyber attacks on energy systems have grown by 400% in recent years."
+    },
+    "3": {
+      "title": "Harsh winter could push energy prices \"even higher\", IEA chief says",
+      "text": "The head of the International Energy Agency has warned that energy prices could climb further if Europe suffers a harsh winter. Speaking to the BBC, Fatih Birol called the Iran war \"the largest energy security threat in history\" and said he saw no credible way for the global energy system to return to how it was before the conflict.\n\nThe regulator Ofgem has said that household bills in Great Britain will rise by 26% in January 2027, driven entirely by higher wholesale costs. Wholesale gas prices rose 33% over the last three months and have more than doubled since late 2025. A typical bill is expected to increase by about 37 pounds a month, although the winter rise could be closer to 60 pounds. Charities expect more debt and more people needing emergency help. The government has promised a payment of 100 pounds to up to 20 million households in England.\n\nBirol said much depends on whether the Strait of Hormuz is reopened \"in a convincing way for all the market\". He does not expect shortages, but prices could rise again in April. He also noted a 400% rise in attempted cyber attacks on energy infrastructure in recent years."
+    }
+  },
+  "glossary": {
+    "energy": {
+      "pt": "energia"
+    },
+    "head": {
+      "pt": "chefe"
+    },
+    "iea": {
+      "pt": "IEA, Agência Internacional de Energia"
+    },
+    "spoke": {
+      "pt": "falou"
+    },
+    "bbc": {
+      "pt": "BBC, emissora britânica"
+    },
+    "iran": {
+      "pt": "Irã"
+    },
+    "war": {
+      "pt": "guerra"
+    },
+    "gas": {
+      "pt": "gás"
+    },
+    "oil": {
+      "pt": "petróleo"
+    },
+    "expensive": {
+      "pt": "caro",
+      "highlight": true
+    },
+    "cold": {
+      "pt": "frio"
+    },
+    "winter": {
+      "pt": "inverno"
+    },
+    "europe": {
+      "pt": "Europa"
+    },
+    "push": {
+      "pt": "empurrar"
+    },
+    "uk": {
+      "pt": "Reino Unido"
+    },
+    "bills": {
+      "pt": "contas",
+      "highlight": true
+    },
+    "rise": {
+      "pt": "subir, aumento"
+    },
+    "january": {
+      "pt": "janeiro"
+    },
+    "cyber": {
+      "pt": "cibernético"
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "systems": {
+      "pt": "sistemas"
+    },
+    "chief": {
+      "pt": "chefe"
+    },
+    "warns": {
+      "pt": "alerta"
+    },
+    "fatih": {
+      "pt": "Fatih, nome do chefe da IEA"
+    },
+    "birol": {
+      "pt": "Birol, chefe da Agência Internacional de Energia"
+    },
+    "international": {
+      "pt": "internacional"
+    },
+    "agency": {
+      "pt": "agência"
+    },
+    "harsh": {
+      "pt": "rigoroso",
+      "highlight": true
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "threat": {
+      "pt": "ameaça",
+      "highlight": true
+    },
+    "history": {
+      "pt": "história"
+    },
+    "system": {
+      "pt": "sistema"
+    },
+    "february": {
+      "pt": "fevereiro"
+    },
+    "typical": {
+      "pt": "típico"
+    },
+    "bill": {
+      "pt": "conta"
+    },
+    "pounds": {
+      "pt": "libras (moeda)"
+    },
+    "depend": {
+      "pt": "depender"
+    },
+    "whether": {
+      "pt": "se"
+    },
+    "strait": {
+      "pt": "estreito"
+    },
+    "hormuz": {
+      "pt": "Hormuz, estreito por onde passa petróleo"
+    },
+    "opens": {
+      "pt": "abre"
+    },
+    "markets": {
+      "pt": "mercados"
+    },
+    "trust": {
+      "pt": "confiar"
+    },
+    "expect": {
+      "pt": "esperar"
+    },
+    "shortages": {
+      "pt": "faltas, escassez",
+      "highlight": true
+    },
+    "attempted": {
+      "pt": "tentados"
+    },
+    "recent": {
+      "pt": "recente"
+    },
+    "warned": {
+      "pt": "alertou"
+    },
+    "climb": {
+      "pt": "subir"
+    },
+    "further": {
+      "pt": "mais ainda"
+    },
+    "suffers": {
+      "pt": "sofre"
+    },
+    "speaking": {
+      "pt": "falando"
+    },
+    "credible": {
+      "pt": "confiável, realista",
+      "highlight": true
+    },
+    "global": {
+      "pt": "global, mundial"
+    },
+    "return": {
+      "pt": "voltar"
+    },
+    "conflict": {
+      "pt": "conflito"
+    },
+    "regulator": {
+      "pt": "órgão regulador",
+      "highlight": true
+    },
+    "ofgem": {
+      "pt": "Ofgem, órgão regulador de energia do Reino Unido"
+    },
+    "household": {
+      "pt": "domicílio, família"
+    },
+    "britain": {
+      "pt": "Grã-Bretanha"
+    },
+    "driven": {
+      "pt": "causado"
+    },
+    "entirely": {
+      "pt": "inteiramente"
+    },
+    "wholesale": {
+      "pt": "atacado",
+      "highlight": true
+    },
+    "costs": {
+      "pt": "custos"
+    },
+    "rose": {
+      "pt": "subiu"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "doubled": {
+      "pt": "dobrou"
+    },
+    "late": {
+      "pt": "final de"
+    },
+    "expected": {
+      "pt": "esperado"
+    },
+    "increase": {
+      "pt": "aumento"
+    },
+    "charities": {
+      "pt": "instituições de caridade"
+    },
+    "debt": {
+      "pt": "dívida",
+      "highlight": true
+    },
+    "emergency": {
+      "pt": "emergência"
+    },
+    "promised": {
+      "pt": "prometeu"
+    },
+    "payment": {
+      "pt": "pagamento"
+    },
+    "households": {
+      "pt": "domicílios"
+    },
+    "england": {
+      "pt": "Inglaterra"
+    },
+    "depends": {
+      "pt": "depende"
+    },
+    "reopened": {
+      "pt": "reaberto"
+    },
+    "convincing": {
+      "pt": "convincente"
+    },
+    "market": {
+      "pt": "mercado"
+    },
+    "april": {
+      "pt": "abril"
+    },
+    "noted": {
+      "pt": "destacou"
+    },
+    "infrastructure": {
+      "pt": "infraestrutura",
+      "highlight": true
+    }
+  }
+}

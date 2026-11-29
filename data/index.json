@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-11-29-cacti-guest-flaw",
+      "date": "2026-11-29",
+      "topic": "hacking",
+      "title": "A free tool has a serious problem",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-11-29-vinci-rat-microsoft-store",
+      "date": "2026-11-29",
+      "topic": "hacking",
+      "title": "A fake app in the Microsoft Store",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-11-29-iea-energy-prices-winter",
+      "date": "2026-11-29",
+      "topic": "bolsa",
+      "title": "Energy prices may go higher",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-11-29-sea-lion-tribunal-argentina",
+      "date": "2026-11-29",
+      "topic": "bolsa",
+      "title": "A court says no to Argentina",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-11-29-spain-election-vote",
+      "date": "2026-11-29",
+      "topic": "mundo",
+      "title": "Spain votes today",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-11-28-pcloud-pass-cyber-attack",
       "date": "2026-11-28",
       "topic": "hacking",

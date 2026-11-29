@@ -1,0 +1,285 @@
+{
+  "id": "2026-11-29-cacti-guest-flaw",
+  "date": "2026-11-29",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+    "publishedAt": "2026-11-27T05:48:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A free tool has a serious problem",
+      "text": "Cacti is a free tool that watches computer networks. A researcher found a serious problem in it. A hacker can use the guest account to run commands on the server. It takes only four web requests. The guest account is off by default. The Cacti team has made a fix. Users should turn off the guest account."
+    },
+    "2": {
+      "title": "Researcher shows a serious flaw in Cacti",
+      "text": "Cacti is a free tool that companies use to watch their networks. A security researcher found a flaw in version 1.2.31 that lets a stranger run commands on the server. The attacker does not need a password. Four web requests are enough, if the guest account is turned on.\n\nThis account is off by default, but some companies turn it on. The flaw is dangerous because Cacti often keeps login details for routers and servers, so a hacker could reach many other machines.\n\nThe Cacti team said it has fixed the problem in its code. Users should turn off the guest account and limit who can open the web page."
+    },
+    "3": {
+      "title": "Cacti flaw lets attackers take over servers with four web requests",
+      "text": "A security researcher has published details of a serious flaw in Cacti, an open-source tool used to monitor networks. The researcher, who uses the name \"ek0ms savi0r\", showed that someone with no login could run commands on a Cacti 1.2.31 server in just four requests, as long as the guest account was enabled. That account has been disabled by default since version 0.8.7.\n\nThe attack starts by saving a bad value in a setting. Cacti does not check that the value is a number, so it later runs as a database command. The last step makes the server execute a command chosen by the attacker.\n\nThe security firm watchTowr warned that Cacti often stores credentials for routers, switches and servers, so an attacker could reach far beyond the monitoring server. Another engineer, Md. Amdadul Bari Imad, also reported the flaw on November 19.\n\nA Cacti spokesperson told The Hacker News that fixes were merged into all active branches. Version 1.2.32 is expected to include them. Until then, users should disable the guest account and restrict web access."
+    }
+  },
+  "glossary": {
+    "free": {
+      "pt": "gratuito"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "serious": {
+      "pt": "grave"
+    },
+    "cacti": {
+      "pt": "Cacti, ferramenta gratuita para monitorar redes"
+    },
+    "watches": {
+      "pt": "vigia"
+    },
+    "computer": {
+      "pt": "computador"
+    },
+    "networks": {
+      "pt": "redes"
+    },
+    "researcher": {
+      "pt": "pesquisador de segurança"
+    },
+    "hacker": {
+      "pt": "invasor"
+    },
+    "guest": {
+      "pt": "convidado",
+      "highlight": true
+    },
+    "account": {
+      "pt": "conta"
+    },
+    "commands": {
+      "pt": "comandos"
+    },
+    "server": {
+      "pt": "servidor",
+      "highlight": true
+    },
+    "four": {
+      "pt": "quatro"
+    },
+    "web": {
+      "pt": "web"
+    },
+    "requests": {
+      "pt": "pedidos"
+    },
+    "default": {
+      "pt": "padrão"
+    },
+    "team": {
+      "pt": "equipe"
+    },
+    "fix": {
+      "pt": "correção",
+      "highlight": true
+    },
+    "users": {
+      "pt": "usuários"
+    },
+    "flaw": {
+      "pt": "falha de segurança",
+      "highlight": true
+    },
+    "watch": {
+      "pt": "vigiar"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "lets": {
+      "pt": "permite"
+    },
+    "stranger": {
+      "pt": "estranho",
+      "highlight": true
+    },
+    "attacker": {
+      "pt": "atacante",
+      "highlight": true
+    },
+    "password": {
+      "pt": "senha"
+    },
+    "enough": {
+      "pt": "o bastante"
+    },
+    "dangerous": {
+      "pt": "perigoso"
+    },
+    "login": {
+      "pt": "entrar com senha"
+    },
+    "details": {
+      "pt": "detalhes"
+    },
+    "routers": {
+      "pt": "roteadores"
+    },
+    "servers": {
+      "pt": "servidores"
+    },
+    "reach": {
+      "pt": "alcançar"
+    },
+    "machines": {
+      "pt": "máquinas"
+    },
+    "fixed": {
+      "pt": "corrigiu"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "limit": {
+      "pt": "limitar"
+    },
+    "open": {
+      "pt": "abrir"
+    },
+    "page": {
+      "pt": "página"
+    },
+    "attackers": {
+      "pt": "atacantes"
+    },
+    "published": {
+      "pt": "publicou"
+    },
+    "source": {
+      "pt": "fonte"
+    },
+    "monitor": {
+      "pt": "monitorar"
+    },
+    "someone": {
+      "pt": "alguém"
+    },
+    "enabled": {
+      "pt": "ativado",
+      "highlight": true
+    },
+    "disabled": {
+      "pt": "desativado"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "saving": {
+      "pt": "salvando"
+    },
+    "value": {
+      "pt": "valor"
+    },
+    "setting": {
+      "pt": "configuração"
+    },
+    "check": {
+      "pt": "verificar"
+    },
+    "database": {
+      "pt": "banco de dados"
+    },
+    "command": {
+      "pt": "comando"
+    },
+    "step": {
+      "pt": "etapa"
+    },
+    "execute": {
+      "pt": "executar"
+    },
+    "chosen": {
+      "pt": "escolhido"
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "watchtowr": {
+      "pt": "watchTowr, empresa de segurança"
+    },
+    "warned": {
+      "pt": "alertou"
+    },
+    "stores": {
+      "pt": "guarda"
+    },
+    "credentials": {
+      "pt": "credenciais, dados de acesso",
+      "highlight": true
+    },
+    "switches": {
+      "pt": "switches, equipamentos de rede"
+    },
+    "beyond": {
+      "pt": "além de"
+    },
+    "monitoring": {
+      "pt": "monitoramento"
+    },
+    "engineer": {
+      "pt": "engenheiro"
+    },
+    "md": {
+      "pt": "Md., abreviação de Muhammad"
+    },
+    "amdadul": {
+      "pt": "Amdadul, nome do engenheiro"
+    },
+    "bari": {
+      "pt": "Bari, nome do engenheiro"
+    },
+    "imad": {
+      "pt": "Imad, nome do engenheiro"
+    },
+    "reported": {
+      "pt": "relatou"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "spokesperson": {
+      "pt": "porta-voz"
+    },
+    "fixes": {
+      "pt": "correções"
+    },
+    "merged": {
+      "pt": "incorporado"
+    },
+    "active": {
+      "pt": "ativo"
+    },
+    "branches": {
+      "pt": "ramos de código"
+    },
+    "expected": {
+      "pt": "esperado"
+    },
+    "include": {
+      "pt": "incluir"
+    },
+    "disable": {
+      "pt": "desligar",
+      "highlight": true
+    },
+    "restrict": {
+      "pt": "limitar",
+      "highlight": true
+    },
+    "access": {
+      "pt": "acesso"
+    }
+  }
+}

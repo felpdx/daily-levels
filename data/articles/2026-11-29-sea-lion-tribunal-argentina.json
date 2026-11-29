@@ -1,0 +1,279 @@
+{
+  "id": "2026-11-29-sea-lion-tribunal-argentina",
+  "date": "2026-11-29",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/11/28/law-of-the-sea-tribunal-rejects-argentina-s-bid-to-halt-sea-lion-citing-lack-of-jurisdiction-over-sovereignty?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-11-28T13:20:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A court says no to Argentina",
+      "text": "A world court said no to Argentina. Argentina wanted to stop an oil project near the Falkland Islands. The project is called Sea Lion. The judges said they cannot decide who owns the islands. Eighteen judges voted yes and three voted no. Argentina says it will go on."
+    },
+    "2": {
+      "title": "Tribunal rejects Argentina's request to stop Sea Lion oil project",
+      "text": "An international tribunal in Hamburg refused Argentina's request to stop the Sea Lion oil project near the Falkland Islands. The vote was 18 to 3. The judges said Argentina's claims need a decision about who owns the islands, and the tribunal cannot decide that.\n\nThe United Kingdom said drilling will not start before March 21, 2027, and oil will not flow before March 2028. Sea Lion may hold 1.7 billion barrels of oil.\n\nPresident Javier Milei said Argentina does not agree with the decision. His government said it will ask again, in a different tribunal. The British government welcomed the result."
+    },
+    "3": {
+      "title": "Law of the sea tribunal rejects Argentina's bid to halt Sea Lion oil project",
+      "text": "The International Tribunal for the Law of the Sea has rejected, by 18 votes to 3, Argentina's request for emergency measures to stop the Sea Lion oil project north of the Falkland Islands. The tribunal said it lacked jurisdiction because Argentina's claims would require it to decide which country has sovereignty over the islands, a question outside the Convention on the Law of the Sea.\n\nThe tribunal noted the assurances the United Kingdom gave at the hearing: drilling will not begin before March 21, 2027, and extraction will not begin before March 2028. No new licenses will be granted for now.\n\nSea Lion is operated by Israel's Navitas Petroleum, with 65%, and Britain's Rockhopper Exploration, with 35%. The field holds an estimated 1.7 billion barrels, and the companies expect first oil in early 2028.\n\nPresident Javier Milei's office said the vote recognised a dispute over sovereignty, but it rejected the ruling on jurisdiction and said Argentina would seek new measures at an arbitral tribunal. The British government called the decision a confirmation of its legal strategy."
+    }
+  },
+  "glossary": {
+    "court": {
+      "pt": "tribunal"
+    },
+    "argentina": {
+      "pt": "Argentina"
+    },
+    "oil": {
+      "pt": "petróleo"
+    },
+    "project": {
+      "pt": "projeto"
+    },
+    "near": {
+      "pt": "perto de"
+    },
+    "falkland": {
+      "pt": "Falkland, ilhas disputadas no Atlântico Sul"
+    },
+    "islands": {
+      "pt": "ilhas"
+    },
+    "sea": {
+      "pt": "mar"
+    },
+    "lion": {
+      "pt": "Lion, nome do projeto Sea Lion"
+    },
+    "judges": {
+      "pt": "juízes"
+    },
+    "decide": {
+      "pt": "decidir"
+    },
+    "owns": {
+      "pt": "é dono de"
+    },
+    "eighteen": {
+      "pt": "dezoito"
+    },
+    "voted": {
+      "pt": "votou"
+    },
+    "yes": {
+      "pt": "sim"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "tribunal": {
+      "pt": "tribunal",
+      "highlight": true
+    },
+    "rejects": {
+      "pt": "rejeita"
+    },
+    "argentina's": {
+      "pt": "Argentina"
+    },
+    "request": {
+      "pt": "pedido"
+    },
+    "international": {
+      "pt": "internacional"
+    },
+    "hamburg": {
+      "pt": "Hamburgo, cidade alemã"
+    },
+    "refused": {
+      "pt": "recusou"
+    },
+    "vote": {
+      "pt": "voto"
+    },
+    "claims": {
+      "pt": "alegações"
+    },
+    "decision": {
+      "pt": "decisão"
+    },
+    "united": {
+      "pt": "unido"
+    },
+    "kingdom": {
+      "pt": "reino"
+    },
+    "drilling": {
+      "pt": "perfuração",
+      "highlight": true
+    },
+    "march": {
+      "pt": "março"
+    },
+    "flow": {
+      "pt": "fluir"
+    },
+    "hold": {
+      "pt": "conter, segurar"
+    },
+    "barrels": {
+      "pt": "barris",
+      "highlight": true
+    },
+    "javier": {
+      "pt": "Javier, nome do presidente argentino"
+    },
+    "milei": {
+      "pt": "Milei, presidente da Argentina"
+    },
+    "agree": {
+      "pt": "concordar"
+    },
+    "british": {
+      "pt": "britânico"
+    },
+    "welcomed": {
+      "pt": "recebeu bem"
+    },
+    "result": {
+      "pt": "resultado"
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "bid": {
+      "pt": "tentativa, pedido"
+    },
+    "halt": {
+      "pt": "parar",
+      "highlight": true
+    },
+    "rejected": {
+      "pt": "rejeitou",
+      "highlight": true
+    },
+    "votes": {
+      "pt": "votos"
+    },
+    "emergency": {
+      "pt": "de emergência"
+    },
+    "measures": {
+      "pt": "medidas"
+    },
+    "north": {
+      "pt": "norte"
+    },
+    "lacked": {
+      "pt": "não tinha"
+    },
+    "jurisdiction": {
+      "pt": "competência legal",
+      "highlight": true
+    },
+    "require": {
+      "pt": "exigir"
+    },
+    "sovereignty": {
+      "pt": "soberania",
+      "highlight": true
+    },
+    "question": {
+      "pt": "questão"
+    },
+    "outside": {
+      "pt": "fora de"
+    },
+    "convention": {
+      "pt": "convenção"
+    },
+    "noted": {
+      "pt": "notou"
+    },
+    "assurances": {
+      "pt": "garantias",
+      "highlight": true
+    },
+    "hearing": {
+      "pt": "audiência"
+    },
+    "extraction": {
+      "pt": "extração"
+    },
+    "licenses": {
+      "pt": "licenças"
+    },
+    "granted": {
+      "pt": "concedido"
+    },
+    "operated": {
+      "pt": "operado"
+    },
+    "israel's": {
+      "pt": "Israel"
+    },
+    "navitas": {
+      "pt": "Navitas, empresa de petróleo de Israel"
+    },
+    "petroleum": {
+      "pt": "petróleo"
+    },
+    "britain's": {
+      "pt": "Grã-Bretanha"
+    },
+    "rockhopper": {
+      "pt": "Rockhopper, empresa britânica de petróleo"
+    },
+    "exploration": {
+      "pt": "exploração"
+    },
+    "field": {
+      "pt": "campo (de petróleo)"
+    },
+    "holds": {
+      "pt": "tem, guarda"
+    },
+    "estimated": {
+      "pt": "estimado"
+    },
+    "expect": {
+      "pt": "esperar"
+    },
+    "milei's": {
+      "pt": "Milei, presidente da Argentina"
+    },
+    "office": {
+      "pt": "gabinete"
+    },
+    "recognised": {
+      "pt": "reconheceu"
+    },
+    "dispute": {
+      "pt": "disputa",
+      "highlight": true
+    },
+    "ruling": {
+      "pt": "decisão",
+      "highlight": true
+    },
+    "seek": {
+      "pt": "buscar"
+    },
+    "arbitral": {
+      "pt": "arbitral, de arbitragem"
+    },
+    "confirmation": {
+      "pt": "confirmação"
+    },
+    "legal": {
+      "pt": "legal, jurídico"
+    },
+    "strategy": {
+      "pt": "estratégia"
+    }
+  }
+}

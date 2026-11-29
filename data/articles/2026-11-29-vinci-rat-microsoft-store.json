@@ -1,0 +1,297 @@
+{
+  "id": "2026-11-29-vinci-rat-microsoft-store",
+  "date": "2026-11-29",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+    "publishedAt": "2026-11-27T11:49:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A fake app in the Microsoft Store",
+      "text": "Hackers put a bad app in the Microsoft Store. The app was called Setup Assistant. People found a fake site for a snipping tool and downloaded a file. That file installed the app. The app let hackers control the computer. The app is now gone from the store. Do not download tools from strange sites."
+    },
+    "2": {
+      "title": "Microsoft Store app delivered a dangerous spy program",
+      "text": "Security researchers say hackers used an app from the Microsoft Store to put a spy program called Vinci RAT on computers. The attack started on a fake website for a screenshot tool. People downloaded a file that looked normal and had a Microsoft signature.\n\nThe file installed an app called Setup Assistant. It spoke with the hackers' server and ran commands they sent. Then it installed Vinci RAT, which lets them control the computer from far away.\n\nThe app is no longer in the store. The researchers said Microsoft first answered a report on November 10 by saying it did not break the store rules."
+    },
+    "3": {
+      "title": "Microsoft Store app used to deliver Vinci RAT, researchers say",
+      "text": "Researchers at the Canadian company eSentire have described an attack in which a Microsoft Store app was used to install a remote access trojan named Vinci RAT. Victims were sent to a fake site for a snipping tool, where they downloaded an installer signed by Microsoft. It installed Setup Assistant, an app published on the store by ETPS Ltd.\n\neSentire said the app was heavily obfuscated, stayed in contact with the attackers' servers and could run PowerShell and JavaScript code. That access was used to launch a script that created a scheduled task, running every ten minutes, and to download the RAT. The malware can list the security tools on a computer, open remote shells and run other programs.\n\nSetup Assistant first appeared on June 1, 2026. It is no longer available, but it is unclear whether the attackers or Microsoft removed it. eSentire said Microsoft replied to its abuse report of November 10 that the app was \"not a violation of our terms\"."
+    }
+  },
+  "glossary": {
+    "fake": {
+      "pt": "falso",
+      "highlight": true
+    },
+    "app": {
+      "pt": "aplicativo"
+    },
+    "microsoft": {
+      "pt": "Microsoft, empresa de tecnologia"
+    },
+    "store": {
+      "pt": "loja de aplicativos"
+    },
+    "hackers": {
+      "pt": "hackers"
+    },
+    "setup": {
+      "pt": "configuração, instalação"
+    },
+    "assistant": {
+      "pt": "assistente"
+    },
+    "site": {
+      "pt": "site"
+    },
+    "snipping": {
+      "pt": "recorte de tela"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "downloaded": {
+      "pt": "baixou"
+    },
+    "file": {
+      "pt": "arquivo"
+    },
+    "installed": {
+      "pt": "instalou"
+    },
+    "let": {
+      "pt": "deixou"
+    },
+    "computer": {
+      "pt": "computador"
+    },
+    "download": {
+      "pt": "baixar"
+    },
+    "tools": {
+      "pt": "ferramentas"
+    },
+    "strange": {
+      "pt": "estranho"
+    },
+    "sites": {
+      "pt": "sites"
+    },
+    "delivered": {
+      "pt": "entregou"
+    },
+    "dangerous": {
+      "pt": "perigoso"
+    },
+    "spy": {
+      "pt": "espião",
+      "highlight": true
+    },
+    "program": {
+      "pt": "programa"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "researchers": {
+      "pt": "pesquisadores"
+    },
+    "vinci": {
+      "pt": "Vinci, nome do programa espião"
+    },
+    "rat": {
+      "pt": "RAT, programa de acesso remoto malicioso"
+    },
+    "computers": {
+      "pt": "computadores"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "website": {
+      "pt": "site"
+    },
+    "screenshot": {
+      "pt": "captura de tela"
+    },
+    "normal": {
+      "pt": "normal"
+    },
+    "signature": {
+      "pt": "assinatura digital"
+    },
+    "spoke": {
+      "pt": "falou"
+    },
+    "server": {
+      "pt": "servidor"
+    },
+    "commands": {
+      "pt": "comandos"
+    },
+    "lets": {
+      "pt": "permite"
+    },
+    "answered": {
+      "pt": "respondeu"
+    },
+    "report": {
+      "pt": "denúncia, relatório"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "break": {
+      "pt": "quebrar"
+    },
+    "rules": {
+      "pt": "regras"
+    },
+    "deliver": {
+      "pt": "entregar"
+    },
+    "canadian": {
+      "pt": "canadense"
+    },
+    "esentire": {
+      "pt": "eSentire, empresa canadense de segurança"
+    },
+    "described": {
+      "pt": "descreveu"
+    },
+    "install": {
+      "pt": "instalar"
+    },
+    "remote": {
+      "pt": "remoto",
+      "highlight": true
+    },
+    "access": {
+      "pt": "acesso"
+    },
+    "trojan": {
+      "pt": "trojan, programa que parece normal mas é malicioso",
+      "highlight": true
+    },
+    "victims": {
+      "pt": "vítimas"
+    },
+    "installer": {
+      "pt": "instalador",
+      "highlight": true
+    },
+    "signed": {
+      "pt": "assinado",
+      "highlight": true
+    },
+    "published": {
+      "pt": "publicado"
+    },
+    "etps": {
+      "pt": "ETPS, nome da empresa que publicou o app"
+    },
+    "ltd": {
+      "pt": "Ltd., empresa limitada"
+    },
+    "heavily": {
+      "pt": "muito"
+    },
+    "obfuscated": {
+      "pt": "ofuscado, escondido de propósito",
+      "highlight": true
+    },
+    "stayed": {
+      "pt": "ficou"
+    },
+    "contact": {
+      "pt": "contato"
+    },
+    "attackers": {
+      "pt": "atacantes"
+    },
+    "servers": {
+      "pt": "servidores"
+    },
+    "powershell": {
+      "pt": "PowerShell, ferramenta de comandos do Windows"
+    },
+    "javascript": {
+      "pt": "JavaScript, linguagem de programação"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "launch": {
+      "pt": "iniciar"
+    },
+    "script": {
+      "pt": "script, pequeno programa"
+    },
+    "created": {
+      "pt": "criou"
+    },
+    "scheduled": {
+      "pt": "agendada",
+      "highlight": true
+    },
+    "task": {
+      "pt": "tarefa"
+    },
+    "ten": {
+      "pt": "dez"
+    },
+    "minutes": {
+      "pt": "minutos"
+    },
+    "malware": {
+      "pt": "programa malicioso",
+      "highlight": true
+    },
+    "list": {
+      "pt": "listar"
+    },
+    "open": {
+      "pt": "abrir"
+    },
+    "shells": {
+      "pt": "terminais de comando"
+    },
+    "programs": {
+      "pt": "programas"
+    },
+    "appeared": {
+      "pt": "apareceu"
+    },
+    "june": {
+      "pt": "junho"
+    },
+    "available": {
+      "pt": "disponível"
+    },
+    "unclear": {
+      "pt": "pouco claro"
+    },
+    "whether": {
+      "pt": "se"
+    },
+    "removed": {
+      "pt": "removeu",
+      "highlight": true
+    },
+    "replied": {
+      "pt": "respondeu"
+    },
+    "abuse": {
+      "pt": "abuso"
+    },
+    "violation": {
+      "pt": "violação"
+    },
+    "terms": {
+      "pt": "termos"
+    }
+  }
+}

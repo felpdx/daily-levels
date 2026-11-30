@@ -1,0 +1,287 @@
+{
+  "id": "2026-11-30-uk-energy-bills-fix-advice",
+  "date": "2026-11-30",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-11-30T07:22:31Z"
+  },
+  "levels": {
+    "1": {
+      "title": "UK families may fix energy prices",
+      "text": "Energy bills in the UK will go up 26% in January. The cause is the war in Iran. It raised gas prices. The chancellor, John Healey, will write to families. He will say they can think about a fixed price for energy. The government will also give some families 100 pounds."
+    },
+    "2": {
+      "title": "UK government tells families to think about fixed energy prices",
+      "text": "The British chancellor, John Healey, will for the first time advise families to think about fixing their energy bills. The reason is a big rise in the price cap in January. The regulator, Ofgem, says bills will go up 26% after gas prices jumped because of the Iran war.\n\nIf the rise lasts a year, a typical household bill would go from 1,723 pounds to 2,166 pounds. Healey will write to millions of families in the coming weeks. Families in council tax bands A to D will also get 100 pounds from 4 January.\n\nWholesale gas prices rose 33% in three months. The head of the IEA, Fatih Birol, warned that prices could go even higher if winter in Europe is harsh."
+    },
+    "3": {
+      "title": "Chancellor to advise households to fix energy prices before January rise",
+      "text": "Chancellor John Healey is expected, for the first time, to advise households to consider fixing their energy bills before a substantial increase in the price cap in January. Energy regulator Ofgem has said bills will rise by 26% after a surge in gas prices caused by the Iran war. If the increase lasts a year, the annual bill for a typical household would go from 1,723 pounds to 2,166 pounds.\n\nHealey will write to millions of families in the coming weeks to suggest that a fixed tariff could help with the cost. The letter will go to households in council tax bands A to D, who are eligible for a 100-pound payment from 4 January. A Treasury source said that moving to a fix could help with energy costs. The government already cut VAT on electricity. The Conservatives have called for wind farm subsidies to be scrapped.\n\nWholesale gas prices rose 33% over the last three months and have more than doubled since late 2025. The head of the International Energy Agency, Fatih Birol, told the BBC that even higher prices could come if Europe has a harsh winter."
+    }
+  },
+  "glossary": {
+    "advise": {
+      "pt": "aconselhar"
+    },
+    "agency": {
+      "pt": "agência"
+    },
+    "annual": {
+      "pt": "anual"
+    },
+    "band": {
+      "pt": "faixa",
+      "forms": [
+        "bands"
+      ]
+    },
+    "bbc": {
+      "pt": "BBC, empresa de notícias britânica"
+    },
+    "bill": {
+      "pt": "conta (de luz, gás)",
+      "forms": [
+        "bills"
+      ],
+      "highlight": true
+    },
+    "birol": {
+      "pt": "Birol, chefe da IEA"
+    },
+    "british": {
+      "pt": "britânico"
+    },
+    "cap": {
+      "pt": "teto (limite de preço)",
+      "highlight": true
+    },
+    "cause": {
+      "pt": "causa, causar",
+      "forms": [
+        "caused"
+      ]
+    },
+    "chancellor": {
+      "pt": "ministro das Finanças do Reino Unido"
+    },
+    "conservative": {
+      "pt": "conservador",
+      "forms": [
+        "conservatives"
+      ]
+    },
+    "consider": {
+      "pt": "pensar em, considerar"
+    },
+    "cost": {
+      "pt": "custo",
+      "forms": [
+        "costs"
+      ]
+    },
+    "council": {
+      "pt": "prefeitura, conselho"
+    },
+    "cut": {
+      "pt": "cortar, reduzir"
+    },
+    "d": {
+      "pt": "D, uma das faixas de imposto"
+    },
+    "double": {
+      "pt": "dobrar",
+      "forms": [
+        "doubled"
+      ]
+    },
+    "electricity": {
+      "pt": "eletricidade"
+    },
+    "eligible": {
+      "pt": "com direito a receber"
+    },
+    "energy": {
+      "pt": "energia"
+    },
+    "europe": {
+      "pt": "Europa"
+    },
+    "expect": {
+      "pt": "esperar",
+      "forms": [
+        "expected"
+      ]
+    },
+    "family": {
+      "pt": "família",
+      "forms": [
+        "families"
+      ]
+    },
+    "farm": {
+      "pt": "fazenda, parque"
+    },
+    "fatih": {
+      "pt": "Fatih, nome do chefe da IEA"
+    },
+    "fix": {
+      "pt": "fixar, consertar",
+      "forms": [
+        "fixed",
+        "fixing"
+      ],
+      "highlight": true
+    },
+    "gas": {
+      "pt": "gás"
+    },
+    "harsh": {
+      "pt": "duro, rigoroso"
+    },
+    "head": {
+      "pt": "chefe"
+    },
+    "healey": {
+      "pt": "Healey, ministro das Finanças do Reino Unido"
+    },
+    "household": {
+      "pt": "família, casa",
+      "forms": [
+        "households"
+      ],
+      "highlight": true
+    },
+    "iea": {
+      "pt": "IEA, Agência Internacional de Energia"
+    },
+    "increase": {
+      "pt": "aumento",
+      "highlight": true
+    },
+    "international": {
+      "pt": "internacional"
+    },
+    "iran": {
+      "pt": "Irã"
+    },
+    "january": {
+      "pt": "janeiro"
+    },
+    "john": {
+      "pt": "John, nome do ministro britânico"
+    },
+    "jump": {
+      "pt": "saltar, subir muito",
+      "forms": [
+        "jumped"
+      ]
+    },
+    "late": {
+      "pt": "tarde, final de"
+    },
+    "letter": {
+      "pt": "carta"
+    },
+    "ofgem": {
+      "pt": "Ofgem, órgão que regula a energia no Reino Unido"
+    },
+    "payment": {
+      "pt": "pagamento"
+    },
+    "pound": {
+      "pt": "libra (moeda britânica)",
+      "forms": [
+        "pounds"
+      ]
+    },
+    "raise": {
+      "pt": "aumentar, levantar",
+      "forms": [
+        "raised"
+      ]
+    },
+    "regulator": {
+      "pt": "órgão regulador",
+      "highlight": true
+    },
+    "rise": {
+      "pt": "subir, aumento"
+    },
+    "rose": {
+      "pt": "subiu"
+    },
+    "scrap": {
+      "pt": "acabar com",
+      "forms": [
+        "scrapped"
+      ]
+    },
+    "source": {
+      "pt": "fonte, origem",
+      "forms": [
+        "sources"
+      ]
+    },
+    "subsidy": {
+      "pt": "subsídio, ajuda do governo",
+      "forms": [
+        "subsidies"
+      ]
+    },
+    "substantial": {
+      "pt": "grande"
+    },
+    "suggest": {
+      "pt": "sugerir"
+    },
+    "surge": {
+      "pt": "aumento rápido"
+    },
+    "tariff": {
+      "pt": "tarifa, imposto de importação; plano de preço de energia",
+      "forms": [
+        "tariffs"
+      ],
+      "highlight": true
+    },
+    "tax": {
+      "pt": "imposto"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "treasury": {
+      "pt": "Tesouro, ministério das Finanças"
+    },
+    "typical": {
+      "pt": "típico"
+    },
+    "uk": {
+      "pt": "UK, Reino Unido"
+    },
+    "vat": {
+      "pt": "VAT, imposto sobre vendas"
+    },
+    "war": {
+      "pt": "guerra"
+    },
+    "warn": {
+      "pt": "avisar",
+      "forms": [
+        "warned"
+      ]
+    },
+    "wholesale": {
+      "pt": "atacado (preço pago pelas empresas)",
+      "highlight": true
+    },
+    "wind": {
+      "pt": "vento"
+    },
+    "winter": {
+      "pt": "inverno"
+    }
+  }
+}

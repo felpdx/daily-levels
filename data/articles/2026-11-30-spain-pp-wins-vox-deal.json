@@ -1,0 +1,307 @@
+{
+  "id": "2026-11-30-spain-pp-wins-vox-deal",
+  "date": "2026-11-30",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-11-30T05:19:34Z"
+  },
+  "levels": {
+    "1": {
+      "title": "The conservatives win in Spain",
+      "text": "The conservative party, the PP, won the election in Spain. Its leader is Alberto Nunez Feijoo. He needs help from Vox, a far-right party, to govern. Vox now has more than 50 seats. The PP got 9.2 million votes. The two parties already work together in four regions."
+    },
+    "2": {
+      "title": "Spain's conservatives win but need Vox to govern",
+      "text": "The conservative People's Party (PP) won the election in Spain. Its leader, Alberto Nunez Feijoo, said he wants to \"tear down the walls\" and govern for all Spaniards. Some people in the crowd also shouted that they wanted the outgoing prime minister, Pedro Sanchez, in prison.\n\nProvisional results show that the PP got 9.2 million votes, more than in 2023. Even so, it won fewer seats. The big winner was Vox, a far-right party led by Santiago Abascal. It got 4.5 million votes and more than 50 seats, up from 33.\n\nThe PP needs Vox to make a majority. The two parties already govern together in four regions. Now they must agree on ministers and policies."
+    },
+    "3": {
+      "title": "Spain's conservatives celebrate win, but must reach a deal with Vox",
+      "text": "Spain's conservative People's Party (PP) has won the general election, but its leader, Alberto Nunez Feijoo, will need the far-right Vox party to govern. Speaking outside party headquarters in Madrid, he promised to \"tear down the walls\" and to govern for all Spaniards, while some in the crowd chanted that they wanted the outgoing prime minister, Pedro Sanchez, in prison.\n\nProvisional results show 9.2 million votes for the PP, well above its 2023 result, although it won slightly fewer seats and 32.5% of the vote. Vox, led by Santiago Abascal, took 4.5 million votes, 16% of the total, and more than 50 seats, up from 33. Together the two parties could have a majority of 11 seats.\n\nThe parties already share power in four regions, but Vox has pushed hard-line ideas on immigration and climate policy that the PP may find difficult. They must also agree on who gets which ministries. One analyst, Camino Mortera-Martinez, believes the PP would offer Vox only a junior ministry, or a deal in which Vox supports the government without joining it."
+    }
+  },
+  "glossary": {
+    "abascal": {
+      "pt": "Abascal, líder do partido Vox"
+    },
+    "above": {
+      "pt": "acima de"
+    },
+    "agree": {
+      "pt": "concordar"
+    },
+    "alberto": {
+      "pt": "Alberto, nome do líder do PP"
+    },
+    "analyst": {
+      "pt": "analista"
+    },
+    "camino": {
+      "pt": "Camino, nome de uma analista"
+    },
+    "celebrate": {
+      "pt": "comemorar"
+    },
+    "chant": {
+      "pt": "gritar em coro",
+      "forms": [
+        "chanted"
+      ]
+    },
+    "climate": {
+      "pt": "clima"
+    },
+    "conservative": {
+      "pt": "conservador",
+      "forms": [
+        "conservatives"
+      ],
+      "highlight": true
+    },
+    "crowd": {
+      "pt": "multidão"
+    },
+    "deal": {
+      "pt": "acordo",
+      "forms": [
+        "deals"
+      ]
+    },
+    "difficult": {
+      "pt": "difícil"
+    },
+    "election": {
+      "pt": "eleição"
+    },
+    "feijoo": {
+      "pt": "Feijóo, líder do PP, partido conservador"
+    },
+    "few": {
+      "pt": "poucos",
+      "forms": [
+        "fewer"
+      ]
+    },
+    "four": {
+      "pt": "quatro"
+    },
+    "general": {
+      "pt": "geral"
+    },
+    "govern": {
+      "pt": "governar",
+      "highlight": true
+    },
+    "hard": {
+      "pt": "duro, radical"
+    },
+    "headquarters": {
+      "pt": "sede"
+    },
+    "idea": {
+      "pt": "ideia",
+      "forms": [
+        "ideas"
+      ]
+    },
+    "immigration": {
+      "pt": "imigração"
+    },
+    "join": {
+      "pt": "entrar, juntar-se",
+      "forms": [
+        "joining"
+      ]
+    },
+    "junior": {
+      "pt": "júnior, de cargo menor"
+    },
+    "leader": {
+      "pt": "líder",
+      "highlight": true
+    },
+    "line": {
+      "pt": "linha"
+    },
+    "madrid": {
+      "pt": "Madri, capital da Espanha"
+    },
+    "majority": {
+      "pt": "maioria",
+      "highlight": true
+    },
+    "martinez": {
+      "pt": "Martínez, sobrenome de uma analista"
+    },
+    "minister": {
+      "pt": "ministro",
+      "forms": [
+        "ministers"
+      ]
+    },
+    "ministry": {
+      "pt": "ministério",
+      "forms": [
+        "ministries"
+      ]
+    },
+    "mortera": {
+      "pt": "Mortera, parte do sobrenome de uma analista"
+    },
+    "nunez": {
+      "pt": "Núñez, parte do nome do líder do PP"
+    },
+    "offer": {
+      "pt": "oferecer",
+      "forms": [
+        "offers"
+      ]
+    },
+    "outgoing": {
+      "pt": "que está saindo do cargo",
+      "highlight": true
+    },
+    "outside": {
+      "pt": "do lado de fora"
+    },
+    "party": {
+      "pt": "partido",
+      "forms": [
+        "parties"
+      ]
+    },
+    "pedro": {
+      "pt": "Pedro, nome do primeiro-ministro espanhol"
+    },
+    "policy": {
+      "pt": "política, regra",
+      "forms": [
+        "policies"
+      ]
+    },
+    "power": {
+      "pt": "poder"
+    },
+    "pp": {
+      "pt": "PP, Partido Popular, conservador da Espanha"
+    },
+    "prime": {
+      "pt": "principal"
+    },
+    "prison": {
+      "pt": "prisão",
+      "highlight": true
+    },
+    "promise": {
+      "pt": "prometer",
+      "forms": [
+        "promised"
+      ]
+    },
+    "provisional": {
+      "pt": "provisório",
+      "highlight": true
+    },
+    "push": {
+      "pt": "empurrar, defender com força",
+      "forms": [
+        "pushed"
+      ]
+    },
+    "reach": {
+      "pt": "chegar a, alcançar"
+    },
+    "region": {
+      "pt": "região",
+      "forms": [
+        "regions"
+      ]
+    },
+    "result": {
+      "pt": "resultado",
+      "forms": [
+        "results"
+      ]
+    },
+    "sanchez": {
+      "pt": "Sánchez, primeiro-ministro da Espanha"
+    },
+    "santiago": {
+      "pt": "Santiago, nome do líder do Vox"
+    },
+    "seat": {
+      "pt": "cadeira no Parlamento",
+      "forms": [
+        "seats"
+      ],
+      "highlight": true
+    },
+    "share": {
+      "pt": "parte, fatia"
+    },
+    "shout": {
+      "pt": "gritar",
+      "forms": [
+        "shouted"
+      ]
+    },
+    "slightly": {
+      "pt": "um pouco"
+    },
+    "spain": {
+      "pt": "Espanha",
+      "forms": [
+        "spain's"
+      ]
+    },
+    "spaniard": {
+      "pt": "espanhol",
+      "forms": [
+        "spaniards"
+      ]
+    },
+    "speak": {
+      "pt": "falar",
+      "forms": [
+        "speaking"
+      ]
+    },
+    "support": {
+      "pt": "apoiar",
+      "forms": [
+        "supports"
+      ]
+    },
+    "tear": {
+      "pt": "derrubar"
+    },
+    "total": {
+      "pt": "total"
+    },
+    "vote": {
+      "pt": "voto, votar",
+      "forms": [
+        "votes"
+      ]
+    },
+    "vox": {
+      "pt": "Vox, partido de extrema direita da Espanha"
+    },
+    "wall": {
+      "pt": "muro",
+      "forms": [
+        "walls"
+      ]
+    },
+    "win": {
+      "pt": "vencer, vitória"
+    },
+    "winner": {
+      "pt": "vencedor"
+    },
+    "won": {
+      "pt": "ganhou"
+    }
+  }
+}

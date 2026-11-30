@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-11-30-erlang-otp-tls-flaw",
+      "date": "2026-11-30",
+      "topic": "hacking",
+      "title": "A serious flaw in Erlang",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-11-30-godfather-tech-android-banks",
+      "date": "2026-11-30",
+      "topic": "hacking",
+      "title": "A new bank virus for Android",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-11-30-mercosur-lula-joint-negotiation",
+      "date": "2026-11-30",
+      "topic": "bolsa",
+      "title": "Brazil wants one voice in Mercosur",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-11-30-uk-energy-bills-fix-advice",
+      "date": "2026-11-30",
+      "topic": "bolsa",
+      "title": "UK families may fix energy prices",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-11-30-spain-pp-wins-vox-deal",
+      "date": "2026-11-30",
+      "topic": "mundo",
+      "title": "The conservatives win in Spain",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-11-29-cacti-guest-flaw",
       "date": "2026-11-29",
       "topic": "hacking",

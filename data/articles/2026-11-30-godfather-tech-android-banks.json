@@ -1,0 +1,447 @@
+{
+  "id": "2026-11-30-godfather-tech-android-banks",
+  "date": "2026-11-30",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+    "publishedAt": "2026-11-30T08:51:11Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A new bank virus for Android",
+      "text": "Researchers found a new virus for Android phones. It is called Godfather Tech. It copies the apps of 182 banks in 56 countries. It also copies 38 crypto and payment apps. The virus shows a fake page on top of the real app. Then it steals the password and the card number. A seller on Telegram offers this virus for sale."
+    },
+    "2": {
+      "title": "Android malware copies 182 banks and uses AI",
+      "text": "Security researchers have described a new Android malware called Godfather Tech. It is made to copy 182 banks in 56 countries and territories, plus 38 crypto and payment platforms.\n\nThe company CloudSEK found the malware after it discovered an open folder with development files. The files point to a seller on Telegram. The seller offers remote access tools, source code and setup help.\n\nThe victim must give the app special permissions, such as access to SMS and notifications. Then the malware checks which bank apps are on the phone. When the victim opens one of them, a fake page appears on top and steals the login, the card number or the PIN. The tool can also use artificial intelligence to profile victims."
+    },
+    "3": {
+      "title": "Android malware imitates 182 banks and uses AI to profile victims",
+      "text": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech. According to CloudSEK, it is designed to impersonate 182 banks across 56 countries and territories, as well as 38 crypto and payment platforms. The company found it after discovering an exposed folder with development files.\n\nThe files point to a Telegram seller who advertises remote access trojans, source code and setup services. The malware is different from another Android banking trojan with a similar name, which has been active since late 2022.\n\nA builder turns templates into booby-trapped apps with custom names and icons. Victims are asked to grant accessibility, SMS, notification and device-administrator access. The malware then sends the list of installed apps to the operator, who compares it with a list of bank and wallet apps. When the victim opens a matching app, a fake page is drawn on top to capture logins, card numbers, PINs or wallet seed phrases.\n\nCloudSEK also said the toolkit may be backdoored: maintenance notes mention a hidden administrator account. The Telegram channel has more than 1,000 subscribers."
+    }
+  },
+  "glossary": {
+    "access": {
+      "pt": "acesso"
+    },
+    "accessibility": {
+      "pt": "acessibilidade (função do celular)"
+    },
+    "according": {
+      "pt": "de acordo com"
+    },
+    "account": {
+      "pt": "conta"
+    },
+    "across": {
+      "pt": "em, por todo"
+    },
+    "active": {
+      "pt": "ativo"
+    },
+    "administrator": {
+      "pt": "administrador"
+    },
+    "advertise": {
+      "pt": "anunciar",
+      "forms": [
+        "advertises"
+      ]
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "android": {
+      "pt": "Android, sistema de celulares do Google"
+    },
+    "app": {
+      "pt": "aplicativo",
+      "forms": [
+        "apps"
+      ]
+    },
+    "appear": {
+      "pt": "aparecer",
+      "forms": [
+        "appears"
+      ]
+    },
+    "artificial": {
+      "pt": "artificial"
+    },
+    "backdoored": {
+      "pt": "com uma porta secreta para invasores"
+    },
+    "bank": {
+      "pt": "banco",
+      "forms": [
+        "banks"
+      ]
+    },
+    "banking": {
+      "pt": "bancário"
+    },
+    "booby": {
+      "pt": "(booby-trapped) com armadilha"
+    },
+    "builder": {
+      "pt": "construtor (programa que cria apps)"
+    },
+    "capture": {
+      "pt": "capturar, roubar",
+      "highlight": true
+    },
+    "card": {
+      "pt": "cartão"
+    },
+    "channel": {
+      "pt": "canal"
+    },
+    "check": {
+      "pt": "verificar",
+      "forms": [
+        "checks"
+      ]
+    },
+    "cloudsek": {
+      "pt": "CloudSEK, empresa de segurança"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "compare": {
+      "pt": "comparar",
+      "forms": [
+        "compares"
+      ]
+    },
+    "copy": {
+      "pt": "copiar",
+      "forms": [
+        "copies"
+      ]
+    },
+    "crypto": {
+      "pt": "cripto, moeda digital"
+    },
+    "cryptocurrency": {
+      "pt": "criptomoeda"
+    },
+    "custom": {
+      "pt": "personalizado"
+    },
+    "cybersecurity": {
+      "pt": "segurança digital"
+    },
+    "describe": {
+      "pt": "descrever",
+      "forms": [
+        "described"
+      ]
+    },
+    "design": {
+      "pt": "projetar",
+      "forms": [
+        "designed"
+      ]
+    },
+    "details": {
+      "pt": "detalhes"
+    },
+    "development": {
+      "pt": "desenvolvimento"
+    },
+    "device": {
+      "pt": "aparelho"
+    },
+    "disclose": {
+      "pt": "revelar",
+      "forms": [
+        "disclosed"
+      ]
+    },
+    "discover": {
+      "pt": "descobrir",
+      "forms": [
+        "discovered",
+        "discovering"
+      ]
+    },
+    "draw": {
+      "pt": "desenhar",
+      "forms": [
+        "drawn"
+      ]
+    },
+    "expose": {
+      "pt": "expor",
+      "forms": [
+        "exposed"
+      ]
+    },
+    "fake": {
+      "pt": "falso",
+      "highlight": true
+    },
+    "file": {
+      "pt": "arquivo",
+      "forms": [
+        "files"
+      ]
+    },
+    "folder": {
+      "pt": "pasta"
+    },
+    "godfather": {
+      "pt": "Godfather, nome do vírus"
+    },
+    "grant": {
+      "pt": "conceder, dar"
+    },
+    "hidden": {
+      "pt": "escondido"
+    },
+    "icon": {
+      "pt": "ícone",
+      "forms": [
+        "icons"
+      ]
+    },
+    "imitate": {
+      "pt": "imitar",
+      "forms": [
+        "imitates"
+      ]
+    },
+    "impersonate": {
+      "pt": "fingir ser outra pessoa"
+    },
+    "install": {
+      "pt": "instalar",
+      "forms": [
+        "installed"
+      ]
+    },
+    "intelligence": {
+      "pt": "inteligência"
+    },
+    "late": {
+      "pt": "tarde, final de"
+    },
+    "list": {
+      "pt": "lista"
+    },
+    "login": {
+      "pt": "acesso com senha",
+      "forms": [
+        "logins"
+      ]
+    },
+    "maintenance": {
+      "pt": "manutenção"
+    },
+    "malware": {
+      "pt": "programa malicioso",
+      "highlight": true
+    },
+    "match": {
+      "pt": "combinar",
+      "forms": [
+        "matching"
+      ]
+    },
+    "mention": {
+      "pt": "mencionar"
+    },
+    "note": {
+      "pt": "nota, anotação",
+      "forms": [
+        "notes"
+      ]
+    },
+    "notification": {
+      "pt": "notificação",
+      "forms": [
+        "notifications"
+      ]
+    },
+    "offer": {
+      "pt": "oferecer",
+      "forms": [
+        "offers"
+      ]
+    },
+    "open": {
+      "pt": "aberto",
+      "forms": [
+        "opens"
+      ]
+    },
+    "operator": {
+      "pt": "operador, quem controla"
+    },
+    "page": {
+      "pt": "página"
+    },
+    "password": {
+      "pt": "senha"
+    },
+    "payment": {
+      "pt": "pagamento"
+    },
+    "permission": {
+      "pt": "permissão",
+      "forms": [
+        "permissions"
+      ],
+      "highlight": true
+    },
+    "phone": {
+      "pt": "celular",
+      "forms": [
+        "phones"
+      ]
+    },
+    "phrase": {
+      "pt": "frase",
+      "forms": [
+        "phrases"
+      ]
+    },
+    "pin": {
+      "pt": "PIN, senha numérica",
+      "forms": [
+        "pins"
+      ]
+    },
+    "platform": {
+      "pt": "plataforma",
+      "forms": [
+        "platforms"
+      ]
+    },
+    "plus": {
+      "pt": "mais, além de"
+    },
+    "point": {
+      "pt": "apontar"
+    },
+    "profile": {
+      "pt": "traçar o perfil de",
+      "highlight": true
+    },
+    "remote": {
+      "pt": "remoto, à distância"
+    },
+    "researcher": {
+      "pt": "pesquisador",
+      "forms": [
+        "researchers"
+      ]
+    },
+    "sale": {
+      "pt": "venda"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "seed": {
+      "pt": "semente (seed phrase: frase secreta da carteira)"
+    },
+    "seller": {
+      "pt": "vendedor",
+      "highlight": true
+    },
+    "service": {
+      "pt": "serviço",
+      "forms": [
+        "services"
+      ]
+    },
+    "setup": {
+      "pt": "instalação, configuração"
+    },
+    "similar": {
+      "pt": "parecido"
+    },
+    "sms": {
+      "pt": "SMS, mensagem de texto"
+    },
+    "source": {
+      "pt": "fonte, origem",
+      "forms": [
+        "sources"
+      ]
+    },
+    "special": {
+      "pt": "especial"
+    },
+    "steal": {
+      "pt": "roubar",
+      "forms": [
+        "steals"
+      ],
+      "highlight": true
+    },
+    "subscriber": {
+      "pt": "inscrito",
+      "forms": [
+        "subscribers"
+      ]
+    },
+    "tech": {
+      "pt": "tecnologia"
+    },
+    "telegram": {
+      "pt": "Telegram, aplicativo de mensagens"
+    },
+    "template": {
+      "pt": "modelo",
+      "forms": [
+        "templates"
+      ]
+    },
+    "territory": {
+      "pt": "território",
+      "forms": [
+        "territories"
+      ]
+    },
+    "tool": {
+      "pt": "ferramenta",
+      "forms": [
+        "tools",
+        "toolkit"
+      ]
+    },
+    "top": {
+      "pt": "em cima de"
+    },
+    "trap": {
+      "pt": "armadilha",
+      "forms": [
+        "trapped"
+      ]
+    },
+    "trojan": {
+      "pt": "trojan, vírus que finge ser outro programa",
+      "forms": [
+        "trojans"
+      ]
+    },
+    "victim": {
+      "pt": "vítima",
+      "forms": [
+        "victims"
+      ],
+      "highlight": true
+    },
+    "virus": {
+      "pt": "vírus"
+    },
+    "wallet": {
+      "pt": "carteira digital"
+    }
+  }
+}

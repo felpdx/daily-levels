@@ -1,0 +1,343 @@
+{
+  "id": "2026-11-30-mercosur-lula-joint-negotiation",
+  "date": "2026-11-30",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-11-30T04:32:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Brazil wants one voice in Mercosur",
+      "text": "Lula will go to a Mercosur meeting in Montevideo on December 3 and 4. Brazil wants the group to make trade deals together. Argentina and Uruguay want to make some deals alone. Brazil fears cheap goods from the United States could enter its market through Argentina."
+    },
+    "2": {
+      "title": "Brazil wants Mercosur to make trade deals together",
+      "text": "President Lula will go to the Mercosur summit in Montevideo on December 3 and 4. He will say that the bloc should negotiate with other countries as one group. Argentina and Uruguay are now looking for trade deals alone.\n\nBrazil worries about the agreement that Argentina signed with the United States in February to lower tariffs. Brazilian officials fear that Argentina could buy cheaper goods from the US and sell them to other Mercosur members. Uruguay is also talking about joining the CPTPP trade group.\n\nThe meeting will happen during a crisis between Brazil and Argentina. Last week Brazil took its ambassador out of Buenos Aires for good. The trade agreement with the European Union will be another topic."
+    },
+    "3": {
+      "title": "Brazil to defend joint negotiation at Mercosur summit",
+      "text": "President Luiz Inacio Lula da Silva will argue at this week's Mercosur summit in Montevideo that the bloc should negotiate jointly with third countries, according to Brazilian Foreign Ministry sources. The meeting, on December 3 and 4, will bring Lula together with Argentina's Javier Milei during a crisis between their countries.\n\nGisela Padovan, a Foreign Ministry secretary, said there used to be no intention of negotiating separately, but now there is. One of Brazil's main worries is the agreement Argentina signed with the United States in February to reduce or eliminate tariffs. Brasilia fears it could let Argentina import cheaper inputs from the US and export them to other members, distorting trade inside the bloc. The same concern applies to Uruguay, which is negotiating to join the CPTPP.\n\nUruguay's government, which will hand over the bloc's presidency, wants a more flexible Mercosur. Last week Brazil permanently withdrew its ambassador from Buenos Aires after Argentina's foreign minister cast doubt on Brazil's electoral process. The trade agreement with the European Union, provisionally applied since May, will also be a focus."
+    }
+  },
+  "glossary": {
+    "according": {
+      "pt": "de acordo com"
+    },
+    "agreement": {
+      "pt": "acordo"
+    },
+    "aires": {
+      "pt": "Aires, parte de Buenos Aires"
+    },
+    "alone": {
+      "pt": "sozinho"
+    },
+    "ambassador": {
+      "pt": "embaixador"
+    },
+    "apply": {
+      "pt": "valer, aplicar",
+      "forms": [
+        "applied",
+        "applies"
+      ]
+    },
+    "argentina": {
+      "pt": "Argentina",
+      "forms": [
+        "argentina's"
+      ]
+    },
+    "argue": {
+      "pt": "defender uma ideia"
+    },
+    "bloc": {
+      "pt": "bloco (de países)",
+      "forms": [
+        "bloc's"
+      ],
+      "highlight": true
+    },
+    "brasilia": {
+      "pt": "Brasília, governo do Brasil"
+    },
+    "brazil": {
+      "pt": "Brasil",
+      "forms": [
+        "brazil's"
+      ]
+    },
+    "brazilian": {
+      "pt": "brasileiro"
+    },
+    "bring": {
+      "pt": "trazer, reunir"
+    },
+    "buenos": {
+      "pt": "Buenos, parte de Buenos Aires"
+    },
+    "cast": {
+      "pt": "lançar (cast doubt: duvidar)"
+    },
+    "cheap": {
+      "pt": "barato",
+      "forms": [
+        "cheaper"
+      ]
+    },
+    "concern": {
+      "pt": "preocupação"
+    },
+    "cptpp": {
+      "pt": "CPTPP, grande acordo comercial do Pacífico"
+    },
+    "crisis": {
+      "pt": "crise"
+    },
+    "da": {
+      "pt": "da (parte do nome de Lula)"
+    },
+    "deal": {
+      "pt": "acordo",
+      "forms": [
+        "deals"
+      ],
+      "highlight": true
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "defend": {
+      "pt": "defender"
+    },
+    "distort": {
+      "pt": "distorcer",
+      "forms": [
+        "distorting"
+      ]
+    },
+    "doubt": {
+      "pt": "dúvida"
+    },
+    "electoral": {
+      "pt": "eleitoral"
+    },
+    "eliminate": {
+      "pt": "eliminar"
+    },
+    "enter": {
+      "pt": "entrar"
+    },
+    "european": {
+      "pt": "europeu"
+    },
+    "export": {
+      "pt": "exportar",
+      "highlight": true
+    },
+    "fear": {
+      "pt": "temer, medo",
+      "forms": [
+        "fears"
+      ]
+    },
+    "february": {
+      "pt": "fevereiro"
+    },
+    "flexible": {
+      "pt": "flexível"
+    },
+    "focus": {
+      "pt": "foco"
+    },
+    "foreign": {
+      "pt": "estrangeiro, de relações exteriores"
+    },
+    "gisela": {
+      "pt": "Gisela, nome de uma secretária do governo"
+    },
+    "goods": {
+      "pt": "produtos"
+    },
+    "hand": {
+      "pt": "entregar"
+    },
+    "import": {
+      "pt": "importar"
+    },
+    "inacio": {
+      "pt": "Inácio, parte do nome de Lula"
+    },
+    "input": {
+      "pt": "insumo",
+      "forms": [
+        "inputs"
+      ]
+    },
+    "inside": {
+      "pt": "dentro de"
+    },
+    "intention": {
+      "pt": "intenção"
+    },
+    "javier": {
+      "pt": "Javier, nome de Milei"
+    },
+    "join": {
+      "pt": "entrar, juntar-se",
+      "forms": [
+        "joining"
+      ]
+    },
+    "joint": {
+      "pt": "conjunto",
+      "forms": [
+        "jointly"
+      ]
+    },
+    "let": {
+      "pt": "deixar",
+      "forms": [
+        "lets"
+      ]
+    },
+    "luiz": {
+      "pt": "Luiz, nome de Lula"
+    },
+    "lula": {
+      "pt": "Lula, presidente do Brasil"
+    },
+    "market": {
+      "pt": "mercado"
+    },
+    "mercosur": {
+      "pt": "Mercosul, bloco comercial da América do Sul"
+    },
+    "milei": {
+      "pt": "Milei, presidente da Argentina"
+    },
+    "minister": {
+      "pt": "ministro",
+      "forms": [
+        "ministers"
+      ]
+    },
+    "ministry": {
+      "pt": "ministério",
+      "forms": [
+        "ministries"
+      ]
+    },
+    "montevideo": {
+      "pt": "Montevidéu, capital do Uruguai"
+    },
+    "negotiate": {
+      "pt": "negociar",
+      "forms": [
+        "negotiating"
+      ],
+      "highlight": true
+    },
+    "negotiation": {
+      "pt": "negociação"
+    },
+    "official": {
+      "pt": "autoridade",
+      "forms": [
+        "officials"
+      ]
+    },
+    "padovan": {
+      "pt": "Padovan, sobrenome de uma secretária do governo"
+    },
+    "permanently": {
+      "pt": "para sempre"
+    },
+    "presidency": {
+      "pt": "presidência"
+    },
+    "process": {
+      "pt": "processo"
+    },
+    "provisionally": {
+      "pt": "de forma provisória"
+    },
+    "reduce": {
+      "pt": "reduzir"
+    },
+    "secretary": {
+      "pt": "secretário"
+    },
+    "separately": {
+      "pt": "separadamente"
+    },
+    "sign": {
+      "pt": "assinar",
+      "forms": [
+        "signed"
+      ]
+    },
+    "silva": {
+      "pt": "Silva, parte do nome de Lula"
+    },
+    "source": {
+      "pt": "fonte, origem",
+      "forms": [
+        "sources"
+      ]
+    },
+    "state": {
+      "pt": "estado",
+      "forms": [
+        "states"
+      ]
+    },
+    "summit": {
+      "pt": "reunião de líderes",
+      "highlight": true
+    },
+    "tariff": {
+      "pt": "tarifa, imposto de importação; plano de preço de energia",
+      "forms": [
+        "tariffs"
+      ],
+      "highlight": true
+    },
+    "topic": {
+      "pt": "assunto"
+    },
+    "trade": {
+      "pt": "comércio",
+      "highlight": true
+    },
+    "union": {
+      "pt": "união"
+    },
+    "united": {
+      "pt": "unido"
+    },
+    "uruguay": {
+      "pt": "Uruguai",
+      "forms": [
+        "uruguay's"
+      ]
+    },
+    "voice": {
+      "pt": "voz"
+    },
+    "withdraw": {
+      "pt": "retirar",
+      "forms": [
+        "withdrew"
+      ]
+    },
+    "worry": {
+      "pt": "preocupar-se",
+      "forms": [
+        "worries"
+      ]
+    }
+  }
+}

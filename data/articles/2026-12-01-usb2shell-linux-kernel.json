@@ -1,0 +1,267 @@
+{
+  "id": "2026-12-01-usb2shell-linux-kernel",
+  "date": "2026-12-01",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+    "publishedAt": "2026-12-01T07:38:25Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A USB flaw in Linux",
+      "text": "Researchers found a flaw in the Linux kernel. A bad USB device can run a command as root. The user does not need to click anything. The flaw is called USB2Shell. The fix came in September. Only computers without the update are at risk. No one has used the flaw in real attacks."
+    },
+    "2": {
+      "title": "USB2Shell flaw lets a USB device take over Linux",
+      "text": "Researchers at Drivesec showed a flaw in the Linux kernel called USB2Shell. A special USB device can make an unpatched Linux computer run a command as root. Nobody has to log in or click anything, because the kernel scans the device as soon as it is plugged in.\n\nThe flaw was fixed in September, and it got the number CVE-2026-98232 in October. Only computers that did not install the update are at risk. The researchers tested the attack on one computer, and it did not always work. No real attacks have been found."
+    },
+    "3": {
+      "title": "Researchers show USB2Shell, a Linux kernel flaw that gives root to a malicious USB device",
+      "text": "Researchers at Drivesec have shown that a crafted USB device can give an attacker root access on an unpatched Linux machine. The flaw, called USB2Shell, works while the system is locked, because the kernel scans a storage device the moment it is connected. The bug is in code that handles a feature called Command Duration Limits. It copies data from the device into a small buffer without checking its size.\n\nThe flaw appeared in Linux 6.5 and was fixed in September. It received the identifier CVE-2026-98232 in October. The team ran the attack on one test machine, with KASLR turned on, and said the exploit is not always successful. A failed try does not crash the machine, so an attacker can try again. No attacks in the real world have been found.\n\nGoogle's AI code-review tool, Sashiko, first reported the bug. Drivesec says it found the flaw on its own and built the exploit. Debian's standard version 12 kernel never had the flawed code. The researchers say kiosks and charging stations with open USB ports are the main concern."
+    }
+  },
+  "glossary": {
+    "usb": {
+      "pt": "USB"
+    },
+    "flaw": {
+      "pt": "falha",
+      "highlight": true
+    },
+    "linux": {
+      "pt": "Linux, sistema operacional"
+    },
+    "researchers": {
+      "pt": "pesquisadores"
+    },
+    "kernel": {
+      "pt": "núcleo do sistema",
+      "highlight": true
+    },
+    "device": {
+      "pt": "dispositivo"
+    },
+    "command": {
+      "pt": "comando"
+    },
+    "root": {
+      "pt": "acesso total de administrador",
+      "highlight": true
+    },
+    "user": {
+      "pt": "usuário"
+    },
+    "click": {
+      "pt": "clicar"
+    },
+    "anything": {
+      "pt": "nada, qualquer coisa"
+    },
+    "fix": {
+      "pt": "correção"
+    },
+    "september": {
+      "pt": "setembro"
+    },
+    "computers": {
+      "pt": "computadores"
+    },
+    "update": {
+      "pt": "atualização"
+    },
+    "risk": {
+      "pt": "risco"
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "lets": {
+      "pt": "deixa"
+    },
+    "drivesec": {
+      "pt": "Drivesec, empresa de segurança"
+    },
+    "special": {
+      "pt": "especial"
+    },
+    "unpatched": {
+      "pt": "sem correção",
+      "highlight": true
+    },
+    "computer": {
+      "pt": "computador"
+    },
+    "log": {
+      "pt": "entrar (fazer login)"
+    },
+    "scans": {
+      "pt": "examina"
+    },
+    "plugged": {
+      "pt": "conectado"
+    },
+    "fixed": {
+      "pt": "corrigida",
+      "highlight": true
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "install": {
+      "pt": "instalar"
+    },
+    "tested": {
+      "pt": "testaram"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "malicious": {
+      "pt": "malicioso"
+    },
+    "crafted": {
+      "pt": "especialmente feito"
+    },
+    "attacker": {
+      "pt": "atacante",
+      "highlight": true
+    },
+    "access": {
+      "pt": "acesso"
+    },
+    "machine": {
+      "pt": "máquina"
+    },
+    "system": {
+      "pt": "sistema"
+    },
+    "locked": {
+      "pt": "bloqueado"
+    },
+    "storage": {
+      "pt": "armazenamento"
+    },
+    "moment": {
+      "pt": "momento"
+    },
+    "connected": {
+      "pt": "conectado"
+    },
+    "bug": {
+      "pt": "erro"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "handles": {
+      "pt": "cuida de"
+    },
+    "feature": {
+      "pt": "recurso"
+    },
+    "duration": {
+      "pt": "duração"
+    },
+    "limits": {
+      "pt": "limites"
+    },
+    "copies": {
+      "pt": "copia"
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "buffer": {
+      "pt": "área de memória temporária"
+    },
+    "checking": {
+      "pt": "verificar"
+    },
+    "size": {
+      "pt": "tamanho"
+    },
+    "appeared": {
+      "pt": "apareceu"
+    },
+    "received": {
+      "pt": "recebeu"
+    },
+    "identifier": {
+      "pt": "identificador"
+    },
+    "team": {
+      "pt": "equipe"
+    },
+    "test": {
+      "pt": "teste"
+    },
+    "kaslr": {
+      "pt": "KASLR, proteção de memória do sistema"
+    },
+    "exploit": {
+      "pt": "programa que explora a falha",
+      "highlight": true
+    },
+    "successful": {
+      "pt": "bem-sucedido"
+    },
+    "failed": {
+      "pt": "falhou"
+    },
+    "crash": {
+      "pt": "travar"
+    },
+    "google's": {
+      "pt": "do Google"
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "review": {
+      "pt": "revisão"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "sashiko": {
+      "pt": "Sashiko, ferramenta de IA do Google"
+    },
+    "reported": {
+      "pt": "relatou"
+    },
+    "built": {
+      "pt": "construiu"
+    },
+    "debian's": {
+      "pt": "do Debian"
+    },
+    "standard": {
+      "pt": "padrão"
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "flawed": {
+      "pt": "com defeito"
+    },
+    "kiosks": {
+      "pt": "quiosques"
+    },
+    "charging": {
+      "pt": "carregamento"
+    },
+    "stations": {
+      "pt": "estações"
+    },
+    "open": {
+      "pt": "abertas"
+    },
+    "ports": {
+      "pt": "portas"
+    },
+    "concern": {
+      "pt": "preocupação"
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "id": "2026-12-01-brazil-venezuela-trade-talks",
+  "date": "2026-12-01",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/01/brazil-and-venezuela-agree-to-restart-negotiations-on-a-new-trade-agreement?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-01T02:35:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Brazil and Venezuela talk about trade",
+      "text": "Brazil and Venezuela will talk about a new trade deal. The foreign ministers met on Monday in Brasilia. Brazil's minister is Mauro Vieira. The two countries also want to work together on oil and on border safety. Brazil cut its ties with Caracas in 2024."
+    },
+    "2": {
+      "title": "Brazil and Venezuela restart trade talks",
+      "text": "Brazil and Venezuela agreed on Monday to restart talks about a new trade agreement. The foreign ministers, Mauro Vieira of Brazil and Oliver Blanco of Venezuela, met in Brasilia. It was their first meeting since the US military operation that removed Nicolas Maduro from power on January 3.\n\nThe two countries also say they plan to explore cooperation on oil, border security and the fight against organised crime. According to El Pais, Brazil wants Venezuela to lower tariffs on Brazilian cars and to pay its debt to the development bank BNDES."
+    },
+    "3": {
+      "title": "Brazil and Venezuela agree to restart negotiations on a new trade agreement",
+      "text": "Brazil and Venezuela agreed on Monday to restart negotiations on a new trade agreement, after a meeting in Brasilia between foreign ministers Mauro Vieira and Oliver Blanco. It was the first such meeting since the US military operation that removed Nicolas Maduro on January 3. In a joint note, the governments also promised to explore cooperation in the oil sector, strengthen border security and fight organised crime.\n\nThe meeting followed a rapprochement that began three weeks ago, when President Lula met acting President Delcy Rodriguez at the UN climate summit in Antalya. According to El Pais, Brazil also wants Venezuela to cut tariffs on imported Brazilian cars and repay its debt to the BNDES development bank.\n\nBrazil froze relations with Caracas in 2024, after Maduro did not present the vote tally sheets that Lula had demanded. Venezuela has been suspended from Mercosur since 2016. Brazilian diplomatic sources told El Pais the approach is cautious. The meeting came three days before the Mercosur summit in Montevideo."
+    }
+  },
+  "glossary": {
+    "brazil": {
+      "pt": "Brasil"
+    },
+    "venezuela": {
+      "pt": "Venezuela"
+    },
+    "trade": {
+      "pt": "comércio"
+    },
+    "deal": {
+      "pt": "acordo"
+    },
+    "foreign": {
+      "pt": "estrangeiro, externo"
+    },
+    "ministers": {
+      "pt": "ministros"
+    },
+    "monday": {
+      "pt": "segunda-feira"
+    },
+    "brasilia": {
+      "pt": "Brasília, capital do Brasil"
+    },
+    "brazil's": {
+      "pt": "do Brasil"
+    },
+    "minister": {
+      "pt": "ministro"
+    },
+    "mauro": {
+      "pt": "Mauro, nome de Mauro Vieira"
+    },
+    "vieira": {
+      "pt": "Vieira, ministro das Relações Exteriores do Brasil"
+    },
+    "oil": {
+      "pt": "petróleo"
+    },
+    "border": {
+      "pt": "fronteira",
+      "highlight": true
+    },
+    "safety": {
+      "pt": "segurança"
+    },
+    "cut": {
+      "pt": "cortou, reduziu"
+    },
+    "ties": {
+      "pt": "laços, relações"
+    },
+    "caracas": {
+      "pt": "Caracas, capital da Venezuela"
+    },
+    "restart": {
+      "pt": "recomeçar",
+      "highlight": true
+    },
+    "agreed": {
+      "pt": "concordou"
+    },
+    "agreement": {
+      "pt": "acordo",
+      "highlight": true
+    },
+    "oliver": {
+      "pt": "Oliver, nome de Oliver Blanco"
+    },
+    "blanco": {
+      "pt": "Blanco, chanceler da Venezuela"
+    },
+    "military": {
+      "pt": "militar"
+    },
+    "operation": {
+      "pt": "operação"
+    },
+    "removed": {
+      "pt": "retirou"
+    },
+    "nicolas": {
+      "pt": "Nicolás, nome de Maduro"
+    },
+    "maduro": {
+      "pt": "Maduro, ex-presidente da Venezuela"
+    },
+    "power": {
+      "pt": "poder"
+    },
+    "january": {
+      "pt": "janeiro"
+    },
+    "explore": {
+      "pt": "explorar, estudar"
+    },
+    "cooperation": {
+      "pt": "cooperação",
+      "highlight": true
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "fight": {
+      "pt": "combater"
+    },
+    "organised": {
+      "pt": "organizado"
+    },
+    "crime": {
+      "pt": "crime"
+    },
+    "according": {
+      "pt": "segundo"
+    },
+    "el": {
+      "pt": "El, parte do nome do jornal El País"
+    },
+    "pais": {
+      "pt": "País, jornal espanhol"
+    },
+    "tariffs": {
+      "pt": "tarifas, taxas de importação",
+      "highlight": true
+    },
+    "brazilian": {
+      "pt": "brasileiro"
+    },
+    "cars": {
+      "pt": "carros"
+    },
+    "debt": {
+      "pt": "dívida",
+      "highlight": true
+    },
+    "development": {
+      "pt": "desenvolvimento"
+    },
+    "bank": {
+      "pt": "banco"
+    },
+    "bndes": {
+      "pt": "BNDES, banco de desenvolvimento do Brasil"
+    },
+    "agree": {
+      "pt": "concordar"
+    },
+    "negotiations": {
+      "pt": "negociações"
+    },
+    "joint": {
+      "pt": "conjunto"
+    },
+    "note": {
+      "pt": "nota"
+    },
+    "promised": {
+      "pt": "prometeu"
+    },
+    "sector": {
+      "pt": "setor"
+    },
+    "strengthen": {
+      "pt": "fortalecer"
+    },
+    "followed": {
+      "pt": "seguiu"
+    },
+    "rapprochement": {
+      "pt": "reaproximação"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "ago": {
+      "pt": "atrás"
+    },
+    "lula": {
+      "pt": "Lula, presidente do Brasil"
+    },
+    "acting": {
+      "pt": "interina"
+    },
+    "delcy": {
+      "pt": "Delcy, nome de Delcy Rodríguez"
+    },
+    "rodriguez": {
+      "pt": "Rodríguez, presidente interina da Venezuela"
+    },
+    "un": {
+      "pt": "ONU"
+    },
+    "climate": {
+      "pt": "clima"
+    },
+    "summit": {
+      "pt": "cúpula"
+    },
+    "antalya": {
+      "pt": "Antalya, cidade da Turquia"
+    },
+    "imported": {
+      "pt": "importados"
+    },
+    "repay": {
+      "pt": "pagar de volta"
+    },
+    "froze": {
+      "pt": "congelou"
+    },
+    "relations": {
+      "pt": "relações",
+      "highlight": true
+    },
+    "present": {
+      "pt": "apresentar"
+    },
+    "vote": {
+      "pt": "voto"
+    },
+    "tally": {
+      "pt": "contagem"
+    },
+    "sheets": {
+      "pt": "folhas, atas"
+    },
+    "demanded": {
+      "pt": "exigiu"
+    },
+    "suspended": {
+      "pt": "suspenso"
+    },
+    "mercosur": {
+      "pt": "Mercosul, bloco econômico da América do Sul"
+    },
+    "diplomatic": {
+      "pt": "diplomático"
+    },
+    "sources": {
+      "pt": "fontes"
+    },
+    "approach": {
+      "pt": "abordagem"
+    },
+    "cautious": {
+      "pt": "cauteloso"
+    },
+    "montevideo": {
+      "pt": "Montevidéu, capital do Uruguai"
+    }
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "id": "2026-12-01-canada-export-permit-breach",
+  "date": "2026-12-01",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    "publishedAt": "2026-12-01T06:26:48Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Hackers break into a Canadian system",
+      "text": "Hackers broke into a Canadian government system. The system gives permits for military exports. Canada found the problem last Wednesday. The government thinks the hackers used AI tools. The system was offline, and it came back on Saturday. The government has not said if anyone stole data."
+    },
+    "2": {
+      "title": "Hackers hit Canada's military export permit system",
+      "text": "Hackers broke into an online system that Canada uses for military export permits. The system is called NEXCOL. Officials found the problem last Wednesday, after several weeks of strange activity on government networks. The foreign minister, Anita Anand, said the attackers seem to have used AI tools.\n\nThe system went offline and came back on Saturday. Officials are now contacting the people who use it. The government has not said if any information was taken, and it has not said who the attackers are. The investigation is still going on."
+    },
+    "3": {
+      "title": "Canada says suspected AI-assisted hackers breached its military export permit system",
+      "text": "Canada's foreign ministry has confirmed a breach of NEXCOL, the online system for military and strategic export permits. The problem was uncovered last Wednesday, during several weeks of unauthorized activity on federal networks. Foreign Affairs Minister Anita Anand said the attackers appear to have used AI-enabled tools. Neither she nor the government explained what evidence points to AI.\n\nThe ministry took NEXCOL offline and restored it on Saturday. Officials are now contacting affected users. They have not said whether any data was accessed or stolen, and they have not named the attackers. The system handled 5,724 export permit applications in 2025.\n\nOther governments report similar incidents. In Britain, the Department for Work and Pensions said a deliberate cyber-attack forced some online services offline. Prime Minister Andy Burnham said the speed of the attack suggested AI tools were involved. Canada has not linked its breach to either case. Its Cyber Centre warns that attacks are not yet fully autonomous, since humans still choose targets."
+    }
+  },
+  "glossary": {
+    "hackers": {
+      "pt": "hackers"
+    },
+    "break": {
+      "pt": "invadir"
+    },
+    "canadian": {
+      "pt": "canadense"
+    },
+    "system": {
+      "pt": "sistema"
+    },
+    "broke": {
+      "pt": "invadiram"
+    },
+    "permits": {
+      "pt": "licenças",
+      "highlight": true
+    },
+    "military": {
+      "pt": "militar"
+    },
+    "exports": {
+      "pt": "exportações"
+    },
+    "canada": {
+      "pt": "Canadá"
+    },
+    "wednesday": {
+      "pt": "quarta-feira"
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "tools": {
+      "pt": "ferramentas"
+    },
+    "offline": {
+      "pt": "fora do ar",
+      "highlight": true
+    },
+    "saturday": {
+      "pt": "sábado"
+    },
+    "anyone": {
+      "pt": "alguém"
+    },
+    "stole": {
+      "pt": "roubou"
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "hit": {
+      "pt": "atingiu"
+    },
+    "canada's": {
+      "pt": "do Canadá"
+    },
+    "export": {
+      "pt": "exportação"
+    },
+    "permit": {
+      "pt": "licença"
+    },
+    "nexcol": {
+      "pt": "NEXCOL, sistema canadense de licenças de exportação"
+    },
+    "officials": {
+      "pt": "autoridades",
+      "highlight": true
+    },
+    "several": {
+      "pt": "vários"
+    },
+    "strange": {
+      "pt": "estranha"
+    },
+    "activity": {
+      "pt": "atividade"
+    },
+    "networks": {
+      "pt": "redes"
+    },
+    "foreign": {
+      "pt": "estrangeiro, externo"
+    },
+    "minister": {
+      "pt": "ministro"
+    },
+    "anita": {
+      "pt": "Anita, nome de Anita Anand"
+    },
+    "anand": {
+      "pt": "Anand, ministra das Relações Exteriores do Canadá"
+    },
+    "attackers": {
+      "pt": "atacantes",
+      "highlight": true
+    },
+    "seem": {
+      "pt": "parecem"
+    },
+    "contacting": {
+      "pt": "contatando"
+    },
+    "information": {
+      "pt": "informação"
+    },
+    "investigation": {
+      "pt": "investigação",
+      "highlight": true
+    },
+    "suspected": {
+      "pt": "suspeitos"
+    },
+    "assisted": {
+      "pt": "assistido"
+    },
+    "breached": {
+      "pt": "invadiu"
+    },
+    "ministry": {
+      "pt": "ministério"
+    },
+    "confirmed": {
+      "pt": "confirmou"
+    },
+    "breach": {
+      "pt": "invasão",
+      "highlight": true
+    },
+    "strategic": {
+      "pt": "estratégico"
+    },
+    "uncovered": {
+      "pt": "descoberta"
+    },
+    "unauthorized": {
+      "pt": "não autorizada"
+    },
+    "federal": {
+      "pt": "federal"
+    },
+    "affairs": {
+      "pt": "relações, assuntos"
+    },
+    "appear": {
+      "pt": "parecem"
+    },
+    "enabled": {
+      "pt": "habilitadas"
+    },
+    "neither": {
+      "pt": "nem"
+    },
+    "nor": {
+      "pt": "nem"
+    },
+    "explained": {
+      "pt": "explicou"
+    },
+    "evidence": {
+      "pt": "prova"
+    },
+    "points": {
+      "pt": "aponta"
+    },
+    "restored": {
+      "pt": "restaurou"
+    },
+    "affected": {
+      "pt": "afetados"
+    },
+    "users": {
+      "pt": "usuários"
+    },
+    "whether": {
+      "pt": "se"
+    },
+    "accessed": {
+      "pt": "acessados"
+    },
+    "stolen": {
+      "pt": "roubados",
+      "highlight": true
+    },
+    "handled": {
+      "pt": "processou"
+    },
+    "applications": {
+      "pt": "pedidos"
+    },
+    "report": {
+      "pt": "relatar"
+    },
+    "similar": {
+      "pt": "semelhantes"
+    },
+    "incidents": {
+      "pt": "casos, incidentes"
+    },
+    "britain": {
+      "pt": "Reino Unido"
+    },
+    "department": {
+      "pt": "departamento"
+    },
+    "pensions": {
+      "pt": "aposentadorias"
+    },
+    "deliberate": {
+      "pt": "deliberado"
+    },
+    "cyber": {
+      "pt": "cibernético"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "forced": {
+      "pt": "forçou"
+    },
+    "services": {
+      "pt": "serviços"
+    },
+    "prime": {
+      "pt": "primeiro"
+    },
+    "andy": {
+      "pt": "Andy, nome de Andy Burnham"
+    },
+    "burnham": {
+      "pt": "Burnham, primeiro-ministro do Reino Unido"
+    },
+    "speed": {
+      "pt": "velocidade"
+    },
+    "suggested": {
+      "pt": "sugeriu"
+    },
+    "involved": {
+      "pt": "envolvidas"
+    },
+    "linked": {
+      "pt": "ligou"
+    },
+    "either": {
+      "pt": "nenhum dos dois"
+    },
+    "case": {
+      "pt": "caso"
+    },
+    "centre": {
+      "pt": "centro"
+    },
+    "warns": {
+      "pt": "alerta"
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "fully": {
+      "pt": "totalmente"
+    },
+    "autonomous": {
+      "pt": "autônomo"
+    },
+    "humans": {
+      "pt": "humanos"
+    },
+    "choose": {
+      "pt": "escolhem"
+    },
+    "targets": {
+      "pt": "alvos"
+    }
+  }
+}

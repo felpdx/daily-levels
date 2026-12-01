@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-01-canada-export-permit-breach",
+      "date": "2026-12-01",
+      "topic": "hacking",
+      "title": "Hackers break into a Canadian system",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-01-usb2shell-linux-kernel",
+      "date": "2026-12-01",
+      "topic": "hacking",
+      "title": "A USB flaw in Linux",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-01-brazil-venezuela-trade-talks",
+      "date": "2026-12-01",
+      "topic": "bolsa",
+      "title": "Brazil and Venezuela talk about trade",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-01-us-warning-china-business",
+      "date": "2026-12-01",
+      "topic": "bolsa",
+      "title": "The US warns firms about China",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-01-duterte-icc-trial-opens",
+      "date": "2026-12-01",
+      "topic": "mundo",
+      "title": "Duterte says he is not guilty",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-11-30-erlang-otp-tls-flaw",
       "date": "2026-11-30",
       "topic": "hacking",

@@ -1,0 +1,286 @@
+{
+  "id": "2026-12-01-duterte-icc-trial-opens",
+  "date": "2026-12-01",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-11-30T17:12:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Duterte says he is not guilty",
+      "text": "The trial of Rodrigo Duterte began at the ICC in The Hague. He was the president of the Philippines. He is 81 years old. He said he is not guilty. The court says he ordered killings in his war on drugs. Many families want justice."
+    },
+    "2": {
+      "title": "Duterte pleads not guilty as his ICC trial opens",
+      "text": "Rodrigo Duterte, the former president of the Philippines, pleaded not guilty on Monday as his trial opened at the International Criminal Court in The Hague. He is 81 years old. The charges are crimes against humanity, linked to killings during his war on drugs.\n\nProsecutors say the case covers 49 incidents, with 76 murders and two attempted murders between 2011 and 2019. They say he used police and hitmen to kill suspected drug dealers and users. His lawyers are expected to say his tough words were only talk. Rights groups say up to 30,000 people may have died."
+    },
+    "3": {
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "text": "Former Philippine president Rodrigo Duterte pleaded not guilty to all charges on Monday, as his trial opened at the International Criminal Court in The Hague. He is the first Asian leader tried by the court. If he is found guilty, he would be the first former head of state or government convicted there.\n\nProsecutors say the charges cover 49 incidents, with 76 murders and two attempted murders between 2011 and 2019, in Davao, where he was mayor, and during his time as president. They accuse him of ordering and encouraging a campaign of killings, and showed videos of him speaking about it. They say police reports followed a pattern and were falsified.\n\nHis defence has said the deaths came from excessive police action and not from an official policy, and is expected to argue that his words were rhetoric. His team argued he was too frail for trial, but court experts disagreed. His daughter Sara, the vice-president, said she did not expect fair treatment. Some rights groups believe as many as 30,000 people were killed. A verdict could be years away."
+    }
+  },
+  "glossary": {
+    "duterte": {
+      "pt": "Duterte, ex-presidente das Filipinas"
+    },
+    "guilty": {
+      "pt": "culpado"
+    },
+    "trial": {
+      "pt": "julgamento",
+      "highlight": true
+    },
+    "rodrigo": {
+      "pt": "Rodrigo, nome de Duterte"
+    },
+    "icc": {
+      "pt": "TPI, Tribunal Penal Internacional"
+    },
+    "hague": {
+      "pt": "Haia, cidade da Holanda"
+    },
+    "philippines": {
+      "pt": "Filipinas"
+    },
+    "court": {
+      "pt": "tribunal"
+    },
+    "ordered": {
+      "pt": "ordenou"
+    },
+    "killings": {
+      "pt": "assassinatos",
+      "highlight": true
+    },
+    "war": {
+      "pt": "guerra"
+    },
+    "drugs": {
+      "pt": "drogas"
+    },
+    "families": {
+      "pt": "famílias"
+    },
+    "justice": {
+      "pt": "justiça"
+    },
+    "pleads": {
+      "pt": "declara"
+    },
+    "opens": {
+      "pt": "começa"
+    },
+    "former": {
+      "pt": "ex-"
+    },
+    "pleaded": {
+      "pt": "declarou",
+      "highlight": true
+    },
+    "monday": {
+      "pt": "segunda-feira"
+    },
+    "opened": {
+      "pt": "começou"
+    },
+    "international": {
+      "pt": "internacional"
+    },
+    "criminal": {
+      "pt": "penal, criminal"
+    },
+    "charges": {
+      "pt": "acusações",
+      "highlight": true
+    },
+    "crimes": {
+      "pt": "crimes"
+    },
+    "humanity": {
+      "pt": "humanidade"
+    },
+    "linked": {
+      "pt": "ligou"
+    },
+    "prosecutors": {
+      "pt": "promotores",
+      "highlight": true
+    },
+    "case": {
+      "pt": "caso"
+    },
+    "covers": {
+      "pt": "cobre"
+    },
+    "incidents": {
+      "pt": "casos, incidentes"
+    },
+    "murders": {
+      "pt": "assassinatos"
+    },
+    "attempted": {
+      "pt": "tentados"
+    },
+    "hitmen": {
+      "pt": "assassinos de aluguel"
+    },
+    "kill": {
+      "pt": "matar"
+    },
+    "suspected": {
+      "pt": "suspeitos"
+    },
+    "drug": {
+      "pt": "droga"
+    },
+    "dealers": {
+      "pt": "traficantes"
+    },
+    "users": {
+      "pt": "usuários"
+    },
+    "lawyers": {
+      "pt": "advogados"
+    },
+    "expected": {
+      "pt": "esperado"
+    },
+    "tough": {
+      "pt": "duras"
+    },
+    "rights": {
+      "pt": "direitos"
+    },
+    "died": {
+      "pt": "morreram"
+    },
+    "ex": {
+      "pt": "ex-"
+    },
+    "philippine": {
+      "pt": "filipino"
+    },
+    "asian": {
+      "pt": "asiático"
+    },
+    "leader": {
+      "pt": "líder"
+    },
+    "head": {
+      "pt": "chefe"
+    },
+    "state": {
+      "pt": "Estado"
+    },
+    "convicted": {
+      "pt": "condenado"
+    },
+    "cover": {
+      "pt": "cobrir"
+    },
+    "davao": {
+      "pt": "Davao, cidade das Filipinas"
+    },
+    "mayor": {
+      "pt": "prefeito"
+    },
+    "accuse": {
+      "pt": "acusar"
+    },
+    "ordering": {
+      "pt": "ordenar"
+    },
+    "encouraging": {
+      "pt": "incentivar"
+    },
+    "campaign": {
+      "pt": "campanha"
+    },
+    "videos": {
+      "pt": "vídeos"
+    },
+    "speaking": {
+      "pt": "falando"
+    },
+    "reports": {
+      "pt": "relatórios"
+    },
+    "followed": {
+      "pt": "seguiu"
+    },
+    "pattern": {
+      "pt": "padrão"
+    },
+    "falsified": {
+      "pt": "falsificados"
+    },
+    "defence": {
+      "pt": "defesa",
+      "highlight": true
+    },
+    "deaths": {
+      "pt": "mortes"
+    },
+    "excessive": {
+      "pt": "excessiva"
+    },
+    "action": {
+      "pt": "ação"
+    },
+    "official": {
+      "pt": "oficial"
+    },
+    "policy": {
+      "pt": "política"
+    },
+    "argue": {
+      "pt": "argumentar"
+    },
+    "rhetoric": {
+      "pt": "retórica, discurso"
+    },
+    "team": {
+      "pt": "equipe"
+    },
+    "argued": {
+      "pt": "argumentou"
+    },
+    "frail": {
+      "pt": "frágil",
+      "highlight": true
+    },
+    "experts": {
+      "pt": "especialistas"
+    },
+    "disagreed": {
+      "pt": "discordaram"
+    },
+    "daughter": {
+      "pt": "filha"
+    },
+    "sara": {
+      "pt": "Sara, filha de Duterte"
+    },
+    "vice": {
+      "pt": "vice"
+    },
+    "expect": {
+      "pt": "esperar"
+    },
+    "fair": {
+      "pt": "justo"
+    },
+    "treatment": {
+      "pt": "tratamento"
+    },
+    "killed": {
+      "pt": "mortas"
+    },
+    "verdict": {
+      "pt": "veredicto",
+      "highlight": true
+    }
+  }
+}

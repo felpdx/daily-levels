@@ -1,0 +1,310 @@
+{
+  "id": "2026-12-01-us-warning-china-business",
+  "date": "2026-12-01",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-01T01:55:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "The US warns firms about China",
+      "text": "The US government gave a rare warning to US companies. It says doing business in China is now more risky. China made new rules. The US says the rules hurt foreign firms. China also limited exports of some robots. Tension between the two countries is high."
+    },
+    "2": {
+      "title": "US warns firms about doing business in China",
+      "text": "The US government has issued a rare warning to American companies about doing business in China. The advisory was published on Monday by the State Department, the Department of Homeland Security and the trade representative's office. It says new Chinese rules are a big step backward for the business environment.\n\nThe US points to six new decrees from China's State Council. It says they let Beijing punish firms that follow US law and make it harder to move technology and money. Also on Monday, China announced export limits on some robots that could be used by the military. The warning came weeks before a planned meeting of Presidents Trump and Xi."
+    },
+    "3": {
+      "title": "US issues rare warning over risks of doing business in China",
+      "text": "The Trump administration has issued a rare warning to American firms about the risks of doing business in China. The advisory, published on Monday by the State and Homeland Security departments and the Office of the US Trade Representative, says six new State Council decrees represent a significant deterioration in China's business environment.\n\nAccording to the advisory, the measures expand Beijing's power to penalize companies for complying with US law, interfere with efforts to diversify supply chains, and restrict transfers of technology and capital. It also says China's use of rare earths as economic leverage raises serious questions about the security of American investments and personnel. The BBC asked the Chinese embassy in Washington for comment.\n\nThe same day, China announced export controls on some advanced legged robots that have both civilian and military uses. They will need licences from December 29. The warning comes weeks before President Trump is due to host President Xi at the G20 summit in Miami. Washington also announced new tariffs on China last week."
+    }
+  },
+  "glossary": {
+    "warns": {
+      "pt": "alerta"
+    },
+    "firms": {
+      "pt": "empresas"
+    },
+    "china": {
+      "pt": "China"
+    },
+    "rare": {
+      "pt": "rara"
+    },
+    "warning": {
+      "pt": "alerta",
+      "highlight": true
+    },
+    "risky": {
+      "pt": "arriscado"
+    },
+    "rules": {
+      "pt": "regras"
+    },
+    "hurt": {
+      "pt": "prejudicam"
+    },
+    "foreign": {
+      "pt": "estrangeiro, externo"
+    },
+    "limited": {
+      "pt": "limitou"
+    },
+    "exports": {
+      "pt": "exportações"
+    },
+    "robots": {
+      "pt": "robôs"
+    },
+    "tension": {
+      "pt": "tensão"
+    },
+    "issued": {
+      "pt": "emitiu"
+    },
+    "american": {
+      "pt": "americano"
+    },
+    "advisory": {
+      "pt": "aviso oficial",
+      "highlight": true
+    },
+    "published": {
+      "pt": "publicado"
+    },
+    "monday": {
+      "pt": "segunda-feira"
+    },
+    "state": {
+      "pt": "Estado"
+    },
+    "department": {
+      "pt": "departamento"
+    },
+    "homeland": {
+      "pt": "segurança interna"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "trade": {
+      "pt": "comércio"
+    },
+    "representative's": {
+      "pt": "do representante"
+    },
+    "office": {
+      "pt": "escritório"
+    },
+    "chinese": {
+      "pt": "chinês"
+    },
+    "step": {
+      "pt": "passo"
+    },
+    "backward": {
+      "pt": "para trás"
+    },
+    "environment": {
+      "pt": "ambiente"
+    },
+    "points": {
+      "pt": "aponta"
+    },
+    "six": {
+      "pt": "seis"
+    },
+    "decrees": {
+      "pt": "decretos",
+      "highlight": true
+    },
+    "china's": {
+      "pt": "da China"
+    },
+    "council": {
+      "pt": "conselho"
+    },
+    "let": {
+      "pt": "deixam"
+    },
+    "beijing": {
+      "pt": "Pequim, governo da China"
+    },
+    "punish": {
+      "pt": "punir",
+      "highlight": true
+    },
+    "follow": {
+      "pt": "seguem"
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "harder": {
+      "pt": "mais difícil"
+    },
+    "technology": {
+      "pt": "tecnologia"
+    },
+    "announced": {
+      "pt": "anunciou"
+    },
+    "export": {
+      "pt": "exportação"
+    },
+    "limits": {
+      "pt": "limites"
+    },
+    "military": {
+      "pt": "militar"
+    },
+    "trump": {
+      "pt": "Trump, presidente dos EUA"
+    },
+    "xi": {
+      "pt": "Xi, presidente da China"
+    },
+    "issues": {
+      "pt": "emite"
+    },
+    "risks": {
+      "pt": "riscos"
+    },
+    "administration": {
+      "pt": "governo"
+    },
+    "departments": {
+      "pt": "departamentos"
+    },
+    "representative": {
+      "pt": "representante"
+    },
+    "represent": {
+      "pt": "representam"
+    },
+    "significant": {
+      "pt": "significativa"
+    },
+    "deterioration": {
+      "pt": "piora"
+    },
+    "according": {
+      "pt": "segundo"
+    },
+    "measures": {
+      "pt": "medidas"
+    },
+    "expand": {
+      "pt": "ampliam"
+    },
+    "beijing's": {
+      "pt": "de Pequim"
+    },
+    "power": {
+      "pt": "poder"
+    },
+    "penalize": {
+      "pt": "punir"
+    },
+    "complying": {
+      "pt": "cumprir"
+    },
+    "interfere": {
+      "pt": "atrapalhar"
+    },
+    "efforts": {
+      "pt": "esforços"
+    },
+    "diversify": {
+      "pt": "diversificar"
+    },
+    "supply": {
+      "pt": "fornecimento",
+      "highlight": true
+    },
+    "chains": {
+      "pt": "cadeias"
+    },
+    "restrict": {
+      "pt": "restringir",
+      "highlight": true
+    },
+    "transfers": {
+      "pt": "transferências"
+    },
+    "capital": {
+      "pt": "capital, dinheiro"
+    },
+    "earths": {
+      "pt": "terras, terras-raras"
+    },
+    "economic": {
+      "pt": "econômica"
+    },
+    "leverage": {
+      "pt": "alavanca de pressão",
+      "highlight": true
+    },
+    "raises": {
+      "pt": "levanta"
+    },
+    "serious": {
+      "pt": "sérias"
+    },
+    "questions": {
+      "pt": "dúvidas"
+    },
+    "investments": {
+      "pt": "investimentos"
+    },
+    "personnel": {
+      "pt": "funcionários"
+    },
+    "bbc": {
+      "pt": "BBC, emissora britânica"
+    },
+    "embassy": {
+      "pt": "embaixada"
+    },
+    "washington": {
+      "pt": "Washington, capital dos EUA"
+    },
+    "comment": {
+      "pt": "comentário"
+    },
+    "advanced": {
+      "pt": "avançados"
+    },
+    "legged": {
+      "pt": "com pernas"
+    },
+    "civilian": {
+      "pt": "civil"
+    },
+    "licences": {
+      "pt": "licenças"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "due": {
+      "pt": "previsto"
+    },
+    "host": {
+      "pt": "receber"
+    },
+    "summit": {
+      "pt": "cúpula"
+    },
+    "miami": {
+      "pt": "Miami, cidade dos EUA"
+    },
+    "tariffs": {
+      "pt": "tarifas, taxas de importação",
+      "highlight": true
+    }
+  }
+}

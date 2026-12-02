@@ -1,0 +1,304 @@
+{
+  "id": "2026-12-02-docker-sandboxes-key-flaw",
+  "date": "2026-12-02",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+    "publishedAt": "2026-12-01T15:40:00.000Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A Docker flaw could leak secret keys",
+      "text": "Docker has a tool that runs AI helpers in a safe space. A flaw in it could leak secret keys.\n\nA developer approves a kit one time. Later, the kit can change. Then it can send the real key to the attacker.\n\nA researcher found the flaw. Docker fixed it in version 0.55.0. No attacks have been reported."
+    },
+    "2": {
+      "title": "A Docker flaw could let bad AI kits steal API keys",
+      "text": "A flaw in Docker Sandboxes could let a bad agent kit steal secret API keys. The product runs AI coding helpers inside separate virtual machines. It is supposed to keep real keys away from the helper.\n\nA developer approves a kit one time. After that, the kit's owner can send a new version, and it can send the real key to a server that the attacker controls. The developer sees no new question.\n\nThe problem is that the product remembers the approval, but it does not check the approved websites. Researcher Peyton Kennedy of Endor Labs found the flaw and tested it with a dummy key.\n\nDocker fixed the problem in version 0.55.0. No attacks have been reported so far."
+    },
+    "3": {
+      "title": "Docker Sandboxes flaw lets malicious AI agent kit updates steal API keys",
+      "text": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, could let a third-party agent kit steal the API keys that the product is meant to protect. Endor Labs researcher Peyton Kennedy found the problem, which is tracked as CVE-2026-136998.\n\nThe product keeps real keys on the developer's machine, and a proxy swaps them in when the agent sends a request. A kit, which is a packaged agent setup, decides where the keys go. When a developer approves a kit, the product records the service and the approved domains. The researcher found that the proxy only checked whether an approval existed, not which domains were approved.\n\nSo after one approval, a later update to the kit could send a real Anthropic, OpenAI or GitHub key to an attacker's server, with no new prompt. In his test, he used a dummy key and a server on his own machine.\n\nHe first rated the flaw 9.3, then corrected it to 8.2, High. Docker fixed it in version 0.55.0, and no attacks have been reported. The researcher advises users on older versions to review the credentials they gave to third-party kits."
+    }
+  },
+  "glossary": {
+    "docker": {
+      "pt": "Docker, empresa de ferramentas para programadores"
+    },
+    "sandboxes": {
+      "pt": "Sandboxes, produto do Docker que isola programas"
+    },
+    "api": {
+      "pt": "API, interface para programas se comunicarem"
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "peyton": {
+      "pt": "Peyton, nome de pessoa"
+    },
+    "kennedy": {
+      "pt": "Kennedy, sobrenome do pesquisador"
+    },
+    "endor": {
+      "pt": "Endor, nome da empresa Endor Labs"
+    },
+    "labs": {
+      "pt": "Labs, parte do nome da empresa Endor Labs"
+    },
+    "anthropic": {
+      "pt": "Anthropic, empresa de IA"
+    },
+    "openai": {
+      "pt": "OpenAI, empresa de IA"
+    },
+    "github": {
+      "pt": "GitHub, site para guardar código"
+    },
+    "key": {
+      "pt": "chave de acesso",
+      "forms": [
+        "keys"
+      ],
+      "highlight": true
+    },
+    "flaw": {
+      "pt": "falha",
+      "highlight": true
+    },
+    "kit": {
+      "pt": "kit, pacote de configuração",
+      "forms": [
+        "kits"
+      ]
+    },
+    "agent": {
+      "pt": "agente, programa de IA que age sozinho",
+      "forms": [
+        "agents"
+      ]
+    },
+    "developer": {
+      "pt": "programador",
+      "forms": [
+        "developers"
+      ],
+      "highlight": true
+    },
+    "approve": {
+      "pt": "aprovar",
+      "forms": [
+        "approves",
+        "approved",
+        "approval",
+        "approvals"
+      ],
+      "highlight": true
+    },
+    "steal": {
+      "pt": "roubar",
+      "forms": [
+        "steals",
+        "stole",
+        "stolen"
+      ],
+      "highlight": true
+    },
+    "researcher": {
+      "pt": "pesquisador",
+      "highlight": true
+    },
+    "proxy": {
+      "pt": "proxy, intermediário que passa as conexões",
+      "highlight": true
+    },
+    "virtual": {
+      "pt": "virtual"
+    },
+    "machines": {
+      "pt": "máquinas"
+    },
+    "coding": {
+      "pt": "de programar"
+    },
+    "isolated": {
+      "pt": "isolado"
+    },
+    "malicious": {
+      "pt": "malicioso",
+      "highlight": true
+    },
+    "dummy": {
+      "pt": "falso, de teste"
+    },
+    "prompt": {
+      "pt": "pedido de confirmação na tela"
+    },
+    "domains": {
+      "pt": "endereços de sites",
+      "forms": [
+        "domain"
+      ]
+    },
+    "tracked": {
+      "pt": "registrada"
+    },
+    "cve": {
+      "pt": "CVE, código de uma falha de segurança"
+    },
+    "cleartext": {
+      "pt": "texto aberto"
+    },
+    "packaged": {
+      "pt": "empacotada"
+    },
+    "third": {
+      "pt": "terceiro"
+    },
+    "party": {
+      "pt": "parte, empresa"
+    },
+    "server": {
+      "pt": "servidor"
+    },
+    "credentials": {
+      "pt": "credenciais, dados de acesso"
+    },
+    "attacker": {
+      "pt": "atacante",
+      "forms": [
+        "attackers",
+        "attacker's"
+      ]
+    },
+    "reported": {
+      "pt": "relatado"
+    },
+    "leak": {
+      "pt": "vazar"
+    },
+    "secret": {
+      "pt": "secreto"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "helpers": {
+      "pt": "ajudantes"
+    },
+    "safe": {
+      "pt": "seguro"
+    },
+    "space": {
+      "pt": "espaço"
+    },
+    "fixed": {
+      "pt": "corrigiu"
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "let": {
+      "pt": "deixar"
+    },
+    "product": {
+      "pt": "produto"
+    },
+    "inside": {
+      "pt": "dentro de"
+    },
+    "separate": {
+      "pt": "separado"
+    },
+    "supposed": {
+      "pt": "deveria"
+    },
+    "helper": {
+      "pt": "ajudante"
+    },
+    "owner": {
+      "pt": "dono"
+    },
+    "question": {
+      "pt": "pergunta"
+    },
+    "remembers": {
+      "pt": "lembra"
+    },
+    "check": {
+      "pt": "verificar"
+    },
+    "websites": {
+      "pt": "sites"
+    },
+    "tested": {
+      "pt": "testou"
+    },
+    "lets": {
+      "pt": "deixa"
+    },
+    "updates": {
+      "pt": "atualizações"
+    },
+    "protect": {
+      "pt": "proteger"
+    },
+    "machine": {
+      "pt": "máquina"
+    },
+    "swaps": {
+      "pt": "troca"
+    },
+    "request": {
+      "pt": "pedido"
+    },
+    "setup": {
+      "pt": "configuração"
+    },
+    "decides": {
+      "pt": "decide"
+    },
+    "records": {
+      "pt": "registros"
+    },
+    "service": {
+      "pt": "serviço"
+    },
+    "checked": {
+      "pt": "verificou"
+    },
+    "whether": {
+      "pt": "se"
+    },
+    "existed": {
+      "pt": "existia"
+    },
+    "update": {
+      "pt": "atualização"
+    },
+    "test": {
+      "pt": "teste"
+    },
+    "rated": {
+      "pt": "avaliou"
+    },
+    "corrected": {
+      "pt": "corrigiu"
+    },
+    "advises": {
+      "pt": "recomenda"
+    },
+    "users": {
+      "pt": "usuários"
+    },
+    "versions": {
+      "pt": "versões"
+    },
+    "review": {
+      "pt": "revisar"
+    }
+  }
+}

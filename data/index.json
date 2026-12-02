@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-02-docker-sandboxes-key-flaw",
+      "date": "2026-12-02",
+      "topic": "hacking",
+      "title": "A Docker flaw could leak secret keys",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-02-microsoft-ai-isp-attack",
+      "date": "2026-12-02",
+      "topic": "hacking",
+      "title": "AI helped hackers attack an internet company",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-02-ford-cologne-plant-closing",
+      "date": "2026-12-02",
+      "topic": "bolsa",
+      "title": "Ford will stop making cars in Germany",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-02-warren-buffett-dies",
+      "date": "2026-12-02",
+      "topic": "bolsa",
+      "title": "Warren Buffett has died",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-02-north-korea-kim-beijing-visit",
+      "date": "2026-12-02",
+      "topic": "mundo",
+      "title": "Kim Jong Un visits China",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-01-canada-export-permit-breach",
       "date": "2026-12-01",
       "topic": "hacking",

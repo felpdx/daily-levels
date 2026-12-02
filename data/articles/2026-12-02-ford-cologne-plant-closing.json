@@ -1,0 +1,243 @@
+{
+  "id": "2026-12-02-ford-cologne-plant-closing",
+  "date": "2026-12-02",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-01T13:54:00.000Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Ford will stop making cars in Germany",
+      "text": "Ford will stop making cars in Germany. The factory is in Cologne. It will close car production in June 2028.\n\nAbout 2,300 jobs are affected.\n\nFord says Germany costs too much. It also says Chinese car companies sell cheaper cars in Europe. Ford wants to keep some work there, such as parts, sales and engineering."
+    },
+    "2": {
+      "title": "Ford will end car production in Germany",
+      "text": "Ford says it will stop building cars at its factory in Cologne, Germany. The company cannot see a way to make the plant profitable. Car production will end in June 2028, and about 2,300 jobs are affected.\n\nThe factory opened in the 1930s. It made classic cars like the Fiesta. Ford spent £1.5bn to change it into a factory for electric cars.\n\nFord says labour, energy and material costs are high in Germany. It also says Chinese car makers, like BYD and Chery, have lower costs and help from their government.\n\nThe plant will still make some parts. Ford also wants to keep jobs in engineering, sales and marketing in Cologne."
+    },
+    "3": {
+      "title": "Ford to end car production in Germany after more than 100 years",
+      "text": "Ford has announced that it will stop building cars at its Cologne plant in Germany, because it cannot see a way to make the site profitable. Production is expected to end in June 2028, and about 2,300 jobs are affected. The decision ends more than a century of carmaking by Ford in the country.\n\nThe factory opened in the 1930s and was long the centre of Ford's European operations. After the Fiesta was cancelled in 2023, Ford spent £1.5bn to turn the plant into a facility for electric cars, with a capacity of up to 250,000 vehicles a year. But a study, started after repeated losses in Europe, concluded that it could not be made profitable.\n\nIn a statement, Ford said high labour, energy and material costs, plus regulation, make Germany expensive. It also said that Chinese manufacturers have lower costs and receive government support. Brands such as BYD and Chery have gained market share in Europe over the past two years.\n\nThe company will keep making parts at Cologne, and it wants to keep a strong presence in engineering, sales and marketing nearby. It still plans new models for Europe, including a small electric car."
+    }
+  },
+  "glossary": {
+    "ford": {
+      "pt": "Ford, fabricante de carros dos EUA"
+    },
+    "germany": {
+      "pt": "Alemanha"
+    },
+    "german": {
+      "pt": "alemão"
+    },
+    "cologne": {
+      "pt": "Colônia, cidade da Alemanha"
+    },
+    "byd": {
+      "pt": "BYD, fabricante chinesa de carros"
+    },
+    "chery": {
+      "pt": "Chery, fabricante chinesa de carros"
+    },
+    "fiesta": {
+      "pt": "Fiesta, modelo de carro da Ford"
+    },
+    "europe": {
+      "pt": "Europa"
+    },
+    "european": {
+      "pt": "europeu"
+    },
+    "chinese": {
+      "pt": "chinês"
+    },
+    "profitable": {
+      "pt": "lucrativo",
+      "highlight": true
+    },
+    "plant": {
+      "pt": "fábrica",
+      "highlight": true
+    },
+    "production": {
+      "pt": "produção",
+      "highlight": true
+    },
+    "labour": {
+      "pt": "mão de obra",
+      "highlight": true
+    },
+    "cost": {
+      "pt": "custo",
+      "forms": [
+        "costs"
+      ],
+      "highlight": true
+    },
+    "manufacturers": {
+      "pt": "fabricantes",
+      "forms": [
+        "manufacturer"
+      ]
+    },
+    "electric": {
+      "pt": "elétrico"
+    },
+    "engineering": {
+      "pt": "engenharia"
+    },
+    "marketing": {
+      "pt": "marketing"
+    },
+    "sales": {
+      "pt": "vendas"
+    },
+    "capacity": {
+      "pt": "capacidade"
+    },
+    "regulation": {
+      "pt": "regras do governo",
+      "highlight": true
+    },
+    "market": {
+      "pt": "mercado"
+    },
+    "share": {
+      "pt": "participação",
+      "highlight": true
+    },
+    "facility": {
+      "pt": "instalação"
+    },
+    "vehicles": {
+      "pt": "veículos"
+    },
+    "carmaking": {
+      "pt": "produção de carros"
+    },
+    "announced": {
+      "pt": "anunciou"
+    },
+    "cancelled": {
+      "pt": "cancelado"
+    },
+    "operations": {
+      "pt": "operações"
+    },
+    "losses": {
+      "pt": "prejuízos"
+    },
+    "repeated": {
+      "pt": "repetidos"
+    },
+    "parts": {
+      "pt": "peças"
+    },
+    "presence": {
+      "pt": "presença"
+    },
+    "material": {
+      "pt": "material"
+    },
+    "models": {
+      "pt": "modelos"
+    },
+    "statement": {
+      "pt": "comunicado"
+    },
+    "decision": {
+      "pt": "decisão"
+    },
+    "century": {
+      "pt": "século"
+    },
+    "classic": {
+      "pt": "clássico"
+    },
+    "cannot": {
+      "pt": "não pode"
+    },
+    "jobs": {
+      "pt": "empregos"
+    },
+    "affected": {
+      "pt": "afetados"
+    },
+    "energy": {
+      "pt": "energia"
+    },
+    "government": {
+      "pt": "governo"
+    },
+    "brands": {
+      "pt": "marcas"
+    },
+    "gained": {
+      "pt": "ganharam"
+    },
+    "study": {
+      "pt": "estudo"
+    },
+    "concluded": {
+      "pt": "concluiu"
+    },
+    "opened": {
+      "pt": "abriu"
+    },
+    "expensive": {
+      "pt": "caro"
+    },
+    "nearby": {
+      "pt": "por perto"
+    },
+    "spent": {
+      "pt": "gastou"
+    },
+    "site": {
+      "pt": "local"
+    },
+    "cars": {
+      "pt": "carros"
+    },
+    "factory": {
+      "pt": "fábrica"
+    },
+    "car": {
+      "pt": "carro"
+    },
+    "june": {
+      "pt": "junho"
+    },
+    "cheaper": {
+      "pt": "mais baratos"
+    },
+    "building": {
+      "pt": "construindo"
+    },
+    "makers": {
+      "pt": "fabricantes"
+    },
+    "expected": {
+      "pt": "esperado"
+    },
+    "centre": {
+      "pt": "centro"
+    },
+    "plus": {
+      "pt": "além de"
+    },
+    "receive": {
+      "pt": "recebem"
+    },
+    "support": {
+      "pt": "apoio"
+    },
+    "past": {
+      "pt": "últimos"
+    },
+    "including": {
+      "pt": "incluindo"
+    }
+  }
+}

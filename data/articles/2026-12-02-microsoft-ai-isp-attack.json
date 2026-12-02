@@ -1,0 +1,362 @@
+{
+  "id": "2026-12-02-microsoft-ai-isp-attack",
+  "date": "2026-12-02",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "publishedAt": "2026-12-02T06:22:12.000Z"
+  },
+  "levels": {
+    "1": {
+      "title": "AI helped hackers attack an internet company",
+      "text": "Microsoft says hackers attacked an internet company. They used an AI tool called CyberStrikeAI.\n\nThe hackers got into one server. Then they put bad code on three other servers in 13 minutes. They also looked at customer records.\n\nWhen one way did not work, they tried another way. Microsoft says AI helped, but it did not do everything alone."
+    },
+    "2": {
+      "title": "Microsoft describes a fast AI-assisted attack on an internet provider",
+      "text": "Microsoft has shared details about a fast attack on an internet service provider. The company did not say which one. The attackers used an AI tool called CyberStrikeAI.\n\nFirst, the hackers got into a custom web application on a Linux server. They found a way into a database and looked at customer records. Then they put bad code on three other servers in only 13 minutes.\n\nWhen a direct connection failed, they built another path within minutes. They changed their tools and passwords again and again after each failure.\n\nMicrosoft says AI helped with some parts of the attack, but there is no proof that it worked alone. The company also saw seven other attacks with a similar style, but it does not say they are connected."
+    },
+    "3": {
+      "title": "Microsoft details AI-assisted attack that hit three servers in 13 minutes",
+      "text": "Microsoft has published details of a fast and adaptive intrusion at an unnamed internet service provider. The attackers used an AI security testing platform called CyberStrikeAI, Microsoft's threat intelligence team said.\n\nThe hackers first targeted a custom PHP application on a Linux server. About seven minutes after the first command, they had recovered database access details and were searching customer records that held names, addresses and phone numbers. They then uploaded web shells to three peer servers within 13 minutes. When direct outside connections failed, they built an internal relay within minutes.\n\nMicrosoft found a CyberStrikeAI console on the server that the hacked machines contacted. That links the attack to an attacker-controlled copy of the tool, although it does not show which actions the AI performed. Last week, the company ThreatBook said it was shutting down the open-source version after criminals abused it.\n\nMicrosoft also reviewed seven other intrusions with similar signs, including rapid use of stolen credentials and quick changes of method after failures. The targets included a government body, a retailer, a rail provider and a university. Microsoft says these cases show a common pattern, not a single campaign, and that AI mostly changes the speed of attacks."
+    }
+  },
+  "glossary": {
+    "cyberstrikeai": {
+      "pt": "CyberStrikeAI, ferramenta de testes de segurança com IA"
+    },
+    "microsoft": {
+      "pt": "Microsoft, empresa de tecnologia"
+    },
+    "linux": {
+      "pt": "Linux, sistema operacional"
+    },
+    "php": {
+      "pt": "PHP, linguagem de programação para sites"
+    },
+    "threatbook": {
+      "pt": "ThreatBook, empresa de segurança digital"
+    },
+    "hackers": {
+      "pt": "hackers, invasores de computadores",
+      "highlight": true
+    },
+    "server": {
+      "pt": "servidor",
+      "forms": [
+        "servers"
+      ],
+      "highlight": true
+    },
+    "attack": {
+      "pt": "ataque",
+      "forms": [
+        "attacks",
+        "attacked"
+      ],
+      "highlight": true
+    },
+    "database": {
+      "pt": "banco de dados",
+      "highlight": true
+    },
+    "credentials": {
+      "pt": "credenciais, dados de acesso",
+      "highlight": true
+    },
+    "intrusion": {
+      "pt": "invasão",
+      "forms": [
+        "intrusions"
+      ],
+      "highlight": true
+    },
+    "relay": {
+      "pt": "ponte de comunicação entre máquinas",
+      "highlight": true
+    },
+    "shell": {
+      "pt": "shell, código que dá controle de um servidor",
+      "forms": [
+        "shells"
+      ],
+      "highlight": true
+    },
+    "provider": {
+      "pt": "provedor"
+    },
+    "internet": {
+      "pt": "internet"
+    },
+    "custom": {
+      "pt": "feito sob medida"
+    },
+    "application": {
+      "pt": "aplicativo"
+    },
+    "platform": {
+      "pt": "plataforma"
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "minutes": {
+      "pt": "minutos"
+    },
+    "customer": {
+      "pt": "cliente"
+    },
+    "records": {
+      "pt": "registros"
+    },
+    "everything": {
+      "pt": "tudo"
+    },
+    "alone": {
+      "pt": "sozinho"
+    },
+    "describes": {
+      "pt": "descreve"
+    },
+    "assisted": {
+      "pt": "com ajuda"
+    },
+    "shared": {
+      "pt": "compartilhou"
+    },
+    "details": {
+      "pt": "detalhes"
+    },
+    "service": {
+      "pt": "serviço"
+    },
+    "attackers": {
+      "pt": "atacantes"
+    },
+    "web": {
+      "pt": "web, internet"
+    },
+    "direct": {
+      "pt": "direto"
+    },
+    "connection": {
+      "pt": "conexão"
+    },
+    "failed": {
+      "pt": "falhou"
+    },
+    "built": {
+      "pt": "construíram"
+    },
+    "path": {
+      "pt": "caminho"
+    },
+    "tools": {
+      "pt": "ferramentas"
+    },
+    "passwords": {
+      "pt": "senhas"
+    },
+    "failure": {
+      "pt": "falha"
+    },
+    "proof": {
+      "pt": "prova"
+    },
+    "seven": {
+      "pt": "sete"
+    },
+    "similar": {
+      "pt": "parecido"
+    },
+    "style": {
+      "pt": "estilo"
+    },
+    "connected": {
+      "pt": "ligados"
+    },
+    "hit": {
+      "pt": "atingiu"
+    },
+    "published": {
+      "pt": "publicou"
+    },
+    "adaptive": {
+      "pt": "que se adapta"
+    },
+    "unnamed": {
+      "pt": "sem nome"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "testing": {
+      "pt": "testes"
+    },
+    "threat": {
+      "pt": "ameaça"
+    },
+    "intelligence": {
+      "pt": "inteligência"
+    },
+    "team": {
+      "pt": "equipe"
+    },
+    "targeted": {
+      "pt": "atacou"
+    },
+    "command": {
+      "pt": "comando"
+    },
+    "recovered": {
+      "pt": "recuperou"
+    },
+    "access": {
+      "pt": "acesso"
+    },
+    "searching": {
+      "pt": "procurando"
+    },
+    "held": {
+      "pt": "tinham"
+    },
+    "addresses": {
+      "pt": "endereços"
+    },
+    "phone": {
+      "pt": "telefone"
+    },
+    "uploaded": {
+      "pt": "enviou"
+    },
+    "peer": {
+      "pt": "do mesmo nível"
+    },
+    "outside": {
+      "pt": "externo"
+    },
+    "connections": {
+      "pt": "conexões"
+    },
+    "internal": {
+      "pt": "interno"
+    },
+    "console": {
+      "pt": "painel de controle"
+    },
+    "hacked": {
+      "pt": "invadidas"
+    },
+    "machines": {
+      "pt": "máquinas"
+    },
+    "contacted": {
+      "pt": "contatou"
+    },
+    "links": {
+      "pt": "liga"
+    },
+    "attacker": {
+      "pt": "atacante"
+    },
+    "copy": {
+      "pt": "cópia"
+    },
+    "actions": {
+      "pt": "ações, atos"
+    },
+    "performed": {
+      "pt": "fez"
+    },
+    "shutting": {
+      "pt": "encerrando"
+    },
+    "open": {
+      "pt": "aberto"
+    },
+    "source": {
+      "pt": "fonte"
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "criminals": {
+      "pt": "criminosos"
+    },
+    "abused": {
+      "pt": "usou de forma ruim"
+    },
+    "reviewed": {
+      "pt": "analisou"
+    },
+    "signs": {
+      "pt": "sinais"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "rapid": {
+      "pt": "rápido"
+    },
+    "stolen": {
+      "pt": "roubadas"
+    },
+    "quick": {
+      "pt": "rápido"
+    },
+    "method": {
+      "pt": "método"
+    },
+    "failures": {
+      "pt": "falhas"
+    },
+    "targets": {
+      "pt": "alvos"
+    },
+    "included": {
+      "pt": "incluíam"
+    },
+    "body": {
+      "pt": "órgão"
+    },
+    "retailer": {
+      "pt": "loja"
+    },
+    "rail": {
+      "pt": "ferrovia"
+    },
+    "university": {
+      "pt": "universidade"
+    },
+    "cases": {
+      "pt": "casos"
+    },
+    "common": {
+      "pt": "comum"
+    },
+    "pattern": {
+      "pt": "padrão"
+    },
+    "single": {
+      "pt": "único"
+    },
+    "campaign": {
+      "pt": "campanha"
+    },
+    "mostly": {
+      "pt": "principalmente"
+    },
+    "speed": {
+      "pt": "velocidade"
+    }
+  }
+}

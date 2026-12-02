@@ -1,0 +1,277 @@
+{
+  "id": "2026-12-02-north-korea-kim-beijing-visit",
+  "date": "2026-12-02",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-02T05:04:00.000Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Kim Jong Un visits China",
+      "text": "The leader of North Korea, Kim Jong Un, is in China. This is a state visit. It is the first one for a North Korean leader since 1982.\n\nHe met the Chinese leader, Xi Jinping. They agreed to work more together.\n\nChina is the most important trade partner of North Korea. Last year, trade was $2.7 billion."
+    },
+    "2": {
+      "title": "Kim Jong Un makes a rare state visit to China",
+      "text": "North Korean leader Kim Jong Un is in Beijing for a state visit. It is the first state visit by a North Korean leader to China since 1982. His earlier trips were called working visits, and they were often secret.\n\nKim and Chinese President Xi Jinping agreed to work more together on politics and the economy, according to North Korean state media. Chinese state media said Xi promised \"firm support\" for Kim.\n\nThe visit also helps both countries send one message to Washington. Xi plans to meet Donald Trump in Florida later this month. Trump says he wants to meet Kim, but Kim has not accepted.\n\nChina is North Korea's most important trade partner. Trade reached $2.7 billion last year, and most of it was Chinese exports."
+    },
+    "3": {
+      "title": "North Korea and China pledge closer ties during Kim's first state visit",
+      "text": "North Korean leader Kim Jong Un is in Beijing for a state visit, the first by a North Korean leader since 1982. His earlier trips to China were called working visits and were often kept secret until he returned home. This time he was welcomed with a military display and a brass orchestra.\n\nAfter talks with President Xi Jinping, North Korean state media said the two sides agreed to deepen political and economic cooperation. Chinese state media said Xi pledged \"firm support\" for Kim's leadership.\n\nThe visit also lets Beijing and Pyongyang coordinate their message to Washington, because Xi is due to meet Donald Trump in Florida later this month. Trump has said he wants to meet Kim, but Kim has refused talks unless the US drops its demand for denuclearisation. The BBC understands that an effort to arrange a meeting at last month's Apec summit did not succeed.\n\nChina has long been North Korea's main trading partner. Bilateral trade reached $2.7 billion last year, according to Chinese customs data, and $2.3 billion of it was Chinese exports. Analysts say China has limited influence, because North Korea resists economic reform."
+    }
+  },
+  "glossary": {
+    "kim": {
+      "pt": "Kim Jong Un, líder da Coreia do Norte",
+      "forms": [
+        "kim's"
+      ]
+    },
+    "jong": {
+      "pt": "Jong, parte do nome de Kim Jong Un"
+    },
+    "un": {
+      "pt": "Un, parte do nome de Kim Jong Un"
+    },
+    "china": {
+      "pt": "China"
+    },
+    "chinese": {
+      "pt": "chinês"
+    },
+    "xi": {
+      "pt": "Xi, sobrenome do presidente da China"
+    },
+    "jinping": {
+      "pt": "Jinping, nome do presidente da China"
+    },
+    "north": {
+      "pt": "norte"
+    },
+    "korea": {
+      "pt": "Coreia"
+    },
+    "korean": {
+      "pt": "coreano"
+    },
+    "beijing": {
+      "pt": "Pequim, capital da China"
+    },
+    "pyongyang": {
+      "pt": "Pyongyang, capital da Coreia do Norte"
+    },
+    "washington": {
+      "pt": "Washington, governo dos EUA"
+    },
+    "donald": {
+      "pt": "Donald, nome de Trump"
+    },
+    "trump": {
+      "pt": "Trump, presidente dos EUA"
+    },
+    "florida": {
+      "pt": "Flórida, estado dos EUA"
+    },
+    "apec": {
+      "pt": "Apec, fórum econômico da Ásia e do Pacífico"
+    },
+    "state": {
+      "pt": "oficial, do Estado",
+      "highlight": true
+    },
+    "visit": {
+      "pt": "visita",
+      "forms": [
+        "visits"
+      ],
+      "highlight": true
+    },
+    "leader": {
+      "pt": "líder",
+      "highlight": true
+    },
+    "ties": {
+      "pt": "laços, relações",
+      "highlight": true
+    },
+    "pledge": {
+      "pt": "prometer",
+      "forms": [
+        "pledged",
+        "pledge"
+      ],
+      "highlight": true
+    },
+    "trade": {
+      "pt": "comércio",
+      "highlight": true
+    },
+    "partner": {
+      "pt": "parceiro",
+      "highlight": true
+    },
+    "exports": {
+      "pt": "exportações"
+    },
+    "billion": {
+      "pt": "bilhão"
+    },
+    "media": {
+      "pt": "mídia, imprensa"
+    },
+    "customs": {
+      "pt": "alfândega"
+    },
+    "denuclearisation": {
+      "pt": "fim das armas nucleares"
+    },
+    "cooperation": {
+      "pt": "cooperação"
+    },
+    "coordinate": {
+      "pt": "alinhar, combinar"
+    },
+    "brass": {
+      "pt": "de metais"
+    },
+    "orchestra": {
+      "pt": "orquestra"
+    },
+    "military": {
+      "pt": "militar"
+    },
+    "display": {
+      "pt": "demonstração"
+    },
+    "analysts": {
+      "pt": "analistas"
+    },
+    "economic": {
+      "pt": "econômico"
+    },
+    "economy": {
+      "pt": "economia"
+    },
+    "rare": {
+      "pt": "raro"
+    },
+    "bbc": {
+      "pt": "BBC, empresa de notícias do Reino Unido"
+    },
+    "earlier": {
+      "pt": "anteriores"
+    },
+    "secret": {
+      "pt": "secreto"
+    },
+    "reform": {
+      "pt": "reforma"
+    },
+    "resists": {
+      "pt": "resiste"
+    },
+    "welcomed": {
+      "pt": "recebido"
+    },
+    "firm": {
+      "pt": "firme"
+    },
+    "support": {
+      "pt": "apoio"
+    },
+    "politics": {
+      "pt": "política"
+    },
+    "political": {
+      "pt": "político"
+    },
+    "message": {
+      "pt": "mensagem"
+    },
+    "offers": {
+      "pt": "oferece"
+    },
+    "influence": {
+      "pt": "influência"
+    },
+    "limited": {
+      "pt": "limitada"
+    },
+    "bilateral": {
+      "pt": "entre dois países"
+    },
+    "agreed": {
+      "pt": "concordaram"
+    },
+    "trips": {
+      "pt": "viagens"
+    },
+    "according": {
+      "pt": "segundo"
+    },
+    "promised": {
+      "pt": "prometeu"
+    },
+    "accepted": {
+      "pt": "aceitou"
+    },
+    "reached": {
+      "pt": "chegou a"
+    },
+    "returned": {
+      "pt": "voltou"
+    },
+    "home": {
+      "pt": "casa"
+    },
+    "sides": {
+      "pt": "lados"
+    },
+    "deepen": {
+      "pt": "aprofundar"
+    },
+    "leadership": {
+      "pt": "liderança"
+    },
+    "lets": {
+      "pt": "deixa"
+    },
+    "due": {
+      "pt": "previsto"
+    },
+    "refused": {
+      "pt": "recusou"
+    },
+    "unless": {
+      "pt": "a menos que"
+    },
+    "drops": {
+      "pt": "abandona"
+    },
+    "demand": {
+      "pt": "exigência"
+    },
+    "understands": {
+      "pt": "entende"
+    },
+    "effort": {
+      "pt": "esforço"
+    },
+    "arrange": {
+      "pt": "organizar"
+    },
+    "summit": {
+      "pt": "cúpula"
+    },
+    "succeed": {
+      "pt": "dar certo"
+    },
+    "trading": {
+      "pt": "comércio"
+    },
+    "data": {
+      "pt": "dados"
+    }
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "id": "2026-12-02-warren-buffett-dies",
+  "date": "2026-12-02",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-02T00:09:00.000Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Warren Buffett has died",
+      "text": "Warren Buffett has died. He was 96 years old.\n\nHe was a famous investor. He lived in Omaha, a city in the US. His company was Berkshire Hathaway.\n\nHe bought shares for the long term. He also promised to give away most of his money. Many people called him \"the Sage of Omaha\"."
+    },
+    "2": {
+      "title": "Warren Buffett, famous investor, dies at 96",
+      "text": "Warren Buffett has died at the age of 96. His company, Berkshire Hathaway, said he \"passed away peacefully\" on 2 December.\n\nBuffett was born in 1930 and lived in Omaha, Nebraska. He bought his first shares at age 11. Later, he took over a weak textile company, Berkshire Hathaway, and made it one of the biggest companies in the world.\n\nHe liked to buy shares and keep them for many years. He did not like fast buying and selling, which he called \"speculation\". People called him \"the Sage of Omaha\".\n\nIn 2006, he promised to give away 99% of his money. In 2010, he started the Giving Pledge with Bill Gates, which asks rich people to give half of their wealth to charity."
+    },
+    "3": {
+      "title": "Warren Buffett, \"the world's greatest investor\", dies at 96",
+      "text": "Warren Buffett, the US investor and philanthropist who led Berkshire Hathaway for more than six decades, has died at 96. The company said on 2 December that he \"passed away peacefully today\".\n\nBorn in 1930, Buffett bought his first shares at 11. He built his empire from his hometown of Omaha, Nebraska, after taking over a failing textile business in the early 1960s. When he retired in 2026, he was worth $144.6bn, according to Forbes, and Berkshire's market value was about $1.07 trillion.\n\nHe became known as \"the Sage of Omaha\" for his long-term, value-based approach, and he avoided the rapid trading that he called \"speculation\". He also avoided hostile takeovers. An early investor in Berkshire earned an average of around 20% a year, compared with 10% for the main US stock index.\n\nIn 2006, Buffett promised to give away 99% of his fortune, and four years later he launched the Giving Pledge with Bill Gates. In 2019, he donated $3.6bn. In July 2026, he stopped giving shares to the Gates Foundation and split his gifts among charities run by his family. He had critics too, who accused Berkshire of acting as a financial predator and investing heavily in polluting industries."
+    }
+  },
+  "glossary": {
+    "warren": {
+      "pt": "Warren, nome de pessoa"
+    },
+    "buffett": {
+      "pt": "Buffett, investidor americano famoso",
+      "forms": [
+        "buffett's"
+      ]
+    },
+    "berkshire": {
+      "pt": "Berkshire, parte do nome da empresa Berkshire Hathaway"
+    },
+    "hathaway": {
+      "pt": "Hathaway, parte do nome da empresa Berkshire Hathaway"
+    },
+    "omaha": {
+      "pt": "Omaha, cidade no estado de Nebraska, nos EUA"
+    },
+    "nebraska": {
+      "pt": "Nebraska, estado dos EUA"
+    },
+    "bill": {
+      "pt": "Bill, nome de pessoa"
+    },
+    "gates": {
+      "pt": "Gates, Bill Gates, fundador da Microsoft"
+    },
+    "giving": {
+      "pt": "doação"
+    },
+    "sage": {
+      "pt": "sábio"
+    },
+    "forbes": {
+      "pt": "Forbes, revista de negócios"
+    },
+    "investor": {
+      "pt": "investidor",
+      "forms": [
+        "investors"
+      ],
+      "highlight": true
+    },
+    "shares": {
+      "pt": "ações",
+      "forms": [
+        "share"
+      ],
+      "highlight": true
+    },
+    "speculation": {
+      "pt": "especulação",
+      "highlight": true
+    },
+    "philanthropist": {
+      "pt": "filantropo, quem doa dinheiro para boas causas"
+    },
+    "pledge": {
+      "pt": "promessa; prometer",
+      "forms": [
+        "pledged"
+      ],
+      "highlight": true
+    },
+    "fortune": {
+      "pt": "fortuna",
+      "highlight": true
+    },
+    "wealth": {
+      "pt": "riqueza",
+      "highlight": true
+    },
+    "charity": {
+      "pt": "caridade",
+      "forms": [
+        "charities"
+      ]
+    },
+    "textile": {
+      "pt": "têxtil"
+    },
+    "takeovers": {
+      "pt": "aquisições de empresas",
+      "forms": [
+        "takeover"
+      ]
+    },
+    "hostile": {
+      "pt": "hostil"
+    },
+    "value": {
+      "pt": "valor",
+      "forms": [
+        "value-based"
+      ]
+    },
+    "empire": {
+      "pt": "império"
+    },
+    "decades": {
+      "pt": "décadas"
+    },
+    "decade": {
+      "pt": "década"
+    },
+    "predator": {
+      "pt": "predador"
+    },
+    "polluting": {
+      "pt": "poluentes"
+    },
+    "industries": {
+      "pt": "indústrias"
+    },
+    "foundation": {
+      "pt": "fundação"
+    },
+    "market": {
+      "pt": "mercado"
+    },
+    "trillion": {
+      "pt": "trilhão"
+    },
+    "passed": {
+      "pt": "passou",
+      "forms": [
+        "passed away"
+      ]
+    },
+    "peacefully": {
+      "pt": "em paz"
+    },
+    "retired": {
+      "pt": "se aposentou"
+    },
+    "investing": {
+      "pt": "investir"
+    },
+    "donated": {
+      "pt": "doou"
+    },
+    "stocks": {
+      "pt": "ações"
+    },
+    "weak": {
+      "pt": "fraca"
+    },
+    "failing": {
+      "pt": "em crise"
+    },
+    "born": {
+      "pt": "nascido"
+    },
+    "approach": {
+      "pt": "método"
+    },
+    "rich": {
+      "pt": "ricas"
+    },
+    "started": {
+      "pt": "começou"
+    },
+    "launched": {
+      "pt": "lançou"
+    },
+    "long": {
+      "pt": "longo"
+    },
+    "critics": {
+      "pt": "críticos"
+    },
+    "accused": {
+      "pt": "acusaram"
+    },
+    "average": {
+      "pt": "média"
+    },
+    "early": {
+      "pt": "inicial"
+    },
+    "gifts": {
+      "pt": "doações"
+    },
+    "split": {
+      "pt": "dividiu"
+    },
+    "family": {
+      "pt": "família"
+    },
+    "leader": {
+      "pt": "líder"
+    },
+    "led": {
+      "pt": "liderou"
+    },
+    "hometown": {
+      "pt": "cidade natal"
+    },
+    "retire": {
+      "pt": "aposentar"
+    },
+    "trading": {
+      "pt": "negociação de ações"
+    },
+    "stock": {
+      "pt": "ações"
+    },
+    "index": {
+      "pt": "índice"
+    },
+    "died": {
+      "pt": "morreu"
+    },
+    "famous": {
+      "pt": "famoso"
+    },
+    "lived": {
+      "pt": "viveu"
+    },
+    "term": {
+      "pt": "prazo"
+    },
+    "promised": {
+      "pt": "prometeu"
+    },
+    "dies": {
+      "pt": "morre"
+    },
+    "age": {
+      "pt": "idade"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "half": {
+      "pt": "metade"
+    },
+    "greatest": {
+      "pt": "maior"
+    },
+    "six": {
+      "pt": "seis"
+    },
+    "built": {
+      "pt": "construíram"
+    },
+    "worth": {
+      "pt": "valia"
+    },
+    "according": {
+      "pt": "segundo"
+    },
+    "based": {
+      "pt": "baseado"
+    },
+    "avoided": {
+      "pt": "evitou"
+    },
+    "rapid": {
+      "pt": "rápido"
+    },
+    "earned": {
+      "pt": "ganhou"
+    },
+    "compared": {
+      "pt": "em comparação"
+    },
+    "four": {
+      "pt": "quatro"
+    },
+    "july": {
+      "pt": "julho"
+    },
+    "among": {
+      "pt": "entre"
+    },
+    "acting": {
+      "pt": "agindo"
+    },
+    "financial": {
+      "pt": "financeiro"
+    },
+    "heavily": {
+      "pt": "muito"
+    }
+  }
+}

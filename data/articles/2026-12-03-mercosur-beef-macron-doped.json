@@ -1,0 +1,301 @@
+{
+  "id": "2026-12-03-mercosur-beef-macron-doped",
+  "date": "2026-12-03",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/03/mercosur-beef-producers-and-meatpackers-reject-macron-s-criticism-of-brazilian-beef",
+    "publishedAt": "2026-12-03T04:23:00.000Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Meat groups answer Macron",
+      "text": "Meat groups in South America are angry. French President Emmanuel Macron said Brazilian beef was \"doped.\" The groups say this is unfair. Since September 3, the EU does not accept meat from Brazil. The EU wants more proof about medicine use in farm animals. The EU will look at chicken and honey again on December 7 and 8."
+    },
+    "2": {
+      "title": "Meat groups reject Macron's words about Brazilian beef",
+      "text": "The Mercosur Meat Forum, a group of meat producers and sellers from Argentina, Brazil, Paraguay and Uruguay, rejected comments by French President Emmanuel Macron. On November 25, Macron called Brazilian beef \"doped\" when he spoke about the European ban. The Brazilian government said the next day that it regretted his words.\n\nThe Forum says the words are unfair and ignore the quality of the region's health controls. Since September 3, the European Union has not allowed Brazil to sell meat and other animal products. The EU says Brazil did not give enough guarantees about the use of medicines called antimicrobials in farm animals. On December 7 and 8, the EU will consider putting Brazil back on the list for chicken meat and honey. Twelve groups signed the statement."
+    },
+    "3": {
+      "title": "Mercosur meat groups reject Macron's criticism of Brazilian beef",
+      "text": "The Mercosur Meat Forum, which brings together the main livestock and meatpacking associations of Argentina, Brazil, Paraguay and Uruguay, has rejected French President Emmanuel Macron's description of Brazilian beef as \"doped\", as well as the European Union's restrictions on animal products from Brazil. The statement came on the eve of the Mercosur summit in Montevideo.\n\nMacron used the word on November 25 at a meeting with French farm representatives, while celebrating the European ban. The Brazilian government expressed regret the next day. The Forum called such expressions unjustified disparagement and said regulatory differences should be solved through technical dialogue, not barriers to trade.\n\nSince September 3, the EU has removed Brazil from the list of countries allowed to export meat and other animal products, saying Brazil had not given enough guarantees on the use of antimicrobials in livestock. The EU is due to consider on December 7 and 8 whether Brazil can return to the list for poultry meat and honey. Twelve organisations signed the statement, including the Brazilian Beef Exporters Association."
+    }
+  },
+  "glossary": {
+    "accept": {
+      "pt": "aceitar"
+    },
+    "allowed": {
+      "pt": "permitido"
+    },
+    "america": {
+      "pt": "América"
+    },
+    "angry": {
+      "pt": "bravo"
+    },
+    "animal": {
+      "pt": "animal"
+    },
+    "animals": {
+      "pt": "animais"
+    },
+    "answer": {
+      "pt": "responder"
+    },
+    "antimicrobials": {
+      "pt": "remédios que combatem germes, usados em animais"
+    },
+    "argentina": {
+      "pt": "Argentina"
+    },
+    "association": {
+      "pt": "associação"
+    },
+    "associations": {
+      "pt": "associações"
+    },
+    "ban": {
+      "pt": "proibição",
+      "highlight": true
+    },
+    "barriers": {
+      "pt": "barreiras",
+      "highlight": true
+    },
+    "beef": {
+      "pt": "carne bovina",
+      "highlight": true
+    },
+    "brazil": {
+      "pt": "Brasil"
+    },
+    "brazilian": {
+      "pt": "brasileiro"
+    },
+    "brings": {
+      "pt": "reúne"
+    },
+    "celebrating": {
+      "pt": "comemorando"
+    },
+    "chicken": {
+      "pt": "frango"
+    },
+    "comments": {
+      "pt": "comentários"
+    },
+    "consider": {
+      "pt": "considerar"
+    },
+    "criticism": {
+      "pt": "crítica"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "description": {
+      "pt": "descrição"
+    },
+    "dialogue": {
+      "pt": "diálogo"
+    },
+    "differences": {
+      "pt": "diferenças"
+    },
+    "disparagement": {
+      "pt": "ataque à reputação"
+    },
+    "doped": {
+      "pt": "dopada"
+    },
+    "due": {
+      "pt": "previsto"
+    },
+    "emmanuel": {
+      "pt": "Emmanuel, nome de Macron"
+    },
+    "enough": {
+      "pt": "suficiente"
+    },
+    "eu": {
+      "pt": "UE, União Europeia"
+    },
+    "european": {
+      "pt": "europeu"
+    },
+    "eve": {
+      "pt": "véspera"
+    },
+    "export": {
+      "pt": "exportar"
+    },
+    "exporters": {
+      "pt": "exportadores"
+    },
+    "expressed": {
+      "pt": "expressou"
+    },
+    "expressions": {
+      "pt": "expressões"
+    },
+    "farm": {
+      "pt": "fazenda"
+    },
+    "forum": {
+      "pt": "fórum"
+    },
+    "french": {
+      "pt": "francês"
+    },
+    "guarantees": {
+      "pt": "garantias",
+      "highlight": true
+    },
+    "health": {
+      "pt": "saúde"
+    },
+    "honey": {
+      "pt": "mel"
+    },
+    "ignore": {
+      "pt": "ignorar"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "list": {
+      "pt": "lista"
+    },
+    "livestock": {
+      "pt": "gado, animais de criação",
+      "highlight": true
+    },
+    "macron": {
+      "pt": "Macron, presidente da França"
+    },
+    "meat": {
+      "pt": "carne"
+    },
+    "meatpacking": {
+      "pt": "frigoríficos"
+    },
+    "medicine": {
+      "pt": "remédio"
+    },
+    "medicines": {
+      "pt": "remédios"
+    },
+    "mercosur": {
+      "pt": "Mercosul, bloco comercial sul-americano"
+    },
+    "montevideo": {
+      "pt": "Montevidéu, capital do Uruguai"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "organisations": {
+      "pt": "organizações"
+    },
+    "paraguay": {
+      "pt": "Paraguai"
+    },
+    "poultry": {
+      "pt": "aves, frango"
+    },
+    "producers": {
+      "pt": "produtores"
+    },
+    "products": {
+      "pt": "produtos"
+    },
+    "proof": {
+      "pt": "prova"
+    },
+    "quality": {
+      "pt": "qualidade"
+    },
+    "region": {
+      "pt": "região"
+    },
+    "regret": {
+      "pt": "lamentar"
+    },
+    "regretted": {
+      "pt": "lamentou",
+      "highlight": true
+    },
+    "regulatory": {
+      "pt": "de regras e normas"
+    },
+    "reject": {
+      "pt": "rejeitar"
+    },
+    "rejected": {
+      "pt": "rejeitou"
+    },
+    "removed": {
+      "pt": "removido"
+    },
+    "representatives": {
+      "pt": "representantes"
+    },
+    "restrictions": {
+      "pt": "restrições",
+      "highlight": true
+    },
+    "return": {
+      "pt": "voltar"
+    },
+    "sellers": {
+      "pt": "vendedores"
+    },
+    "september": {
+      "pt": "setembro"
+    },
+    "signed": {
+      "pt": "assinou"
+    },
+    "solved": {
+      "pt": "resolvidas"
+    },
+    "south": {
+      "pt": "sul"
+    },
+    "spoke": {
+      "pt": "falou"
+    },
+    "statement": {
+      "pt": "declaração"
+    },
+    "summit": {
+      "pt": "cúpula"
+    },
+    "technical": {
+      "pt": "técnico"
+    },
+    "trade": {
+      "pt": "comércio"
+    },
+    "twelve": {
+      "pt": "doze"
+    },
+    "unfair": {
+      "pt": "injusto",
+      "highlight": true
+    },
+    "union": {
+      "pt": "união"
+    },
+    "unjustified": {
+      "pt": "sem justificativa"
+    },
+    "uruguay": {
+      "pt": "Uruguai"
+    },
+    "whether": {
+      "pt": "se"
+    }
+  }
+}

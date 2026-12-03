@@ -1,0 +1,307 @@
+{
+  "id": "2026-12-03-brazil-canada-mercosur-dispute",
+  "date": "2026-12-03",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/03/brazil-threatens-to-negotiate-with-canada-outside-mercosur-if-argentina-and-uruguay-go-it-alone",
+    "publishedAt": "2026-12-03T04:18:00.000Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Brazil is upset with its trade partners",
+      "text": "Brazil is upset with Argentina and Uruguay. They make trade deals outside Mercosur. Mercosur is a trade group of South American countries. Brazilian officials say Brazil could talk to Canada alone. Brazil's government says no talks with Canada are happening now. The group has a meeting in Montevideo soon."
+    },
+    "2": {
+      "title": "Brazil may talk to Canada without Mercosur",
+      "text": "Brazil is ready to negotiate a trade deal with Canada by itself if Argentina and Uruguay keep making deals outside Mercosur. This is what senior people in the Brazilian presidency told the Argentine newspaper La Nación, just before the group's summit in Montevideo. Lula's government says that no talks with Canada are happening now, but it hopes to finish a deal in 2027.\n\nBrazil thinks that Argentina's deal with the United States breaks the group's rules, which say members must negotiate together. It fears that Mercosur could end up with four different import taxes. Uruguay's president, Yamandú Orsi, said Mercosur is still important."
+    },
+    "3": {
+      "title": "Brazil threatens to negotiate with Canada outside Mercosur",
+      "text": "Brazil is prepared to negotiate a trade agreement with Canada on its own if Argentina and Uruguay keep pursuing deals outside Mercosur, according to senior Brazilian presidency sources quoted by the Argentine newspaper La Nación. The report came hours before the bloc's summit in Montevideo. Lula's government denies that talks with Canada are under way, but it hopes to conclude an agreement in 2027.\n\nBrasília considers Argentina's trade agreement with the United States, and the two countries' applications to join a large Pacific trade pact, to be contrary to the bloc's rule of joint negotiation. It fears that if each member negotiates separately, Mercosur could end up with four different external tariffs. One source said Brazil's trade policy should not depend on the smaller partners.\n\nLula's international adviser, Celso Amorim, warned last week that rules of origin would become stricter in that case. Agreements already signed, such as those with the European Union, will not be affected. Uruguayan President Yamandú Orsi acknowledged some tension over flexibility but said Mercosur remains relevant. Argentina's Congress plans to consider the US deal this month."
+    }
+  },
+  "glossary": {
+    "according": {
+      "pt": "segundo"
+    },
+    "acknowledged": {
+      "pt": "reconheceu"
+    },
+    "adviser": {
+      "pt": "assessor"
+    },
+    "affected": {
+      "pt": "afetados"
+    },
+    "agreement": {
+      "pt": "acordo"
+    },
+    "agreements": {
+      "pt": "acordos"
+    },
+    "alone": {
+      "pt": "sozinho"
+    },
+    "american": {
+      "pt": "americano"
+    },
+    "amorim": {
+      "pt": "Amorim, sobrenome do assessor de Lula"
+    },
+    "applications": {
+      "pt": "pedidos de entrada"
+    },
+    "argentina": {
+      "pt": "Argentina"
+    },
+    "argentine": {
+      "pt": "argentino"
+    },
+    "bloc": {
+      "pt": "bloco de países",
+      "highlight": true
+    },
+    "bras": {
+      "pt": "Bras, parte de Brasília"
+    },
+    "brazil": {
+      "pt": "Brasil"
+    },
+    "brazilian": {
+      "pt": "brasileiro"
+    },
+    "breaks": {
+      "pt": "quebra"
+    },
+    "canada": {
+      "pt": "Canadá"
+    },
+    "case": {
+      "pt": "caso"
+    },
+    "celso": {
+      "pt": "Celso, nome de pessoa"
+    },
+    "conclude": {
+      "pt": "concluir"
+    },
+    "congress": {
+      "pt": "Congresso"
+    },
+    "consider": {
+      "pt": "considerar"
+    },
+    "considers": {
+      "pt": "considera"
+    },
+    "contrary": {
+      "pt": "contrário"
+    },
+    "deal": {
+      "pt": "acordo",
+      "highlight": true
+    },
+    "deals": {
+      "pt": "acordos"
+    },
+    "denies": {
+      "pt": "nega"
+    },
+    "depend": {
+      "pt": "depender"
+    },
+    "european": {
+      "pt": "europeu"
+    },
+    "external": {
+      "pt": "externo"
+    },
+    "fears": {
+      "pt": "teme",
+      "highlight": true
+    },
+    "finish": {
+      "pt": "terminar"
+    },
+    "flexibility": {
+      "pt": "flexibilidade"
+    },
+    "four": {
+      "pt": "quatro"
+    },
+    "hopes": {
+      "pt": "espera"
+    },
+    "hours": {
+      "pt": "horas"
+    },
+    "import": {
+      "pt": "importação"
+    },
+    "international": {
+      "pt": "internacional"
+    },
+    "join": {
+      "pt": "entrar"
+    },
+    "joint": {
+      "pt": "conjunta",
+      "highlight": true
+    },
+    "la": {
+      "pt": "La, parte do nome do jornal La Nación"
+    },
+    "lia": {
+      "pt": "lia, parte de Brasília"
+    },
+    "lula": {
+      "pt": "Lula, presidente do Brasil"
+    },
+    "mercosur": {
+      "pt": "Mercosul, bloco comercial sul-americano"
+    },
+    "montevideo": {
+      "pt": "Montevidéu, capital do Uruguai"
+    },
+    "n": {
+      "pt": "n, parte de Nación"
+    },
+    "naci": {
+      "pt": "Naci, parte de Nación"
+    },
+    "negotiate": {
+      "pt": "negociar",
+      "highlight": true
+    },
+    "negotiates": {
+      "pt": "negocia"
+    },
+    "negotiation": {
+      "pt": "negociação"
+    },
+    "officials": {
+      "pt": "autoridades"
+    },
+    "origin": {
+      "pt": "origem"
+    },
+    "orsi": {
+      "pt": "Orsi, sobrenome do presidente do Uruguai"
+    },
+    "outside": {
+      "pt": "fora de"
+    },
+    "pacific": {
+      "pt": "Pacífico"
+    },
+    "pact": {
+      "pt": "pacto"
+    },
+    "partners": {
+      "pt": "parceiros"
+    },
+    "policy": {
+      "pt": "política"
+    },
+    "prepared": {
+      "pt": "preparado"
+    },
+    "presidency": {
+      "pt": "presidência"
+    },
+    "pursuing": {
+      "pt": "buscando"
+    },
+    "quoted": {
+      "pt": "citados"
+    },
+    "ready": {
+      "pt": "pronto"
+    },
+    "relevant": {
+      "pt": "importante"
+    },
+    "remains": {
+      "pt": "continua"
+    },
+    "report": {
+      "pt": "relato"
+    },
+    "rule": {
+      "pt": "regra",
+      "highlight": true
+    },
+    "rules": {
+      "pt": "regras"
+    },
+    "senior": {
+      "pt": "alto, sênior"
+    },
+    "separately": {
+      "pt": "separadamente"
+    },
+    "signed": {
+      "pt": "assinou"
+    },
+    "smaller": {
+      "pt": "menores",
+      "highlight": true
+    },
+    "source": {
+      "pt": "fonte"
+    },
+    "sources": {
+      "pt": "fontes"
+    },
+    "south": {
+      "pt": "sul"
+    },
+    "states": {
+      "pt": "Estados"
+    },
+    "stricter": {
+      "pt": "mais rígidas"
+    },
+    "summit": {
+      "pt": "cúpula"
+    },
+    "tariffs": {
+      "pt": "tarifas de importação",
+      "highlight": true
+    },
+    "taxes": {
+      "pt": "impostos"
+    },
+    "tension": {
+      "pt": "tensão"
+    },
+    "threatens": {
+      "pt": "ameaça"
+    },
+    "trade": {
+      "pt": "comércio"
+    },
+    "union": {
+      "pt": "união"
+    },
+    "united": {
+      "pt": "unidos"
+    },
+    "upset": {
+      "pt": "chateado"
+    },
+    "uruguay": {
+      "pt": "Uruguai"
+    },
+    "uruguayan": {
+      "pt": "uruguaio"
+    },
+    "warned": {
+      "pt": "alertou"
+    },
+    "yamand": {
+      "pt": "Yamand, parte de Yamandú, nome do presidente do Uruguai"
+    }
+  }
+}

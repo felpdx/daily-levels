@@ -1,0 +1,313 @@
+{
+  "id": "2026-12-03-teamcity-critical-flaw-build-agents",
+  "date": "2026-12-03",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+    "publishedAt": "2026-12-03T06:44:42.000Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A serious flaw in TeamCity",
+      "text": "JetBrains found a serious flaw in TeamCity. TeamCity is a tool that builds software. An attacker could pretend to be a trusted build computer. Then the attacker could see secret data. JetBrains fixed the problem. It says it has no sign of attacks. Users should update their servers. Cloud users need to do nothing."
+    },
+    "2": {
+      "title": "A critical TeamCity flaw lets attackers act as build agents",
+      "text": "JetBrains has warned about a critical flaw in the on-premises version of TeamCity, a tool that builds and tests software. The flaw is called CVE-2026-136858 and has a score of 9.1 out of 10. An attacker does not need a password or an account. The attacker only needs to reach the server over the internet or the network.\n\nWith the flaw, an attacker could pretend to be a trusted build agent, a computer that does the build work. The attacker could then take builds, see secrets and change the results. JetBrains fixed the problem in versions 2026.1.7, 2026.2.3 and 2026.3. There is no sign of real attacks. Cloud users do not need to do anything."
+    },
+    "3": {
+      "title": "Critical JetBrains TeamCity flaw lets attackers hijack build agents without authentication",
+      "text": "JetBrains on Wednesday disclosed a critical security flaw in on-premises versions of TeamCity that could let an attacker bypass authentication and take over authorized build agents. The flaw, tracked as CVE-2026-136858, has a CVSS score of 9.1 out of 10.\n\nJetBrains said an unauthenticated attacker who can reach a TeamCity server over HTTP or HTTPS could impersonate an existing build agent. That could let the attacker intercept builds, access build secrets, falsify build results and publish tampered artifacts. Downstream builds that use those artifacts could then run code supplied by the attacker.\n\nAll on-premises versions are affected. The company fixed the flaw in versions 2026.1.7, 2026.2.3 and 2026.3, and it offers a security patch plugin for teams that cannot restart the server. It also advises limiting requests to /app/agents to the addresses of expected build agents. TeamCity Cloud users need to do nothing. JetBrains said it has no evidence of active exploitation. Researcher Jiawei Guo reported the problem on November 24. A different critical flaw in the same product was used in real attacks nearly four months ago, according to CISA."
+    }
+  },
+  "glossary": {
+    "access": {
+      "pt": "acessar"
+    },
+    "according": {
+      "pt": "segundo"
+    },
+    "account": {
+      "pt": "conta"
+    },
+    "act": {
+      "pt": "agir"
+    },
+    "active": {
+      "pt": "ativa"
+    },
+    "addresses": {
+      "pt": "endereços"
+    },
+    "advises": {
+      "pt": "aconselha"
+    },
+    "affected": {
+      "pt": "afetados"
+    },
+    "agent": {
+      "pt": "agente"
+    },
+    "agents": {
+      "pt": "agentes"
+    },
+    "ago": {
+      "pt": "atrás"
+    },
+    "anything": {
+      "pt": "qualquer coisa"
+    },
+    "app": {
+      "pt": "aplicativo, caminho de rede (app)"
+    },
+    "artifacts": {
+      "pt": "arquivos produzidos por um build"
+    },
+    "attacker": {
+      "pt": "atacante",
+      "highlight": true
+    },
+    "attackers": {
+      "pt": "atacantes"
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "authentication": {
+      "pt": "autenticação, prova de identidade"
+    },
+    "authorized": {
+      "pt": "autorizado"
+    },
+    "build": {
+      "pt": "build, montagem de um programa"
+    },
+    "builds": {
+      "pt": "builds, montagens de programas"
+    },
+    "bypass": {
+      "pt": "contornar",
+      "highlight": true
+    },
+    "cisa": {
+      "pt": "CISA, agência de cibersegurança dos EUA"
+    },
+    "cloud": {
+      "pt": "nuvem"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "computer": {
+      "pt": "computador"
+    },
+    "critical": {
+      "pt": "crítico"
+    },
+    "cvss": {
+      "pt": "CVSS, nota de gravidade de falhas"
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "disclosed": {
+      "pt": "revelou"
+    },
+    "downstream": {
+      "pt": "etapas seguintes"
+    },
+    "evidence": {
+      "pt": "prova"
+    },
+    "existing": {
+      "pt": "existente"
+    },
+    "expected": {
+      "pt": "esperados"
+    },
+    "exploitation": {
+      "pt": "uso de uma falha em ataques"
+    },
+    "falsify": {
+      "pt": "falsificar"
+    },
+    "fixed": {
+      "pt": "corrigiu"
+    },
+    "flaw": {
+      "pt": "falha",
+      "highlight": true
+    },
+    "four": {
+      "pt": "quatro"
+    },
+    "guo": {
+      "pt": "Guo, sobrenome do pesquisador"
+    },
+    "hijack": {
+      "pt": "sequestrar, tomar o controle"
+    },
+    "http": {
+      "pt": "HTTP, protocolo da web"
+    },
+    "https": {
+      "pt": "HTTPS, protocolo seguro da web"
+    },
+    "impersonate": {
+      "pt": "fingir ser outra pessoa",
+      "highlight": true
+    },
+    "intercept": {
+      "pt": "interceptar",
+      "highlight": true
+    },
+    "internet": {
+      "pt": "internet"
+    },
+    "jetbrains": {
+      "pt": "JetBrains, empresa de software"
+    },
+    "jiawei": {
+      "pt": "Jiawei, nome do pesquisador"
+    },
+    "let": {
+      "pt": "deixar"
+    },
+    "lets": {
+      "pt": "deixa"
+    },
+    "limiting": {
+      "pt": "limitar"
+    },
+    "nearly": {
+      "pt": "quase"
+    },
+    "network": {
+      "pt": "rede"
+    },
+    "nothing": {
+      "pt": "nada"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "offers": {
+      "pt": "oferece"
+    },
+    "password": {
+      "pt": "senha"
+    },
+    "patch": {
+      "pt": "correção de segurança",
+      "highlight": true
+    },
+    "plugin": {
+      "pt": "extensão de programa"
+    },
+    "premises": {
+      "pt": "instalações próprias"
+    },
+    "pretend": {
+      "pt": "fingir"
+    },
+    "product": {
+      "pt": "produto"
+    },
+    "publish": {
+      "pt": "publicar"
+    },
+    "reach": {
+      "pt": "alcançar"
+    },
+    "reported": {
+      "pt": "relatou"
+    },
+    "requests": {
+      "pt": "pedidos"
+    },
+    "researcher": {
+      "pt": "pesquisador"
+    },
+    "restart": {
+      "pt": "reiniciar"
+    },
+    "results": {
+      "pt": "resultados"
+    },
+    "score": {
+      "pt": "nota"
+    },
+    "secret": {
+      "pt": "secreto"
+    },
+    "secrets": {
+      "pt": "segredos",
+      "highlight": true
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "serious": {
+      "pt": "sério"
+    },
+    "server": {
+      "pt": "servidor"
+    },
+    "servers": {
+      "pt": "servidores"
+    },
+    "sign": {
+      "pt": "sinal"
+    },
+    "software": {
+      "pt": "programa de computador"
+    },
+    "supplied": {
+      "pt": "fornecido"
+    },
+    "tampered": {
+      "pt": "adulterados",
+      "highlight": true
+    },
+    "teamcity": {
+      "pt": "TeamCity, ferramenta de build da JetBrains"
+    },
+    "teams": {
+      "pt": "equipes"
+    },
+    "tests": {
+      "pt": "testa"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "tracked": {
+      "pt": "identificada"
+    },
+    "trusted": {
+      "pt": "confiável"
+    },
+    "unauthenticated": {
+      "pt": "sem login ou prova de identidade"
+    },
+    "update": {
+      "pt": "atualizar"
+    },
+    "users": {
+      "pt": "usuários"
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "versions": {
+      "pt": "versões"
+    },
+    "warned": {
+      "pt": "alertou"
+    },
+    "wednesday": {
+      "pt": "quarta-feira"
+    }
+  }
+}

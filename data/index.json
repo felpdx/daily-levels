@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-03-nsa-post-quantum-ai-warning",
+      "date": "2026-12-03",
+      "topic": "hacking",
+      "title": "The NSA asks for stronger codes",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-03-teamcity-critical-flaw-build-agents",
+      "date": "2026-12-03",
+      "topic": "hacking",
+      "title": "A serious flaw in TeamCity",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-03-brazil-canada-mercosur-dispute",
+      "date": "2026-12-03",
+      "topic": "bolsa",
+      "title": "Brazil is upset with its trade partners",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-03-mercosur-beef-macron-doped",
+      "date": "2026-12-03",
+      "topic": "bolsa",
+      "title": "Meat groups answer Macron",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-03-nobel-peace-prize-chair-removed",
+      "date": "2026-12-03",
+      "topic": "mundo",
+      "title": "Norway removes the Nobel Peace Prize chair",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-02-docker-sandboxes-key-flaw",
       "date": "2026-12-02",
       "topic": "hacking",

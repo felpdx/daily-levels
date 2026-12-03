@@ -1,0 +1,355 @@
+{
+  "id": "2026-12-03-nsa-post-quantum-ai-warning",
+  "date": "2026-12-03",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+    "publishedAt": "2026-12-03T07:03:36.000Z"
+  },
+  "levels": {
+    "1": {
+      "title": "The NSA asks for stronger codes",
+      "text": "The US spy agency NSA gave a warning. It wants some government computer systems to use new, stronger codes soon. Companies that build AI told the government about discoveries that affect some codes. Other agencies say there is no big danger today. Eight big tech companies support the NSA advice."
+    },
+    "2": {
+      "title": "The NSA asks for faster move to new encryption",
+      "text": "The US National Security Agency, or NSA, told owners and makers of national security systems to move faster to new kinds of encryption. The new codes are made to resist future quantum computers. The agency said that AI companies privately shared discoveries that affect some codes used today. It called this a significant threat.\n\nOn the same day, the NSA and two other government offices said the new advances do not bring an immediate and widespread danger. Eight companies, including Amazon, Apple, Google, Microsoft and OpenAI, supported the advice. The statements do not say which codes are affected. The agency says attackers already collect secret data now to open it later, so waiting is risky."
+    },
+    "3": {
+      "title": "NSA urges faster post-quantum migration after AI cryptography discoveries",
+      "text": "The US National Security Agency on Wednesday told the owners, operators and vendors of national security systems to speed up their move to post-quantum cryptography. The agency said frontier AI companies had privately disclosed discoveries that affect the security of some cryptographic systems in use today, which it called a significant threat.\n\nIn a separate statement the same day, the NSA, the Office of the National Cyber Director and CISA said the advances do not present an immediate and widespread threat. Late on Wednesday, eight companies, including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, backed the guidance. Neither statement says which algorithms are affected or what was found. Cloudflare chief executive Matthew Prince wrote on X that his company had been briefed and called the matter a big deal.\n\nAn independent group of cryptographers judged that the practical impact on the two NIST standards is currently small. The agency argues for speed because adversaries may already be collecting data that must stay secret for years, planning to decrypt it later. For national security systems, it asks for an inventory of public-key encryption and a priority on its CNSA 2.0 algorithm suite."
+    }
+  },
+  "glossary": {
+    "advances": {
+      "pt": "avanços"
+    },
+    "adversaries": {
+      "pt": "adversários",
+      "highlight": true
+    },
+    "advice": {
+      "pt": "conselho"
+    },
+    "affect": {
+      "pt": "afetar"
+    },
+    "affected": {
+      "pt": "afetados"
+    },
+    "agencies": {
+      "pt": "agências"
+    },
+    "agency": {
+      "pt": "agência"
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "algorithm": {
+      "pt": "algoritmo"
+    },
+    "algorithms": {
+      "pt": "algoritmos"
+    },
+    "amazon": {
+      "pt": "Amazon, empresa de tecnologia"
+    },
+    "anthropic": {
+      "pt": "Anthropic, empresa de IA"
+    },
+    "apple": {
+      "pt": "Apple, empresa de tecnologia"
+    },
+    "argues": {
+      "pt": "defende, argumenta"
+    },
+    "attackers": {
+      "pt": "atacantes"
+    },
+    "backed": {
+      "pt": "apoiou"
+    },
+    "briefed": {
+      "pt": "informado"
+    },
+    "bring": {
+      "pt": "trazer"
+    },
+    "build": {
+      "pt": "build, montagem de um programa"
+    },
+    "chief": {
+      "pt": "principal, chefe"
+    },
+    "cisa": {
+      "pt": "CISA, agência de cibersegurança dos EUA"
+    },
+    "cloudflare": {
+      "pt": "Cloudflare, empresa de internet"
+    },
+    "cnsa": {
+      "pt": "CNSA, conjunto de algoritmos da NSA"
+    },
+    "codes": {
+      "pt": "códigos"
+    },
+    "collect": {
+      "pt": "coletar"
+    },
+    "collecting": {
+      "pt": "coletando"
+    },
+    "computer": {
+      "pt": "computador"
+    },
+    "computers": {
+      "pt": "computadores"
+    },
+    "cryptographers": {
+      "pt": "especialistas em criptografia"
+    },
+    "cryptographic": {
+      "pt": "de criptografia"
+    },
+    "cryptography": {
+      "pt": "criptografia"
+    },
+    "currently": {
+      "pt": "atualmente"
+    },
+    "cyber": {
+      "pt": "cibernético"
+    },
+    "danger": {
+      "pt": "perigo"
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "deal": {
+      "pt": "acordo"
+    },
+    "decrypt": {
+      "pt": "abrir um texto codificado",
+      "highlight": true
+    },
+    "director": {
+      "pt": "diretor"
+    },
+    "disclosed": {
+      "pt": "revelou",
+      "highlight": true
+    },
+    "discoveries": {
+      "pt": "descobertas"
+    },
+    "eight": {
+      "pt": "oito"
+    },
+    "encryption": {
+      "pt": "criptografia",
+      "highlight": true
+    },
+    "executive": {
+      "pt": "executivo"
+    },
+    "faster": {
+      "pt": "mais rápido"
+    },
+    "frontier": {
+      "pt": "de fronteira, os mais avançados"
+    },
+    "future": {
+      "pt": "futuro"
+    },
+    "guidance": {
+      "pt": "orientação",
+      "highlight": true
+    },
+    "immediate": {
+      "pt": "imediato"
+    },
+    "impact": {
+      "pt": "impacto"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "independent": {
+      "pt": "independente"
+    },
+    "inventory": {
+      "pt": "lista completa"
+    },
+    "judged": {
+      "pt": "avaliou"
+    },
+    "key": {
+      "pt": "chave"
+    },
+    "kinds": {
+      "pt": "tipos"
+    },
+    "late": {
+      "pt": "tarde"
+    },
+    "makers": {
+      "pt": "fabricantes"
+    },
+    "matter": {
+      "pt": "assunto"
+    },
+    "matthew": {
+      "pt": "Matthew, nome de pessoa"
+    },
+    "microsoft": {
+      "pt": "Microsoft, empresa de tecnologia"
+    },
+    "migration": {
+      "pt": "migração, mudança de sistema",
+      "highlight": true
+    },
+    "national": {
+      "pt": "nacional"
+    },
+    "neither": {
+      "pt": "nenhum dos dois"
+    },
+    "nist": {
+      "pt": "NIST, instituto de padrões dos EUA"
+    },
+    "nsa": {
+      "pt": "NSA, agência de espionagem dos EUA"
+    },
+    "office": {
+      "pt": "escritório, órgão"
+    },
+    "offices": {
+      "pt": "órgãos"
+    },
+    "open": {
+      "pt": "abrir"
+    },
+    "openai": {
+      "pt": "OpenAI, empresa de IA"
+    },
+    "operators": {
+      "pt": "operadores"
+    },
+    "oracle": {
+      "pt": "Oracle, empresa de tecnologia"
+    },
+    "owners": {
+      "pt": "donos"
+    },
+    "post": {
+      "pt": "pós"
+    },
+    "practical": {
+      "pt": "prático"
+    },
+    "present": {
+      "pt": "apresentar"
+    },
+    "prince": {
+      "pt": "Prince, sobrenome do executivo da Cloudflare"
+    },
+    "priority": {
+      "pt": "prioridade"
+    },
+    "privately": {
+      "pt": "em particular"
+    },
+    "public": {
+      "pt": "público"
+    },
+    "quantum": {
+      "pt": "quântico"
+    },
+    "resist": {
+      "pt": "resistir"
+    },
+    "risky": {
+      "pt": "arriscado"
+    },
+    "secret": {
+      "pt": "secreto"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "separate": {
+      "pt": "separado"
+    },
+    "shared": {
+      "pt": "compartilhou"
+    },
+    "significant": {
+      "pt": "significativa"
+    },
+    "speed": {
+      "pt": "acelerar"
+    },
+    "spy": {
+      "pt": "espionagem"
+    },
+    "standards": {
+      "pt": "padrões"
+    },
+    "statement": {
+      "pt": "declaração"
+    },
+    "statements": {
+      "pt": "declarações"
+    },
+    "stay": {
+      "pt": "ficar"
+    },
+    "suite": {
+      "pt": "conjunto"
+    },
+    "support": {
+      "pt": "apoiar"
+    },
+    "supported": {
+      "pt": "apoiou"
+    },
+    "systems": {
+      "pt": "sistemas"
+    },
+    "tech": {
+      "pt": "tecnologia"
+    },
+    "threat": {
+      "pt": "ameaça",
+      "highlight": true
+    },
+    "urges": {
+      "pt": "pede com urgência"
+    },
+    "vendors": {
+      "pt": "fornecedores"
+    },
+    "waiting": {
+      "pt": "esperar"
+    },
+    "warning": {
+      "pt": "alerta"
+    },
+    "wednesday": {
+      "pt": "quarta-feira"
+    },
+    "widespread": {
+      "pt": "amplo",
+      "highlight": true
+    },
+    "x": {
+      "pt": "X, rede social"
+    },
+    "google": {
+      "pt": "Google, empresa de tecnologia"
+    }
+  }
+}

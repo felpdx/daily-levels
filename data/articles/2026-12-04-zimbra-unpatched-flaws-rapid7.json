@@ -1,0 +1,339 @@
+{
+  "id": "2026-12-04-zimbra-unpatched-flaws-rapid7",
+  "date": "2026-12-04",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "publishedAt": "2026-12-04T07:26:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "New Zimbra flaws let hackers keep access",
+      "text": "Zimbra is a free email system. A company called Rapid7 found nine problems in it. Five of them have no fix yet. One problem is very bad. A hacker who takes a mailbox can keep access, even after the owner changes the password. Zimbra made a new update on Wednesday. The update does not fix these five problems. No attacks have been seen so far."
+    },
+    "2": {
+      "title": "Zimbra flaws let hackers keep mailbox access after a password change",
+      "text": "The security company Rapid7 said on Wednesday that it found nine flaws in Zimbra, an email and calendar platform that companies run on their own servers. Five of the flaws still have no public fix.\n\nIn one trick, an attacker who gets into a mailbox can give another account permission to open it. After that, the attacker can enter even if the owner changes the password. Zimbra released version 10.1.22 the same day, but it only fixes problems in a part called NGINX. No attacks have been reported so far. However, the researchers have made code that shows each flaw public, so attackers can copy it."
+    },
+    "3": {
+      "title": "Unpatched Zimbra flaws let attackers keep mailbox access after password resets",
+      "text": "Rapid7 said on Wednesday that nine vulnerabilities affect Zimbra Collaboration Suite, a self-hosted email and calendar platform. Five of them have no public fix. Zimbra released version 10.1.22 the same day, but the update covers only five flaws in the bundled NGINX proxy. No attacks using the new findings have been reported.\n\nThe persistence technique abuses a mailbox right called loginAs. A script running in a victim's webmail session can give this right to an attacker's local account. Because that account signs in with its own credentials, changing the password or ending the session does not remove the access. The vendor blocked the main path in version 10.1.20, but a second, older path still accepts the right.\n\nThe first foothold comes from stored cross-site scripting flaws rated 9.3, where a crafted email or calendar message runs a script when a user opens it. Zimbra fixed three of the four in version 10.1.21, but one still has no fix. Proof-of-concept code for all nine findings is public in the researchers' GitHub tracker."
+    }
+  },
+  "glossary": {
+    "Zimbra": {
+      "pt": "sistema de e-mail e calendário usado por empresas"
+    },
+    "Rapid7": {
+      "pt": "empresa de segurança digital"
+    },
+    "mailbox": {
+      "pt": "caixa de entrada de e-mail",
+      "forms": [
+        "mailboxes"
+      ],
+      "highlight": true
+    },
+    "flaw": {
+      "pt": "falha",
+      "forms": [
+        "flaws"
+      ],
+      "highlight": true
+    },
+    "patched": {
+      "pt": "corrigido com uma atualização",
+      "forms": [
+        "unpatched",
+        "patch"
+      ]
+    },
+    "unpatched": {
+      "pt": "sem correção",
+      "highlight": true
+    },
+    "platform": {
+      "pt": "plataforma"
+    },
+    "calendar": {
+      "pt": "calendário"
+    },
+    "servers": {
+      "pt": "servidores",
+      "forms": [
+        "server"
+      ]
+    },
+    "self-hosted": {
+      "pt": "que a própria empresa hospeda"
+    },
+    "attacker": {
+      "pt": "quem ataca",
+      "forms": [
+        "attackers"
+      ]
+    },
+    "hackers": {
+      "pt": "pessoas que invadem computadores"
+    },
+    "update": {
+      "pt": "atualização"
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "NGINX": {
+      "pt": "programa que recebe e distribui acessos a servidores"
+    },
+    "proxy": {
+      "pt": "servidor intermediário"
+    },
+    "bundled": {
+      "pt": "incluído junto"
+    },
+    "loginAs": {
+      "pt": "permissão que deixa uma conta abrir a caixa de outra"
+    },
+    "vulnerabilities": {
+      "pt": "falhas de segurança",
+      "forms": [
+        "vulnerability"
+      ]
+    },
+    "persistence": {
+      "pt": "capacidade de manter o acesso"
+    },
+    "technique": {
+      "pt": "técnica"
+    },
+    "abuses": {
+      "pt": "usa de forma errada",
+      "forms": [
+        "abuse"
+      ]
+    },
+    "webmail": {
+      "pt": "e-mail pelo navegador"
+    },
+    "credentials": {
+      "pt": "dados de acesso, como usuário e senha",
+      "highlight": true
+    },
+    "password": {
+      "pt": "senha",
+      "forms": [
+        "passwords"
+      ]
+    },
+    "foothold": {
+      "pt": "primeiro ponto de entrada",
+      "highlight": true
+    },
+    "stored": {
+      "pt": "guardado"
+    },
+    "cross-site": {
+      "pt": "entre sites"
+    },
+    "scripting": {
+      "pt": "execução de código em páginas web"
+    },
+    "crafted": {
+      "pt": "feito de propósito para atacar",
+      "highlight": true
+    },
+    "script": {
+      "pt": "código que roda automaticamente"
+    },
+    "Proof-of-concept": {
+      "pt": "prova de que o ataque funciona"
+    },
+    "proof-of-concept": {
+      "pt": "prova de que o ataque funciona"
+    },
+    "GitHub": {
+      "pt": "site onde se guarda código"
+    },
+    "tracker": {
+      "pt": "lista de registro"
+    },
+    "researchers": {
+      "pt": "pesquisadores",
+      "forms": [
+        "researcher"
+      ]
+    },
+    "Collaboration": {
+      "pt": "colaboração"
+    },
+    "Suite": {
+      "pt": "conjunto de programas"
+    },
+    "vendor": {
+      "pt": "fabricante"
+    },
+    "email": {
+      "pt": "e-mail"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "company": {
+      "pt": "empresa"
+    },
+    "older": {
+      "pt": "mais antigo"
+    },
+    "bad": {
+      "pt": "ruim"
+    },
+    "ends": {
+      "pt": "termina"
+    },
+    "session": {
+      "pt": "sessão: período em que o usuário está conectado"
+    },
+    "victim": {
+      "pt": "vítima"
+    },
+    "permission": {
+      "pt": "permissão"
+    },
+    "reset": {
+      "pt": "redefinir",
+      "forms": [
+        "resets"
+      ]
+    },
+    "let": {
+      "pt": "deixar; permitir"
+    },
+    "access": {
+      "pt": "acesso"
+    },
+    "free": {
+      "pt": "livre; grátis"
+    },
+    "system": {
+      "pt": "sistema"
+    },
+    "nine": {
+      "pt": "nove"
+    },
+    "five": {
+      "pt": "cinco"
+    },
+    "fix": {
+      "pt": "correção; corrigir"
+    },
+    "hacker": {
+      "pt": "pessoa que invade computadores"
+    },
+    "owner": {
+      "pt": "dono"
+    },
+    "wednesday": {
+      "pt": "quarta-feira"
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "public": {
+      "pt": "público"
+    },
+    "trick": {
+      "pt": "truque"
+    },
+    "account": {
+      "pt": "conta"
+    },
+    "open": {
+      "pt": "abrir"
+    },
+    "enter": {
+      "pt": "entrar"
+    },
+    "released": {
+      "pt": "lançou"
+    },
+    "fixes": {
+      "pt": "correções"
+    },
+    "reported": {
+      "pt": "noticiou"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "copy": {
+      "pt": "copiar"
+    },
+    "affect": {
+      "pt": "afetar"
+    },
+    "self": {
+      "pt": "próprio"
+    },
+    "hosted": {
+      "pt": "hospedado"
+    },
+    "covers": {
+      "pt": "cobre"
+    },
+    "findings": {
+      "pt": "descobertas"
+    },
+    "local": {
+      "pt": "local"
+    },
+    "signs": {
+      "pt": "entra; assina"
+    },
+    "remove": {
+      "pt": "tirar"
+    },
+    "blocked": {
+      "pt": "bloqueou"
+    },
+    "path": {
+      "pt": "caminho"
+    },
+    "accepts": {
+      "pt": "aceita"
+    },
+    "cross": {
+      "pt": "cruzado"
+    },
+    "site": {
+      "pt": "site"
+    },
+    "rated": {
+      "pt": "avaliado com nota"
+    },
+    "message": {
+      "pt": "mensagem"
+    },
+    "user": {
+      "pt": "usuário"
+    },
+    "opens": {
+      "pt": "abre"
+    },
+    "fixed": {
+      "pt": "corrigiu"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "four": {
+      "pt": "quatro"
+    },
+    "proof": {
+      "pt": "prova"
+    },
+    "concept": {
+      "pt": "conceito"
+    }
+  }
+}

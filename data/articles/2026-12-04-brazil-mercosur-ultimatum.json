@@ -1,0 +1,331 @@
+{
+  "id": "2026-12-04-brazil-mercosur-ultimatum",
+  "date": "2026-12-04",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/04/brazil-issues-ultimatum-to-mercosur-partners-on-the-eve-of-a-tense-presidential-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-04T00:02:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Brazil warns its Mercosur partners",
+      "text": "Brazil sent a warning to its partners in Mercosur. Argentina and Uruguay want trade deals outside the group. Brazil does not like this. Brazil's foreign minister, Mauro Vieira, said Brazil could make its own deals. It could start with Canada. A summit of the leaders starts on Friday. Lula and Milei will be there, and their countries have a crisis."
+    },
+    "2": {
+      "title": "Brazil warns Mercosur partners over trade deals outside the bloc",
+      "text": "Brazil warned its Mercosur partners on Thursday in Montevideo. Foreign Minister Mauro Vieira said that Brazil will make its own trade agreements and review the rules for trade inside the bloc if Argentina and Uruguay keep making deals outside it. Brazilian sources said it could start with a free trade agreement with Canada.\n\nBrazil is unhappy with the deal that Argentina signed with the United States and with the plans of Argentina and Uruguay to join a Pacific trade pact. Argentina's foreign minister, Pablo Quirno, said partners should accept what already happens in practice. The leaders meet on Friday, while Brazil and Argentina are in a diplomatic crisis."
+    },
+    "3": {
+      "title": "Brazil warns Mercosur partners it may seek its own trade deals",
+      "text": "Brazil warned in Montevideo on Thursday that it will negotiate trade agreements on its own and review the rules on trade within Mercosur if Argentina and Uruguay keep pursuing deals outside the bloc. The warning came on the eve of a presidential summit.\n\nForeign Minister Mauro Vieira told the Common Market Council that Brazil will not accept the unilateral erosion of Mercosur. Brazilian sources said a first step could be a free trade agreement with Canada. Brasília is targeting the trade agreement Argentina signed with the United States, and the applications by Argentina and Uruguay to join the CPTPP, which it sees as incompatible with the common external tariff.\n\nArgentine Foreign Minister Pablo Quirno argued that the bloc should recognise what already happens in practice and create a way for members to inform each other about their talks. Argentina will take over the bloc's rotating presidency in the first half of 2027.\n\nOn Friday, Lula and Milei will meet. Brazil withdrew its ambassador from Buenos Aires last week after the Argentine government cast doubt on Brazil's electoral process. According to El País, Argentina has not formally recognised Lula's victory."
+    }
+  },
+  "glossary": {
+    "Mercosur": {
+      "pt": "bloco econômico da América do Sul",
+      "highlight": true
+    },
+    "bloc": {
+      "pt": "bloco de países"
+    },
+    "partners": {
+      "pt": "parceiros",
+      "forms": [
+        "partner"
+      ]
+    },
+    "trade": {
+      "pt": "comércio",
+      "highlight": true
+    },
+    "deals": {
+      "pt": "acordos",
+      "forms": [
+        "deal"
+      ]
+    },
+    "agreement": {
+      "pt": "acordo",
+      "forms": [
+        "agreements"
+      ]
+    },
+    "summit": {
+      "pt": "reunião de chefes de Estado",
+      "highlight": true
+    },
+    "foreign": {
+      "pt": "estrangeiro; de relações exteriores"
+    },
+    "minister": {
+      "pt": "ministro"
+    },
+    "Vieira": {
+      "pt": "Mauro Vieira, ministro das Relações Exteriores do Brasil"
+    },
+    "Mauro": {
+      "pt": "Mauro Vieira, ministro das Relações Exteriores do Brasil"
+    },
+    "Canada": {
+      "pt": "Canadá"
+    },
+    "Lula": {
+      "pt": "Lula, presidente do Brasil"
+    },
+    "Milei": {
+      "pt": "Javier Milei, presidente da Argentina"
+    },
+    "Uruguay": {
+      "pt": "Uruguai"
+    },
+    "Argentina": {
+      "pt": "Argentina"
+    },
+    "Brazil": {
+      "pt": "Brasil",
+      "forms": [
+        "Brazilian"
+      ]
+    },
+    "Montevideo": {
+      "pt": "Montevidéu, capital do Uruguai"
+    },
+    "Brasília": {
+      "pt": "capital do Brasil"
+    },
+    "crisis": {
+      "pt": "crise"
+    },
+    "ultimatum": {
+      "pt": "aviso final com ameaça"
+    },
+    "unhappy": {
+      "pt": "descontente"
+    },
+    "Pacific": {
+      "pt": "Pacífico"
+    },
+    "pact": {
+      "pt": "pacto; acordo"
+    },
+    "CPTPP": {
+      "pt": "grande acordo comercial de países do Pacífico"
+    },
+    "tariff": {
+      "pt": "imposto sobre produtos importados",
+      "highlight": true
+    },
+    "external": {
+      "pt": "externo"
+    },
+    "Quirno": {
+      "pt": "Pablo Quirno, ministro das Relações Exteriores da Argentina"
+    },
+    "Pablo": {
+      "pt": "Pablo Quirno, ministro das Relações Exteriores da Argentina"
+    },
+    "Council": {
+      "pt": "conselho"
+    },
+    "Common": {
+      "pt": "comum"
+    },
+    "Market": {
+      "pt": "mercado"
+    },
+    "unilateral": {
+      "pt": "feito por um lado só",
+      "highlight": true
+    },
+    "erosion": {
+      "pt": "desgaste aos poucos",
+      "highlight": true
+    },
+    "incompatible": {
+      "pt": "que não combina"
+    },
+    "diplomatic": {
+      "pt": "diplomático"
+    },
+    "ambassador": {
+      "pt": "embaixador",
+      "highlight": true
+    },
+    "Buenos": {
+      "pt": "Buenos Aires, capital da Argentina"
+    },
+    "Aires": {
+      "pt": "Buenos Aires, capital da Argentina"
+    },
+    "electoral": {
+      "pt": "das eleições"
+    },
+    "doubt": {
+      "pt": "dúvida"
+    },
+    "cast": {
+      "pt": "lançou (uma dúvida)"
+    },
+    "recognise": {
+      "pt": "reconhecer",
+      "forms": [
+        "recognised"
+      ],
+      "highlight": true
+    },
+    "formally": {
+      "pt": "de modo oficial"
+    },
+    "rotating": {
+      "pt": "que passa de um país para outro"
+    },
+    "presidency": {
+      "pt": "presidência"
+    },
+    "Sources": {
+      "pt": "fontes",
+      "forms": [
+        "sources"
+      ]
+    },
+    "eve": {
+      "pt": "véspera"
+    },
+    "withdrew": {
+      "pt": "retirou",
+      "forms": [
+        "withdraw"
+      ]
+    },
+    "targeting": {
+      "pt": "mirando",
+      "forms": [
+        "targets"
+      ]
+    },
+    "applications": {
+      "pt": "pedidos de entrada",
+      "forms": [
+        "application"
+      ]
+    },
+    "talks": {
+      "pt": "conversas, negociações"
+    },
+    "unilaterally": {
+      "pt": "por conta própria"
+    },
+    "Canadá": {
+      "pt": "Canadá"
+    },
+    "Friday": {
+      "pt": "sexta-feira"
+    },
+    "Thursday": {
+      "pt": "quinta-feira"
+    },
+    "Argentine": {
+      "pt": "argentino"
+    },
+    "El": {
+      "pt": "El País, jornal da Espanha"
+    },
+    "País": {
+      "pt": "El País, jornal da Espanha"
+    },
+    "United": {
+      "pt": "unido"
+    },
+    "States": {
+      "pt": "estados"
+    },
+    "Foreign": {
+      "pt": "estrangeiro"
+    },
+    "free": {
+      "pt": "livre"
+    },
+    "warns": {
+      "pt": "avisa"
+    },
+    "warning": {
+      "pt": "aviso"
+    },
+    "outside": {
+      "pt": "fora de"
+    },
+    "leaders": {
+      "pt": "líderes"
+    },
+    "warned": {
+      "pt": "avisou"
+    },
+    "review": {
+      "pt": "rever"
+    },
+    "rules": {
+      "pt": "regras"
+    },
+    "inside": {
+      "pt": "dentro"
+    },
+    "signed": {
+      "pt": "assinou"
+    },
+    "join": {
+      "pt": "entrar (em um grupo)"
+    },
+    "accept": {
+      "pt": "aceitar"
+    },
+    "practice": {
+      "pt": "prática"
+    },
+    "seek": {
+      "pt": "buscar"
+    },
+    "negotiate": {
+      "pt": "negociar"
+    },
+    "pursuing": {
+      "pt": "buscando"
+    },
+    "step": {
+      "pt": "passo"
+    },
+    "bras": {
+      "pt": "parte de \"Brasília\""
+    },
+    "lia": {
+      "pt": "parte de \"Brasília\""
+    },
+    "argued": {
+      "pt": "defendeu"
+    },
+    "create": {
+      "pt": "criar"
+    },
+    "inform": {
+      "pt": "informar"
+    },
+    "half": {
+      "pt": "metade"
+    },
+    "process": {
+      "pt": "processo"
+    },
+    "according": {
+      "pt": "de acordo com"
+    },
+    "pa": {
+      "pt": "parte de \"País\""
+    },
+    "s": {
+      "pt": "parte de \"País\""
+    },
+    "victory": {
+      "pt": "vitória"
+    }
+  }
+}

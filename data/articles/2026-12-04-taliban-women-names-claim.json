@@ -1,0 +1,366 @@
+{
+  "id": "2026-12-04-taliban-women-names-claim",
+  "date": "2026-12-04",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-03T22:59:13Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Did the Taliban ban women's names? No, the BBC says",
+      "text": "In November, news said the Taliban banned women's names on medical papers. The BBC checked this. It spoke to doctors, health workers and officials. They all said there was no such order. The health ministry also said the story was false. But women in Afghanistan do have many limits. Some people call women \"bibi\" instead of a name. This is an old custom, not a new rule."
+    },
+    "2": {
+      "title": "No, the Taliban did not ban women's names, but the story is complicated",
+      "text": "In November, several news sites said that Taliban authorities in northern Afghanistan had banned the use of women's names on medical prescriptions. The BBC spoke to eight doctors and health workers, two women and three Taliban officials. None had received such an order. Officials in Balkh and the national health ministry also said the story was false.\n\nThe claim came from a report by Zan Times. Its editor said journalists spoke to a woman who got a prescription with the word \"bibi\" instead of her name, but they saw no written order. Calling women \"bibi\" or \"mother of a son\" is an old custom. Some people see it as respect. Others say it erases women's identity."
+    },
+    "3": {
+      "title": "No, the Taliban did not ban women's names, but the story is complicated",
+      "text": "In November, several outlets reported that Taliban authorities in northern Afghanistan had banned the use of women's names on prescriptions and official documents. Women were supposedly to be called \"bibi\", an honorific that can mean madam, auntie or granny. Elon Musk shared one article and called it \"extremely troubling\".\n\nThe BBC spoke to eight doctors and health workers, two women and three Taliban officials. A senior surgeon in Mazar-e-Sharif said hospitals had received no instruction. Balkh's Public Health Directorate and the national health ministry both rejected the reports, and an official at the Ministry for the Promotion of Virtue and Prevention of Vice denied giving any such order.\n\nThe claim seems to have come from a report by Zan Times. Its founder, Zahra Nader, said reporters interviewed a woman whose prescription said \"bibi\", and that two doctors reported a verbal instruction. She admitted that they saw no written order, and said many Taliban rules are given verbally.\n\nThe BBC found no evidence of an official decree. Doctors said that using honorifics is an old cultural practice. Activists see it as part of a wider pattern: the group Femena says it has documented more than 140 Taliban restrictions on women and girls since 2021."
+    }
+  },
+  "glossary": {
+    "Taliban": {
+      "pt": "grupo que governa o Afeganistão"
+    },
+    "Afghanistan": {
+      "pt": "Afeganistão"
+    },
+    "Afghan": {
+      "pt": "afegão"
+    },
+    "bibi": {
+      "pt": "tratamento respeitoso para mulheres, como \"senhora\"",
+      "highlight": true
+    },
+    "honorific": {
+      "pt": "forma respeitosa de tratar alguém",
+      "forms": [
+        "honorifics"
+      ],
+      "highlight": true
+    },
+    "prescriptions": {
+      "pt": "receitas médicas",
+      "forms": [
+        "prescription"
+      ],
+      "highlight": true
+    },
+    "doctors": {
+      "pt": "médicos",
+      "forms": [
+        "doctor"
+      ]
+    },
+    "officials": {
+      "pt": "autoridades",
+      "forms": [
+        "official"
+      ]
+    },
+    "ministry": {
+      "pt": "ministério"
+    },
+    "health": {
+      "pt": "saúde"
+    },
+    "claim": {
+      "pt": "afirmação",
+      "highlight": true
+    },
+    "decree": {
+      "pt": "decreto: ordem oficial",
+      "highlight": true
+    },
+    "order": {
+      "pt": "ordem"
+    },
+    "instruction": {
+      "pt": "instrução; ordem"
+    },
+    "verbal": {
+      "pt": "falado, não escrito",
+      "forms": [
+        "verbally"
+      ]
+    },
+    "custom": {
+      "pt": "costume",
+      "highlight": true
+    },
+    "cultural": {
+      "pt": "da cultura"
+    },
+    "erases": {
+      "pt": "apaga",
+      "forms": [
+        "erase"
+      ]
+    },
+    "identity": {
+      "pt": "identidade"
+    },
+    "restrictions": {
+      "pt": "restrições",
+      "forms": [
+        "restriction"
+      ],
+      "highlight": true
+    },
+    "activists": {
+      "pt": "ativistas",
+      "forms": [
+        "activist"
+      ]
+    },
+    "Balkh": {
+      "pt": "província do norte do Afeganistão"
+    },
+    "Mazar-e-Sharif": {
+      "pt": "cidade do norte do Afeganistão"
+    },
+    "Zan": {
+      "pt": "Zan Times, veículo de notícias de mulheres afegãs"
+    },
+    "Times": {
+      "pt": "Zan Times, veículo de notícias de mulheres afegãs"
+    },
+    "Zahra": {
+      "pt": "Zahra Nader, fundadora do Zan Times"
+    },
+    "Nader": {
+      "pt": "Zahra Nader, fundadora do Zan Times"
+    },
+    "Musk": {
+      "pt": "Elon Musk, bilionário"
+    },
+    "Elon": {
+      "pt": "Elon Musk, bilionário"
+    },
+    "Femena": {
+      "pt": "organização de direitos das mulheres afegãs"
+    },
+    "BBC": {
+      "pt": "rede de notícias britânica"
+    },
+    "surgeon": {
+      "pt": "cirurgião"
+    },
+    "senior": {
+      "pt": "mais experiente; de alto cargo"
+    },
+    "Directorate": {
+      "pt": "diretoria"
+    },
+    "Public": {
+      "pt": "público"
+    },
+    "Ministry": {
+      "pt": "ministério"
+    },
+    "Promotion": {
+      "pt": "promoção"
+    },
+    "Virtue": {
+      "pt": "virtude"
+    },
+    "Prevention": {
+      "pt": "prevenção"
+    },
+    "Vice": {
+      "pt": "vício"
+    },
+    "documented": {
+      "pt": "registrou"
+    },
+    "outlets": {
+      "pt": "veículos de notícias",
+      "forms": [
+        "outlet"
+      ]
+    },
+    "Northern": {
+      "pt": "do norte"
+    },
+    "northern": {
+      "pt": "do norte"
+    },
+    "authorities": {
+      "pt": "autoridades"
+    },
+    "medical": {
+      "pt": "médico"
+    },
+    "documents": {
+      "pt": "documentos",
+      "forms": [
+        "document"
+      ]
+    },
+    "supposedly": {
+      "pt": "supostamente"
+    },
+    "madam": {
+      "pt": "senhora"
+    },
+    "auntie": {
+      "pt": "tia"
+    },
+    "granny": {
+      "pt": "vovó"
+    },
+    "troubling": {
+      "pt": "preocupante"
+    },
+    "extremely": {
+      "pt": "extremamente"
+    },
+    "evidence": {
+      "pt": "prova"
+    },
+    "pattern": {
+      "pt": "padrão"
+    },
+    "wider": {
+      "pt": "mais amplo"
+    },
+    "founder": {
+      "pt": "fundadora"
+    },
+    "editor": {
+      "pt": "editora"
+    },
+    "journalists": {
+      "pt": "jornalistas",
+      "forms": [
+        "journalist"
+      ]
+    },
+    "reporters": {
+      "pt": "repórteres"
+    },
+    "interviewed": {
+      "pt": "entrevistou"
+    },
+    "admitted": {
+      "pt": "admitiu"
+    },
+    "rejected": {
+      "pt": "rejeitou"
+    },
+    "denied": {
+      "pt": "negou"
+    },
+    "practice": {
+      "pt": "prática"
+    },
+    "complicated": {
+      "pt": "complicado"
+    },
+    "ban": {
+      "pt": "proibição",
+      "forms": [
+        "banned"
+      ]
+    },
+    "names": {
+      "pt": "nomes"
+    },
+    "workers": {
+      "pt": "trabalhadores"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "papers": {
+      "pt": "documentos"
+    },
+    "checked": {
+      "pt": "verificou"
+    },
+    "spoke": {
+      "pt": "falou"
+    },
+    "false": {
+      "pt": "falso"
+    },
+    "limits": {
+      "pt": "limites"
+    },
+    "instead": {
+      "pt": "em vez de"
+    },
+    "rule": {
+      "pt": "regra"
+    },
+    "several": {
+      "pt": "vários"
+    },
+    "sites": {
+      "pt": "sites"
+    },
+    "eight": {
+      "pt": "oito"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "none": {
+      "pt": "nenhum"
+    },
+    "received": {
+      "pt": "recebeu"
+    },
+    "national": {
+      "pt": "nacional"
+    },
+    "report": {
+      "pt": "relato; relatório"
+    },
+    "mother": {
+      "pt": "mãe"
+    },
+    "son": {
+      "pt": "filho"
+    },
+    "respect": {
+      "pt": "respeito"
+    },
+    "reported": {
+      "pt": "noticiou"
+    },
+    "shared": {
+      "pt": "compartilhou"
+    },
+    "article": {
+      "pt": "artigo"
+    },
+    "mazar": {
+      "pt": "parte de \"Mazar-e-Sharif\""
+    },
+    "e": {
+      "pt": "\"Mazar-e-Sharif\", cidade do Afeganistão"
+    },
+    "sharif": {
+      "pt": "parte de \"Mazar-e-Sharif\""
+    },
+    "hospitals": {
+      "pt": "hospitais"
+    },
+    "reports": {
+      "pt": "relatos"
+    },
+    "seems": {
+      "pt": "parece"
+    },
+    "rules": {
+      "pt": "regras"
+    },
+    "girls": {
+      "pt": "meninas"
+    }
+  }
+}

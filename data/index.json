@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-04-uk-ransomware-payment-ban",
+      "date": "2026-12-04",
+      "topic": "hacking",
+      "title": "The UK wants to stop ransomware payments",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-04-zimbra-unpatched-flaws-rapid7",
+      "date": "2026-12-04",
+      "topic": "hacking",
+      "title": "New Zimbra flaws let hackers keep access",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-04-brazil-mercosur-ultimatum",
+      "date": "2026-12-04",
+      "topic": "bolsa",
+      "title": "Brazil warns its Mercosur partners",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-04-eu-mercosur-trade-growth",
+      "date": "2026-12-04",
+      "topic": "bolsa",
+      "title": "The EU wants more trade with Mercosur",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-04-taliban-women-names-claim",
+      "date": "2026-12-04",
+      "topic": "mundo",
+      "title": "Did the Taliban ban women's names? No, the BBC says",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-03-nsa-post-quantum-ai-warning",
       "date": "2026-12-03",
       "topic": "hacking",

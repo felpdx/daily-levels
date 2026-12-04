@@ -1,0 +1,298 @@
+{
+  "id": "2026-12-04-eu-mercosur-trade-growth",
+  "date": "2026-12-04",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/04/eu-aims-to-become-mercosur-s-top-trading-partner-after-trade-deal-s-strong-start",
+    "publishedAt": "2026-12-04T00:06:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "The EU wants more trade with Mercosur",
+      "text": "The EU and Mercosur have a new trade deal. It started on May 1. Since then, Mercosur sells 27% more to the EU. European sales to Mercosur grew 9%. An EU trade chief, Maroš Šefčovič, says this is good news. He wants the EU to be the top trade partner of Mercosur. But there is a problem. Since September, the EU does not buy meat from Brazil."
+    },
+    "2": {
+      "title": "EU wants to be Mercosur's top trading partner after a strong start",
+      "text": "The European Union wants to become the main trading partner of Mercosur. Trade Commissioner Maroš Šefčovič said that the trade deal, which started on May 1, has already helped. Exports from Mercosur to the EU rose 27% in a few months. Exports from Europe to Mercosur grew 9% compared with last year.\n\nHe also said European companies are interested in investing in the region. The deal creates a market of more than 700 million people and removes more than 90% of tariffs. There are still problems. Since September, the EU has not allowed Brazil to sell meat and other animal products, and Mercosur countries have not agreed how to share the export quotas."
+    },
+    "3": {
+      "title": "EU aims to become Mercosur's top trading partner after trade deal's strong start",
+      "text": "The European Union aims to become Mercosur's main trading partner after seeing a quick, positive effect from the provisional entry into force of the agreement between the two blocs, EU Trade Commissioner Maroš Šefčovič told EFE in Punta del Este.\n\nHe called it excellent news that Mercosur exports to the European Union rose 27% in just a few months, and said he was pleased that European exports to the South American bloc grew 9% compared with the same period last year. He also called the interest of European companies in investing in the region a positive surprise.\n\nŠefčovič took part in the first Mercosur-EU business forum since the deal began to apply provisionally on May 1, after more than 25 years of talks. The agreement creates a market of more than 700 million people and removes more than 90% of tariffs.\n\nTensions remain. Since September, the European Union has excluded Brazil from the list of countries allowed to export meat and other animal products to it, because of a lack of guarantees on the use of antimicrobials in livestock farming. Mercosur members also have not yet agreed on how to share the quotas for preferential-tariff exports."
+    }
+  },
+  "glossary": {
+    "EU": {
+      "pt": "União Europeia"
+    },
+    "Mercosur": {
+      "pt": "bloco econômico da América do Sul",
+      "highlight": true
+    },
+    "trade": {
+      "pt": "comércio",
+      "highlight": true
+    },
+    "deal": {
+      "pt": "acordo"
+    },
+    "exports": {
+      "pt": "exportações: produtos vendidos para outro país",
+      "forms": [
+        "export"
+      ],
+      "highlight": true
+    },
+    "tariffs": {
+      "pt": "impostos sobre produtos importados",
+      "forms": [
+        "tariff"
+      ],
+      "highlight": true
+    },
+    "quotas": {
+      "pt": "cotas: limites de quantidade",
+      "forms": [
+        "quota"
+      ],
+      "highlight": true
+    },
+    "provisional": {
+      "pt": "temporário; válido por enquanto",
+      "forms": [
+        "provisionally"
+      ]
+    },
+    "Šefčovič": {
+      "pt": "Maroš Šefčovič, comissário de comércio da União Europeia"
+    },
+    "Maroš": {
+      "pt": "Maroš Šefčovič, comissário de comércio da União Europeia"
+    },
+    "Commissioner": {
+      "pt": "comissário, alto funcionário da União Europeia"
+    },
+    "EFE": {
+      "pt": "agência de notícias da Espanha"
+    },
+    "Punta": {
+      "pt": "Punta del Este, cidade do Uruguai"
+    },
+    "del": {
+      "pt": "Punta del Este, cidade do Uruguai"
+    },
+    "Este": {
+      "pt": "Punta del Este, cidade do Uruguai"
+    },
+    "forum": {
+      "pt": "fórum: evento de debate"
+    },
+    "bloc": {
+      "pt": "bloco de países",
+      "forms": [
+        "blocs"
+      ]
+    },
+    "blocs": {
+      "pt": "blocos de países"
+    },
+    "investing": {
+      "pt": "investindo"
+    },
+    "region": {
+      "pt": "região"
+    },
+    "meat": {
+      "pt": "carne"
+    },
+    "livestock": {
+      "pt": "gado e outros animais criados em fazendas",
+      "highlight": true
+    },
+    "antimicrobials": {
+      "pt": "remédios contra bactérias usados em animais",
+      "highlight": true
+    },
+    "guarantees": {
+      "pt": "garantias",
+      "forms": [
+        "guarantee"
+      ]
+    },
+    "preferential": {
+      "pt": "com condições melhores",
+      "highlight": true
+    },
+    "preferential-tariff": {
+      "pt": "com imposto menor"
+    },
+    "Brazil": {
+      "pt": "Brasil"
+    },
+    "European": {
+      "pt": "europeu"
+    },
+    "Europe": {
+      "pt": "Europa"
+    },
+    "Union": {
+      "pt": "união"
+    },
+    "excluded": {
+      "pt": "deixou de fora"
+    },
+    "tensions": {
+      "pt": "tensões",
+      "forms": [
+        "tension"
+      ]
+    },
+    "South": {
+      "pt": "sul"
+    },
+    "American": {
+      "pt": "americano"
+    },
+    "chief": {
+      "pt": "chefe"
+    },
+    "Trade": {
+      "pt": "comércio"
+    },
+    "animal": {
+      "pt": "animal",
+      "forms": [
+        "animals"
+      ]
+    },
+    "products": {
+      "pt": "produtos"
+    },
+    "sales": {
+      "pt": "vendas"
+    },
+    "May": {
+      "pt": "maio"
+    },
+    "September": {
+      "pt": "setembro"
+    },
+    "positive": {
+      "pt": "positivo"
+    },
+    "surprise": {
+      "pt": "surpresa"
+    },
+    "partner": {
+      "pt": "parceiro"
+    },
+    "trading": {
+      "pt": "de comércio"
+    },
+    "Commission": {
+      "pt": "comissão"
+    },
+    "EU-Mercosur": {
+      "pt": "entre a UE e o Mercosul"
+    },
+    "Mercosur-EU": {
+      "pt": "entre o Mercosul e a UE"
+    },
+    "effect": {
+      "pt": "efeito"
+    },
+    "countries": {
+      "pt": "países"
+    },
+    "companies": {
+      "pt": "empresas"
+    },
+    "million": {
+      "pt": "milhão"
+    },
+    "people": {
+      "pt": "pessoas"
+    },
+    "maro": {
+      "pt": "parte do nome \"Maroš\""
+    },
+    "ef": {
+      "pt": "parte do nome \"Šefčovič\""
+    },
+    "ovi": {
+      "pt": "parte do nome \"Šefčovič\""
+    },
+    "top": {
+      "pt": "principal; do topo"
+    },
+    "rose": {
+      "pt": "subiu"
+    },
+    "compared": {
+      "pt": "comparado"
+    },
+    "interested": {
+      "pt": "interessado"
+    },
+    "creates": {
+      "pt": "cria"
+    },
+    "market": {
+      "pt": "mercado"
+    },
+    "removes": {
+      "pt": "tira"
+    },
+    "allowed": {
+      "pt": "permitido"
+    },
+    "agreed": {
+      "pt": "concordou"
+    },
+    "share": {
+      "pt": "dividir; compartilhar"
+    },
+    "aims": {
+      "pt": "quer; tem como objetivo"
+    },
+    "quick": {
+      "pt": "rápido"
+    },
+    "entry": {
+      "pt": "entrada"
+    },
+    "force": {
+      "pt": "vigor"
+    },
+    "agreement": {
+      "pt": "acordo"
+    },
+    "excellent": {
+      "pt": "excelente"
+    },
+    "pleased": {
+      "pt": "satisfeito"
+    },
+    "period": {
+      "pt": "período"
+    },
+    "interest": {
+      "pt": "interesse"
+    },
+    "apply": {
+      "pt": "valer; aplicar"
+    },
+    "remain": {
+      "pt": "continuam"
+    },
+    "list": {
+      "pt": "lista"
+    },
+    "lack": {
+      "pt": "falta"
+    },
+    "farming": {
+      "pt": "criação de animais"
+    }
+  }
+}

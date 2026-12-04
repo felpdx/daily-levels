@@ -1,0 +1,281 @@
+{
+  "id": "2026-12-04-uk-ransomware-payment-ban",
+  "date": "2026-12-04",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "publishedAt": "2026-12-04T07:08:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "The UK wants to stop ransomware payments",
+      "text": "The United Kingdom has a new plan against hackers. Hospitals, schools and councils will not be allowed to pay a ransom. A ransom is money that hackers ask for after they lock computers. The government says the ban will make these places a less good target. Bigger companies must also tell the government about attacks. The government will give £90 million to help smaller businesses."
+    },
+    "2": {
+      "title": "UK plans to ban ransomware payments by hospitals and schools",
+      "text": "The British government wants to stop public bodies from paying ransomware gangs. Hospitals, schools and councils will not be allowed to pay after an attack. The government says this will cut the money that keeps the crime going.\n\nMedium and large companies will have to report an attack within 72 hours, and send a full report after 28 days. Other organisations that pay a ransom must tell the government within 24 hours. The plan also includes £90 million to help small and medium businesses get expert help from the National Cyber Security Centre."
+    },
+    "3": {
+      "title": "UK to bar hospitals, schools and critical services from paying ransomware gangs",
+      "text": "The British government has announced plans to ban public sector bodies and critical national infrastructure providers from paying ransomware criminals. Hospitals, councils and schools are included. The measure is part of a National Cyber Action Plan that will be announced later this month.\n\nMedium and large private companies will have to report an attack within 72 hours of finding it and send a detailed report after 28 days. Organisations outside the ban should tell the government within 24 hours of paying a ransom. The government will also invest £90 million to help small and medium businesses use NCSC services.\n\nThe Cabinet Office said the targeted ban would weaken the business model behind the crime. Security Minister Dan Jarvis said the country would become a harder target. Since 2024, the government has sanctioned 63 Russian-speaking ransomware criminals, and cyber attacks cost UK organisations nearly £15 billion a year. Data shows more than 1,100 ransomware attacks in November 2026, up from 1,040 in October. The US was hit hardest, with 543 attacks."
+    }
+  },
+  "glossary": {
+    "ransomware": {
+      "pt": "software criminoso que bloqueia dados e pede dinheiro",
+      "highlight": true
+    },
+    "ransom": {
+      "pt": "resgate pago aos criminosos",
+      "highlight": true
+    },
+    "hacker": {
+      "pt": "pessoa que invade computadores",
+      "forms": [
+        "hackers"
+      ]
+    },
+    "councils": {
+      "pt": "prefeituras locais (no Reino Unido)",
+      "forms": [
+        "council"
+      ]
+    },
+    "cyber": {
+      "pt": "digital; de computadores"
+    },
+    "attack": {
+      "pt": "ataque",
+      "forms": [
+        "attacks"
+      ]
+    },
+    "ban": {
+      "pt": "proibição; proibir",
+      "highlight": true
+    },
+    "sanctioned": {
+      "pt": "puniu com sanções",
+      "forms": [
+        "sanction"
+      ],
+      "highlight": true
+    },
+    "infrastructure": {
+      "pt": "estrutura básica de um país, como energia e água",
+      "highlight": true
+    },
+    "critical": {
+      "pt": "muito importante; essencial",
+      "highlight": true
+    },
+    "gangs": {
+      "pt": "grupos criminosos",
+      "forms": [
+        "gang"
+      ]
+    },
+    "Cabinet": {
+      "pt": "gabinete do governo britânico"
+    },
+    "Office": {
+      "pt": "escritório; órgão do governo"
+    },
+    "NCSC": {
+      "pt": "Centro Nacional de Segurança Cibernética do Reino Unido"
+    },
+    "Jarvis": {
+      "pt": "Dan Jarvis, ministro da segurança do Reino Unido"
+    },
+    "Dan": {
+      "pt": "Dan Jarvis, ministro da segurança do Reino Unido"
+    },
+    "Russian": {
+      "pt": "russo"
+    },
+    "Russian-speaking": {
+      "pt": "que fala russo"
+    },
+    "medium": {
+      "pt": "médio"
+    },
+    "criminals": {
+      "pt": "criminosos",
+      "forms": [
+        "criminal"
+      ]
+    },
+    "crime": {
+      "pt": "crime"
+    },
+    "UK": {
+      "pt": "Reino Unido"
+    },
+    "US": {
+      "pt": "Estados Unidos"
+    },
+    "Britain": {
+      "pt": "Reino Unido"
+    },
+    "British": {
+      "pt": "britânico",
+      "highlight": true
+    },
+    "plan": {
+      "pt": "plano"
+    },
+    "report": {
+      "pt": "relatório; avisar oficialmente",
+      "forms": [
+        "reports",
+        "reported"
+      ],
+      "highlight": true
+    },
+    "payments": {
+      "pt": "pagamentos"
+    },
+    "united": {
+      "pt": "unido"
+    },
+    "kingdom": {
+      "pt": "reino"
+    },
+    "hospitals": {
+      "pt": "hospitais"
+    },
+    "schools": {
+      "pt": "escolas"
+    },
+    "allowed": {
+      "pt": "permitido"
+    },
+    "lock": {
+      "pt": "trancar"
+    },
+    "computers": {
+      "pt": "computadores"
+    },
+    "places": {
+      "pt": "lugares"
+    },
+    "target": {
+      "pt": "alvo"
+    },
+    "smaller": {
+      "pt": "menores"
+    },
+    "businesses": {
+      "pt": "empresas"
+    },
+    "public": {
+      "pt": "público"
+    },
+    "bodies": {
+      "pt": "órgãos"
+    },
+    "cut": {
+      "pt": "cortar"
+    },
+    "hours": {
+      "pt": "horas"
+    },
+    "full": {
+      "pt": "completo"
+    },
+    "organisations": {
+      "pt": "organizações"
+    },
+    "includes": {
+      "pt": "inclui"
+    },
+    "expert": {
+      "pt": "especialista"
+    },
+    "national": {
+      "pt": "nacional"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "centre": {
+      "pt": "centro"
+    },
+    "bar": {
+      "pt": "proibir; impedir"
+    },
+    "services": {
+      "pt": "serviços"
+    },
+    "announced": {
+      "pt": "anunciou"
+    },
+    "sector": {
+      "pt": "setor"
+    },
+    "providers": {
+      "pt": "fornecedores"
+    },
+    "included": {
+      "pt": "incluídos"
+    },
+    "measure": {
+      "pt": "medida"
+    },
+    "action": {
+      "pt": "ação"
+    },
+    "private": {
+      "pt": "privado"
+    },
+    "detailed": {
+      "pt": "detalhado"
+    },
+    "outside": {
+      "pt": "fora de"
+    },
+    "invest": {
+      "pt": "investir"
+    },
+    "targeted": {
+      "pt": "focada em"
+    },
+    "weaken": {
+      "pt": "enfraquecer"
+    },
+    "model": {
+      "pt": "modelo"
+    },
+    "minister": {
+      "pt": "ministro"
+    },
+    "harder": {
+      "pt": "mais difícil"
+    },
+    "speaking": {
+      "pt": "que fala"
+    },
+    "cost": {
+      "pt": "custam"
+    },
+    "nearly": {
+      "pt": "quase"
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "hit": {
+      "pt": "atingiu"
+    },
+    "hardest": {
+      "pt": "com mais força"
+    }
+  }
+}

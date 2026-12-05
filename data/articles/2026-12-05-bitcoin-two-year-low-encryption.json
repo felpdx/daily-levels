@@ -1,0 +1,328 @@
+{
+  "id": "2026-12-05-bitcoin-two-year-low-encryption",
+  "date": "2026-12-05",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-04T10:09:32Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Bitcoin falls to a low price",
+      "text": "Bitcoin fell to its lowest price in two years. The price went down more than 14% since Thursday morning. Big tech companies said people should make their online security stronger. Some people fear that AI may break the secret codes of cryptocurrency one day. There is no proof that this is possible now."
+    },
+    "2": {
+      "title": "Bitcoin hits a two-year low over AI and security fears",
+      "text": "Bitcoin fell to its lowest level in two years. It dropped by more than 14% from Thursday morning, and it cost about $50,700 on Friday morning, according to Bloomberg data. Eight big tech companies, including OpenAI, Anthropic, Microsoft and Google, asked organisations to update their encryption as soon as possible.\n\nThe warning increased fears that AI or advanced quantum computers could one day break the maths that protects crypto wallets. There is no evidence that this is possible yet. Obe Ejikeme, a fund manager at Carmignac, said it was a tough day for Bitcoin. Ouriel Ohayon, from the trading platform eToro, said the market was over-reacting to an alert that is not immediate."
+    },
+    "3": {
+      "title": "Bitcoin hits a two-year low over AI encryption fears",
+      "text": "Bitcoin has dropped to a two-year low because of worries about the effect of artificial intelligence on online security. The cryptocurrency fell by more than 14% from Thursday morning and was priced at $50,700 at 08:30 GMT on Friday, according to Bloomberg data. The drop followed a call by eight major tech firms, including OpenAI, Anthropic, Microsoft and Google, for organisations to update their encryption systems as soon as possible.\n\nThe warning added to fears that AI-assisted technology or advanced quantum computers could crack the mathematics that secures crypto wallets. The US National Security Agency had earlier warned that undisclosed discoveries by leading AI companies could pose a significant threat to encryption, although it said there was no immediate and widespread threat. The BBC says there is no evidence that breaking this encryption is possible yet. Shares in several cybersecurity companies rose after the announcement.\n\nExperts disagreed about the market's reaction. Obe Ejikeme, a fund manager at Carmignac, said it was a tough day because Bitcoin was in the eye of the storm. Ouriel Ohayon, head of crypto assets at eToro, said the market was over-reacting to an alert that is not immediate."
+    }
+  },
+  "glossary": {
+    "according": {
+      "pt": "de acordo com"
+    },
+    "added": {
+      "pt": "somou; acrescentou"
+    },
+    "advanced": {
+      "pt": "avançado"
+    },
+    "agency": {
+      "pt": "agência"
+    },
+    "ai": {
+      "pt": "inteligência artificial (IA)"
+    },
+    "alert": {
+      "pt": "alerta"
+    },
+    "announcement": {
+      "pt": "anúncio"
+    },
+    "anthropic": {
+      "pt": "Anthropic, empresa de IA"
+    },
+    "artificial": {
+      "pt": "artificial"
+    },
+    "assets": {
+      "pt": "ativos; bens"
+    },
+    "assisted": {
+      "pt": "ajudado"
+    },
+    "bbc": {
+      "pt": "BBC, emissora de notícias do Reino Unido"
+    },
+    "bitcoin": {
+      "pt": "Bitcoin, a criptomoeda mais conhecida"
+    },
+    "bloomberg": {
+      "pt": "Bloomberg, agência de notícias financeiras"
+    },
+    "break": {
+      "pt": "quebrar"
+    },
+    "breaking": {
+      "pt": "quebrar"
+    },
+    "carmignac": {
+      "pt": "Carmignac, empresa de investimentos"
+    },
+    "codes": {
+      "pt": "códigos"
+    },
+    "computers": {
+      "pt": "computadores"
+    },
+    "cost": {
+      "pt": "custou"
+    },
+    "crack": {
+      "pt": "quebrar",
+      "highlight": true
+    },
+    "crypto": {
+      "pt": "cripto"
+    },
+    "cryptocurrency": {
+      "pt": "criptomoeda",
+      "highlight": true
+    },
+    "cybersecurity": {
+      "pt": "segurança digital"
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "disagreed": {
+      "pt": "discordou"
+    },
+    "discoveries": {
+      "pt": "descobertas"
+    },
+    "drop": {
+      "pt": "queda"
+    },
+    "dropped": {
+      "pt": "caiu"
+    },
+    "earlier": {
+      "pt": "antes"
+    },
+    "effect": {
+      "pt": "efeito"
+    },
+    "eight": {
+      "pt": "oito"
+    },
+    "ejikeme": {
+      "pt": "Obe Ejikeme, gestor de fundos"
+    },
+    "encryption": {
+      "pt": "criptografia (códigos que protegem dados)",
+      "highlight": true
+    },
+    "etoro": {
+      "pt": "eToro, plataforma de investimentos"
+    },
+    "evidence": {
+      "pt": "prova",
+      "highlight": true
+    },
+    "experts": {
+      "pt": "especialistas"
+    },
+    "eye": {
+      "pt": "olho"
+    },
+    "fear": {
+      "pt": "medo"
+    },
+    "fears": {
+      "pt": "medos; receios"
+    },
+    "firms": {
+      "pt": "empresas"
+    },
+    "followed": {
+      "pt": "veio depois de"
+    },
+    "friday": {
+      "pt": "sexta-feira"
+    },
+    "fund": {
+      "pt": "fundo de investimento"
+    },
+    "gmt": {
+      "pt": "horário de Greenwich"
+    },
+    "google": {
+      "pt": "Google, empresa de tecnologia"
+    },
+    "head": {
+      "pt": "chefe; cabeça"
+    },
+    "hits": {
+      "pt": "atinge"
+    },
+    "immediate": {
+      "pt": "imediato",
+      "highlight": true
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "increased": {
+      "pt": "aumentou"
+    },
+    "intelligence": {
+      "pt": "inteligência"
+    },
+    "level": {
+      "pt": "nível"
+    },
+    "major": {
+      "pt": "grande"
+    },
+    "manager": {
+      "pt": "gestor"
+    },
+    "market": {
+      "pt": "mercado"
+    },
+    "market's": {
+      "pt": "do mercado"
+    },
+    "mathematics": {
+      "pt": "matemática"
+    },
+    "maths": {
+      "pt": "matemática"
+    },
+    "microsoft": {
+      "pt": "Microsoft, empresa de tecnologia"
+    },
+    "morning": {
+      "pt": "manhã"
+    },
+    "national": {
+      "pt": "nacional"
+    },
+    "obe": {
+      "pt": "Obe (nome de um gestor)"
+    },
+    "ohayon": {
+      "pt": "Ouriel Ohayon, chefe de criptoativos da eToro"
+    },
+    "openai": {
+      "pt": "OpenAI, empresa de IA"
+    },
+    "organisations": {
+      "pt": "organizações"
+    },
+    "ouriel": {
+      "pt": "Ouriel (nome de um especialista)"
+    },
+    "platform": {
+      "pt": "plataforma"
+    },
+    "pose": {
+      "pt": "representar"
+    },
+    "possible": {
+      "pt": "possível"
+    },
+    "priced": {
+      "pt": "com preço de"
+    },
+    "proof": {
+      "pt": "prova"
+    },
+    "protects": {
+      "pt": "protege"
+    },
+    "quantum": {
+      "pt": "quântico",
+      "highlight": true
+    },
+    "reacting": {
+      "pt": "reagindo"
+    },
+    "reaction": {
+      "pt": "reação"
+    },
+    "rose": {
+      "pt": "subiu"
+    },
+    "secret": {
+      "pt": "secreto"
+    },
+    "secures": {
+      "pt": "protege"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "several": {
+      "pt": "vários"
+    },
+    "shares": {
+      "pt": "ações"
+    },
+    "significant": {
+      "pt": "importante"
+    },
+    "storm": {
+      "pt": "tempestade"
+    },
+    "systems": {
+      "pt": "sistemas"
+    },
+    "tech": {
+      "pt": "tecnologia"
+    },
+    "technology": {
+      "pt": "tecnologia"
+    },
+    "threat": {
+      "pt": "ameaça"
+    },
+    "thursday": {
+      "pt": "quinta-feira"
+    },
+    "tough": {
+      "pt": "difícil"
+    },
+    "trading": {
+      "pt": "de negociação"
+    },
+    "undisclosed": {
+      "pt": "não revelado"
+    },
+    "update": {
+      "pt": "atualizar"
+    },
+    "wallets": {
+      "pt": "carteiras digitais",
+      "highlight": true
+    },
+    "warned": {
+      "pt": "avisou",
+      "highlight": true
+    },
+    "warning": {
+      "pt": "aviso"
+    },
+    "widespread": {
+      "pt": "generalizado"
+    },
+    "worries": {
+      "pt": "preocupações"
+    }
+  }
+}

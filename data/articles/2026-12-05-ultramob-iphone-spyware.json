@@ -1,0 +1,313 @@
+{
+  "id": "2026-12-05-ultramob-iphone-spyware",
+  "date": "2026-12-05",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "publishedAt": "2026-12-05T05:55:22Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A spy app on iPhones",
+      "text": "A spy app stayed in Apple's App Store for six months. It was called MySupport. It said it could help people understand their phone network. Researchers say it was really spyware. They say a small Italian company made it. Fewer than 5,000 people downloaded it. It is no longer in the store."
+    },
+    "2": {
+      "title": "Spyware called UltraMob hid in Apple's App Store for six months",
+      "text": "An Italian digital rights group, Osservatorio Nessuno, says a spyware app called UltraMob stayed in Apple's App Store for six months. The app was named MySupport and said it could help people find problems with their network and calls. It was published on March 31, 2026, and it was downloaded fewer than 5,000 times. It is no longer in the store.\n\nThe group says the spyware belongs to an Italian company called Robco SpA. The app did not spy on everyone. A user needed a special code to turn on the spying part. After that, it could use the microphone, track the location and read contacts, photos and WhatsApp chats. It also used harmless-looking features, such as an audio test, to get permission from users."
+    },
+    "3": {
+      "title": "Commercial iPhone spyware UltraMob went undetected in the App Store for six months",
+      "text": "Italian digital rights group Osservatorio Nessuno says a spyware framework called UltraMob stayed on Apple's App Store for six months. The app, named MySupport, claimed to help users understand problems with their network and calls. It was published on March 31, 2026, by a developer called MKV Srls and was downloaded fewer than 5,000 times. It is no longer active.\n\nThe researchers attribute the spyware to an Italian company, Robco SpA, and say MKV Srls was a disposable publisher identity. The infection did not start for every user. It used an Apple shortcut and a redeem code, which was probably given only to people the operators wanted to watch. After that, the app could turn on the microphone, track the location, collect contacts, photos and videos, and reach WhatsApp chats. It tricked users into giving permissions with features such as an audio test and a tool to remove duplicate contacts.\n\nThe operation also had an Android version. Phishing websites that copied Italian mobile operators led victims to download it, and in one case told them to turn off Google Play Protect. Version 1.1.7 of the iPhone app, released on September 30, 2026, used an exploit called bad_query, which only worked on some iOS versions and has since been patched by Apple."
+    }
+  },
+  "glossary": {
+    "active": {
+      "pt": "ativo"
+    },
+    "android": {
+      "pt": "sistema de celulares do Google"
+    },
+    "app": {
+      "pt": "aplicativo"
+    },
+    "apple": {
+      "pt": "Apple, fabricante do iPhone"
+    },
+    "apple's": {
+      "pt": "da Apple"
+    },
+    "attribute": {
+      "pt": "atribuir; culpar"
+    },
+    "audio": {
+      "pt": "áudio"
+    },
+    "belongs": {
+      "pt": "pertence"
+    },
+    "case": {
+      "pt": "caso"
+    },
+    "chats": {
+      "pt": "conversas"
+    },
+    "claimed": {
+      "pt": "afirmou"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "collect": {
+      "pt": "coletar"
+    },
+    "commercial": {
+      "pt": "comercial"
+    },
+    "contacts": {
+      "pt": "contatos"
+    },
+    "copied": {
+      "pt": "copiou"
+    },
+    "developer": {
+      "pt": "desenvolvedor"
+    },
+    "digital": {
+      "pt": "digital"
+    },
+    "disposable": {
+      "pt": "descartável"
+    },
+    "download": {
+      "pt": "baixar",
+      "highlight": true
+    },
+    "downloaded": {
+      "pt": "foi baixado"
+    },
+    "duplicate": {
+      "pt": "repetido"
+    },
+    "everyone": {
+      "pt": "todos"
+    },
+    "exploit": {
+      "pt": "programa que usa uma falha",
+      "highlight": true
+    },
+    "features": {
+      "pt": "funções"
+    },
+    "fewer": {
+      "pt": "menos"
+    },
+    "framework": {
+      "pt": "estrutura; sistema"
+    },
+    "google": {
+      "pt": "Google, empresa de tecnologia"
+    },
+    "harmless": {
+      "pt": "inofensivo"
+    },
+    "hid": {
+      "pt": "se escondeu"
+    },
+    "identity": {
+      "pt": "identidade"
+    },
+    "infection": {
+      "pt": "infecção"
+    },
+    "ios": {
+      "pt": "iOS, sistema do iPhone"
+    },
+    "iphone": {
+      "pt": "iPhone, celular da Apple"
+    },
+    "iphones": {
+      "pt": "iPhones, celulares da Apple"
+    },
+    "italian": {
+      "pt": "italiano"
+    },
+    "location": {
+      "pt": "localização"
+    },
+    "march": {
+      "pt": "março"
+    },
+    "microphone": {
+      "pt": "microfone"
+    },
+    "mkv": {
+      "pt": "MKV, sigla de uma empresa"
+    },
+    "mobile": {
+      "pt": "móvel; de celular"
+    },
+    "mysupport": {
+      "pt": "MySupport, nome do aplicativo"
+    },
+    "nessuno": {
+      "pt": "Nessuno (nome de um grupo italiano)"
+    },
+    "network": {
+      "pt": "rede"
+    },
+    "operation": {
+      "pt": "operação"
+    },
+    "operators": {
+      "pt": "operadores"
+    },
+    "osservatorio": {
+      "pt": "Osservatorio (nome de um grupo italiano)"
+    },
+    "patched": {
+      "pt": "corrigido",
+      "highlight": true
+    },
+    "permission": {
+      "pt": "permissão"
+    },
+    "permissions": {
+      "pt": "permissões",
+      "highlight": true
+    },
+    "phishing": {
+      "pt": "golpe para roubar dados",
+      "highlight": true
+    },
+    "phone": {
+      "pt": "celular"
+    },
+    "photos": {
+      "pt": "fotos"
+    },
+    "play": {
+      "pt": "jogar; Google Play"
+    },
+    "probably": {
+      "pt": "provavelmente"
+    },
+    "protect": {
+      "pt": "proteger"
+    },
+    "published": {
+      "pt": "publicado"
+    },
+    "publisher": {
+      "pt": "publicador"
+    },
+    "query": {
+      "pt": "consulta"
+    },
+    "reach": {
+      "pt": "alcançar"
+    },
+    "redeem": {
+      "pt": "resgatar"
+    },
+    "released": {
+      "pt": "lançado"
+    },
+    "remove": {
+      "pt": "remover"
+    },
+    "researchers": {
+      "pt": "pesquisadores"
+    },
+    "rights": {
+      "pt": "direitos"
+    },
+    "robco": {
+      "pt": "Robco, empresa italiana"
+    },
+    "september": {
+      "pt": "setembro"
+    },
+    "shortcut": {
+      "pt": "atalho"
+    },
+    "six": {
+      "pt": "seis"
+    },
+    "spa": {
+      "pt": "SpA (tipo de empresa na Itália)"
+    },
+    "special": {
+      "pt": "especial"
+    },
+    "spy": {
+      "pt": "espiar; espião"
+    },
+    "spying": {
+      "pt": "espionagem"
+    },
+    "spyware": {
+      "pt": "programa espião",
+      "highlight": true
+    },
+    "srls": {
+      "pt": "Srls (tipo de empresa na Itália)"
+    },
+    "stayed": {
+      "pt": "ficou"
+    },
+    "store": {
+      "pt": "loja"
+    },
+    "test": {
+      "pt": "teste"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "track": {
+      "pt": "rastrear",
+      "highlight": true
+    },
+    "tricked": {
+      "pt": "enganou"
+    },
+    "ultramob": {
+      "pt": "UltraMob, nome do programa espião"
+    },
+    "understand": {
+      "pt": "entender"
+    },
+    "undetected": {
+      "pt": "sem ser detectado",
+      "highlight": true
+    },
+    "user": {
+      "pt": "usuário"
+    },
+    "users": {
+      "pt": "usuários"
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "versions": {
+      "pt": "versões"
+    },
+    "victims": {
+      "pt": "vítimas"
+    },
+    "videos": {
+      "pt": "vídeos"
+    },
+    "watch": {
+      "pt": "vigiar"
+    },
+    "websites": {
+      "pt": "sites"
+    },
+    "whatsapp": {
+      "pt": "WhatsApp, aplicativo de mensagens"
+    }
+  }
+}

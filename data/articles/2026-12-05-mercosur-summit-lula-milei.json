@@ -1,0 +1,274 @@
+{
+  "id": "2026-12-05-mercosur-summit-lula-milei",
+  "date": "2026-12-05",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/04/mercosur-summit-opens-in-montevideo-with-lula-and-milei-at-the-same-table?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-04T14:37:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Lula and Milei meet at Mercosur",
+      "text": "On Friday, the leaders of Mercosur met in Montevideo. Brazil's president Lula and Argentina's president Milei sat at the same table. The two countries have had a big fight about trade. Brazil took its ambassador out of Buenos Aires last week. Uruguay gave the head of the group to Argentina after the meeting."
+    },
+    "2": {
+      "title": "Lula and Milei sit together at the Mercosur summit",
+      "text": "The leaders of Mercosur met on Friday in Montevideo for the group's summit. It was the first time since the crisis between Brazil and Argentina got worse that Brazil's president, Lula, and Argentina's president, Milei, sat at the same table. The leaders are also talking about making the bloc more flexible.\n\nThe meeting came after strong tension. On Thursday, Brazil said it will make trade deals on its own and look again at the rules for trade inside the bloc if Argentina and Uruguay keep making deals outside Mercosur. Last week, Brazil also took its ambassador out of Buenos Aires. After the summit, Uruguay was going to give the rotating head of the bloc to Argentina."
+    },
+    "3": {
+      "title": "Mercosur summit opens in Montevideo with Lula and Milei at the same table",
+      "text": "Mercosur presidents met in Montevideo on Friday for the bloc's half-yearly summit. For the first time since the crisis between Brazil and Argentina deepened, Brazil's Luiz Inacio Lula da Silva and Argentina's Javier Milei sat at the same table. The summit takes place amid a debate about making the bloc more flexible.\n\nUruguay's president, Yamandu Orsi, the host, started the day by meeting Milei, and the two men hugged. Bolivia's Rodrigo Paz and Paraguay's Pedro Alliana, who took office on November 6 after Santiago Pena was removed, also arrived. Lula came last, at around 10:50 a.m., and the opening session started late.\n\nThe meeting followed strong tension. On Thursday, at the foreign ministers' meeting, Brazil warned that it will negotiate trade deals on its own and review the rules for trade inside the bloc if Argentina and Uruguay continue to pursue agreements outside Mercosur. Last week, Brazil also withdrew its ambassador from Buenos Aires. After the summit, Orsi planned to hold separate meetings with Lula and Paz, and Uruguay was to hand over the bloc's rotating presidency to Argentina."
+    }
+  },
+  "glossary": {
+    "agreements": {
+      "pt": "acordos"
+    },
+    "aires": {
+      "pt": "Aires (Buenos Aires, capital da Argentina)"
+    },
+    "alliana": {
+      "pt": "Pedro Alliana, presidente do Paraguai"
+    },
+    "ambassador": {
+      "pt": "embaixador",
+      "highlight": true
+    },
+    "amid": {
+      "pt": "em meio a"
+    },
+    "argentina": {
+      "pt": "Argentina"
+    },
+    "argentina's": {
+      "pt": "da Argentina"
+    },
+    "arrived": {
+      "pt": "chegou"
+    },
+    "bloc": {
+      "pt": "bloco (grupo de países)",
+      "highlight": true
+    },
+    "bloc's": {
+      "pt": "do bloco"
+    },
+    "bolivia's": {
+      "pt": "da Bolívia"
+    },
+    "brazil": {
+      "pt": "Brasil"
+    },
+    "brazil's": {
+      "pt": "do Brasil"
+    },
+    "buenos": {
+      "pt": "Buenos (Buenos Aires, capital da Argentina)"
+    },
+    "continue": {
+      "pt": "continuar"
+    },
+    "crisis": {
+      "pt": "crise"
+    },
+    "da": {
+      "pt": "da (parte do nome de Lula)"
+    },
+    "deals": {
+      "pt": "acordos",
+      "highlight": true
+    },
+    "debate": {
+      "pt": "debate"
+    },
+    "deepened": {
+      "pt": "ficou mais profunda"
+    },
+    "fight": {
+      "pt": "briga"
+    },
+    "flexible": {
+      "pt": "flexível",
+      "highlight": true
+    },
+    "followed": {
+      "pt": "veio depois de"
+    },
+    "foreign": {
+      "pt": "estrangeiro; exterior"
+    },
+    "friday": {
+      "pt": "sexta-feira"
+    },
+    "half": {
+      "pt": "metade"
+    },
+    "hand": {
+      "pt": "entregar"
+    },
+    "head": {
+      "pt": "chefe; cabeça"
+    },
+    "hold": {
+      "pt": "realizar"
+    },
+    "host": {
+      "pt": "anfitrião"
+    },
+    "hugged": {
+      "pt": "abraçou"
+    },
+    "inacio": {
+      "pt": "Inácio (parte do nome de Lula)"
+    },
+    "inside": {
+      "pt": "dentro de"
+    },
+    "javier": {
+      "pt": "Javier (nome de Milei)"
+    },
+    "late": {
+      "pt": "atrasado"
+    },
+    "leaders": {
+      "pt": "líderes"
+    },
+    "luiz": {
+      "pt": "Luiz (nome de Lula)"
+    },
+    "lula": {
+      "pt": "Lula, presidente do Brasil"
+    },
+    "m": {
+      "pt": "da manhã (a.m.)"
+    },
+    "meetings": {
+      "pt": "reuniões"
+    },
+    "mercosur": {
+      "pt": "Mercosul, bloco de países da América do Sul"
+    },
+    "milei": {
+      "pt": "Milei, presidente da Argentina"
+    },
+    "montevideo": {
+      "pt": "Montevidéu, capital do Uruguai"
+    },
+    "negotiate": {
+      "pt": "negociar",
+      "highlight": true
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "office": {
+      "pt": "escritório"
+    },
+    "opening": {
+      "pt": "de abertura"
+    },
+    "opens": {
+      "pt": "abre"
+    },
+    "orsi": {
+      "pt": "Yamandú Orsi, presidente do Uruguai"
+    },
+    "outside": {
+      "pt": "fora de"
+    },
+    "paraguay's": {
+      "pt": "do Paraguai"
+    },
+    "paz": {
+      "pt": "Rodrigo Paz, presidente da Bolívia"
+    },
+    "pedro": {
+      "pt": "Pedro (nome do presidente do Paraguai)"
+    },
+    "pena": {
+      "pt": "Santiago Peña, ex-presidente do Paraguai"
+    },
+    "place": {
+      "pt": "lugar"
+    },
+    "presidency": {
+      "pt": "presidência"
+    },
+    "pursue": {
+      "pt": "buscar"
+    },
+    "removed": {
+      "pt": "afastado"
+    },
+    "review": {
+      "pt": "revisar"
+    },
+    "rodrigo": {
+      "pt": "Rodrigo (nome do presidente da Bolívia)"
+    },
+    "rotating": {
+      "pt": "rotativo"
+    },
+    "rules": {
+      "pt": "regras"
+    },
+    "santiago": {
+      "pt": "Santiago (nome de um ex-presidente do Paraguai)"
+    },
+    "sat": {
+      "pt": "sentou"
+    },
+    "separate": {
+      "pt": "separado"
+    },
+    "session": {
+      "pt": "sessão"
+    },
+    "silva": {
+      "pt": "Silva (parte do nome de Lula)"
+    },
+    "sit": {
+      "pt": "sentar"
+    },
+    "summit": {
+      "pt": "reunião de cúpula",
+      "highlight": true
+    },
+    "table": {
+      "pt": "mesa"
+    },
+    "tension": {
+      "pt": "tensão",
+      "highlight": true
+    },
+    "thursday": {
+      "pt": "quinta-feira"
+    },
+    "trade": {
+      "pt": "comércio"
+    },
+    "uruguay": {
+      "pt": "Uruguai"
+    },
+    "uruguay's": {
+      "pt": "do Uruguai"
+    },
+    "warned": {
+      "pt": "avisou"
+    },
+    "withdrew": {
+      "pt": "retirou",
+      "highlight": true
+    },
+    "yamandu": {
+      "pt": "Yamandú (nome do presidente do Uruguai)"
+    },
+    "yearly": {
+      "pt": "anual"
+    },
+    "ministers'": {
+      "pt": "dos ministros"
+    }
+  }
+}

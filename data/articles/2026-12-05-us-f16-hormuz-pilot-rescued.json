@@ -1,0 +1,277 @@
+{
+  "id": "2026-12-05-us-f16-hormuz-pilot-rescued",
+  "date": "2026-12-05",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-05T08:40:39Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A US jet falls near Iran",
+      "text": "On Friday, an American F-16 jet fell in the Strait of Hormuz. The pilot got out and a US drone boat saved him. President Trump said the pilot is in great shape. Nobody knows yet what happened to the plane. Iran says it shot the jet down."
+    },
+    "2": {
+      "title": "US pilot rescued after F-16 goes down in the Strait of Hormuz",
+      "text": "An American F-16 fighter jet went down in the Strait of Hormuz on Friday. The pilot was rescued by a US drone boat. President Donald Trump said the pilot is in great shape, but he also said nobody knows exactly what happened to the plane.\n\nThe US military said the pilot ejected near the coast of Oman and that the cause is under investigation. A US official told CBS News that a missile probably hit the jet. Iran's Mehr news agency said Iranian air defences shot it down, while another state media report said it was hit by US friendly fire. The war began on February 28, and a deal to reopen the strait fell apart within weeks."
+    },
+    "3": {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "text": "An American F-16 fighter jet went down in the Strait of Hormuz on Friday, and its pilot was rescued by a US drone boat. President Donald Trump said the pilot is in great shape but that nobody knows exactly what happened to the plane. A US official told CBS News, the BBC's US partner, that the jet is believed to have been hit by a surface-to-air missile. The US military's Central Command said the pilot ejected near the coast of Oman and that the exact cause is under investigation.\n\nIran's semi-official Mehr news agency claimed that Iranian air defences shot the aircraft down, while another state media report said it was hit by US friendly fire. Earlier on Friday, Central Command said it struck another Iranian sea drone that was trying to lay mines in the strait.\n\nThe war began on February 28, when the US and Israel launched a joint attack on Iran. A preliminary agreement to reopen the strait was reached in June, but it fell apart within weeks after attacks on shipping resumed and the US restored its naval blockade. Iran's top security official said on Friday that its seven conditions for reopening the strait are not negotiable."
+    }
+  },
+  "glossary": {
+    "agency": {
+      "pt": "agência"
+    },
+    "agreement": {
+      "pt": "acordo"
+    },
+    "air": {
+      "pt": "ar; aéreo"
+    },
+    "aircraft": {
+      "pt": "aeronave"
+    },
+    "american": {
+      "pt": "americano"
+    },
+    "apart": {
+      "pt": "em pedaços"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "bbc's": {
+      "pt": "da BBC"
+    },
+    "blockade": {
+      "pt": "bloqueio",
+      "highlight": true
+    },
+    "boat": {
+      "pt": "barco"
+    },
+    "cause": {
+      "pt": "causa"
+    },
+    "cbs": {
+      "pt": "CBS, rede de TV dos EUA"
+    },
+    "central": {
+      "pt": "central"
+    },
+    "claimed": {
+      "pt": "afirmou"
+    },
+    "coast": {
+      "pt": "costa"
+    },
+    "command": {
+      "pt": "comando; ordem"
+    },
+    "conditions": {
+      "pt": "condições",
+      "highlight": true
+    },
+    "deal": {
+      "pt": "acordo"
+    },
+    "defences": {
+      "pt": "defesas"
+    },
+    "donald": {
+      "pt": "Donald (nome de Trump)"
+    },
+    "downed": {
+      "pt": "derrubado"
+    },
+    "drone": {
+      "pt": "drone"
+    },
+    "earlier": {
+      "pt": "antes"
+    },
+    "ejected": {
+      "pt": "saltou (do avião)",
+      "highlight": true
+    },
+    "exact": {
+      "pt": "exato"
+    },
+    "exactly": {
+      "pt": "exatamente"
+    },
+    "february": {
+      "pt": "fevereiro"
+    },
+    "fighter": {
+      "pt": "caça (avião de combate)"
+    },
+    "fire": {
+      "pt": "fogo"
+    },
+    "friday": {
+      "pt": "sexta-feira"
+    },
+    "hit": {
+      "pt": "atingiu"
+    },
+    "hormuz": {
+      "pt": "Ormuz (passagem de mar entre o Irã e Omã)"
+    },
+    "investigation": {
+      "pt": "investigação",
+      "highlight": true
+    },
+    "iran": {
+      "pt": "Irã"
+    },
+    "iran's": {
+      "pt": "do Irã"
+    },
+    "iranian": {
+      "pt": "iraniano"
+    },
+    "israel": {
+      "pt": "Israel"
+    },
+    "jet": {
+      "pt": "avião a jato"
+    },
+    "joint": {
+      "pt": "conjunto"
+    },
+    "june": {
+      "pt": "junho"
+    },
+    "launched": {
+      "pt": "lançou"
+    },
+    "lay": {
+      "pt": "colocar"
+    },
+    "media": {
+      "pt": "mídia"
+    },
+    "mehr": {
+      "pt": "Mehr, agência de notícias do Irã"
+    },
+    "military": {
+      "pt": "militar"
+    },
+    "military's": {
+      "pt": "das Forças Armadas"
+    },
+    "mines": {
+      "pt": "minas (explosivos)"
+    },
+    "missile": {
+      "pt": "míssil",
+      "highlight": true
+    },
+    "naval": {
+      "pt": "naval"
+    },
+    "near": {
+      "pt": "perto de"
+    },
+    "negotiable": {
+      "pt": "negociável"
+    },
+    "official": {
+      "pt": "autoridade"
+    },
+    "oman": {
+      "pt": "Omã, país perto do Irã"
+    },
+    "partner": {
+      "pt": "parceiro"
+    },
+    "pilot": {
+      "pt": "piloto"
+    },
+    "plane": {
+      "pt": "avião"
+    },
+    "preliminary": {
+      "pt": "preliminar"
+    },
+    "probably": {
+      "pt": "provavelmente"
+    },
+    "reached": {
+      "pt": "chegou a"
+    },
+    "reopen": {
+      "pt": "reabrir",
+      "highlight": true
+    },
+    "reopening": {
+      "pt": "reabertura"
+    },
+    "report": {
+      "pt": "relatório"
+    },
+    "rescued": {
+      "pt": "resgatado",
+      "highlight": true
+    },
+    "restored": {
+      "pt": "restabeleceu"
+    },
+    "resumed": {
+      "pt": "recomeçou"
+    },
+    "saved": {
+      "pt": "salvou"
+    },
+    "sea": {
+      "pt": "mar"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "semi": {
+      "pt": "semi-"
+    },
+    "seven": {
+      "pt": "sete"
+    },
+    "shape": {
+      "pt": "forma; condição"
+    },
+    "shipping": {
+      "pt": "transporte marítimo"
+    },
+    "shot": {
+      "pt": "atirou; derrubou"
+    },
+    "state": {
+      "pt": "estatal; Estado"
+    },
+    "strait": {
+      "pt": "estreito (passagem de mar)",
+      "highlight": true
+    },
+    "struck": {
+      "pt": "atingiu"
+    },
+    "surface": {
+      "pt": "superfície"
+    },
+    "top": {
+      "pt": "principal"
+    },
+    "trump": {
+      "pt": "Trump, presidente dos EUA"
+    },
+    "war": {
+      "pt": "guerra"
+    }
+  }
+}

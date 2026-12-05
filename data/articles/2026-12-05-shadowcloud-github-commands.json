@@ -1,0 +1,328 @@
+{
+  "id": "2026-12-05-shadowcloud-github-commands",
+  "date": "2026-12-05",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "publishedAt": "2026-12-04T12:02:04Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Hackers left a record on GitHub",
+      "text": "Researchers found a big spying campaign. The hackers used GitHub to send secret orders to infected computers. The orders stayed in the public history of GitHub. A company called Apiiro counted 80,409 commands. The victims are in 23 countries, including Brazil. The researchers think the hackers speak Chinese."
+    },
+    "2": {
+      "title": "GitHub history shows 80,409 spy commands from Chinese-speaking hackers",
+      "text": "Security researchers say a spying campaign called Operation ShadowCloud used GitHub to control infected computers. The hackers sent their orders through public GitHub pages, so the orders stayed in the history. The company Apiiro looked at that history and found 80,409 commands sent to victims in 23 countries, including Brazil and Argentina.\n\nThe earliest commands are from November 2024. The hackers asked victims for 2,902 different files, mostly about government, defense, passwords and email. The campaign has targeted government groups in Asia and Africa. Kaspersky first wrote about it last month, and the attacks continued after that. Kaspersky has not named the group behind it, but Apiiro says signs point to a Chinese-speaking team that works on Beijing office hours."
+    },
+    "3": {
+      "title": "GitHub commit history exposes 80,409 espionage commands from Chinese-speaking hackers",
+      "text": "A cyber espionage campaign known as Operation ShadowCloud has been laid bare by its own GitHub records. Kaspersky first described the campaign last month. It has targeted government sectors in Asia and Africa with backdoors called GitDoor and GraphDoor. In a follow-up report published on December 2, 2026, the company Apiiro said it found 80,409 commands sent through GitHub to victims in 23 countries, including Brazil and Argentina. The commands came from 104 repositories linked to the campaign.\n\nThe oldest commands date from November 2024. In total, the operators asked for 2,902 different files, mostly about government and diplomacy, the military, passwords, email and messaging apps such as Signal, Telegram and WhatsApp. The group also uploaded 494 Windows programs, and 347 of them had no record on VirusTotal. One attack hit the Philippines' National Nutrition Council on November 23, 2026.\n\nApiiro also found scripts suggesting the hackers may be preparing GitLab as a backup channel, but it stressed that there is no evidence of live orders there. Kaspersky has not named a specific group. Apiiro says signs point to a Chinese-speaking operator: 85% of the commands were written between 8 a.m. and 7 p.m. Beijing time."
+    }
+  },
+  "glossary": {
+    "africa": {
+      "pt": "África"
+    },
+    "apiiro": {
+      "pt": "Apiiro, empresa de segurança digital"
+    },
+    "apps": {
+      "pt": "aplicativos"
+    },
+    "argentina": {
+      "pt": "Argentina"
+    },
+    "asia": {
+      "pt": "Ásia"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "backdoors": {
+      "pt": "portas dos fundos (acesso secreto a um sistema)",
+      "highlight": true
+    },
+    "backup": {
+      "pt": "reserva",
+      "highlight": true
+    },
+    "bare": {
+      "pt": "à mostra"
+    },
+    "beijing": {
+      "pt": "Pequim, capital da China"
+    },
+    "brazil": {
+      "pt": "Brasil"
+    },
+    "campaign": {
+      "pt": "campanha",
+      "highlight": true
+    },
+    "channel": {
+      "pt": "canal"
+    },
+    "chinese": {
+      "pt": "chinês"
+    },
+    "commands": {
+      "pt": "comandos; ordens"
+    },
+    "commit": {
+      "pt": "registro de alterações no GitHub"
+    },
+    "computers": {
+      "pt": "computadores"
+    },
+    "continued": {
+      "pt": "continuou"
+    },
+    "council": {
+      "pt": "conselho"
+    },
+    "counted": {
+      "pt": "contou"
+    },
+    "cyber": {
+      "pt": "digital; de computadores"
+    },
+    "date": {
+      "pt": "datar de"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "defense": {
+      "pt": "defesa"
+    },
+    "described": {
+      "pt": "descreveu"
+    },
+    "diplomacy": {
+      "pt": "diplomacia"
+    },
+    "earliest": {
+      "pt": "mais antigo"
+    },
+    "email": {
+      "pt": "e-mail"
+    },
+    "espionage": {
+      "pt": "espionagem",
+      "highlight": true
+    },
+    "evidence": {
+      "pt": "prova",
+      "highlight": true
+    },
+    "exposes": {
+      "pt": "expõe"
+    },
+    "files": {
+      "pt": "arquivos"
+    },
+    "follow": {
+      "pt": "seguir"
+    },
+    "gitdoor": {
+      "pt": "GitDoor, nome de um programa espião"
+    },
+    "github": {
+      "pt": "GitHub, site para guardar código"
+    },
+    "gitlab": {
+      "pt": "GitLab, site parecido com o GitHub"
+    },
+    "graphdoor": {
+      "pt": "GraphDoor, nome de um programa espião"
+    },
+    "hackers": {
+      "pt": "pessoas que invadem computadores"
+    },
+    "history": {
+      "pt": "histórico"
+    },
+    "hit": {
+      "pt": "atingiu"
+    },
+    "hours": {
+      "pt": "horas; horário"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "infected": {
+      "pt": "infectado"
+    },
+    "kaspersky": {
+      "pt": "Kaspersky, empresa de segurança digital"
+    },
+    "laid": {
+      "pt": "deixou"
+    },
+    "linked": {
+      "pt": "ligado"
+    },
+    "live": {
+      "pt": "ao vivo; real"
+    },
+    "m": {
+      "pt": "da manhã (a.m.)"
+    },
+    "messaging": {
+      "pt": "de mensagens"
+    },
+    "military": {
+      "pt": "militar"
+    },
+    "mostly": {
+      "pt": "principalmente"
+    },
+    "national": {
+      "pt": "nacional"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "nutrition": {
+      "pt": "nutrição"
+    },
+    "office": {
+      "pt": "escritório"
+    },
+    "operation": {
+      "pt": "operação"
+    },
+    "operator": {
+      "pt": "operador"
+    },
+    "operators": {
+      "pt": "operadores",
+      "highlight": true
+    },
+    "orders": {
+      "pt": "ordens"
+    },
+    "p": {
+      "pt": "da tarde (p.m.)"
+    },
+    "pages": {
+      "pt": "páginas"
+    },
+    "passwords": {
+      "pt": "senhas"
+    },
+    "point": {
+      "pt": "apontar"
+    },
+    "preparing": {
+      "pt": "preparando"
+    },
+    "programs": {
+      "pt": "programas"
+    },
+    "public": {
+      "pt": "público"
+    },
+    "published": {
+      "pt": "publicado"
+    },
+    "record": {
+      "pt": "registro"
+    },
+    "records": {
+      "pt": "registros"
+    },
+    "report": {
+      "pt": "relatório"
+    },
+    "repositories": {
+      "pt": "repositórios (pastas de código)",
+      "highlight": true
+    },
+    "researchers": {
+      "pt": "pesquisadores"
+    },
+    "scripts": {
+      "pt": "roteiros de comandos"
+    },
+    "secret": {
+      "pt": "secreto"
+    },
+    "sectors": {
+      "pt": "setores"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "shadowcloud": {
+      "pt": "ShadowCloud, nome da campanha"
+    },
+    "signal": {
+      "pt": "Signal, aplicativo de mensagens"
+    },
+    "signs": {
+      "pt": "sinais"
+    },
+    "speak": {
+      "pt": "falar"
+    },
+    "speaking": {
+      "pt": "que fala"
+    },
+    "specific": {
+      "pt": "específico"
+    },
+    "spy": {
+      "pt": "espiar; espião"
+    },
+    "spying": {
+      "pt": "espionagem"
+    },
+    "stayed": {
+      "pt": "ficou"
+    },
+    "stressed": {
+      "pt": "destacou"
+    },
+    "suggesting": {
+      "pt": "sugerindo"
+    },
+    "targeted": {
+      "pt": "visou; teve como alvo"
+    },
+    "team": {
+      "pt": "equipe"
+    },
+    "telegram": {
+      "pt": "Telegram, aplicativo de mensagens"
+    },
+    "total": {
+      "pt": "total"
+    },
+    "uploaded": {
+      "pt": "enviou (um arquivo)"
+    },
+    "victims": {
+      "pt": "vítimas",
+      "highlight": true
+    },
+    "virustotal": {
+      "pt": "VirusTotal, site que checa vírus"
+    },
+    "whatsapp": {
+      "pt": "WhatsApp, aplicativo de mensagens"
+    },
+    "windows": {
+      "pt": "Windows, sistema do computador"
+    },
+    "philippines'": {
+      "pt": "das Filipinas"
+    }
+  }
+}

@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-05-shadowcloud-github-commands",
+      "date": "2026-12-05",
+      "topic": "hacking",
+      "title": "Hackers left a record on GitHub",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-05-ultramob-iphone-spyware",
+      "date": "2026-12-05",
+      "topic": "hacking",
+      "title": "A spy app on iPhones",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-05-bitcoin-two-year-low-encryption",
+      "date": "2026-12-05",
+      "topic": "bolsa",
+      "title": "Bitcoin falls to a low price",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-05-mercosur-summit-lula-milei",
+      "date": "2026-12-05",
+      "topic": "bolsa",
+      "title": "Lula and Milei meet at Mercosur",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-05-us-f16-hormuz-pilot-rescued",
+      "date": "2026-12-05",
+      "topic": "mundo",
+      "title": "A US jet falls near Iran",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-04-uk-ransomware-payment-ban",
       "date": "2026-12-04",
       "topic": "hacking",

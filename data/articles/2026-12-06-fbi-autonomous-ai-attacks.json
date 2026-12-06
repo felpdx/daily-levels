@@ -1,0 +1,421 @@
+{
+  "id": "2026-12-06-fbi-autonomous-ai-attacks",
+  "date": "2026-12-06",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "publishedAt": "2026-12-05T17:28:53Z"
+  },
+  "levels": {
+    "1": {
+      "title": "The FBI warns about AI hackers",
+      "text": "The FBI says hackers use AI tools to attack. The tools can work almost alone. They look for weak points. They steal data. But people still choose the targets. The attacks started in October. One tool is called ARTEX. Many hackers copied it. The FBI says the tool is one example of a bigger change. Banks are not the only targets. Governments and police are also targets."
+    },
+    "2": {
+      "title": "The FBI warns of AI-driven attacks",
+      "text": "The FBI warned that hackers are using AI tools that work almost automatically. These tools plan each step of an attack, run the programs and read the results. They can attack many targets at the same time. Humans still choose the targets.\n\nThe campaigns have been running since at least October. One example is ARTEX, a free tool that attackers started to use a few weeks after its release in July. It was removed from GitHub on October 8, but copies kept spreading. The FBI did not name victims or say how many attacks happened. CISA, the US cyber agency, said it responded to many incidents at federal agencies, local governments and critical infrastructure."
+    },
+    "3": {
+      "title": "The FBI warns that hackers are using autonomous AI",
+      "text": "The FBI warned that hackers are using autonomous AI frameworks to attack government, law enforcement and critical infrastructure organizations around the world. The tools automate steps from reconnaissance to data theft, while human operators still direct the campaigns. The campaigns have been running since at least October.\n\nMuch of the warning is about ARTEX, an open-source AI penetration testing tool that attackers adopted within weeks of its July release. It was pulled from GitHub on October 8 after reports of abuse, but copies kept spreading: a count found 8,427 exposed ARTEX consoles between June 1 and November 24, and 7,596 of them first appeared after the removal. Researchers also run such consoles, so not all of them belong to attackers.\n\nThe advisory names no victims and gives no number of incidents. CISA said earlier this week that it had responded to numerous incidents at federal agencies, local governments and critical infrastructure. The agency said these tools change the speed of attacks, not the techniques. Microsoft linked ARTEX to a China state-aligned group in a supply chain attack, and Switzerland reported five confirmed attacks involving AI agents."
+    }
+  },
+  "glossary": {
+    "fbi": {
+      "pt": "FBI, polícia federal dos EUA"
+    },
+    "ai": {
+      "pt": "inteligência artificial (IA)"
+    },
+    "hacker": {
+      "pt": "hacker, invasor de computadores",
+      "forms": [
+        "hackers"
+      ]
+    },
+    "warn": {
+      "pt": "avisar; alertar",
+      "forms": [
+        "warns",
+        "warned",
+        "warning"
+      ],
+      "highlight": true
+    },
+    "attack": {
+      "pt": "ataque; atacar",
+      "forms": [
+        "attacks",
+        "attacked",
+        "attacking"
+      ]
+    },
+    "tool": {
+      "pt": "ferramenta",
+      "forms": [
+        "tools"
+      ]
+    },
+    "alone": {
+      "pt": "sozinho"
+    },
+    "weak": {
+      "pt": "fraco"
+    },
+    "point": {
+      "pt": "ponto",
+      "forms": [
+        "points"
+      ]
+    },
+    "steal": {
+      "pt": "roubar",
+      "forms": [
+        "steals",
+        "stole",
+        "stolen",
+        "stealing"
+      ],
+      "highlight": true
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "choose": {
+      "pt": "escolher",
+      "forms": [
+        "chose",
+        "chosen"
+      ]
+    },
+    "target": {
+      "pt": "alvo",
+      "forms": [
+        "targets"
+      ],
+      "highlight": true
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "artex": {
+      "pt": "ARTEX, ferramenta de ataque com IA"
+    },
+    "copy": {
+      "pt": "copiar; cópia",
+      "forms": [
+        "copied",
+        "copies"
+      ]
+    },
+    "example": {
+      "pt": "exemplo"
+    },
+    "bank": {
+      "pt": "banco",
+      "forms": [
+        "banks"
+      ]
+    },
+    "driven": {
+      "pt": "movido; guiado"
+    },
+    "automatically": {
+      "pt": "automaticamente"
+    },
+    "step": {
+      "pt": "etapa; passo",
+      "forms": [
+        "steps"
+      ]
+    },
+    "program": {
+      "pt": "programa",
+      "forms": [
+        "programs"
+      ]
+    },
+    "result": {
+      "pt": "resultado",
+      "forms": [
+        "results"
+      ]
+    },
+    "human": {
+      "pt": "humano",
+      "forms": [
+        "humans"
+      ]
+    },
+    "campaign": {
+      "pt": "campanha",
+      "forms": [
+        "campaigns"
+      ],
+      "highlight": true
+    },
+    "least": {
+      "pt": "menos"
+    },
+    "free": {
+      "pt": "grátis; livre; libertar",
+      "forms": [
+        "freed"
+      ]
+    },
+    "release": {
+      "pt": "lançamento; liberar",
+      "forms": [
+        "released"
+      ]
+    },
+    "july": {
+      "pt": "julho"
+    },
+    "remove": {
+      "pt": "remover",
+      "forms": [
+        "removed",
+        "removal"
+      ]
+    },
+    "github": {
+      "pt": "GitHub, site de código"
+    },
+    "spread": {
+      "pt": "espalhar",
+      "forms": [
+        "spreading"
+      ]
+    },
+    "victim": {
+      "pt": "vítima",
+      "forms": [
+        "victims"
+      ]
+    },
+    "cisa": {
+      "pt": "CISA, agência de cibersegurança dos EUA"
+    },
+    "cyber": {
+      "pt": "cibernético"
+    },
+    "agency": {
+      "pt": "agência",
+      "forms": [
+        "agencies"
+      ]
+    },
+    "respond": {
+      "pt": "responder",
+      "forms": [
+        "responded"
+      ]
+    },
+    "incident": {
+      "pt": "incidente",
+      "forms": [
+        "incidents"
+      ]
+    },
+    "federal": {
+      "pt": "federal"
+    },
+    "local": {
+      "pt": "local"
+    },
+    "critical": {
+      "pt": "crítico"
+    },
+    "infrastructure": {
+      "pt": "infraestrutura",
+      "highlight": true
+    },
+    "autonomous": {
+      "pt": "autônomo",
+      "highlight": true
+    },
+    "framework": {
+      "pt": "estrutura de software",
+      "forms": [
+        "frameworks"
+      ]
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "enforcement": {
+      "pt": "aplicação da lei"
+    },
+    "organization": {
+      "pt": "organização",
+      "forms": [
+        "organizations"
+      ]
+    },
+    "automate": {
+      "pt": "automatizar"
+    },
+    "reconnaissance": {
+      "pt": "reconhecimento (busca de informações)"
+    },
+    "theft": {
+      "pt": "roubo"
+    },
+    "operator": {
+      "pt": "operador",
+      "forms": [
+        "operators"
+      ]
+    },
+    "direct": {
+      "pt": "dirigir; direto"
+    },
+    "open": {
+      "pt": "aberto"
+    },
+    "source": {
+      "pt": "fonte; código"
+    },
+    "penetration": {
+      "pt": "invasão (teste de invasão)"
+    },
+    "testing": {
+      "pt": "teste"
+    },
+    "adopt": {
+      "pt": "adotar",
+      "forms": [
+        "adopted"
+      ]
+    },
+    "pull": {
+      "pt": "puxar; retirar",
+      "forms": [
+        "pulled"
+      ]
+    },
+    "report": {
+      "pt": "relatório; relatar",
+      "forms": [
+        "reports",
+        "reported"
+      ]
+    },
+    "abuse": {
+      "pt": "abuso"
+    },
+    "count": {
+      "pt": "contagem"
+    },
+    "expose": {
+      "pt": "expor",
+      "forms": [
+        "exposed"
+      ]
+    },
+    "console": {
+      "pt": "painel de controle",
+      "forms": [
+        "consoles"
+      ]
+    },
+    "june": {
+      "pt": "junho"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "appear": {
+      "pt": "aparecer",
+      "forms": [
+        "appeared"
+      ]
+    },
+    "researcher": {
+      "pt": "pesquisador",
+      "forms": [
+        "researchers"
+      ]
+    },
+    "belong": {
+      "pt": "pertencer"
+    },
+    "advisory": {
+      "pt": "aviso oficial"
+    },
+    "earlier": {
+      "pt": "mais cedo"
+    },
+    "numerous": {
+      "pt": "numerosos"
+    },
+    "speed": {
+      "pt": "velocidade"
+    },
+    "technique": {
+      "pt": "técnica",
+      "forms": [
+        "techniques"
+      ]
+    },
+    "microsoft": {
+      "pt": "Microsoft, empresa de tecnologia"
+    },
+    "link": {
+      "pt": "ligar; ligado",
+      "forms": [
+        "linked"
+      ]
+    },
+    "china": {
+      "pt": "China"
+    },
+    "state": {
+      "pt": "Estado; governo"
+    },
+    "aligned": {
+      "pt": "alinhado"
+    },
+    "supply": {
+      "pt": "fornecimento"
+    },
+    "chain": {
+      "pt": "cadeia"
+    },
+    "switzerland": {
+      "pt": "Suíça"
+    },
+    "confirm": {
+      "pt": "confirmar",
+      "forms": [
+        "confirmed"
+      ]
+    },
+    "involve": {
+      "pt": "envolver",
+      "forms": [
+        "involving"
+      ]
+    },
+    "agent": {
+      "pt": "agente",
+      "forms": [
+        "agents"
+      ]
+    },
+    "attacker": {
+      "pt": "atacante",
+      "forms": [
+        "attackers"
+      ]
+    },
+    "five": {
+      "pt": "cinco"
+    },
+    "plan": {
+      "pt": "plano"
+    }
+  }
+}

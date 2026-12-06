@@ -1,0 +1,315 @@
+{
+  "id": "2026-12-06-british-men-freed-dubai",
+  "date": "2026-12-06",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-06T07:34:17Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Two British men leave a Dubai prison",
+      "text": "Two British men are free after 18 years in prison in the UAE. Their names are Ryan Cornelius and Charles Ridley. They were arrested in 2008. The case was about fraud. They finished their ten-year sentences in 2018. But the UAE added 20 more years. Now they are back in London. Cornelius will spend Christmas with his family."
+    },
+    "2": {
+      "title": "Two British men are freed after 18 years in Dubai",
+      "text": "Ryan Cornelius, 72, and Charles Ridley are back in London after 18 years in prison in the UAE. Cornelius was arrested at Dubai airport in 2008 and sentenced to ten years over fraud allegations. Ridley was detained the same year.\n\nThey finished their sentences in 2018, but the UAE added 20 more years. A campaign group thanked the UK Foreign Secretary, Ed Miliband, and the envoy Alistair Burt for their help. Cornelius arrived at Heathrow on Saturday and met his family. Bill Browder called the case a disgraceful miscarriage of justice."
+    },
+    "3": {
+      "title": "Two British men freed after 18 years in Dubai prison",
+      "text": "Two British men held in the United Arab Emirates for 18 years have been released and returned to London after the UK government intervened. Ryan Cornelius, 72, was arrested at Dubai airport in 2008 and sentenced to ten years over fraud allegations. His business partner Charles Ridley was detained the same year.\n\nBoth finished their original sentences in 2018, but UAE authorities extended their detention by 20 years, reportedly because of an Emirati law passed after the arrests. The Global Magnitsky Justice Campaign credited Foreign Secretary Ed Miliband and special envoy Alistair Burt. Miliband thanked the families who had not given up hope and said he was deeply moved when he met them.\n\nThe Foreign Office said the Foreign Secretary had personally made this case a priority. Cornelius landed at Heathrow on Saturday evening. Campaign head Sir Bill Browder called the case a disgraceful miscarriage of justice and said Cornelius would spend Christmas with his family for the first time in 18 years."
+    }
+  },
+  "glossary": {
+    "campaign": {
+      "pt": "campanha",
+      "forms": [
+        "campaigns"
+      ]
+    },
+    "free": {
+      "pt": "grátis; livre; libertar",
+      "forms": [
+        "freed"
+      ]
+    },
+    "release": {
+      "pt": "lançamento; liberar",
+      "forms": [
+        "released"
+      ],
+      "highlight": true
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "hold": {
+      "pt": "segurar; manter",
+      "forms": [
+        "held"
+      ]
+    },
+    "british": {
+      "pt": "britânico"
+    },
+    "dubai": {
+      "pt": "Dubai, cidade dos Emirados Árabes"
+    },
+    "prison": {
+      "pt": "prisão",
+      "highlight": true
+    },
+    "uae": {
+      "pt": "UAE, Emirados Árabes Unidos"
+    },
+    "ryan": {
+      "pt": "Ryan"
+    },
+    "cornelius": {
+      "pt": "Cornelius, empresário britânico"
+    },
+    "charles": {
+      "pt": "Charles"
+    },
+    "ridley": {
+      "pt": "Ridley, sócio de Cornelius"
+    },
+    "arrest": {
+      "pt": "prender",
+      "forms": [
+        "arrested",
+        "arrests"
+      ]
+    },
+    "case": {
+      "pt": "caso"
+    },
+    "fraud": {
+      "pt": "fraude",
+      "highlight": true
+    },
+    "finish": {
+      "pt": "terminar",
+      "forms": [
+        "finished"
+      ]
+    },
+    "ten": {
+      "pt": "dez"
+    },
+    "return": {
+      "pt": "voltar",
+      "forms": [
+        "returned"
+      ]
+    },
+    "sentence": {
+      "pt": "pena",
+      "forms": [
+        "sentences"
+      ]
+    },
+    "add": {
+      "pt": "acrescentar",
+      "forms": [
+        "added"
+      ]
+    },
+    "london": {
+      "pt": "Londres"
+    },
+    "spend": {
+      "pt": "passar (tempo)"
+    },
+    "christmas": {
+      "pt": "Natal"
+    },
+    "family": {
+      "pt": "família",
+      "forms": [
+        "families"
+      ]
+    },
+    "airport": {
+      "pt": "aeroporto"
+    },
+    "sentenced": {
+      "pt": "condenado",
+      "highlight": true
+    },
+    "allegation": {
+      "pt": "acusação",
+      "forms": [
+        "allegations"
+      ],
+      "highlight": true
+    },
+    "detain": {
+      "pt": "deter",
+      "forms": [
+        "detained"
+      ],
+      "highlight": true
+    },
+    "thank": {
+      "pt": "agradecer",
+      "forms": [
+        "thanked"
+      ]
+    },
+    "uk": {
+      "pt": "Reino Unido"
+    },
+    "foreign": {
+      "pt": "estrangeiro; de relações exteriores"
+    },
+    "secretary": {
+      "pt": "ministro; secretário"
+    },
+    "ed": {
+      "pt": "Ed"
+    },
+    "miliband": {
+      "pt": "Miliband, ministro das Relações Exteriores do Reino Unido"
+    },
+    "envoy": {
+      "pt": "enviado especial"
+    },
+    "alistair": {
+      "pt": "Alistair"
+    },
+    "burt": {
+      "pt": "Burt, enviado do governo britânico"
+    },
+    "arrive": {
+      "pt": "chegar",
+      "forms": [
+        "arrived"
+      ]
+    },
+    "heathrow": {
+      "pt": "Heathrow, aeroporto de Londres"
+    },
+    "saturday": {
+      "pt": "sábado"
+    },
+    "bill": {
+      "pt": "Bill"
+    },
+    "browder": {
+      "pt": "Browder, líder da campanha"
+    },
+    "disgraceful": {
+      "pt": "vergonhoso"
+    },
+    "miscarriage": {
+      "pt": "erro grave (de justiça)",
+      "highlight": true
+    },
+    "justice": {
+      "pt": "justiça"
+    },
+    "united": {
+      "pt": "unido"
+    },
+    "arab": {
+      "pt": "árabe"
+    },
+    "emirates": {
+      "pt": "Emirados"
+    },
+    "intervene": {
+      "pt": "intervir",
+      "forms": [
+        "intervened"
+      ],
+      "highlight": true
+    },
+    "partner": {
+      "pt": "sócio"
+    },
+    "original": {
+      "pt": "original"
+    },
+    "authority": {
+      "pt": "autoridade",
+      "forms": [
+        "authorities"
+      ]
+    },
+    "extend": {
+      "pt": "prolongar",
+      "forms": [
+        "extended"
+      ],
+      "highlight": true
+    },
+    "detention": {
+      "pt": "detenção"
+    },
+    "reportedly": {
+      "pt": "segundo relatos"
+    },
+    "emirati": {
+      "pt": "dos Emirados"
+    },
+    "pass": {
+      "pt": "aprovar",
+      "forms": [
+        "passed"
+      ]
+    },
+    "global": {
+      "pt": "global"
+    },
+    "magnitsky": {
+      "pt": "Magnitsky, nome de uma lei de direitos humanos"
+    },
+    "credit": {
+      "pt": "dar crédito",
+      "forms": [
+        "credited"
+      ]
+    },
+    "special": {
+      "pt": "especial"
+    },
+    "hope": {
+      "pt": "esperança"
+    },
+    "land": {
+      "pt": "pousar",
+      "forms": [
+        "landed"
+      ]
+    },
+    "evening": {
+      "pt": "noite"
+    },
+    "head": {
+      "pt": "chefe"
+    },
+    "sir": {
+      "pt": "Sir, título britânico"
+    },
+    "priority": {
+      "pt": "prioridade"
+    },
+    "office": {
+      "pt": "escritório"
+    },
+    "personally": {
+      "pt": "pessoalmente"
+    },
+    "moved": {
+      "pt": "comovido"
+    },
+    "deeply": {
+      "pt": "profundamente"
+    },
+    "made": {
+      "pt": "feito"
+    }
+  }
+}

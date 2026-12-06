@@ -1,0 +1,385 @@
+{
+  "id": "2026-12-06-nvidia-tech-selloff-ai-fears",
+  "date": "2026-12-06",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-04T21:00:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Nvidia shares fall a lot",
+      "text": "Shares of Nvidia fell almost 8% on Friday. US stocks also went down. Investors are afraid that the AI boom may not last. Nvidia said it will send an important report late. The company is checking a problem with its boss, Jensen Huang. A report said OpenAI missed a sales goal. Other chip companies also lost value."
+    },
+    "2": {
+      "title": "Nvidia falls as AI worries grow",
+      "text": "Nvidia shares fell nearly 8% on Friday, and US stocks lost ground. Investors are worried about how long the AI boom can last. The Nasdaq closed down 2.4% and the S&P 500 fell about 1.5%.\n\nA newspaper said OpenAI missed an internal sales goal. Nvidia also said it would file its quarterly report late because its board is investigating its boss, Jensen Huang, and possible export rule violations. AMD fell 8% and Intel fell more than 7%. Investors moved money to safer sectors, and Walmart rose almost 2%. Experts said investors are nervous about the future."
+    },
+    "3": {
+      "title": "Nvidia tumbles and US markets slide on AI concerns",
+      "text": "Nvidia shares tumbled and the broader US market lost ground on Friday as fears grew about the sustainability of the AI boom. The tech-heavy Nasdaq closed down 2.4% and the S&P 500 ended down about 1.5%. Nvidia fell almost 9% in the morning and closed nearly 8% lower.\n\nThe Wall Street Journal reported, in a story the BBC could not confirm, that OpenAI missed an internal revenue target. Nvidia also confirmed it would file its quarterly report late, citing a board investigation into chief executive Jensen Huang's affair with Alice Huang and into possible export control violations. AMD fell 8%, Intel more than 7%, and the neocloud firms Coreweave and Nebius fell about 12%.\n\nKathleen Brooks of XTB said AI is a long-term investment and not a get-rich-quick scheme. Rate hike fears pushed investors toward defensive sectors, and Walmart rose nearly 2%. In Asia, Japan's Nikkei fell 2.7% and South Korea's Kospi fell 5%."
+    }
+  },
+  "glossary": {
+    "ai": {
+      "pt": "inteligência artificial (IA)"
+    },
+    "target": {
+      "pt": "alvo",
+      "forms": [
+        "targets"
+      ],
+      "highlight": true
+    },
+    "report": {
+      "pt": "relatório; relatar",
+      "forms": [
+        "reports",
+        "reported"
+      ]
+    },
+    "confirm": {
+      "pt": "confirmar",
+      "forms": [
+        "confirmed"
+      ]
+    },
+    "file": {
+      "pt": "arquivo; entregar",
+      "forms": [
+        "files"
+      ]
+    },
+    "check": {
+      "pt": "verificar",
+      "forms": [
+        "checking"
+      ]
+    },
+    "possible": {
+      "pt": "possível"
+    },
+    "nvidia": {
+      "pt": "Nvidia, empresa de chips"
+    },
+    "share": {
+      "pt": "ação (de empresa)",
+      "forms": [
+        "shares"
+      ]
+    },
+    "friday": {
+      "pt": "sexta-feira"
+    },
+    "stock": {
+      "pt": "ação (de empresa)",
+      "forms": [
+        "stocks"
+      ]
+    },
+    "investor": {
+      "pt": "investidor",
+      "forms": [
+        "investors"
+      ]
+    },
+    "afraid": {
+      "pt": "com medo"
+    },
+    "boom": {
+      "pt": "boom; alta forte",
+      "highlight": true
+    },
+    "late": {
+      "pt": "atrasado"
+    },
+    "boss": {
+      "pt": "chefe"
+    },
+    "jensen": {
+      "pt": "Jensen"
+    },
+    "huang": {
+      "pt": "Huang, presidente da Nvidia",
+      "forms": [
+        "huang's"
+      ]
+    },
+    "openai": {
+      "pt": "OpenAI, empresa de IA"
+    },
+    "miss": {
+      "pt": "perder; não atingir",
+      "forms": [
+        "missed"
+      ],
+      "highlight": true
+    },
+    "sales": {
+      "pt": "vendas"
+    },
+    "goal": {
+      "pt": "meta"
+    },
+    "chip": {
+      "pt": "chip"
+    },
+    "value": {
+      "pt": "valor"
+    },
+    "worry": {
+      "pt": "preocupação",
+      "forms": [
+        "worries"
+      ]
+    },
+    "nearly": {
+      "pt": "quase"
+    },
+    "ground": {
+      "pt": "chão; terreno"
+    },
+    "worried": {
+      "pt": "preocupado"
+    },
+    "nasdaq": {
+      "pt": "Nasdaq, bolsa de tecnologia dos EUA"
+    },
+    "s": {
+      "pt": "S"
+    },
+    "p": {
+      "pt": "P"
+    },
+    "internal": {
+      "pt": "interno"
+    },
+    "quarterly": {
+      "pt": "trimestral"
+    },
+    "board": {
+      "pt": "conselho"
+    },
+    "investigate": {
+      "pt": "investigar",
+      "forms": [
+        "investigating"
+      ]
+    },
+    "export": {
+      "pt": "exportação"
+    },
+    "rule": {
+      "pt": "regra"
+    },
+    "violation": {
+      "pt": "violação",
+      "forms": [
+        "violations"
+      ]
+    },
+    "amd": {
+      "pt": "AMD, empresa de chips"
+    },
+    "intel": {
+      "pt": "Intel, empresa de chips"
+    },
+    "safer": {
+      "pt": "mais seguro"
+    },
+    "sector": {
+      "pt": "setor",
+      "forms": [
+        "sectors"
+      ]
+    },
+    "walmart": {
+      "pt": "Walmart, rede de lojas dos EUA"
+    },
+    "rise": {
+      "pt": "subir",
+      "forms": [
+        "rose"
+      ]
+    },
+    "tumble": {
+      "pt": "despencar",
+      "forms": [
+        "tumbles",
+        "tumbled"
+      ],
+      "highlight": true
+    },
+    "market": {
+      "pt": "mercado",
+      "forms": [
+        "markets"
+      ]
+    },
+    "slide": {
+      "pt": "cair",
+      "highlight": true
+    },
+    "concern": {
+      "pt": "preocupação",
+      "forms": [
+        "concerns"
+      ]
+    },
+    "broader": {
+      "pt": "mais amplo"
+    },
+    "fear": {
+      "pt": "medo",
+      "forms": [
+        "fears"
+      ]
+    },
+    "sustainability": {
+      "pt": "capacidade de durar"
+    },
+    "tech": {
+      "pt": "tecnologia"
+    },
+    "heavy": {
+      "pt": "pesado"
+    },
+    "morning": {
+      "pt": "manhã"
+    },
+    "wall": {
+      "pt": "muro"
+    },
+    "street": {
+      "pt": "rua"
+    },
+    "journal": {
+      "pt": "jornal"
+    },
+    "bbc": {
+      "pt": "BBC, emissora de notícias do Reino Unido"
+    },
+    "revenue": {
+      "pt": "receita"
+    },
+    "citing": {
+      "pt": "citando"
+    },
+    "investigation": {
+      "pt": "investigação"
+    },
+    "chief": {
+      "pt": "chefe"
+    },
+    "executive": {
+      "pt": "executivo"
+    },
+    "affair": {
+      "pt": "caso amoroso"
+    },
+    "alice": {
+      "pt": "Alice"
+    },
+    "neocloud": {
+      "pt": "empresa de nuvem para IA"
+    },
+    "firm": {
+      "pt": "empresa",
+      "forms": [
+        "firms"
+      ]
+    },
+    "coreweave": {
+      "pt": "CoreWeave, empresa de nuvem para IA"
+    },
+    "nebius": {
+      "pt": "Nebius, empresa de nuvem para IA"
+    },
+    "kathleen": {
+      "pt": "Kathleen"
+    },
+    "brooks": {
+      "pt": "Brooks, analista da XTB"
+    },
+    "xtb": {
+      "pt": "XTB, corretora"
+    },
+    "term": {
+      "pt": "prazo"
+    },
+    "investment": {
+      "pt": "investimento"
+    },
+    "rich": {
+      "pt": "rico"
+    },
+    "quick": {
+      "pt": "rápido"
+    },
+    "scheme": {
+      "pt": "esquema"
+    },
+    "rate": {
+      "pt": "taxa",
+      "forms": [
+        "rates"
+      ]
+    },
+    "hike": {
+      "pt": "aumento",
+      "highlight": true
+    },
+    "push": {
+      "pt": "empurrar",
+      "forms": [
+        "pushed"
+      ]
+    },
+    "toward": {
+      "pt": "em direção a"
+    },
+    "defensive": {
+      "pt": "defensivo"
+    },
+    "asia": {
+      "pt": "Ásia"
+    },
+    "japan": {
+      "pt": "Japão",
+      "forms": [
+        "japan's"
+      ]
+    },
+    "nikkei": {
+      "pt": "Nikkei, índice da bolsa do Japão"
+    },
+    "south": {
+      "pt": "sul"
+    },
+    "korea": {
+      "pt": "Coreia",
+      "forms": [
+        "korea's"
+      ]
+    },
+    "kospi": {
+      "pt": "Kospi, índice da bolsa da Coreia do Sul"
+    },
+    "expert": {
+      "pt": "especialista",
+      "forms": [
+        "experts"
+      ]
+    },
+    "nervous": {
+      "pt": "nervoso"
+    },
+    "future": {
+      "pt": "futuro"
+    },
+    "moved": {
+      "pt": "comovido"
+    }
+  }
+}

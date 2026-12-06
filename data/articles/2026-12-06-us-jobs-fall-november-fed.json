@@ -1,0 +1,302 @@
+{
+  "id": "2026-12-06-us-jobs-fall-november-fed",
+  "date": "2026-12-06",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-04T14:00:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "The US loses jobs in November",
+      "text": "The US lost 6,000 jobs in November. Experts expected 90,000 new jobs. But the unemployment rate went down to 4%. The numbers for September and October were also lower than before. Next week, the Fed will meet. Many people think it will raise interest rates. The new data makes the choice harder."
+    },
+    "2": {
+      "title": "A surprise fall in US jobs before the Fed meeting",
+      "text": "The US unexpectedly lost 6,000 jobs in November. Economists had expected 90,000 new jobs. The unemployment rate fell from 4.1% to 4%. Jobs grew in health care and manufacturing, but they fell in transportation, warehousing and retail.\n\nThe government also said September and October had 78,000 fewer jobs than first reported. Next week the Federal Reserve is expected to raise interest rates. Experts said the data makes the picture more complicated. Pay grew 3% in a year, but inflation is 3.7%, so wages are not keeping up with prices. This is one more reason why the Fed may feel less sure about its plan."
+    },
+    "3": {
+      "title": "Surprise fall of 6,000 US jobs in November ahead of Fed decision",
+      "text": "The US unexpectedly shed 6,000 jobs in November, while the unemployment rate fell to 4%, according to new data. Economists polled by Bloomberg and Reuters had expected 90,000 jobs to be added. Health care and manufacturing added jobs, while transportation, warehousing and retail lost them.\n\nExperts said the report complicates the outlook before next week's Federal Reserve meeting, where a rate rise is widely expected. The downward revision of 78,000 jobs for September and October was a concern. Kit Rees of Quilter said the data would still leave the Fed likely to raise rates, but would give some members pause. She said hiring was on hold, and so were layoffs.\n\nAverage hourly earnings rose 3% over 12 months, while inflation is 3.7%, so pay is not keeping pace with prices. James Bentley of Financial Markets Online said this could make the Fed less eager to raise rates. Michael Field of Morningstar said any increase would need to be done carefully."
+    }
+  },
+  "glossary": {
+    "data": {
+      "pt": "dados"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "federal": {
+      "pt": "federal"
+    },
+    "report": {
+      "pt": "relatório; relatar",
+      "forms": [
+        "reports",
+        "reported"
+      ]
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "s": {
+      "pt": "S"
+    },
+    "rise": {
+      "pt": "subir",
+      "forms": [
+        "rose"
+      ]
+    },
+    "market": {
+      "pt": "mercado",
+      "forms": [
+        "markets"
+      ]
+    },
+    "concern": {
+      "pt": "preocupação",
+      "forms": [
+        "concerns"
+      ]
+    },
+    "rate": {
+      "pt": "taxa",
+      "forms": [
+        "rates"
+      ]
+    },
+    "job": {
+      "pt": "emprego",
+      "forms": [
+        "jobs"
+      ]
+    },
+    "expert": {
+      "pt": "especialista",
+      "forms": [
+        "experts"
+      ]
+    },
+    "expect": {
+      "pt": "esperar",
+      "forms": [
+        "expected"
+      ]
+    },
+    "unemployment": {
+      "pt": "desemprego",
+      "highlight": true
+    },
+    "september": {
+      "pt": "setembro"
+    },
+    "fed": {
+      "pt": "Fed, banco central dos EUA"
+    },
+    "raise": {
+      "pt": "aumentar",
+      "highlight": true
+    },
+    "interest": {
+      "pt": "juros"
+    },
+    "choice": {
+      "pt": "escolha"
+    },
+    "harder": {
+      "pt": "mais difícil"
+    },
+    "surprise": {
+      "pt": "surpresa",
+      "highlight": true
+    },
+    "unexpectedly": {
+      "pt": "de forma inesperada"
+    },
+    "economist": {
+      "pt": "economista",
+      "forms": [
+        "economists"
+      ],
+      "highlight": true
+    },
+    "health": {
+      "pt": "saúde"
+    },
+    "care": {
+      "pt": "cuidado"
+    },
+    "manufacturing": {
+      "pt": "indústria"
+    },
+    "transportation": {
+      "pt": "transporte"
+    },
+    "warehousing": {
+      "pt": "armazenagem"
+    },
+    "retail": {
+      "pt": "varejo"
+    },
+    "fewer": {
+      "pt": "menos"
+    },
+    "reserve": {
+      "pt": "reserva"
+    },
+    "picture": {
+      "pt": "quadro; imagem"
+    },
+    "complicated": {
+      "pt": "complicado"
+    },
+    "inflation": {
+      "pt": "inflação",
+      "highlight": true
+    },
+    "wage": {
+      "pt": "salário",
+      "forms": [
+        "wages"
+      ],
+      "highlight": true
+    },
+    "ahead": {
+      "pt": "à frente"
+    },
+    "decision": {
+      "pt": "decisão"
+    },
+    "shed": {
+      "pt": "perder; soltar"
+    },
+    "according": {
+      "pt": "de acordo com"
+    },
+    "poll": {
+      "pt": "pesquisar",
+      "forms": [
+        "polled"
+      ]
+    },
+    "bloomberg": {
+      "pt": "Bloomberg, agência de notícias"
+    },
+    "reuters": {
+      "pt": "Reuters, agência de notícias"
+    },
+    "complicate": {
+      "pt": "complicar",
+      "forms": [
+        "complicates"
+      ]
+    },
+    "outlook": {
+      "pt": "perspectiva"
+    },
+    "widely": {
+      "pt": "amplamente"
+    },
+    "downward": {
+      "pt": "para baixo"
+    },
+    "revision": {
+      "pt": "revisão"
+    },
+    "kit": {
+      "pt": "Kit"
+    },
+    "rees": {
+      "pt": "Rees, estrategista da Quilter"
+    },
+    "quilter": {
+      "pt": "Quilter, empresa de investimentos"
+    },
+    "likely": {
+      "pt": "provável"
+    },
+    "pause": {
+      "pt": "pausa"
+    },
+    "hiring": {
+      "pt": "contratação",
+      "highlight": true
+    },
+    "hold": {
+      "pt": "segurar; manter",
+      "forms": [
+        "held"
+      ]
+    },
+    "layoff": {
+      "pt": "demissão em massa",
+      "forms": [
+        "layoffs"
+      ],
+      "highlight": true
+    },
+    "average": {
+      "pt": "média"
+    },
+    "hourly": {
+      "pt": "por hora"
+    },
+    "earnings": {
+      "pt": "ganhos"
+    },
+    "pace": {
+      "pt": "ritmo"
+    },
+    "james": {
+      "pt": "James"
+    },
+    "bentley": {
+      "pt": "Bentley, diretor da Financial Markets Online"
+    },
+    "financial": {
+      "pt": "financeiro"
+    },
+    "eager": {
+      "pt": "ansioso"
+    },
+    "michael": {
+      "pt": "Michael"
+    },
+    "field": {
+      "pt": "Field, estrategista da Morningstar"
+    },
+    "morningstar": {
+      "pt": "Morningstar, empresa de análise"
+    },
+    "increase": {
+      "pt": "aumento"
+    },
+    "carefully": {
+      "pt": "com cuidado"
+    },
+    "add": {
+      "pt": "acrescentar",
+      "forms": [
+        "added"
+      ]
+    },
+    "sure": {
+      "pt": "seguro; certo"
+    },
+    "plan": {
+      "pt": "plano"
+    },
+    "meet": {
+      "pt": "encontrar"
+    },
+    "reason": {
+      "pt": "razão"
+    },
+    "feel": {
+      "pt": "sentir"
+    }
+  }
+}

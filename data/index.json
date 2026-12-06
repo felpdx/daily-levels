@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-06-fbi-autonomous-ai-attacks",
+      "date": "2026-12-06",
+      "topic": "hacking",
+      "title": "The FBI warns about AI hackers",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-06-veeam-openemr-exploited",
+      "date": "2026-12-06",
+      "topic": "hacking",
+      "title": "Hackers attack Veeam and OpenEMR",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-06-nvidia-tech-selloff-ai-fears",
+      "date": "2026-12-06",
+      "topic": "bolsa",
+      "title": "Nvidia shares fall a lot",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-06-us-jobs-fall-november-fed",
+      "date": "2026-12-06",
+      "topic": "bolsa",
+      "title": "The US loses jobs in November",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-06-british-men-freed-dubai",
+      "date": "2026-12-06",
+      "topic": "mundo",
+      "title": "Two British men leave a Dubai prison",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-05-shadowcloud-github-commands",
       "date": "2026-12-05",
       "topic": "hacking",

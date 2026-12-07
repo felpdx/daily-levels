@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-07-exchange-owa-zero-day",
+      "date": "2026-12-07",
+      "topic": "hacking",
+      "title": "Hackers attack a Microsoft email system",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-07-patchwork-badnews-espionage",
+      "date": "2026-12-07",
+      "topic": "hacking",
+      "title": "Spy hackers attack Pakistan",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-07-argentina-recession-poverty",
+      "date": "2026-12-07",
+      "topic": "bolsa",
+      "title": "Argentina is in a recession",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-07-wall-street-23-hour-trading",
+      "date": "2026-12-07",
+      "topic": "bolsa",
+      "title": "Wall Street trades almost all day",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-07-eisenkot-israel-government",
+      "date": "2026-12-07",
+      "topic": "mundo",
+      "title": "Eisenkot wants to lead Israel",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-06-fbi-autonomous-ai-attacks",
       "date": "2026-12-06",
       "topic": "hacking",

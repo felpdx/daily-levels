@@ -1,0 +1,335 @@
+{
+  "id": "2026-12-07-patchwork-badnews-espionage",
+  "date": "2026-12-07",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "publishedAt": "2026-12-07T08:28:10Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Spy hackers attack Pakistan",
+      "text": "Researchers found a spy group called Patchwork. The group is linked to India. It attacks government offices and phone companies in Pakistan. It also attacks groups in China and Sri Lanka. The hackers send emails with a hidden file. The file installs a tool called BADNEWS. The tool steals information."
+    },
+    "2": {
+      "title": "Patchwork hackers spy on Pakistan and other countries",
+      "text": "Researchers say a spy group called Patchwork is behind several new attacks. The group is linked to India. Group-IB, a security company, wrote the report. Most targets are government offices, phone companies and internet providers in Pakistan. Some targets are in China and Sri Lanka.\n\nThe hackers send emails from real mailboxes they already control. The emails look like normal work messages and carry a protected file. When a user opens it, a tool called BADNEWS is installed. It can take screenshots, record keys and run commands.\n\nGroup-IB also found two open folders of the hackers. They contained lists of passwords the group wanted to try."
+    },
+    "3": {
+      "title": "Patchwork hackers use BADNEWS backdoor in espionage campaigns",
+      "text": "Researchers have disclosed several espionage campaigns by Patchwork, a threat actor linked to India. According to a report by Group-IB, the targets are mainly government bodies, telecommunications companies and internet service providers in Pakistan, with other victims in China and Sri Lanka.\n\nThe attacks begin with phishing emails sent from compromised mailboxes of real organizations. The messages look like routine business mail and carry a password-protected archive. Inside is a malicious shortcut file that shows a decoy document while it quietly installs BADNEWS, a backdoor used only by Patchwork since 2015. One decoy was a genuine internal report about fiber outages at Zong, a Pakistani mobile operator owned by China Mobile.\n\nOnce active, BADNEWS contacts a control server, runs commands, uploads files, takes screenshots and logs keystrokes. Group-IB's findings come from two exposed Patchwork workspaces. They held password lists for guessing mailbox logins and scripts for attacks on webmail, SSH and public-facing systems."
+    }
+  },
+  "glossary": {
+    "patchwork": {
+      "pt": "Patchwork, grupo de espionagem ligado à Índia"
+    },
+    "group-ib": {
+      "pt": "Group-IB, empresa de segurança"
+    },
+    "badnews": {
+      "pt": "BADNEWS, programa espião"
+    },
+    "zong": {
+      "pt": "Zong, operadora de celular do Paquistão"
+    },
+    "pakistan": {
+      "pt": "Paquistão"
+    },
+    "china": {
+      "pt": "China"
+    },
+    "india": {
+      "pt": "Índia"
+    },
+    "sri": {
+      "pt": "Sri Lanka"
+    },
+    "lanka": {
+      "pt": "Sri Lanka"
+    },
+    "pakistani": {
+      "pt": "paquistanês"
+    },
+    "according": {
+      "pt": "de acordo com"
+    },
+    "active": {
+      "pt": "ativo"
+    },
+    "actor": {
+      "pt": "agente; autor"
+    },
+    "archive": {
+      "pt": "arquivo compactado"
+    },
+    "attack": {
+      "pt": "ataque; atacar"
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "backdoor": {
+      "pt": "porta dos fundos (acesso secreto)",
+      "highlight": true
+    },
+    "bodies": {
+      "pt": "órgãos"
+    },
+    "campaigns": {
+      "pt": "campanhas"
+    },
+    "carry": {
+      "pt": "levar; carregar"
+    },
+    "commands": {
+      "pt": "comandos"
+    },
+    "compromised": {
+      "pt": "invadido",
+      "highlight": true
+    },
+    "contacts": {
+      "pt": "contata"
+    },
+    "contained": {
+      "pt": "continham"
+    },
+    "decoy": {
+      "pt": "isca",
+      "highlight": true
+    },
+    "disclosed": {
+      "pt": "revelaram"
+    },
+    "document": {
+      "pt": "documento"
+    },
+    "emails": {
+      "pt": "e-mails"
+    },
+    "espionage": {
+      "pt": "espionagem",
+      "highlight": true
+    },
+    "exposed": {
+      "pt": "exposto"
+    },
+    "facing": {
+      "pt": "voltado para"
+    },
+    "fiber": {
+      "pt": "fibra óptica"
+    },
+    "file": {
+      "pt": "arquivo"
+    },
+    "files": {
+      "pt": "arquivos"
+    },
+    "findings": {
+      "pt": "descobertas"
+    },
+    "folders": {
+      "pt": "pastas"
+    },
+    "genuine": {
+      "pt": "verdadeiro"
+    },
+    "guessing": {
+      "pt": "adivinhar"
+    },
+    "hackers": {
+      "pt": "hackers, invasores de computadores"
+    },
+    "held": {
+      "pt": "tinham"
+    },
+    "hidden": {
+      "pt": "escondido"
+    },
+    "ib": {
+      "pt": "IB (parte de Group-IB)"
+    },
+    "ib's": {
+      "pt": "do Group-IB"
+    },
+    "information": {
+      "pt": "informação"
+    },
+    "inside": {
+      "pt": "dentro"
+    },
+    "installed": {
+      "pt": "instalado"
+    },
+    "installs": {
+      "pt": "instala"
+    },
+    "internal": {
+      "pt": "interno"
+    },
+    "internet": {
+      "pt": "internet"
+    },
+    "keys": {
+      "pt": "teclas"
+    },
+    "keystrokes": {
+      "pt": "teclas digitadas"
+    },
+    "linked": {
+      "pt": "ligado"
+    },
+    "lists": {
+      "pt": "listas"
+    },
+    "logins": {
+      "pt": "acessos com senha"
+    },
+    "logs": {
+      "pt": "registra"
+    },
+    "mail": {
+      "pt": "e-mail"
+    },
+    "mailbox": {
+      "pt": "caixa de e-mail"
+    },
+    "mailboxes": {
+      "pt": "caixas de e-mail"
+    },
+    "malicious": {
+      "pt": "malicioso",
+      "highlight": true
+    },
+    "messages": {
+      "pt": "mensagens"
+    },
+    "mobile": {
+      "pt": "celular"
+    },
+    "normal": {
+      "pt": "normal"
+    },
+    "offices": {
+      "pt": "escritórios; órgãos"
+    },
+    "open": {
+      "pt": "aberto"
+    },
+    "opens": {
+      "pt": "abre"
+    },
+    "operator": {
+      "pt": "operadora"
+    },
+    "organizations": {
+      "pt": "organizações"
+    },
+    "outages": {
+      "pt": "quedas de serviço"
+    },
+    "owned": {
+      "pt": "que pertence a"
+    },
+    "password": {
+      "pt": "senha"
+    },
+    "passwords": {
+      "pt": "senhas"
+    },
+    "phishing": {
+      "pt": "golpe por e-mail (phishing)",
+      "highlight": true
+    },
+    "phone": {
+      "pt": "telefone"
+    },
+    "protected": {
+      "pt": "protegido"
+    },
+    "providers": {
+      "pt": "provedores"
+    },
+    "public": {
+      "pt": "público"
+    },
+    "quietly": {
+      "pt": "em silêncio"
+    },
+    "record": {
+      "pt": "gravar"
+    },
+    "report": {
+      "pt": "relatório"
+    },
+    "researchers": {
+      "pt": "pesquisadores"
+    },
+    "routine": {
+      "pt": "de rotina"
+    },
+    "screenshots": {
+      "pt": "capturas de tela"
+    },
+    "scripts": {
+      "pt": "scripts, programas curtos"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "server": {
+      "pt": "servidor"
+    },
+    "service": {
+      "pt": "serviço"
+    },
+    "several": {
+      "pt": "vários"
+    },
+    "shortcut": {
+      "pt": "atalho"
+    },
+    "spy": {
+      "pt": "espião"
+    },
+    "ssh": {
+      "pt": "SSH, acesso remoto seguro"
+    },
+    "steals": {
+      "pt": "rouba"
+    },
+    "systems": {
+      "pt": "sistemas"
+    },
+    "targets": {
+      "pt": "alvos"
+    },
+    "telecommunications": {
+      "pt": "telecomunicações"
+    },
+    "threat": {
+      "pt": "ameaça"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "uploads": {
+      "pt": "envia arquivos"
+    },
+    "user": {
+      "pt": "usuário"
+    },
+    "victims": {
+      "pt": "vítimas"
+    },
+    "webmail": {
+      "pt": "e-mail pelo navegador"
+    },
+    "workspaces": {
+      "pt": "pastas de trabalho; áreas de trabalho"
+    }
+  }
+}

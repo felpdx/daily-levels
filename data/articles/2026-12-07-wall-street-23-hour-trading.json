@@ -1,0 +1,267 @@
+{
+  "id": "2026-12-07-wall-street-23-hour-trading",
+  "date": "2026-12-07",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-07T04:25:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Wall Street trades almost all day",
+      "text": "Five US stock markets now open 23 hours a day. They work five days a week. Now investors in Asia can buy US shares during their own work day. Some experts like it. Dan Ives says it adds risk and fewer buyers at night. The normal day still starts at 09:30 in New York."
+    },
+    "2": {
+      "title": "Wall Street starts trading 23 hours a day",
+      "text": "Five US stock exchanges, including the Nasdaq, now let investors buy and sell shares 23 hours a day, five days a week. The new hours began on Sunday at 21:00 in New York. There is a one-hour break each evening.\n\nThe change helps investors in Tokyo, Shanghai, Seoul and Hong Kong, who can now trade US shares during their own work day. Supporters say more money will enter the market. Dan Ives of Yorkville Ives and Co told the BBC the change will add volatility, and he is not a fan.\n\nThe normal trading day, from 09:30 to 16:00, stays in place."
+    },
+    "3": {
+      "title": "Wall Street begins near-round-the-clock share trading",
+      "text": "Near-round-the-clock trading has begun on five US stock exchanges, including the Nasdaq. Investors can now buy and sell shares of some of the biggest companies 23 hours a day, five days a week. The new session started at 21:00 New York time on Sunday and runs until Friday evening, with a one-hour maintenance break every night. The main session, from 09:30 to 16:00, does not change.\n\nThe move should make it easier for investors in Tokyo, Shanghai, Seoul and Hong Kong to trade US shares during their own working day. NYSE president Lynn Martin said it would meet international demand and reduce volatility. Others are less sure. Dan Ives of Yorkville Ives and Co said it would add volatility and low liquidity at off hours, and that he is not a fan. Shoki Omori of Deutsche Bank said liquidity will improve, but it is unclear if investor behaviour will change.\n\nThe change comes after big swings in AI-related stocks. Nvidia shares were down as much as 2.7% on Monday morning."
+    }
+  },
+  "glossary": {
+    "nasdaq": {
+      "pt": "Nasdaq, bolsa de valores dos EUA"
+    },
+    "nyse": {
+      "pt": "NYSE, bolsa de Nova York"
+    },
+    "nvidia": {
+      "pt": "Nvidia, empresa de chips"
+    },
+    "tokyo": {
+      "pt": "Tóquio"
+    },
+    "shanghai": {
+      "pt": "Xangai"
+    },
+    "seoul": {
+      "pt": "Seul"
+    },
+    "hong": {
+      "pt": "Hong Kong"
+    },
+    "kong": {
+      "pt": "Hong Kong"
+    },
+    "yorkville": {
+      "pt": "Yorkville, empresa de investimentos"
+    },
+    "ives": {
+      "pt": "Dan Ives, analista de investimentos"
+    },
+    "dan": {
+      "pt": "Dan, nome de homem"
+    },
+    "lynn": {
+      "pt": "Lynn Martin, presidente da NYSE"
+    },
+    "martin": {
+      "pt": "Martin, sobrenome"
+    },
+    "shoki": {
+      "pt": "Shoki Omori, estrategista do Deutsche Bank"
+    },
+    "omori": {
+      "pt": "Omori, sobrenome"
+    },
+    "deutsche": {
+      "pt": "Deutsche Bank, banco alemão"
+    },
+    "bbc": {
+      "pt": "BBC, emissora britânica"
+    },
+    "add": {
+      "pt": "somar; acrescentar"
+    },
+    "adds": {
+      "pt": "acrescenta"
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "asia": {
+      "pt": "Ásia"
+    },
+    "bank": {
+      "pt": "banco"
+    },
+    "behaviour": {
+      "pt": "comportamento"
+    },
+    "break": {
+      "pt": "pausa"
+    },
+    "buyers": {
+      "pt": "compradores"
+    },
+    "clock": {
+      "pt": "relógio"
+    },
+    "co": {
+      "pt": "Co, abreviação de empresa"
+    },
+    "demand": {
+      "pt": "demanda"
+    },
+    "easier": {
+      "pt": "mais fácil"
+    },
+    "enter": {
+      "pt": "entrar"
+    },
+    "evening": {
+      "pt": "noite (início)"
+    },
+    "exchanges": {
+      "pt": "bolsas de valores"
+    },
+    "experts": {
+      "pt": "especialistas"
+    },
+    "fan": {
+      "pt": "fã"
+    },
+    "fewer": {
+      "pt": "menos"
+    },
+    "five": {
+      "pt": "cinco"
+    },
+    "friday": {
+      "pt": "sexta-feira"
+    },
+    "hour": {
+      "pt": "hora"
+    },
+    "hours": {
+      "pt": "horas"
+    },
+    "improve": {
+      "pt": "melhorar"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "international": {
+      "pt": "internacional"
+    },
+    "investor": {
+      "pt": "investidor"
+    },
+    "investors": {
+      "pt": "investidores",
+      "highlight": true
+    },
+    "let": {
+      "pt": "deixar"
+    },
+    "liquidity": {
+      "pt": "liquidez",
+      "highlight": true
+    },
+    "maintenance": {
+      "pt": "manutenção"
+    },
+    "market": {
+      "pt": "mercado"
+    },
+    "markets": {
+      "pt": "mercados"
+    },
+    "monday": {
+      "pt": "segunda-feira"
+    },
+    "morning": {
+      "pt": "manhã"
+    },
+    "near": {
+      "pt": "perto de"
+    },
+    "night": {
+      "pt": "noite"
+    },
+    "normal": {
+      "pt": "normal"
+    },
+    "open": {
+      "pt": "abrir; aberto"
+    },
+    "place": {
+      "pt": "lugar"
+    },
+    "reduce": {
+      "pt": "reduzir"
+    },
+    "related": {
+      "pt": "ligado a"
+    },
+    "risk": {
+      "pt": "risco",
+      "highlight": true
+    },
+    "round": {
+      "pt": "redondo"
+    },
+    "session": {
+      "pt": "sessão"
+    },
+    "share": {
+      "pt": "ação (da bolsa)",
+      "highlight": true
+    },
+    "shares": {
+      "pt": "ações",
+      "highlight": true
+    },
+    "stays": {
+      "pt": "continua"
+    },
+    "stock": {
+      "pt": "ação; bolsa"
+    },
+    "stocks": {
+      "pt": "ações"
+    },
+    "street": {
+      "pt": "rua"
+    },
+    "sunday": {
+      "pt": "domingo"
+    },
+    "supporters": {
+      "pt": "apoiadores"
+    },
+    "sure": {
+      "pt": "certo"
+    },
+    "swings": {
+      "pt": "oscilações",
+      "highlight": true
+    },
+    "trade": {
+      "pt": "negociar"
+    },
+    "trades": {
+      "pt": "negocia"
+    },
+    "trading": {
+      "pt": "negociação"
+    },
+    "unclear": {
+      "pt": "pouco claro"
+    },
+    "volatility": {
+      "pt": "volatilidade",
+      "highlight": true
+    },
+    "wall": {
+      "pt": "muro"
+    },
+    "york": {
+      "pt": "York (Nova York)"
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "id": "2026-12-07-eisenkot-israel-government",
+  "date": "2026-12-07",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-07T08:36:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Eisenkot wants to lead Israel",
+      "text": "Gadi Eisenkot is a leader of the opposition in Israel. He was a military chief. He says he can form a new government. He wants to replace Benjamin Netanyahu. He needs more votes in parliament. A vote must happen by 13 December. Netanyahu says the plan is bad for Israel."
+    },
+    "2": {
+      "title": "Eisenkot says he can form a government in Israel",
+      "text": "Gadi Eisenkot, an Israeli opposition leader and former military chief, says he is ready to form the next government. This puts him a step closer to replacing Benjamin Netanyahu as prime minister.\n\nIn October's election, Eisenkot's party and three other opposition parties won 48 seats. Likud and its allies won 53. But two Arab-led parties, with 19 seats, said they would support Eisenkot.\n\nHe has until 13 December to win a vote in parliament. Netanyahu says Eisenkot is choosing a weak government that depends on the enemies of the state."
+    },
+    "3": {
+      "title": "Eisenkot says he has formed a government to replace Netanyahu",
+      "text": "Israeli opposition leader Gadi Eisenkot says he is ready to form the next government, putting him a step closer to replacing Benjamin Netanyahu as prime minister. The former military chief, who leads the centrist Yashar party, said he had no choice but to form an emergency government before negotiating with other parties to widen his coalition.\n\nIn October's election, Yashar and three other opposition parties won 48 seats, against 53 for Likud and its far-right and ultra-Orthodox allies. President Isaac Herzog gave Eisenkot the first chance to form a government after Israel's two Arab-led parties, which won 19 seats, backed him. He now has until 13 December to win a confidence vote in parliament, and a vote is not expected before Thursday.\n\nNetanyahu said Eisenkot was consciously choosing a minority government controlled by enemies of the state. Eisenkot, 66, said talks with ultra-Orthodox parties had been constructive but had produced no agreement. He is new to politics and lost his son and two nephews in the Gaza war."
+    }
+  },
+  "glossary": {
+    "eisenkot": {
+      "pt": "Gadi Eisenkot, líder da oposição em Israel"
+    },
+    "gadi": {
+      "pt": "Gadi, nome de homem"
+    },
+    "israel": {
+      "pt": "Israel"
+    },
+    "israeli": {
+      "pt": "israelense"
+    },
+    "benjamin": {
+      "pt": "Benjamin, nome de homem"
+    },
+    "netanyahu": {
+      "pt": "Benjamin Netanyahu, primeiro-ministro de Israel"
+    },
+    "yashar": {
+      "pt": "Yashar, partido de Eisenkot"
+    },
+    "likud": {
+      "pt": "Likud, partido de Netanyahu"
+    },
+    "herzog": {
+      "pt": "Isaac Herzog, presidente de Israel"
+    },
+    "isaac": {
+      "pt": "Isaac, nome de homem"
+    },
+    "gaza": {
+      "pt": "Gaza, região em guerra"
+    },
+    "ultra-orthodox": {
+      "pt": "ultraortodoxo (religioso)"
+    },
+    "ultra": {
+      "pt": "ultra"
+    },
+    "orthodox": {
+      "pt": "ortodoxo"
+    },
+    "agreement": {
+      "pt": "acordo"
+    },
+    "allies": {
+      "pt": "aliados"
+    },
+    "arab": {
+      "pt": "árabe"
+    },
+    "backed": {
+      "pt": "apoiou"
+    },
+    "centrist": {
+      "pt": "de centro"
+    },
+    "chance": {
+      "pt": "chance"
+    },
+    "chief": {
+      "pt": "chefe"
+    },
+    "choice": {
+      "pt": "escolha"
+    },
+    "choosing": {
+      "pt": "escolhendo"
+    },
+    "coalition": {
+      "pt": "coalizão",
+      "highlight": true
+    },
+    "confidence": {
+      "pt": "confiança"
+    },
+    "consciously": {
+      "pt": "de propósito"
+    },
+    "constructive": {
+      "pt": "construtivo"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "depends": {
+      "pt": "depende"
+    },
+    "election": {
+      "pt": "eleição",
+      "highlight": true
+    },
+    "emergency": {
+      "pt": "emergência"
+    },
+    "enemies": {
+      "pt": "inimigos"
+    },
+    "expected": {
+      "pt": "esperado"
+    },
+    "form": {
+      "pt": "formar"
+    },
+    "formed": {
+      "pt": "formou"
+    },
+    "former": {
+      "pt": "ex-; antigo"
+    },
+    "leader": {
+      "pt": "líder",
+      "highlight": true
+    },
+    "military": {
+      "pt": "militar"
+    },
+    "minister": {
+      "pt": "ministro"
+    },
+    "minority": {
+      "pt": "minoria"
+    },
+    "negotiating": {
+      "pt": "negociando"
+    },
+    "nephews": {
+      "pt": "sobrinhos"
+    },
+    "october's": {
+      "pt": "de outubro"
+    },
+    "opposition": {
+      "pt": "oposição",
+      "highlight": true
+    },
+    "parliament": {
+      "pt": "parlamento",
+      "highlight": true
+    },
+    "parties": {
+      "pt": "partidos"
+    },
+    "party": {
+      "pt": "partido"
+    },
+    "politics": {
+      "pt": "política"
+    },
+    "prime": {
+      "pt": "principal"
+    },
+    "produced": {
+      "pt": "produziu"
+    },
+    "ready": {
+      "pt": "pronto"
+    },
+    "replace": {
+      "pt": "substituir",
+      "highlight": true
+    },
+    "replacing": {
+      "pt": "substituindo"
+    },
+    "seats": {
+      "pt": "cadeiras"
+    },
+    "son": {
+      "pt": "filho"
+    },
+    "state": {
+      "pt": "Estado"
+    },
+    "step": {
+      "pt": "passo"
+    },
+    "support": {
+      "pt": "apoio"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "thursday": {
+      "pt": "quinta-feira"
+    },
+    "vote": {
+      "pt": "voto; votação",
+      "highlight": true
+    },
+    "votes": {
+      "pt": "votos"
+    },
+    "war": {
+      "pt": "guerra"
+    },
+    "weak": {
+      "pt": "fraco"
+    },
+    "widen": {
+      "pt": "ampliar"
+    },
+    "win": {
+      "pt": "ganhar"
+    },
+    "won": {
+      "pt": "ganharam"
+    }
+  }
+}

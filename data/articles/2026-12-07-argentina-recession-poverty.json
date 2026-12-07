@@ -1,0 +1,269 @@
+{
+  "id": "2026-12-07-argentina-recession-poverty",
+  "date": "2026-12-07",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/07/one-in-three-argentines-is-poor-as-recession-widens-gap-between-macro-figures-and-households?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-07T02:28:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Argentina is in a recession",
+      "text": "Argentina is in a recession. Prices are lower than before, but they still rise. Prices went up 33% in one year. Many people are poor. The government says 32.3% of people are poor. A university group says 43%. President Milei says a balanced budget will bring trust and new money."
+    },
+    "2": {
+      "title": "Argentina's recession hurts families",
+      "text": "Argentina is in a recession, even though some big numbers are better after three years of Javier Milei's government. Inflation was above 200% a year before. Now prices still rise 33% a year. The government has no budget deficit, but the economy fell in the third quarter.\n\nOfficial data say 32.3% of people are poor. The Catholic University says 43%. Unemployment is 7.9%. Industry lost about 85,500 jobs between August 2023 and May 2026.\n\nEnergy and mining are growing fast. Milei says a balanced budget and lower inflation will bring trust and investment."
+    },
+    "3": {
+      "title": "Argentina's recession widens the gap between the numbers and households",
+      "text": "Argentina's economy is in a recession that is hitting households hard, even though key indicators improved after three years of adjustment under President Javier Milei. Inflation, once above 200% a year, has fallen, the fiscal deficit is gone and reserves are being rebuilt. Still, the economy entered a technical recession in the third quarter, and prices are rising 33% year on year.\n\nOfficial data show poverty at 32.3%, while the Catholic University's Social Debt Observatory puts it at 43%. Unemployment is 7.9%, and 45% of workers are in the informal economy. Industry, hurt by cheaper imports, lost about 85,500 registered jobs between August 2023 and May 2026.\n\nThe economy is moving at two speeds. Energy and mining are in a boom, with heavy investment planned. Meanwhile, a soup kitchen near Buenos Aires says it now serves meals only three times a week. A survey by Management&Fit found almost 50% of Argentines expect the country to be worse off next year. Milei argues that a balanced budget and lower inflation are essential to restore confidence and attract investment."
+    }
+  },
+  "glossary": {
+    "argentina": {
+      "pt": "Argentina"
+    },
+    "argentine": {
+      "pt": "argentino",
+      "forms": [
+        "argentines"
+      ]
+    },
+    "javier": {
+      "pt": "Javier, nome de homem"
+    },
+    "milei": {
+      "pt": "Milei, presidente da Argentina"
+    },
+    "catholic": {
+      "pt": "católico"
+    },
+    "management&fit": {
+      "pt": "Management&Fit, empresa de pesquisa"
+    },
+    "buenos": {
+      "pt": "Buenos Aires, capital da Argentina"
+    },
+    "aires": {
+      "pt": "Buenos Aires, capital da Argentina"
+    },
+    "mercopress": {
+      "pt": "MercoPress, site de notícias"
+    },
+    "above": {
+      "pt": "acima de"
+    },
+    "adjustment": {
+      "pt": "ajuste"
+    },
+    "argues": {
+      "pt": "defende"
+    },
+    "attract": {
+      "pt": "atrair",
+      "highlight": true
+    },
+    "august": {
+      "pt": "agosto"
+    },
+    "balanced": {
+      "pt": "equilibrado"
+    },
+    "boom": {
+      "pt": "forte crescimento"
+    },
+    "bring": {
+      "pt": "trazer"
+    },
+    "budget": {
+      "pt": "orçamento",
+      "highlight": true
+    },
+    "cheaper": {
+      "pt": "mais barato"
+    },
+    "confidence": {
+      "pt": "confiança",
+      "highlight": true
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "debt": {
+      "pt": "dívida"
+    },
+    "deficit": {
+      "pt": "déficit",
+      "highlight": true
+    },
+    "economy": {
+      "pt": "economia"
+    },
+    "energy": {
+      "pt": "energia"
+    },
+    "entered": {
+      "pt": "entrou"
+    },
+    "essential": {
+      "pt": "essencial"
+    },
+    "expect": {
+      "pt": "esperar"
+    },
+    "families": {
+      "pt": "famílias"
+    },
+    "fiscal": {
+      "pt": "fiscal (das contas públicas)"
+    },
+    "fit": {
+      "pt": "Fit (parte do nome da empresa)"
+    },
+    "gap": {
+      "pt": "distância; diferença"
+    },
+    "hard": {
+      "pt": "forte"
+    },
+    "heavy": {
+      "pt": "pesado"
+    },
+    "hitting": {
+      "pt": "atingindo"
+    },
+    "households": {
+      "pt": "famílias; lares"
+    },
+    "hurt": {
+      "pt": "prejudicado"
+    },
+    "hurts": {
+      "pt": "prejudica"
+    },
+    "imports": {
+      "pt": "importações"
+    },
+    "improved": {
+      "pt": "melhoraram"
+    },
+    "indicators": {
+      "pt": "indicadores"
+    },
+    "industry": {
+      "pt": "indústria"
+    },
+    "inflation": {
+      "pt": "inflação",
+      "highlight": true
+    },
+    "informal": {
+      "pt": "informal"
+    },
+    "investment": {
+      "pt": "investimento"
+    },
+    "jobs": {
+      "pt": "empregos"
+    },
+    "key": {
+      "pt": "principal"
+    },
+    "kitchen": {
+      "pt": "cozinha"
+    },
+    "management": {
+      "pt": "Management (parte do nome da empresa)"
+    },
+    "meals": {
+      "pt": "refeições"
+    },
+    "meanwhile": {
+      "pt": "enquanto isso"
+    },
+    "mining": {
+      "pt": "mineração"
+    },
+    "near": {
+      "pt": "perto de"
+    },
+    "observatory": {
+      "pt": "observatório"
+    },
+    "official": {
+      "pt": "oficial"
+    },
+    "poor": {
+      "pt": "pobre"
+    },
+    "poverty": {
+      "pt": "pobreza"
+    },
+    "quarter": {
+      "pt": "trimestre"
+    },
+    "rebuilt": {
+      "pt": "reconstruídas"
+    },
+    "recession": {
+      "pt": "recessão",
+      "highlight": true
+    },
+    "registered": {
+      "pt": "com carteira assinada"
+    },
+    "reserves": {
+      "pt": "reservas"
+    },
+    "restore": {
+      "pt": "restaurar"
+    },
+    "rise": {
+      "pt": "subir"
+    },
+    "rising": {
+      "pt": "subindo"
+    },
+    "serves": {
+      "pt": "serve"
+    },
+    "social": {
+      "pt": "social"
+    },
+    "soup": {
+      "pt": "sopa"
+    },
+    "speeds": {
+      "pt": "velocidades"
+    },
+    "survey": {
+      "pt": "pesquisa"
+    },
+    "technical": {
+      "pt": "técnico"
+    },
+    "though": {
+      "pt": "embora"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "trust": {
+      "pt": "confiança"
+    },
+    "unemployment": {
+      "pt": "desemprego"
+    },
+    "university": {
+      "pt": "universidade"
+    },
+    "university's": {
+      "pt": "da universidade"
+    },
+    "widens": {
+      "pt": "aumenta"
+    }
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "id": "2026-12-07-exchange-owa-zero-day",
+  "date": "2026-12-07",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "publishedAt": "2026-12-07T06:16:21Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Hackers attack a Microsoft email system",
+      "text": "Hackers are attacking a Microsoft email system. It is called Exchange Server. The problem is in the web mail page. A bad email can run code when a user opens it. Microsoft has no fix yet. The company turned on a temporary shield. Old versions, Exchange 2016 and 2019, will not get a fix."
+    },
+    "2": {
+      "title": "New Exchange flaw is under attack",
+      "text": "Microsoft said on Sunday that hackers are using a new flaw in Outlook Web Access, the web mail page of Exchange Server. A special email can run bad code in the reader's browser when the message is opened.\n\nThe flaw has the code CVE-2026-145693. Microsoft has no patch yet, and it did not say when one will come. It turned on again a temporary shield that it first used in May. Exchange Online is not affected.\n\nExchange 2016 and 2019 will not get a fix, because Microsoft no longer supports them. Microsoft has not said who is behind the attacks."
+    },
+    "3": {
+      "title": "Microsoft warns of new Exchange zero-day under attack",
+      "text": "Microsoft said on Sunday that attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Exchange Server. The flaw, tracked as CVE-2026-145693, has a severity score of 9.3 and affects Exchange Server Subscription Edition at every update level. Exchange Online is not affected.\n\nA specially crafted email can run malicious JavaScript inside the reader's webmail session once the message is opened. Script running there can read or send mail as the victim. There is no permanent patch yet, and Microsoft gave no date for one. Instead, it re-enabled a temporary mitigation it first used for a similar flaw in May. Servers running the June 2026 update or later can receive it automatically, but administrators who blocked or removed it after the July update must check their systems.\n\nExchange Server 2016 and 2019 will not get a fix at all, since both are out of support. Microsoft advises treating them as permanently vulnerable. The company has not named victims or a culprit. Researchers at Proofpoint reported the flaw."
+    }
+  },
+  "glossary": {
+    "exchange": {
+      "pt": "Exchange, programa de e-mail da Microsoft"
+    },
+    "microsoft": {
+      "pt": "Microsoft, empresa de tecnologia"
+    },
+    "outlook": {
+      "pt": "Outlook, programa de e-mail da Microsoft"
+    },
+    "proofpoint": {
+      "pt": "Proofpoint, empresa de segurança"
+    },
+    "access": {
+      "pt": "acesso"
+    },
+    "administrators": {
+      "pt": "administradores"
+    },
+    "advises": {
+      "pt": "aconselha"
+    },
+    "affected": {
+      "pt": "afetado"
+    },
+    "affects": {
+      "pt": "afeta"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "attackers": {
+      "pt": "atacantes"
+    },
+    "attacking": {
+      "pt": "atacando"
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "automatically": {
+      "pt": "automaticamente"
+    },
+    "blocked": {
+      "pt": "bloqueado"
+    },
+    "browser": {
+      "pt": "navegador"
+    },
+    "check": {
+      "pt": "verificar"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "crafted": {
+      "pt": "feito sob medida"
+    },
+    "culprit": {
+      "pt": "culpado"
+    },
+    "date": {
+      "pt": "data"
+    },
+    "edition": {
+      "pt": "edição"
+    },
+    "email": {
+      "pt": "e-mail"
+    },
+    "enabled": {
+      "pt": "ativado"
+    },
+    "exploiting": {
+      "pt": "explorando"
+    },
+    "fix": {
+      "pt": "correção; consertar",
+      "highlight": true
+    },
+    "flaw": {
+      "pt": "falha",
+      "highlight": true
+    },
+    "hackers": {
+      "pt": "hackers, invasores de computadores"
+    },
+    "inside": {
+      "pt": "dentro"
+    },
+    "instead": {
+      "pt": "em vez disso"
+    },
+    "interface": {
+      "pt": "interface"
+    },
+    "javascript": {
+      "pt": "JavaScript, linguagem de programação"
+    },
+    "july": {
+      "pt": "julho"
+    },
+    "june": {
+      "pt": "junho"
+    },
+    "level": {
+      "pt": "nível"
+    },
+    "mail": {
+      "pt": "e-mail"
+    },
+    "malicious": {
+      "pt": "malicioso",
+      "highlight": true
+    },
+    "message": {
+      "pt": "mensagem"
+    },
+    "mitigation": {
+      "pt": "medida de proteção",
+      "highlight": true
+    },
+    "opened": {
+      "pt": "aberto"
+    },
+    "opens": {
+      "pt": "abre"
+    },
+    "page": {
+      "pt": "página"
+    },
+    "patch": {
+      "pt": "correção de segurança",
+      "highlight": true
+    },
+    "permanent": {
+      "pt": "permanente"
+    },
+    "permanently": {
+      "pt": "para sempre"
+    },
+    "premises": {
+      "pt": "local (servidores da própria empresa)"
+    },
+    "previously": {
+      "pt": "antes"
+    },
+    "re": {
+      "pt": "de novo"
+    },
+    "reader's": {
+      "pt": "do leitor"
+    },
+    "receive": {
+      "pt": "receber"
+    },
+    "removed": {
+      "pt": "removido"
+    },
+    "reported": {
+      "pt": "informou"
+    },
+    "researchers": {
+      "pt": "pesquisadores"
+    },
+    "score": {
+      "pt": "nota"
+    },
+    "script": {
+      "pt": "código; script"
+    },
+    "server": {
+      "pt": "servidor"
+    },
+    "servers": {
+      "pt": "servidores"
+    },
+    "session": {
+      "pt": "sessão"
+    },
+    "severity": {
+      "pt": "gravidade"
+    },
+    "shield": {
+      "pt": "proteção"
+    },
+    "similar": {
+      "pt": "parecido"
+    },
+    "special": {
+      "pt": "especial"
+    },
+    "specially": {
+      "pt": "de modo especial"
+    },
+    "subscription": {
+      "pt": "assinatura"
+    },
+    "sunday": {
+      "pt": "domingo"
+    },
+    "support": {
+      "pt": "suporte"
+    },
+    "supports": {
+      "pt": "dá suporte"
+    },
+    "system": {
+      "pt": "sistema"
+    },
+    "systems": {
+      "pt": "sistemas"
+    },
+    "temporary": {
+      "pt": "temporário"
+    },
+    "tracked": {
+      "pt": "registrado"
+    },
+    "treating": {
+      "pt": "tratando"
+    },
+    "unknown": {
+      "pt": "desconhecido"
+    },
+    "update": {
+      "pt": "atualização"
+    },
+    "user": {
+      "pt": "usuário"
+    },
+    "versions": {
+      "pt": "versões"
+    },
+    "victim": {
+      "pt": "vítima"
+    },
+    "victims": {
+      "pt": "vítimas"
+    },
+    "vulnerability": {
+      "pt": "vulnerabilidade",
+      "highlight": true
+    },
+    "vulnerable": {
+      "pt": "vulnerável"
+    },
+    "warns": {
+      "pt": "avisa"
+    },
+    "web": {
+      "pt": "web"
+    },
+    "webmail": {
+      "pt": "e-mail pelo navegador"
+    },
+    "zero": {
+      "pt": "zero (zero-day, falha nova)",
+      "highlight": true
+    }
+  }
+}

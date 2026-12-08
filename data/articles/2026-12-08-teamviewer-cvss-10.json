@@ -1,0 +1,343 @@
+{
+  "id": "2026-12-08-teamviewer-cvss-10",
+  "date": "2026-12-08",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "publishedAt": "2026-12-07T12:56:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A big flaw in TeamViewer",
+      "text": "TeamViewer found a big problem in its program. The problem has the code CVE-2026-125690. It has a score of 10.0. This is the highest score. A hacker could run code on a computer over the internet. A researcher told the company on December 4. TeamViewer made new versions for all systems. The company says nobody used the flaw yet. Users must update now."
+    },
+    "2": {
+      "title": "TeamViewer fixes a flaw with the top score",
+      "text": "TeamViewer released updates on Monday for all supported systems. They fix a flaw called CVE-2026-125690. It has a score of 10.0, the highest possible. A hacker could use it to run code on a computer over a network.\n\nAn independent researcher sent the report through the company's bug bounty program on December 4. TeamViewer says there is no sign that anyone has used the flaw yet. The company also added a server protection. Devices with an old version now accept connections only from partners they have met before. New connections will work only after the update.\n\nIf users cannot update now, TeamViewer says they should stop the program and its services."
+    },
+    "3": {
+      "title": "TeamViewer patches a critical flaw with a maximum severity score",
+      "text": "TeamViewer released security updates on Monday for all supported platforms. They fix a chain of vulnerabilities, tracked as CVE-2026-125690, that scores 10.0 on the CVSS scale. An attacker could use it to execute code on affected devices over a network.\n\nAn independent researcher reported the problem on December 4 through the company's bug bounty program. TeamViewer says it worked through the weekend on the fixes and that nothing suggests the flaw has been exploited. Technical details are being withheld until customers have had time to update. TeamViewer DEX, Frontline and Engage are not affected.\n\nAs a precaution, the company added a server-side measure. Clients running an affected version now accept connections only from partners they have connected to before. The company stresses that this does not replace the update. Users who cannot update should stop the applications and services.\n\nYordan Ganchev, a threat intelligence specialist at watchTowr, said his firm reproduced the flaw and called its impact real. He warned that remote management tools are a valuable target for attackers, and advised companies to check where TeamViewer is installed."
+    }
+  },
+  "glossary": {
+    "accept": {
+      "pt": "aceitar"
+    },
+    "added": {
+      "pt": "adicionou"
+    },
+    "advised": {
+      "pt": "aconselhou"
+    },
+    "affected": {
+      "pt": "afetado"
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "anyone": {
+      "pt": "alguém"
+    },
+    "applications": {
+      "pt": "aplicativos"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "attacker": {
+      "pt": "atacante",
+      "highlight": true
+    },
+    "attackers": {
+      "pt": "atacantes"
+    },
+    "bounty": {
+      "pt": "recompensa",
+      "highlight": true
+    },
+    "bug": {
+      "pt": "falha, erro de programa"
+    },
+    "chain": {
+      "pt": "cadeia"
+    },
+    "check": {
+      "pt": "verificar"
+    },
+    "clients": {
+      "pt": "clientes, programas usados para conectar"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "computer": {
+      "pt": "computador"
+    },
+    "connected": {
+      "pt": "conectou"
+    },
+    "connections": {
+      "pt": "conexões"
+    },
+    "critical": {
+      "pt": "crítico"
+    },
+    "customers": {
+      "pt": "clientes"
+    },
+    "cve": {
+      "pt": "CVE, código que identifica uma falha"
+    },
+    "cvss": {
+      "pt": "CVSS, escala de gravidade de falhas"
+    },
+    "da": {
+      "pt": "DA, abreviação de DA Davidson, empresa de investimentos dos EUA"
+    },
+    "dan": {
+      "pt": "Dan, nome de homem"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "details": {
+      "pt": "detalhes"
+    },
+    "devices": {
+      "pt": "aparelhos"
+    },
+    "dex": {
+      "pt": "DEX, produto da TeamViewer"
+    },
+    "engage": {
+      "pt": "Engage, produto da TeamViewer"
+    },
+    "execute": {
+      "pt": "executar"
+    },
+    "exploited": {
+      "pt": "explorado, usado para atacar"
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "fix": {
+      "pt": "correção"
+    },
+    "fixes": {
+      "pt": "correções"
+    },
+    "flaw": {
+      "pt": "falha",
+      "highlight": true
+    },
+    "frontline": {
+      "pt": "Frontline, produto da TeamViewer"
+    },
+    "ganchev": {
+      "pt": "Ganchev, sobrenome de um especialista"
+    },
+    "hacker": {
+      "pt": "hacker"
+    },
+    "impact": {
+      "pt": "impacto"
+    },
+    "independent": {
+      "pt": "independente"
+    },
+    "intelligence": {
+      "pt": "inteligência, serviço de informações"
+    },
+    "internet": {
+      "pt": "internet"
+    },
+    "management": {
+      "pt": "gerenciamento"
+    },
+    "maximum": {
+      "pt": "máximo"
+    },
+    "measure": {
+      "pt": "medida"
+    },
+    "monday": {
+      "pt": "segunda-feira"
+    },
+    "network": {
+      "pt": "rede"
+    },
+    "nothing": {
+      "pt": "nada"
+    },
+    "partners": {
+      "pt": "parceiros"
+    },
+    "patches": {
+      "pt": "corrige"
+    },
+    "platforms": {
+      "pt": "plataformas"
+    },
+    "possible": {
+      "pt": "possível"
+    },
+    "precaution": {
+      "pt": "cuidado",
+      "highlight": true
+    },
+    "program": {
+      "pt": "programa"
+    },
+    "protection": {
+      "pt": "proteção"
+    },
+    "released": {
+      "pt": "lançou"
+    },
+    "remote": {
+      "pt": "remoto"
+    },
+    "replace": {
+      "pt": "substituir"
+    },
+    "report": {
+      "pt": "relatório"
+    },
+    "reported": {
+      "pt": "informou"
+    },
+    "reproduced": {
+      "pt": "reproduziu"
+    },
+    "researcher": {
+      "pt": "pesquisador"
+    },
+    "scale": {
+      "pt": "escala"
+    },
+    "score": {
+      "pt": "nota"
+    },
+    "scores": {
+      "pt": "tem nota"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "server": {
+      "pt": "servidor"
+    },
+    "services": {
+      "pt": "serviços"
+    },
+    "severity": {
+      "pt": "gravidade",
+      "highlight": true
+    },
+    "side": {
+      "pt": "lado"
+    },
+    "sign": {
+      "pt": "sinal, assinar"
+    },
+    "special": {
+      "pt": "especial"
+    },
+    "specialist": {
+      "pt": "especialista"
+    },
+    "stresses": {
+      "pt": "destaca"
+    },
+    "suggest": {
+      "pt": "sugerem"
+    },
+    "suggests": {
+      "pt": "sugere"
+    },
+    "support": {
+      "pt": "apoio"
+    },
+    "supported": {
+      "pt": "com suporte"
+    },
+    "system": {
+      "pt": "sistema"
+    },
+    "systems": {
+      "pt": "sistemas"
+    },
+    "target": {
+      "pt": "alvo"
+    },
+    "teamviewer": {
+      "pt": "TeamViewer, programa de acesso remoto"
+    },
+    "technical": {
+      "pt": "técnico"
+    },
+    "threat": {
+      "pt": "ameaça"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "tools": {
+      "pt": "ferramentas"
+    },
+    "top": {
+      "pt": "mais alto"
+    },
+    "tracked": {
+      "pt": "registrado"
+    },
+    "update": {
+      "pt": "atualizar",
+      "highlight": true
+    },
+    "updates": {
+      "pt": "atualizações"
+    },
+    "users": {
+      "pt": "usuários"
+    },
+    "valuable": {
+      "pt": "valioso"
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "versions": {
+      "pt": "versões"
+    },
+    "vulnerabilities": {
+      "pt": "falhas de segurança",
+      "highlight": true
+    },
+    "war": {
+      "pt": "guerra"
+    },
+    "warned": {
+      "pt": "alertou"
+    },
+    "watchtowr": {
+      "pt": "watchTowr, empresa de segurança"
+    },
+    "weekend": {
+      "pt": "fim de semana"
+    },
+    "withheld": {
+      "pt": "guardado, não divulgado",
+      "highlight": true
+    },
+    "yordan": {
+      "pt": "Yordan, nome de homem"
+    },
+    "installed": {
+      "pt": "instalado"
+    }
+  }
+}

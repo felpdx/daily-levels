@@ -1,0 +1,290 @@
+{
+  "id": "2026-12-08-afd-saxony-anhalt-vote",
+  "date": "2026-12-08",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+    "publishedAt": "2026-12-08T08:30:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A far-right party may lead a German state",
+      "text": "The party AfD wants to lead a state in Germany for the first time. The state is Saxony-Anhalt. Lawmakers vote on Tuesday for a new state leader. The AfD won nearly 44% of the votes in September. It needs three more votes to win. About 1,000 people marched against the party in Magdeburg. Other parties try to stop it."
+    },
+    "2": {
+      "title": "Germany's AfD tries to win its first state government",
+      "text": "Lawmakers in Saxony-Anhalt, in eastern Germany, vote on Tuesday for a new state leader. The far-right party AfD hopes to win. Its local leader, Ulrich Siegmund, is 36 years old. About 1,000 people marched against the party in the city of Magdeburg.\n\nIn September, the AfD won nearly 44% of the votes. That left it three seats short of a majority in the 83-seat parliament, so it needs votes from other lawmakers. Other parties have long refused to work with it. The AfD says it is not far-right and calls the rule undemocratic.\n\nNationally, the party leads the polls with about 28%."
+    },
+    "3": {
+      "title": "Germany faces a watershed as the AfD nears real power",
+      "text": "Lawmakers in the eastern state of Saxony-Anhalt gathered on Tuesday to elect a new state premier, and the Alternative for Germany (AfD) hopes to see its local leader, Ulrich Siegmund, win. It would be the first time a far-right party holds such significant power in post-war Germany. Police said about 1,000 anti-AfD protesters turned out in Magdeburg.\n\nThe party won nearly 44% of the vote in September, leaving it three seats short of a majority of 42 in the 83-seat parliament. It needs at least tacit support from other lawmakers. The key question is whether any members of Chancellor Friedrich Merz's CDU will back Siegmund in the secret ballot, which would breach the so-called firewall, the policy of not working with the far right.\n\nThe AfD rejects the far-right label and calls the firewall undemocratic. Domestic intelligence classes it as right-wing extremist in Saxony-Anhalt, which the party calls a smear campaign. Its plans include banning rainbow flags in schools. Nationally, it leads the polls at around 28%."
+    }
+  },
+  "glossary": {
+    "afd": {
+      "pt": "AfD, partido alemão de extrema direita"
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "alternative": {
+      "pt": "alternativa"
+    },
+    "anhalt": {
+      "pt": "Anhalt, parte do nome de um estado alemão"
+    },
+    "anti": {
+      "pt": "contra"
+    },
+    "ballot": {
+      "pt": "voto, votação",
+      "highlight": true
+    },
+    "banning": {
+      "pt": "proibindo"
+    },
+    "breach": {
+      "pt": "quebra"
+    },
+    "campaign": {
+      "pt": "campanha"
+    },
+    "cdu": {
+      "pt": "CDU, partido do chanceler alemão"
+    },
+    "chancellor": {
+      "pt": "chanceler, chefe do governo alemão"
+    },
+    "class": {
+      "pt": "classe, tipo de código"
+    },
+    "classes": {
+      "pt": "classifica"
+    },
+    "da": {
+      "pt": "DA, abreviação de DA Davidson, empresa de investimentos dos EUA"
+    },
+    "domestic": {
+      "pt": "interno, do próprio país"
+    },
+    "eastern": {
+      "pt": "do leste"
+    },
+    "elect": {
+      "pt": "eleger"
+    },
+    "extremist": {
+      "pt": "extremista",
+      "highlight": true
+    },
+    "faces": {
+      "pt": "enfrenta"
+    },
+    "firewall": {
+      "pt": "barreira política, regra de não se aliar",
+      "highlight": true
+    },
+    "flags": {
+      "pt": "bandeiras"
+    },
+    "friedrich": {
+      "pt": "Friedrich, nome de Friedrich Merz"
+    },
+    "gathered": {
+      "pt": "se reuniram"
+    },
+    "german": {
+      "pt": "alemão"
+    },
+    "germany": {
+      "pt": "Alemanha"
+    },
+    "germany's": {
+      "pt": "da Alemanha"
+    },
+    "holds": {
+      "pt": "tem"
+    },
+    "hopes": {
+      "pt": "espera"
+    },
+    "include": {
+      "pt": "incluem"
+    },
+    "intelligence": {
+      "pt": "inteligência, serviço de informações"
+    },
+    "key": {
+      "pt": "chave, importante"
+    },
+    "label": {
+      "pt": "rótulo"
+    },
+    "lawmakers": {
+      "pt": "deputados",
+      "highlight": true
+    },
+    "leader": {
+      "pt": "líder"
+    },
+    "least": {
+      "pt": "pelo menos"
+    },
+    "local": {
+      "pt": "local"
+    },
+    "magdeburg": {
+      "pt": "Magdeburg, cidade da Alemanha"
+    },
+    "majority": {
+      "pt": "maioria",
+      "highlight": true
+    },
+    "marched": {
+      "pt": "marcharam"
+    },
+    "merz's": {
+      "pt": "do Merz, chanceler alemão"
+    },
+    "nationally": {
+      "pt": "em todo o país"
+    },
+    "nearly": {
+      "pt": "quase"
+    },
+    "nears": {
+      "pt": "chega perto de"
+    },
+    "parliament": {
+      "pt": "parlamento",
+      "highlight": true
+    },
+    "parties": {
+      "pt": "partidos"
+    },
+    "party": {
+      "pt": "partido"
+    },
+    "policy": {
+      "pt": "regra, política"
+    },
+    "polls": {
+      "pt": "pesquisas de opinião"
+    },
+    "post": {
+      "pt": "pós"
+    },
+    "power": {
+      "pt": "poder"
+    },
+    "premier": {
+      "pt": "chefe do governo de um estado"
+    },
+    "protesters": {
+      "pt": "manifestantes"
+    },
+    "question": {
+      "pt": "pergunta"
+    },
+    "rainbow": {
+      "pt": "arco-íris"
+    },
+    "refused": {
+      "pt": "recusou"
+    },
+    "reject": {
+      "pt": "rejeitar"
+    },
+    "rejects": {
+      "pt": "rejeita"
+    },
+    "rule": {
+      "pt": "regra"
+    },
+    "saxo": {
+      "pt": "Saxo, empresa financeira"
+    },
+    "saxony": {
+      "pt": "Saxônia, estado da Alemanha"
+    },
+    "schools": {
+      "pt": "escolas"
+    },
+    "seat": {
+      "pt": "cadeira"
+    },
+    "seats": {
+      "pt": "cadeiras",
+      "highlight": true
+    },
+    "secret": {
+      "pt": "secreto"
+    },
+    "september": {
+      "pt": "setembro"
+    },
+    "siegmund": {
+      "pt": "Siegmund, líder local do AfD"
+    },
+    "sign": {
+      "pt": "sinal, assinar"
+    },
+    "significant": {
+      "pt": "importante"
+    },
+    "smear": {
+      "pt": "difamação"
+    },
+    "state": {
+      "pt": "estado"
+    },
+    "support": {
+      "pt": "apoio"
+    },
+    "tacit": {
+      "pt": "silencioso, não declarado"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "top": {
+      "pt": "mais alto"
+    },
+    "tuesday": {
+      "pt": "terça-feira"
+    },
+    "ulrich": {
+      "pt": "Ulrich, nome de Ulrich Siegmund"
+    },
+    "undemocratic": {
+      "pt": "antidemocrático"
+    },
+    "vote": {
+      "pt": "votar",
+      "highlight": true
+    },
+    "votes": {
+      "pt": "votos"
+    },
+    "war": {
+      "pt": "guerra"
+    },
+    "watershed": {
+      "pt": "momento de virada",
+      "highlight": true
+    },
+    "whether": {
+      "pt": "se"
+    },
+    "win": {
+      "pt": "vencer"
+    },
+    "wing": {
+      "pt": "ala"
+    },
+    "won": {
+      "pt": "ganhou"
+    }
+  }
+}

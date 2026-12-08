@@ -1,0 +1,247 @@
+{
+  "id": "2026-12-08-tesla-spacex-merger-off",
+  "date": "2026-12-08",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
+    "publishedAt": "2026-12-07T14:50:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Tesla and SpaceX end merger talks",
+      "text": "Tesla and SpaceX talked about a big merger. Now the talks are over. The two companies did not agree on the price. Both companies are worth more than $1 trillion. Elon Musk leads both of them. On Monday, Tesla shares fell 11.8%. An expert says Musk still wants the deal."
+    },
+    "2": {
+      "title": "Tesla and SpaceX stop talks about a mega merger",
+      "text": "Tesla and SpaceX have ended their merger talks. On Monday, the companies said they could not agree on the terms, including the value of each company. Each one is worth more than $1 trillion, so this would have been one of the biggest mergers in history.\n\nElon Musk leads both companies. In October, he said they had created special committees to study a deal. After the news, Tesla's share price fell 11.8%.\n\nGil Luria, an analyst at DA Davidson, said the Tesla committee could say no because Musk no longer controls Tesla. Dan Ives, an analyst at Yorkville Ives, said the idea of a deal will not go away."
+    },
+    "3": {
+      "title": "Tesla and SpaceX call off merger talks after failing to agree on valuation",
+      "text": "Tesla and SpaceX, both led by Elon Musk, have ended talks on a merger. On Monday the companies said they had been unable to agree on terms, including valuation. With each worth more than $1 trillion, a combination would have been one of the largest mergers in history. Tesla's share price dropped by 11.8% after the announcement, while SpaceX shares opened higher but fell back.\n\nMusk, the biggest shareholder in both firms, said in October that special committees had been set up to explore a deal. He later said he was not involved in the talks because he was a conflicted party.\n\nNeil Wilson, an investor strategist at Saxo, said the deal made sense on paper but price was always going to be hard. Gil Luria of DA Davidson said the idea came from SpaceX, which Musk controls, while he no longer holds a controlling stake in Tesla, so Tesla's committee was free to reject it. Dan Ives of Yorkville Ives said the question of renewed talks would not go away, since Musk's attention remains split between the two companies."
+    }
+  },
+  "glossary": {
+    "agree": {
+      "pt": "concordar"
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "analyst": {
+      "pt": "analista",
+      "highlight": true
+    },
+    "announcement": {
+      "pt": "anúncio"
+    },
+    "attention": {
+      "pt": "atenção"
+    },
+    "combination": {
+      "pt": "união"
+    },
+    "committee": {
+      "pt": "comitê"
+    },
+    "committees": {
+      "pt": "comitês",
+      "highlight": true
+    },
+    "conflicted": {
+      "pt": "com conflito de interesse"
+    },
+    "created": {
+      "pt": "criou"
+    },
+    "da": {
+      "pt": "DA, abreviação de DA Davidson, empresa de investimentos dos EUA"
+    },
+    "dan": {
+      "pt": "Dan, nome de homem"
+    },
+    "davidson": {
+      "pt": "Davidson, parte do nome de uma empresa de investimentos"
+    },
+    "deal": {
+      "pt": "acordo",
+      "highlight": true
+    },
+    "dropped": {
+      "pt": "caiu"
+    },
+    "elon": {
+      "pt": "Elon, nome de Elon Musk"
+    },
+    "expert": {
+      "pt": "especialista"
+    },
+    "explore": {
+      "pt": "estudar"
+    },
+    "failing": {
+      "pt": "não conseguir"
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "firms": {
+      "pt": "empresas"
+    },
+    "free": {
+      "pt": "livre"
+    },
+    "gil": {
+      "pt": "Gil, nome de homem"
+    },
+    "hard": {
+      "pt": "difícil"
+    },
+    "history": {
+      "pt": "história"
+    },
+    "holds": {
+      "pt": "tem"
+    },
+    "idea": {
+      "pt": "ideia"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "investor": {
+      "pt": "investidor"
+    },
+    "involved": {
+      "pt": "envolvido"
+    },
+    "ives": {
+      "pt": "Ives, parte do nome de uma empresa de investimentos"
+    },
+    "luria": {
+      "pt": "Luria, sobrenome de um analista"
+    },
+    "mega": {
+      "pt": "enorme"
+    },
+    "merger": {
+      "pt": "fusão de empresas",
+      "highlight": true
+    },
+    "mergers": {
+      "pt": "fusões de empresas"
+    },
+    "monday": {
+      "pt": "segunda-feira"
+    },
+    "musk": {
+      "pt": "Musk, bilionário dono da SpaceX"
+    },
+    "musk's": {
+      "pt": "do Musk"
+    },
+    "neil": {
+      "pt": "Neil, nome de homem"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "open": {
+      "pt": "aberto"
+    },
+    "opened": {
+      "pt": "abriu"
+    },
+    "paper": {
+      "pt": "papel, no papel"
+    },
+    "party": {
+      "pt": "partido"
+    },
+    "question": {
+      "pt": "pergunta"
+    },
+    "reject": {
+      "pt": "rejeitar"
+    },
+    "remains": {
+      "pt": "continua"
+    },
+    "renewed": {
+      "pt": "retomado"
+    },
+    "saxo": {
+      "pt": "Saxo, empresa financeira"
+    },
+    "sense": {
+      "pt": "sentido"
+    },
+    "set": {
+      "pt": "criar, montar"
+    },
+    "share": {
+      "pt": "ação"
+    },
+    "shareholder": {
+      "pt": "acionista",
+      "highlight": true
+    },
+    "shares": {
+      "pt": "ações",
+      "highlight": true
+    },
+    "spacex": {
+      "pt": "SpaceX, empresa de foguetes"
+    },
+    "special": {
+      "pt": "especial"
+    },
+    "split": {
+      "pt": "dividida"
+    },
+    "stake": {
+      "pt": "participação",
+      "highlight": true
+    },
+    "strategist": {
+      "pt": "estrategista"
+    },
+    "study": {
+      "pt": "estudar"
+    },
+    "terms": {
+      "pt": "termos, condições"
+    },
+    "tesla": {
+      "pt": "Tesla, fabricante de carros elétricos"
+    },
+    "tesla's": {
+      "pt": "da Tesla"
+    },
+    "top": {
+      "pt": "mais alto"
+    },
+    "trillion": {
+      "pt": "trilhão"
+    },
+    "unable": {
+      "pt": "incapaz"
+    },
+    "valuation": {
+      "pt": "valor de mercado",
+      "highlight": true
+    },
+    "value": {
+      "pt": "valor"
+    },
+    "wilson": {
+      "pt": "Wilson, sobrenome de um estrategista"
+    },
+    "worth": {
+      "pt": "vale"
+    },
+    "yorkville": {
+      "pt": "Yorkville, parte do nome de uma empresa de investimentos"
+    }
+  }
+}

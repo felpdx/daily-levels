@@ -1,0 +1,322 @@
+{
+  "id": "2026-12-08-ai-hacker-apereo-cas",
+  "date": "2026-12-08",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "publishedAt": "2026-12-07T17:50:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A hacker uses AI to attack",
+      "text": "A hacker used an AI tool to attack three companies. The attacks were in October 2026. The hacker used a flaw in a login system called Apereo CAS. The firm CrowdStrike wrote a report about it. Each attack was faster than the one before. In the third attack, the hacker broke a secret code in under six minutes. Experts do not know who the hacker is."
+    },
+    "2": {
+      "title": "A hacker uses an AI helper to break into companies",
+      "text": "The security firm CrowdStrike says one hacker used an AI tool to attack three companies between October 4 and 9, 2026. The targets were a US logistics company and two insurance companies.\n\nThe hacker used a flaw in Apereo CAS, a login system that many companies use. The project fixed the flaw in September. But the flaw had no official code number, so some companies may have missed it.\n\nCrowdStrike says each attack was better than the one before. In the third one, the hacker understood a private encryption tool in under six minutes. A person still guided the AI, because there were pauses of 8 to 21 minutes. CrowdStrike does not know who the hacker is."
+    },
+    "3": {
+      "title": "AI-assisted hacker breaks into servers through a login system flaw",
+      "text": "CrowdStrike says an unknown attacker used a human-guided AI agent to hit three organizations between October 4 and 9, 2026: a US logistics company, a multinational insurer and a US insurance company. The attacker compromised Apereo CAS, an open-source single sign-on system common in large companies.\n\nThe firm has not seen how the attacker got in, but the evidence points to a command injection flaw that the project fixed in September. It had no CVE number, which may have made patching harder. A crafted header sent to the public login page was enough to run commands, with no password needed.\n\nAfter the break-in, the attacker stole credentials and tried to move to other systems, behaviour typical of initial access brokers, who often prepare the way for ransomware. Each attack was faster and more complex than the last. In the third, against a cluster of three servers, the attacker reverse-engineered a proprietary encryption class in under six minutes using only tools already on the machine.\n\nPauses of 8 to 21 minutes suggest that a person guided the AI. CrowdStrike links the activity to no known group."
+    }
+  },
+  "glossary": {
+    "access": {
+      "pt": "acesso"
+    },
+    "activity": {
+      "pt": "atividade"
+    },
+    "agent": {
+      "pt": "agente"
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "apereo": {
+      "pt": "Apereo, projeto de software livre"
+    },
+    "assisted": {
+      "pt": "ajudado"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "attacker": {
+      "pt": "atacante",
+      "highlight": true
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "behaviour": {
+      "pt": "comportamento"
+    },
+    "break": {
+      "pt": "invadir"
+    },
+    "breaks": {
+      "pt": "invade"
+    },
+    "broke": {
+      "pt": "quebrou"
+    },
+    "brokers": {
+      "pt": "intermediários"
+    },
+    "cas": {
+      "pt": "CAS, sistema de login único"
+    },
+    "class": {
+      "pt": "classe, tipo de código"
+    },
+    "cluster": {
+      "pt": "grupo de servidores"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "command": {
+      "pt": "comando"
+    },
+    "commands": {
+      "pt": "comandos"
+    },
+    "common": {
+      "pt": "comum"
+    },
+    "complex": {
+      "pt": "complexo"
+    },
+    "compromised": {
+      "pt": "invadiu"
+    },
+    "crafted": {
+      "pt": "feito de propósito para atacar"
+    },
+    "credentials": {
+      "pt": "senhas e dados de acesso",
+      "highlight": true
+    },
+    "crowdstrike": {
+      "pt": "CrowdStrike, empresa de segurança"
+    },
+    "cve": {
+      "pt": "CVE, código que identifica uma falha"
+    },
+    "encryption": {
+      "pt": "criptografia",
+      "highlight": true
+    },
+    "engineered": {
+      "pt": "analisou o funcionamento"
+    },
+    "enough": {
+      "pt": "suficiente"
+    },
+    "evidence": {
+      "pt": "provas"
+    },
+    "expert": {
+      "pt": "especialista"
+    },
+    "experts": {
+      "pt": "especialistas"
+    },
+    "faster": {
+      "pt": "mais rápido"
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "fix": {
+      "pt": "correção"
+    },
+    "fixed": {
+      "pt": "corrigiu"
+    },
+    "flaw": {
+      "pt": "falha",
+      "highlight": true
+    },
+    "guided": {
+      "pt": "guiado"
+    },
+    "hacker": {
+      "pt": "hacker"
+    },
+    "hard": {
+      "pt": "difícil"
+    },
+    "harder": {
+      "pt": "mais difícil"
+    },
+    "header": {
+      "pt": "cabeçalho, parte de uma mensagem de internet"
+    },
+    "helper": {
+      "pt": "ajudante"
+    },
+    "hit": {
+      "pt": "atingir"
+    },
+    "human": {
+      "pt": "humano"
+    },
+    "initial": {
+      "pt": "inicial"
+    },
+    "injection": {
+      "pt": "injeção, tipo de ataque"
+    },
+    "insurance": {
+      "pt": "seguro"
+    },
+    "insurer": {
+      "pt": "seguradora",
+      "highlight": true
+    },
+    "links": {
+      "pt": "liga"
+    },
+    "login": {
+      "pt": "entrada com senha"
+    },
+    "logistics": {
+      "pt": "logística, transporte de cargas",
+      "highlight": true
+    },
+    "machine": {
+      "pt": "máquina"
+    },
+    "minutes": {
+      "pt": "minutos"
+    },
+    "missed": {
+      "pt": "perdeu"
+    },
+    "multinational": {
+      "pt": "multinacional"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "official": {
+      "pt": "oficial"
+    },
+    "open": {
+      "pt": "aberto"
+    },
+    "organizations": {
+      "pt": "organizações"
+    },
+    "page": {
+      "pt": "página"
+    },
+    "password": {
+      "pt": "senha"
+    },
+    "patching": {
+      "pt": "aplicação de correções",
+      "highlight": true
+    },
+    "pauses": {
+      "pt": "pausas"
+    },
+    "points": {
+      "pt": "aponta"
+    },
+    "prepare": {
+      "pt": "preparar"
+    },
+    "private": {
+      "pt": "privado"
+    },
+    "project": {
+      "pt": "projeto"
+    },
+    "proprietary": {
+      "pt": "de uso exclusivo de uma empresa"
+    },
+    "public": {
+      "pt": "público"
+    },
+    "ransomware": {
+      "pt": "vírus que sequestra dados e pede resgate",
+      "highlight": true
+    },
+    "report": {
+      "pt": "relatório"
+    },
+    "reverse": {
+      "pt": "inverso"
+    },
+    "secret": {
+      "pt": "secreto"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "september": {
+      "pt": "setembro"
+    },
+    "server": {
+      "pt": "servidor"
+    },
+    "servers": {
+      "pt": "servidores"
+    },
+    "sign": {
+      "pt": "sinal, assinar"
+    },
+    "single": {
+      "pt": "único"
+    },
+    "six": {
+      "pt": "seis"
+    },
+    "source": {
+      "pt": "fonte"
+    },
+    "stole": {
+      "pt": "roubou"
+    },
+    "suggest": {
+      "pt": "sugerem"
+    },
+    "system": {
+      "pt": "sistema"
+    },
+    "systems": {
+      "pt": "sistemas"
+    },
+    "target": {
+      "pt": "alvo"
+    },
+    "targets": {
+      "pt": "alvos"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "tools": {
+      "pt": "ferramentas"
+    },
+    "typical": {
+      "pt": "típico"
+    },
+    "understood": {
+      "pt": "entendeu"
+    },
+    "unknown": {
+      "pt": "desconhecido"
+    },
+    "war": {
+      "pt": "guerra"
+    }
+  }
+}

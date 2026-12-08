@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "2026-12-08-ai-hacker-apereo-cas",
+      "date": "2026-12-08",
+      "topic": "hacking",
+      "title": "A hacker uses AI to attack",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-08-teamviewer-cvss-10",
+      "date": "2026-12-08",
+      "topic": "hacking",
+      "title": "A big flaw in TeamViewer",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-08-tesla-spacex-merger-off",
+      "date": "2026-12-08",
+      "topic": "bolsa",
+      "title": "Tesla and SpaceX end merger talks",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-08-afd-saxony-anhalt-vote",
+      "date": "2026-12-08",
+      "topic": "mundo",
+      "title": "A far-right party may lead a German state",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-07-exchange-owa-zero-day",
       "date": "2026-12-07",
       "topic": "hacking",

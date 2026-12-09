@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-09-ivanti-sap-watchguard-patches",
+      "date": "2026-12-09",
+      "topic": "hacking",
+      "title": "Three companies fix very serious flaws",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-09-microsoft-record-patches",
+      "date": "2026-12-09",
+      "topic": "hacking",
+      "title": "Microsoft fixes a record number of flaws",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-09-fed-rate-hike-trump",
+      "date": "2026-12-09",
+      "topic": "bolsa",
+      "title": "The Fed may raise rates on Wednesday",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-09-milei-debt-buyback",
+      "date": "2026-12-09",
+      "topic": "bolsa",
+      "title": "Milei talks about buying back debt",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-09-pentagon-ukraine-shutdown-order",
+      "date": "2026-12-09",
+      "topic": "mundo",
+      "title": "A US plan could stop help for Ukraine",
+      "source": "MercoPress"
+    },
+    {
       "id": "2026-12-08-ai-hacker-apereo-cas",
       "date": "2026-12-08",
       "topic": "hacking",

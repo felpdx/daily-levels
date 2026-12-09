@@ -1,0 +1,301 @@
+{
+  "id": "2026-12-09-fed-rate-hike-trump",
+  "date": "2026-12-09",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/08/federal-reserve-set-to-raise-rates-despite-trump-s-pressure-for-cuts?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-08T16:35:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "The Fed may raise rates on Wednesday",
+      "text": "The US central bank, the Fed, will probably raise interest rates on Wednesday. The rise would be small. The market thinks this is very likely. President Trump wants lower rates. He says rates are too high. But prices are rising fast in the US. The war with Iran is one reason. Experts do not agree on what the Fed will do next."
+    },
+    "2": {
+      "title": "The Fed is expected to raise rates against Trump's wishes",
+      "text": "The US Federal Reserve is expected to raise interest rates by a quarter point on Wednesday, to a range of 4% to 4.25%. Markets say the chance is 94%. It would be the second rise since September.\n\nPresident Donald Trump wants big cuts. He wrote that rates are too high and that the Fed is to blame. Inflation is around 3.8%, well above the 2% target, and the war with Iran is pushing prices up.\n\nThe job market is giving mixed signals. Companies lost 6,000 jobs in November, but unemployment fell to 4%. Pimco expects another rise in January. The firm Ebury thinks December's rise may be the last."
+    },
+    "3": {
+      "title": "Fed set to raise rates despite Trump's call for cuts",
+      "text": "The US Federal Reserve is expected to raise interest rates by a quarter point on Wednesday, to a range of 4% to 4.25%, against the wishes of President Donald Trump. Markets put the probability at 94%, according to CME's FedWatch tool. It would be the second increase since September.\n\nTrump wrote on Sunday that rates are too high and that the Fed is to blame, adding that the country needs a giant cut. He chose Kevin Warsh to replace Jerome Powell, expecting looser policy. Asked this week whether he would have picked Warsh knowing about the rise, he said no.\n\nThe decision comes a day before the November inflation report, which analysts expect to show about 3.8% a year. Prices have been above the 2% target for almost six years, and the war with Iran is pushing up costs in services such as travel, food and insurance. Companies shed 6,000 jobs in November, while unemployment fell to 4%.\n\nTiffany Wilding, an economist at Pimco, said job growth appears to be stalling. Pimco expects another rise in January and does not rule out a third in March. The consultancy Ebury believes December's rise may be the last."
+    }
+  },
+  "glossary": {
+    "fed": {
+      "pt": "Fed, banco central dos EUA"
+    },
+    "raise": {
+      "pt": "aumentar",
+      "highlight": true
+    },
+    "rates": {
+      "pt": "juros, taxas"
+    },
+    "wednesday": {
+      "pt": "quarta-feira"
+    },
+    "central": {
+      "pt": "central"
+    },
+    "bank": {
+      "pt": "banco"
+    },
+    "probably": {
+      "pt": "provavelmente"
+    },
+    "interest": {
+      "pt": "juros",
+      "highlight": true
+    },
+    "rise": {
+      "pt": "aumento"
+    },
+    "market": {
+      "pt": "mercado"
+    },
+    "likely": {
+      "pt": "provável"
+    },
+    "trump": {
+      "pt": "Donald Trump, presidente dos EUA"
+    },
+    "rising": {
+      "pt": "subindo"
+    },
+    "war": {
+      "pt": "guerra"
+    },
+    "iran": {
+      "pt": "Irã"
+    },
+    "experts": {
+      "pt": "especialistas"
+    },
+    "agree": {
+      "pt": "concordar"
+    },
+    "expected": {
+      "pt": "esperado"
+    },
+    "wishes": {
+      "pt": "desejos"
+    },
+    "federal": {
+      "pt": "federal"
+    },
+    "reserve": {
+      "pt": "reserva"
+    },
+    "quarter": {
+      "pt": "trimestre"
+    },
+    "point": {
+      "pt": "ponto"
+    },
+    "range": {
+      "pt": "faixa"
+    },
+    "markets": {
+      "pt": "mercados"
+    },
+    "chance": {
+      "pt": "chance"
+    },
+    "september": {
+      "pt": "setembro"
+    },
+    "donald": {
+      "pt": "Donald Trump, presidente dos EUA"
+    },
+    "cuts": {
+      "pt": "cortes"
+    },
+    "blame": {
+      "pt": "culpa"
+    },
+    "inflation": {
+      "pt": "inflação",
+      "highlight": true
+    },
+    "above": {
+      "pt": "acima"
+    },
+    "target": {
+      "pt": "meta",
+      "highlight": true
+    },
+    "pushing": {
+      "pt": "empurrando"
+    },
+    "job": {
+      "pt": "emprego"
+    },
+    "mixed": {
+      "pt": "misto"
+    },
+    "signals": {
+      "pt": "sinais"
+    },
+    "jobs": {
+      "pt": "empregos"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "unemployment": {
+      "pt": "desemprego",
+      "highlight": true
+    },
+    "pimco": {
+      "pt": "Pimco, gestora de investimentos"
+    },
+    "expects": {
+      "pt": "espera",
+      "highlight": true
+    },
+    "january": {
+      "pt": "janeiro"
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "ebury": {
+      "pt": "Ebury, empresa financeira"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "set": {
+      "pt": "pronto, previsto"
+    },
+    "despite": {
+      "pt": "apesar de"
+    },
+    "probability": {
+      "pt": "probabilidade"
+    },
+    "according": {
+      "pt": "segundo"
+    },
+    "cme": {
+      "pt": "CME, bolsa de derivativos dos EUA"
+    },
+    "fedwatch": {
+      "pt": "FedWatch, ferramenta da CME que mede apostas sobre juros"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "increase": {
+      "pt": "aumento"
+    },
+    "sunday": {
+      "pt": "domingo"
+    },
+    "adding": {
+      "pt": "acrescentando"
+    },
+    "giant": {
+      "pt": "gigante"
+    },
+    "cut": {
+      "pt": "cortar"
+    },
+    "chose": {
+      "pt": "escolheu"
+    },
+    "kevin": {
+      "pt": "Kevin Warsh, novo presidente do Fed"
+    },
+    "warsh": {
+      "pt": "Warsh, presidente do Fed"
+    },
+    "replace": {
+      "pt": "substituir"
+    },
+    "jerome": {
+      "pt": "Jerome Powell, ex-presidente do Fed"
+    },
+    "powell": {
+      "pt": "Powell, ex-presidente do Fed"
+    },
+    "expecting": {
+      "pt": "esperando"
+    },
+    "looser": {
+      "pt": "mais frouxa"
+    },
+    "policy": {
+      "pt": "política"
+    },
+    "whether": {
+      "pt": "se"
+    },
+    "picked": {
+      "pt": "escolheu"
+    },
+    "decision": {
+      "pt": "decisão",
+      "highlight": true
+    },
+    "report": {
+      "pt": "relatório"
+    },
+    "analysts": {
+      "pt": "analistas"
+    },
+    "expect": {
+      "pt": "esperar"
+    },
+    "six": {
+      "pt": "seis"
+    },
+    "costs": {
+      "pt": "custos"
+    },
+    "services": {
+      "pt": "serviços"
+    },
+    "travel": {
+      "pt": "viagens"
+    },
+    "food": {
+      "pt": "comida"
+    },
+    "insurance": {
+      "pt": "seguros"
+    },
+    "shed": {
+      "pt": "cortou"
+    },
+    "tiffany": {
+      "pt": "Tiffany Wilding, economista"
+    },
+    "wilding": {
+      "pt": "Wilding, economista da Pimco"
+    },
+    "economist": {
+      "pt": "economista"
+    },
+    "growth": {
+      "pt": "crescimento"
+    },
+    "appears": {
+      "pt": "parece"
+    },
+    "stalling": {
+      "pt": "parando",
+      "highlight": true
+    },
+    "rule": {
+      "pt": "descartar"
+    },
+    "march": {
+      "pt": "março"
+    },
+    "consultancy": {
+      "pt": "consultoria"
+    }
+  }
+}

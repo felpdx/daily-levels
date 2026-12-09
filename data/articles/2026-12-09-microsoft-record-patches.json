@@ -1,0 +1,331 @@
+{
+  "id": "2026-12-09-microsoft-record-patches",
+  "date": "2026-12-09",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+    "publishedAt": "2026-12-09T06:22:36Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Microsoft fixes a record number of flaws",
+      "text": "Microsoft fixed 1,329 security flaws this month. This is a record. Most of them are in Windows. Two flaws are already used by hackers. One new flaw is very serious. It has a score of 9.8. A hacker could send one request to a web server and run code. The hacker does not need a password. Users should update their systems now."
+    },
+    "2": {
+      "title": "Microsoft closes the year with a record number of fixes",
+      "text": "Microsoft released fixes for a record 1,329 security flaws in its products. Windows has 811 of them, Office has 220, and SQL Server has 104. Two of the flaws are already being used by hackers, and the US cyber agency CISA added both to its list of exploited flaws.\n\nOne flaw is called NemesIIS and has a score of 9.8. An attacker without a password can send one special web request to a server and run code on it. A researcher at Searchlight Cyber found it with help from OpenAI's Daybreak models.\n\nAnother flaw lets a person with physical access to a computer use Windows Narrator on the lock screen to skip the sign-in step."
+    },
+    "3": {
+      "title": "Microsoft patches a record 1,329 security flaws, two already exploited",
+      "text": "Microsoft ended 2026 with fixes for a record 1,329 security flaws. Windows accounts for 811 of them, followed by Office with 220, SQL Server with 104, developer tools with 78 and SharePoint Server with 43. Counting 197 flaws in non-Microsoft software, the total reaches 1,526.\n\nMore than 560 of the flaws allow privilege escalation, 390 allow remote code execution and 220 expose information. Two of them are under active attack, and both were added to the US cyber agency CISA's catalog of exploited vulnerabilities.\n\nThe most serious new flaw, nicknamed NemesIIS, scores 9.8. It affects Microsoft IIS servers running classic ASP.NET. According to Searchlight Cyber, whose researcher Adam Kues reported it with help from OpenAI's Daybreak models, an attacker needs no login and no special setting. A single HTTP request is enough, and every current version from Windows Server 2012 to 2025 is vulnerable.\n\nAnother flaw lets someone with physical access use the Narrator tool on the lock screen to bypass sign-in on Windows 11 24H2 or newer. A third, called Syncjacking, could let an attacker take over a Microsoft Entra ID account."
+    }
+  },
+  "glossary": {
+    "microsoft": {
+      "pt": "empresa de tecnologia dos EUA"
+    },
+    "fixes": {
+      "pt": "correções"
+    },
+    "record": {
+      "pt": "recorde",
+      "highlight": true
+    },
+    "flaws": {
+      "pt": "falhas",
+      "highlight": true
+    },
+    "fixed": {
+      "pt": "corrigiu"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "windows": {
+      "pt": "sistema da Microsoft para computadores"
+    },
+    "hackers": {
+      "pt": "invasores de computadores"
+    },
+    "flaw": {
+      "pt": "falha"
+    },
+    "serious": {
+      "pt": "grave"
+    },
+    "score": {
+      "pt": "nota, pontuação"
+    },
+    "hacker": {
+      "pt": "invasor de computadores"
+    },
+    "request": {
+      "pt": "pedido"
+    },
+    "web": {
+      "pt": "internet"
+    },
+    "server": {
+      "pt": "servidor"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "password": {
+      "pt": "senha"
+    },
+    "users": {
+      "pt": "usuários"
+    },
+    "update": {
+      "pt": "atualizar"
+    },
+    "systems": {
+      "pt": "sistemas"
+    },
+    "released": {
+      "pt": "lançou"
+    },
+    "products": {
+      "pt": "produtos"
+    },
+    "office": {
+      "pt": "pacote de programas de escritório da Microsoft"
+    },
+    "sql": {
+      "pt": "linguagem de bancos de dados"
+    },
+    "cyber": {
+      "pt": "digital, de computadores"
+    },
+    "agency": {
+      "pt": "agência"
+    },
+    "cisa": {
+      "pt": "agência de cibersegurança dos EUA"
+    },
+    "added": {
+      "pt": "adicionou"
+    },
+    "list": {
+      "pt": "lista"
+    },
+    "exploited": {
+      "pt": "explorado, usado em ataques",
+      "highlight": true
+    },
+    "nemesiis": {
+      "pt": "apelido de uma falha no servidor IIS"
+    },
+    "attacker": {
+      "pt": "atacante",
+      "highlight": true
+    },
+    "special": {
+      "pt": "especial"
+    },
+    "researcher": {
+      "pt": "pesquisador"
+    },
+    "searchlight": {
+      "pt": "Searchlight Cyber, empresa de segurança"
+    },
+    "openai": {
+      "pt": "OpenAI, empresa de inteligência artificial"
+    },
+    "daybreak": {
+      "pt": "Daybreak, modelos de IA da OpenAI"
+    },
+    "models": {
+      "pt": "modelos"
+    },
+    "lets": {
+      "pt": "permite"
+    },
+    "physical": {
+      "pt": "físico"
+    },
+    "access": {
+      "pt": "acesso"
+    },
+    "computer": {
+      "pt": "computador"
+    },
+    "narrator": {
+      "pt": "Narrador, ferramenta de leitura de tela do Windows"
+    },
+    "lock": {
+      "pt": "bloqueio"
+    },
+    "screen": {
+      "pt": "tela"
+    },
+    "skip": {
+      "pt": "pular"
+    },
+    "sign": {
+      "pt": "entrar, fazer login"
+    },
+    "step": {
+      "pt": "etapa"
+    },
+    "patches": {
+      "pt": "correções; corrige",
+      "highlight": true
+    },
+    "accounts": {
+      "pt": "responde por, soma"
+    },
+    "followed": {
+      "pt": "seguido"
+    },
+    "developer": {
+      "pt": "desenvolvedor"
+    },
+    "tools": {
+      "pt": "ferramentas"
+    },
+    "sharepoint": {
+      "pt": "SharePoint, sistema de documentos da Microsoft"
+    },
+    "counting": {
+      "pt": "contando"
+    },
+    "non": {
+      "pt": "não"
+    },
+    "software": {
+      "pt": "programa de computador"
+    },
+    "total": {
+      "pt": "total"
+    },
+    "reaches": {
+      "pt": "chega a"
+    },
+    "allow": {
+      "pt": "permitem"
+    },
+    "privilege": {
+      "pt": "privilégio, poder de acesso",
+      "highlight": true
+    },
+    "escalation": {
+      "pt": "aumento"
+    },
+    "remote": {
+      "pt": "remoto, à distância"
+    },
+    "execution": {
+      "pt": "execução"
+    },
+    "expose": {
+      "pt": "expõem"
+    },
+    "information": {
+      "pt": "informação"
+    },
+    "active": {
+      "pt": "ativo"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "catalog": {
+      "pt": "catálogo"
+    },
+    "vulnerabilities": {
+      "pt": "vulnerabilidades, falhas"
+    },
+    "nicknamed": {
+      "pt": "apelidada"
+    },
+    "scores": {
+      "pt": "tem nota"
+    },
+    "affects": {
+      "pt": "afeta"
+    },
+    "iis": {
+      "pt": "IIS, servidor web da Microsoft"
+    },
+    "servers": {
+      "pt": "servidores"
+    },
+    "classic": {
+      "pt": "clássico"
+    },
+    "asp": {
+      "pt": "ASP, tecnologia web da Microsoft"
+    },
+    "net": {
+      "pt": ".NET, plataforma da Microsoft"
+    },
+    "according": {
+      "pt": "segundo"
+    },
+    "adam": {
+      "pt": "Adam, nome de homem"
+    },
+    "kues": {
+      "pt": "Kues, sobrenome do pesquisador"
+    },
+    "reported": {
+      "pt": "relatou"
+    },
+    "login": {
+      "pt": "entrada com senha"
+    },
+    "setting": {
+      "pt": "configuração"
+    },
+    "single": {
+      "pt": "único"
+    },
+    "http": {
+      "pt": "protocolo da web"
+    },
+    "enough": {
+      "pt": "suficiente"
+    },
+    "current": {
+      "pt": "atual"
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "vulnerable": {
+      "pt": "vulnerável",
+      "highlight": true
+    },
+    "someone": {
+      "pt": "alguém"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "bypass": {
+      "pt": "contornar",
+      "highlight": true
+    },
+    "newer": {
+      "pt": "mais nova"
+    },
+    "syncjacking": {
+      "pt": "ataque que rouba contas na nuvem"
+    },
+    "let": {
+      "pt": "deixar, permitir"
+    },
+    "entra": {
+      "pt": "Entra, serviço de identidade da Microsoft"
+    },
+    "id": {
+      "pt": "ID, identidade"
+    },
+    "account": {
+      "pt": "conta"
+    }
+  }
+}

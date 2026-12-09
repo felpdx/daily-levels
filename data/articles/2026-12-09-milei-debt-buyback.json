@@ -1,0 +1,307 @@
+{
+  "id": "2026-12-09-milei-debt-buyback",
+  "date": "2026-12-09",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/08/milei-opens-the-door-to-a-debt-buyback-if-argentine-bond-prices-keep-falling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-08T16:41:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Milei talks about buying back debt",
+      "text": "Argentina's president, Javier Milei, spoke on the radio on Tuesday. He said the government could buy back its debt. This could happen if bond prices keep falling. He did not say it will happen. He also said Argentina is not in a recession. Official numbers show a different picture. The government has large payments to make this week."
+    },
+    "2": {
+      "title": "Milei says Argentina could buy back its debt",
+      "text": "Argentine President Javier Milei said on Tuesday that the government could buy back its debt if the price of the country's bonds keeps falling too low. He said this in a radio interview, but he did not announce any real plan.\n\nMilei blamed the fall in bonds on a global panic and on what he called nonsense from the opposition. He said next year's debt payments are already paid for. The government must also pay 15 trillion pesos in local debt this week, says the newspaper Perfil.\n\nMilei also said the economy is not in a recession. He said growth was 1.5% in the third quarter. But the national statistics office shows a fall of about 1.8%."
+    },
+    "3": {
+      "title": "Milei opens the door to a debt buyback if bond prices keep falling",
+      "text": "Argentine President Javier Milei said on Tuesday that the government could consider buying back sovereign debt if the country's bonds keep falling to prices he regards as irrational. In a radio interview he did not confirm any concrete measure. Milei imagined coming in with 30 billion dollars and taking all the debt, so that country risk disappears.\n\nHe blamed the recent drop in bonds on a global panic that led investors to sell risky assets, and on what he called nonsense from the opposition. He said next year's debt payments are already funded and defended the balanced budget. According to the newspaper Perfil, the economic team faces 15 trillion pesos in local debt maturities this week.\n\nMilei also rejected the idea that the economy has entered a technical recession, citing estimates of 1.5% growth in the third quarter. The monthly activity indicator of the national statistics office, INDEC, points instead to a contraction of about 1.8%. He said real wages in the formal private sector have risen 10% since December 2023, while the consultancy SBS put them 2.3% below that level in September.\n\nHe also attacked a Catholic University study that put poverty at 43.4%, calling it a disgrace in statistical terms."
+    }
+  },
+  "glossary": {
+    "milei": {
+      "pt": "Javier Milei, presidente da Argentina"
+    },
+    "debt": {
+      "pt": "dívida",
+      "highlight": true
+    },
+    "argentina": {
+      "pt": "Argentina"
+    },
+    "javier": {
+      "pt": "Javier Milei, presidente da Argentina"
+    },
+    "spoke": {
+      "pt": "falou"
+    },
+    "radio": {
+      "pt": "rádio"
+    },
+    "tuesday": {
+      "pt": "terça-feira"
+    },
+    "bond": {
+      "pt": "título de dívida"
+    },
+    "recession": {
+      "pt": "recessão",
+      "highlight": true
+    },
+    "official": {
+      "pt": "oficial"
+    },
+    "picture": {
+      "pt": "quadro"
+    },
+    "payments": {
+      "pt": "pagamentos"
+    },
+    "argentine": {
+      "pt": "argentino"
+    },
+    "bonds": {
+      "pt": "títulos de dívida",
+      "highlight": true
+    },
+    "interview": {
+      "pt": "entrevista"
+    },
+    "announce": {
+      "pt": "anunciar"
+    },
+    "blamed": {
+      "pt": "culpou"
+    },
+    "global": {
+      "pt": "global"
+    },
+    "panic": {
+      "pt": "pânico"
+    },
+    "nonsense": {
+      "pt": "bobagem"
+    },
+    "opposition": {
+      "pt": "oposição"
+    },
+    "trillion": {
+      "pt": "trilhão"
+    },
+    "pesos": {
+      "pt": "pesos, moeda da Argentina"
+    },
+    "local": {
+      "pt": "local"
+    },
+    "perfil": {
+      "pt": "Perfil, jornal argentino"
+    },
+    "economy": {
+      "pt": "economia"
+    },
+    "growth": {
+      "pt": "crescimento"
+    },
+    "quarter": {
+      "pt": "trimestre"
+    },
+    "national": {
+      "pt": "nacional"
+    },
+    "statistics": {
+      "pt": "estatísticas"
+    },
+    "office": {
+      "pt": "pacote de programas de escritório da Microsoft"
+    },
+    "opens": {
+      "pt": "abre"
+    },
+    "door": {
+      "pt": "porta"
+    },
+    "buyback": {
+      "pt": "recompra",
+      "highlight": true
+    },
+    "consider": {
+      "pt": "considerar"
+    },
+    "sovereign": {
+      "pt": "soberano, do governo",
+      "highlight": true
+    },
+    "regards": {
+      "pt": "considera"
+    },
+    "irrational": {
+      "pt": "irracional"
+    },
+    "confirm": {
+      "pt": "confirmar"
+    },
+    "concrete": {
+      "pt": "concreto"
+    },
+    "measure": {
+      "pt": "medida"
+    },
+    "imagined": {
+      "pt": "imaginou"
+    },
+    "dollars": {
+      "pt": "dólares"
+    },
+    "risk": {
+      "pt": "risco"
+    },
+    "disappears": {
+      "pt": "desaparece"
+    },
+    "recent": {
+      "pt": "recente"
+    },
+    "drop": {
+      "pt": "queda"
+    },
+    "investors": {
+      "pt": "investidores",
+      "highlight": true
+    },
+    "risky": {
+      "pt": "arriscado"
+    },
+    "assets": {
+      "pt": "ativos"
+    },
+    "funded": {
+      "pt": "financiado, pago"
+    },
+    "defended": {
+      "pt": "defendeu"
+    },
+    "balanced": {
+      "pt": "equilibrado"
+    },
+    "budget": {
+      "pt": "orçamento"
+    },
+    "according": {
+      "pt": "segundo"
+    },
+    "economic": {
+      "pt": "econômico"
+    },
+    "team": {
+      "pt": "equipe"
+    },
+    "faces": {
+      "pt": "enfrenta"
+    },
+    "maturities": {
+      "pt": "vencimentos"
+    },
+    "rejected": {
+      "pt": "rejeitou"
+    },
+    "idea": {
+      "pt": "ideia"
+    },
+    "entered": {
+      "pt": "entrou"
+    },
+    "technical": {
+      "pt": "técnico"
+    },
+    "citing": {
+      "pt": "citando"
+    },
+    "estimates": {
+      "pt": "estimativas"
+    },
+    "monthly": {
+      "pt": "mensal"
+    },
+    "activity": {
+      "pt": "atividade"
+    },
+    "indicator": {
+      "pt": "indicador"
+    },
+    "indec": {
+      "pt": "INDEC, instituto de estatística da Argentina"
+    },
+    "points": {
+      "pt": "aponta"
+    },
+    "instead": {
+      "pt": "em vez disso"
+    },
+    "contraction": {
+      "pt": "queda"
+    },
+    "wages": {
+      "pt": "salários",
+      "highlight": true
+    },
+    "formal": {
+      "pt": "formal"
+    },
+    "private": {
+      "pt": "privado"
+    },
+    "sector": {
+      "pt": "setor"
+    },
+    "risen": {
+      "pt": "subiram"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "consultancy": {
+      "pt": "consultoria"
+    },
+    "sbs": {
+      "pt": "SBS, consultoria argentina"
+    },
+    "below": {
+      "pt": "abaixo de"
+    },
+    "level": {
+      "pt": "nível"
+    },
+    "september": {
+      "pt": "setembro"
+    },
+    "attacked": {
+      "pt": "atacou"
+    },
+    "catholic": {
+      "pt": "católico"
+    },
+    "university": {
+      "pt": "universidade"
+    },
+    "study": {
+      "pt": "estudo"
+    },
+    "poverty": {
+      "pt": "pobreza",
+      "highlight": true
+    },
+    "disgrace": {
+      "pt": "vergonha"
+    },
+    "statistical": {
+      "pt": "estatístico"
+    },
+    "terms": {
+      "pt": "termos"
+    }
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "id": "2026-12-09-pentagon-ukraine-shutdown-order",
+  "date": "2026-12-09",
+  "topic": "mundo",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/08/pentagon-drafts-order-to-cut-ukraine-aid-and-pull-troops-from-europe-if-government-shuts-down?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-08T17:02:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A US plan could stop help for Ukraine",
+      "text": "The US Defense Department wrote a draft order. It is not signed yet. If the US government stops work on Friday, the order would stop help for Ukraine. It would also move US soldiers out of Europe. President Trump made a similar threat on Monday. Ukraine's president asked the US to keep its soldiers in Europe."
+    },
+    "2": {
+      "title": "Pentagon drafts order to cut Ukraine aid in a shutdown",
+      "text": "The US Department of Defense has written a draft order to stop all aid to Ukraine and to move troops out of Europe. This would happen if Congress does not pass a budget before midnight on Friday and the government shuts down. The Wall Street Journal reported the news. The order is not signed yet.\n\nA source said the steps would include ending intelligence help for Kyiv, weapons and supplies. President Donald Trump made a similar threat on Monday. Ukrainian President Volodymyr Zelensky asked Washington to keep its soldiers in Europe.\n\nThe fight is about military money. The Trump government wants a rise of 350 billion dollars, to a record 1.5 trillion."
+    },
+    "3": {
+      "title": "Pentagon drafts order to cut Ukraine aid if government shuts down",
+      "text": "The US Department of Defense has drafted an order to suspend all aid to Ukraine and withdraw troops from Europe and other regions if Congress fails to pass a budget before midnight on Friday. The Wall Street Journal reported the draft, which has not been signed and would take effect as soon as a shutdown begins.\n\nAccording to the Pentagon source who leaked it, the steps would include ending intelligence cooperation with Kyiv, which Ukrainian forces depend on, along with weapons and logistics support. It is not clear how many soldiers would leave Europe. President Donald Trump made a similar threat on Monday on social media. Ukrainian President Volodymyr Zelensky urged Washington to keep its troops in Europe as a signal to Russia.\n\nA law passed in December 2025 requires the United States to keep at least 76,000 troops in Europe, where about 84,000 were stationed at the end of last year. The budget fight centers on defense spending: the administration wants a 350 billion dollar increase, to a record 1.5 trillion. Democrats, who will control both chambers of Congress from January 3, want to exclude that increase. It would be the fourth shutdown of Trump's term."
+    }
+  },
+  "glossary": {
+    "ukraine": {
+      "pt": "Ucrânia"
+    },
+    "defense": {
+      "pt": "defesa"
+    },
+    "department": {
+      "pt": "departamento"
+    },
+    "draft": {
+      "pt": "rascunho",
+      "highlight": true
+    },
+    "order": {
+      "pt": "ordem"
+    },
+    "signed": {
+      "pt": "assinado"
+    },
+    "friday": {
+      "pt": "sexta-feira"
+    },
+    "soldiers": {
+      "pt": "soldados"
+    },
+    "europe": {
+      "pt": "Europa"
+    },
+    "trump": {
+      "pt": "Donald Trump, presidente dos EUA"
+    },
+    "similar": {
+      "pt": "parecido"
+    },
+    "threat": {
+      "pt": "ameaça"
+    },
+    "monday": {
+      "pt": "segunda-feira"
+    },
+    "pentagon": {
+      "pt": "Pentágono, sede da defesa dos EUA"
+    },
+    "drafts": {
+      "pt": "escreve um rascunho de"
+    },
+    "cut": {
+      "pt": "cortar"
+    },
+    "aid": {
+      "pt": "ajuda",
+      "highlight": true
+    },
+    "shutdown": {
+      "pt": "paralisação do governo",
+      "highlight": true
+    },
+    "troops": {
+      "pt": "tropas",
+      "highlight": true
+    },
+    "congress": {
+      "pt": "Congresso dos EUA"
+    },
+    "pass": {
+      "pt": "aprovar"
+    },
+    "budget": {
+      "pt": "orçamento",
+      "highlight": true
+    },
+    "midnight": {
+      "pt": "meia-noite"
+    },
+    "shuts": {
+      "pt": "fecha"
+    },
+    "wall": {
+      "pt": "Wall Street Journal, jornal dos EUA (parte do nome)"
+    },
+    "street": {
+      "pt": "Wall Street Journal, jornal dos EUA (parte do nome)"
+    },
+    "journal": {
+      "pt": "Wall Street Journal, jornal dos EUA (parte do nome)"
+    },
+    "reported": {
+      "pt": "relatou"
+    },
+    "source": {
+      "pt": "fonte"
+    },
+    "steps": {
+      "pt": "medidas"
+    },
+    "include": {
+      "pt": "incluir"
+    },
+    "intelligence": {
+      "pt": "inteligência, informações secretas",
+      "highlight": true
+    },
+    "kyiv": {
+      "pt": "Kiev, capital da Ucrânia"
+    },
+    "weapons": {
+      "pt": "armas"
+    },
+    "supplies": {
+      "pt": "suprimentos"
+    },
+    "donald": {
+      "pt": "Donald Trump, presidente dos EUA"
+    },
+    "ukrainian": {
+      "pt": "ucraniano"
+    },
+    "volodymyr": {
+      "pt": "Volodymyr Zelensky, presidente da Ucrânia"
+    },
+    "zelensky": {
+      "pt": "Zelensky, presidente da Ucrânia"
+    },
+    "washington": {
+      "pt": "governo dos EUA"
+    },
+    "fight": {
+      "pt": "briga, disputa"
+    },
+    "military": {
+      "pt": "militar"
+    },
+    "rise": {
+      "pt": "aumento"
+    },
+    "dollars": {
+      "pt": "dólares"
+    },
+    "record": {
+      "pt": "recorde"
+    },
+    "trillion": {
+      "pt": "trilhão"
+    },
+    "drafted": {
+      "pt": "escreveu um rascunho de"
+    },
+    "suspend": {
+      "pt": "suspender",
+      "highlight": true
+    },
+    "withdraw": {
+      "pt": "retirar",
+      "highlight": true
+    },
+    "regions": {
+      "pt": "regiões"
+    },
+    "fails": {
+      "pt": "não consegue"
+    },
+    "effect": {
+      "pt": "efeito"
+    },
+    "according": {
+      "pt": "segundo"
+    },
+    "leaked": {
+      "pt": "vazou"
+    },
+    "cooperation": {
+      "pt": "cooperação"
+    },
+    "forces": {
+      "pt": "forças"
+    },
+    "depend": {
+      "pt": "depender"
+    },
+    "along": {
+      "pt": "junto"
+    },
+    "logistics": {
+      "pt": "logística"
+    },
+    "support": {
+      "pt": "apoio"
+    },
+    "social": {
+      "pt": "social"
+    },
+    "media": {
+      "pt": "mídia"
+    },
+    "urged": {
+      "pt": "pediu com força"
+    },
+    "signal": {
+      "pt": "sinal"
+    },
+    "russia": {
+      "pt": "Rússia"
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "passed": {
+      "pt": "aprovada"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "requires": {
+      "pt": "exige"
+    },
+    "united": {
+      "pt": "Estados Unidos (parte do nome)"
+    },
+    "states": {
+      "pt": "Estados Unidos (parte do nome)"
+    },
+    "least": {
+      "pt": "pelo menos"
+    },
+    "stationed": {
+      "pt": "posicionados"
+    },
+    "centers": {
+      "pt": "gira em torno de"
+    },
+    "spending": {
+      "pt": "gastos"
+    },
+    "administration": {
+      "pt": "governo"
+    },
+    "dollar": {
+      "pt": "dólar"
+    },
+    "increase": {
+      "pt": "aumento"
+    },
+    "democrats": {
+      "pt": "Democratas, partido dos EUA"
+    },
+    "chambers": {
+      "pt": "câmaras"
+    },
+    "january": {
+      "pt": "janeiro"
+    },
+    "exclude": {
+      "pt": "excluir"
+    },
+    "fourth": {
+      "pt": "quarto"
+    },
+    "term": {
+      "pt": "mandato"
+    }
+  }
+}

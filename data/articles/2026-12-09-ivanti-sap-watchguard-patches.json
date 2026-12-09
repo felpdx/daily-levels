@@ -1,0 +1,268 @@
+{
+  "id": "2026-12-09-ivanti-sap-watchguard-patches",
+  "date": "2026-12-09",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "publishedAt": "2026-12-09T06:22:09Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Three companies fix very serious flaws",
+      "text": "Ivanti, SAP and WatchGuard released fixes yesterday. Three flaws have the top score of 10.0. A hacker does not need a password to use them. One flaw is in Ivanti service desk software. A hacker could run code on the server. Ivanti and WatchGuard say they saw no attacks. Companies should install the fixes."
+    },
+    "2": {
+      "title": "Ivanti, SAP and WatchGuard fix serious flaws",
+      "text": "Ivanti, SAP and WatchGuard released fixes yesterday for serious flaws in their business software and firewalls. Three of the flaws have the highest score, 10.0, and a hacker does not need to log in to use them.\n\nThe worst one is in Ivanti's service desk software. It lets an outsider run code on the server. The other two are in SAP products and let outsiders read and change protected data.\n\nIvanti and WatchGuard say they have seen no attacks that use their flaws. WatchGuard fixed 46 flaws in its firewall system and its management software. Updating the firewalls does not fix the management software, so companies need to update both."
+    },
+    "3": {
+      "title": "Ivanti, SAP and WatchGuard patch critical flaws, three rated 10.0",
+      "text": "Ivanti, SAP and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls. Three of the flaws score the maximum 10.0 on the CVSS scale, and none requires a login.\n\nThe most severe one lets a remote attacker run code on Ivanti IT Service Management servers. The other two let outsiders read and change protected data in SAP Commerce Cloud and in SAP BTP Kyma. Ivanti said it has no evidence that any of its flaws have been exploited, and WatchGuard also reported no attacks.\n\nWatchGuard patched 46 flaws in Fireware OS, the system of its Firebox firewalls, and in WatchGuard System Manager. Two memory flaws in the VPN code can be used before any authentication. Updating the firewalls does not fix the management software, which needs its own update. On the older T15 and T35 firewalls, one advisory lists every version as affected and names no fixed release.\n\nSAP's December bulletin has 32 new security notes, eight of them rated critical."
+    }
+  },
+  "glossary": {
+    "three": {
+      "pt": "três"
+    },
+    "fix": {
+      "pt": "corrigir, correção"
+    },
+    "serious": {
+      "pt": "grave"
+    },
+    "flaws": {
+      "pt": "falhas"
+    },
+    "ivanti": {
+      "pt": "Ivanti, empresa de software"
+    },
+    "sap": {
+      "pt": "SAP, empresa alemã de software"
+    },
+    "watchguard": {
+      "pt": "WatchGuard, empresa de segurança"
+    },
+    "released": {
+      "pt": "lançou"
+    },
+    "fixes": {
+      "pt": "correções"
+    },
+    "yesterday": {
+      "pt": "ontem"
+    },
+    "top": {
+      "pt": "mais alto"
+    },
+    "score": {
+      "pt": "nota, pontuação"
+    },
+    "hacker": {
+      "pt": "invasor de computadores"
+    },
+    "password": {
+      "pt": "senha"
+    },
+    "flaw": {
+      "pt": "falha"
+    },
+    "service": {
+      "pt": "serviço"
+    },
+    "desk": {
+      "pt": "mesa de atendimento"
+    },
+    "software": {
+      "pt": "programa de computador"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "server": {
+      "pt": "servidor"
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "install": {
+      "pt": "instalar"
+    },
+    "firewalls": {
+      "pt": "firewalls, barreiras de segurança de rede",
+      "highlight": true
+    },
+    "log": {
+      "pt": "entrar"
+    },
+    "lets": {
+      "pt": "permite"
+    },
+    "outsider": {
+      "pt": "pessoa de fora"
+    },
+    "products": {
+      "pt": "produtos"
+    },
+    "let": {
+      "pt": "deixar, permitir"
+    },
+    "outsiders": {
+      "pt": "pessoas de fora"
+    },
+    "protected": {
+      "pt": "protegido"
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "fixed": {
+      "pt": "corrigiu"
+    },
+    "firewall": {
+      "pt": "firewall, barreira de segurança de rede"
+    },
+    "system": {
+      "pt": "sistema"
+    },
+    "management": {
+      "pt": "gerenciamento"
+    },
+    "updating": {
+      "pt": "atualizar"
+    },
+    "update": {
+      "pt": "atualizar"
+    },
+    "patch": {
+      "pt": "correção",
+      "highlight": true
+    },
+    "critical": {
+      "pt": "crítico",
+      "highlight": true
+    },
+    "rated": {
+      "pt": "avaliado"
+    },
+    "patches": {
+      "pt": "correções; corrige"
+    },
+    "enterprise": {
+      "pt": "empresarial"
+    },
+    "maximum": {
+      "pt": "máximo"
+    },
+    "cvss": {
+      "pt": "escala de gravidade de falhas"
+    },
+    "scale": {
+      "pt": "escala"
+    },
+    "none": {
+      "pt": "nenhum"
+    },
+    "requires": {
+      "pt": "exige"
+    },
+    "login": {
+      "pt": "entrada com senha"
+    },
+    "severe": {
+      "pt": "grave"
+    },
+    "remote": {
+      "pt": "remoto, à distância"
+    },
+    "attacker": {
+      "pt": "atacante"
+    },
+    "servers": {
+      "pt": "servidores"
+    },
+    "commerce": {
+      "pt": "comércio"
+    },
+    "cloud": {
+      "pt": "nuvem"
+    },
+    "btp": {
+      "pt": "BTP, plataforma de nuvem da SAP"
+    },
+    "kyma": {
+      "pt": "Kyma, tecnologia da SAP"
+    },
+    "evidence": {
+      "pt": "prova",
+      "highlight": true
+    },
+    "exploited": {
+      "pt": "explorado, usado em ataques",
+      "highlight": true
+    },
+    "reported": {
+      "pt": "relatou"
+    },
+    "patched": {
+      "pt": "corrigiu"
+    },
+    "fireware": {
+      "pt": "Fireware, sistema dos firewalls WatchGuard"
+    },
+    "os": {
+      "pt": "sistema operacional"
+    },
+    "firebox": {
+      "pt": "Firebox, linha de firewalls da WatchGuard"
+    },
+    "manager": {
+      "pt": "gerenciador"
+    },
+    "memory": {
+      "pt": "memória"
+    },
+    "vpn": {
+      "pt": "rede privada virtual"
+    },
+    "authentication": {
+      "pt": "autenticação",
+      "highlight": true
+    },
+    "t": {
+      "pt": "T, parte do nome de modelos T15 e T35"
+    },
+    "advisory": {
+      "pt": "aviso de segurança",
+      "highlight": true
+    },
+    "lists": {
+      "pt": "lista"
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "affected": {
+      "pt": "afetado",
+      "highlight": true
+    },
+    "release": {
+      "pt": "versão lançada"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "bulletin": {
+      "pt": "boletim"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "notes": {
+      "pt": "notas"
+    },
+    "eight": {
+      "pt": "oito"
+    }
+  }
+}

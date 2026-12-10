@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-10-apache-http2-rce",
+      "date": "2026-12-10",
+      "topic": "hacking",
+      "title": "A serious flaw in Apache web servers",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-10-cisco-email-gateway-exploited",
+      "date": "2026-12-10",
+      "topic": "hacking",
+      "title": "Hackers attack a Cisco email product",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-10-brazil-big-tech-bank-tax",
+      "date": "2026-12-10",
+      "topic": "bolsa",
+      "title": "Brazil's lower house votes for new taxes",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-10-jpmorgan-drops-argentina",
+      "date": "2026-12-10",
+      "topic": "bolsa",
+      "title": "J.P. Morgan is less positive about Argentina",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-10-nigeria-kogi-school-abduction",
+      "date": "2026-12-10",
+      "topic": "mundo",
+      "title": "Gunmen take students in Nigeria",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-09-ivanti-sap-watchguard-patches",
       "date": "2026-12-09",
       "topic": "hacking",

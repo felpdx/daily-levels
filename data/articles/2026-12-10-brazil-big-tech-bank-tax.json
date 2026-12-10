@@ -1,0 +1,341 @@
+{
+  "id": "2026-12-10-brazil-big-tech-bank-tax",
+  "date": "2026-12-10",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/10/brazil-s-lower-house-approves-tax-on-big-tech-and-higher-levy-on-banks?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-10T04:14:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Brazil's lower house votes for new taxes",
+      "text": "Brazil's lower house voted on Wednesday night for new taxes. One tax is 5% on the income of big digital companies. The other raises the tax on bank profits from 20% to 25%. The government wants to collect 18 billion reais in 2027. The vote was 361 to 122. Now the bill goes to the Senate."
+    },
+    "2": {
+      "title": "Brazil's lower house approves taxes on big tech and banks",
+      "text": "Brazil's Chamber of Deputies approved a bill on Wednesday night that is part of President Lula's fiscal adjustment. The vote was 361 to 122, with two abstentions. The bill creates a 5% tax on the Brazilian revenue of large digital platforms and raises the tax on bank profits from 20% to 25%. The government expects to raise about 18 billion reais in 2027.\n\nThe digital tax applies to companies with global yearly sales above 3 billion reais. For online marketplaces, it applies only to the platform's commission. The bill also puts a 5% tax on four investments linked to real estate and farming. Now the bill goes to the Senate.\n\nA separate part of the plan, with spending cuts, is also in the Senate. The government says it will save 78.4 billion reais in 2027."
+    },
+    "3": {
+      "title": "Brazil's lower house passes the revenue side of Lula's fiscal adjustment",
+      "text": "Brazil's Chamber of Deputies on Wednesday night approved the revenue-raising part of the new stage of President Lula da Silva's fiscal adjustment, by 361 votes to 122 with two abstentions. The government expects the measures to bring in about 18 billion reais in 2027. The bill now goes to the Senate.\n\nIt creates a 5% tax on the Brazilian gross revenue of large digital platforms, meaning those with global annual sales above 3 billion reais. The rate may be cut in half for firms with labour-intensive operations in Brazil, and for online marketplaces it covers only the platform's commission, not what sellers receive. It also raises the levy on bank profits from 20% to 25% and sets a 5% tax for individuals on four real estate and farm investment products that were exempt before, keeping the exemption for those issued before the law takes effect.\n\nRapporteur Claudio Cajado dropped a 10% minimum income tax on rural producers earning over 600,000 reais a year. Deputies also rejected a provision that could have opened the way to legalising e-cigarette sales.\n\nThe spending-restraint half of the plan, worth 78.4 billion reais in 2027, is moving through the Senate as a constitutional amendment. Congress approved a first stage, worth around 60 billion reais, in November."
+    }
+  },
+  "glossary": {
+    "brazil": {
+      "pt": "Brasil"
+    },
+    "house": {
+      "pt": "câmara (casa legislativa)"
+    },
+    "votes": {
+      "pt": "voto"
+    },
+    "taxes": {
+      "pt": "impostos"
+    },
+    "voted": {
+      "pt": "votou"
+    },
+    "wednesday": {
+      "pt": "quarta-feira"
+    },
+    "night": {
+      "pt": "noite"
+    },
+    "tax": {
+      "pt": "imposto",
+      "highlight": true
+    },
+    "income": {
+      "pt": "renda"
+    },
+    "digital": {
+      "pt": "digital"
+    },
+    "raises": {
+      "pt": "aumenta",
+      "highlight": true
+    },
+    "bank": {
+      "pt": "banco"
+    },
+    "profits": {
+      "pt": "lucro"
+    },
+    "collect": {
+      "pt": "coletar"
+    },
+    "reais": {
+      "pt": "reais, moeda do Brasil"
+    },
+    "vote": {
+      "pt": "voto"
+    },
+    "bill": {
+      "pt": "projeto de lei",
+      "highlight": true
+    },
+    "senate": {
+      "pt": "Senado",
+      "highlight": true
+    },
+    "approves": {
+      "pt": "aprovar"
+    },
+    "tech": {
+      "pt": "tecnologia"
+    },
+    "banks": {
+      "pt": "bancos"
+    },
+    "chamber": {
+      "pt": "Câmara"
+    },
+    "deputies": {
+      "pt": "deputados"
+    },
+    "approved": {
+      "pt": "aprovar"
+    },
+    "lula": {
+      "pt": "Lula, presidente do Brasil"
+    },
+    "fiscal": {
+      "pt": "fiscal, das contas públicas",
+      "highlight": true
+    },
+    "adjustment": {
+      "pt": "ajuste"
+    },
+    "abstentions": {
+      "pt": "abstenções"
+    },
+    "creates": {
+      "pt": "cria"
+    },
+    "brazilian": {
+      "pt": "brasileiro"
+    },
+    "revenue": {
+      "pt": "receita",
+      "highlight": true
+    },
+    "platforms": {
+      "pt": "plataformas"
+    },
+    "expects": {
+      "pt": "esperar, prever"
+    },
+    "raise": {
+      "pt": "aumentar"
+    },
+    "applies": {
+      "pt": "valer, aplicar"
+    },
+    "global": {
+      "pt": "global"
+    },
+    "yearly": {
+      "pt": "por ano"
+    },
+    "sales": {
+      "pt": "vendas"
+    },
+    "above": {
+      "pt": "acima de"
+    },
+    "marketplaces": {
+      "pt": "mercados online, lojas digitais"
+    },
+    "platform": {
+      "pt": "plataforma"
+    },
+    "commission": {
+      "pt": "comissão (valor cobrado em cada venda)"
+    },
+    "four": {
+      "pt": "quatro"
+    },
+    "investments": {
+      "pt": "investimentos"
+    },
+    "linked": {
+      "pt": "ligar"
+    },
+    "estate": {
+      "pt": "imóveis (real estate)"
+    },
+    "farming": {
+      "pt": "agricultura"
+    },
+    "separate": {
+      "pt": "separado"
+    },
+    "spending": {
+      "pt": "gastos do governo",
+      "highlight": true
+    },
+    "cuts": {
+      "pt": "cortes"
+    },
+    "save": {
+      "pt": "economizar"
+    },
+    "passes": {
+      "pt": "passa de"
+    },
+    "side": {
+      "pt": "lado"
+    },
+    "raising": {
+      "pt": "aumentando"
+    },
+    "stage": {
+      "pt": "etapa"
+    },
+    "da": {
+      "pt": "da (parte do nome Lula da Silva)"
+    },
+    "silva": {
+      "pt": "Silva, sobrenome de Lula"
+    },
+    "measures": {
+      "pt": "medidas"
+    },
+    "bring": {
+      "pt": "render, trazer"
+    },
+    "gross": {
+      "pt": "bruta, total"
+    },
+    "annual": {
+      "pt": "anual"
+    },
+    "rate": {
+      "pt": "taxa, alíquota"
+    },
+    "cut": {
+      "pt": "cortada, reduzida"
+    },
+    "half": {
+      "pt": "metade"
+    },
+    "firms": {
+      "pt": "empresas"
+    },
+    "labour": {
+      "pt": "trabalhista"
+    },
+    "intensive": {
+      "pt": "intensivo"
+    },
+    "operations": {
+      "pt": "operação"
+    },
+    "covers": {
+      "pt": "vale para, inclui"
+    },
+    "sellers": {
+      "pt": "vendedores"
+    },
+    "receive": {
+      "pt": "receber"
+    },
+    "levy": {
+      "pt": "taxa",
+      "highlight": true
+    },
+    "sets": {
+      "pt": "cria, define"
+    },
+    "individuals": {
+      "pt": "pessoas físicas"
+    },
+    "farm": {
+      "pt": "fazenda"
+    },
+    "investment": {
+      "pt": "investimento"
+    },
+    "products": {
+      "pt": "produtos"
+    },
+    "exempt": {
+      "pt": "isento"
+    },
+    "exemption": {
+      "pt": "isenção",
+      "highlight": true
+    },
+    "issued": {
+      "pt": "publicou, lançou"
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "effect": {
+      "pt": "vigor"
+    },
+    "rapporteur": {
+      "pt": "relator"
+    },
+    "claudio": {
+      "pt": "Claudio, nome do relator"
+    },
+    "cajado": {
+      "pt": "Cajado, sobrenome do relator"
+    },
+    "dropped": {
+      "pt": "tirou, retirou"
+    },
+    "minimum": {
+      "pt": "mínimo"
+    },
+    "rural": {
+      "pt": "do campo"
+    },
+    "producers": {
+      "pt": "produtores"
+    },
+    "earning": {
+      "pt": "que ganha"
+    },
+    "rejected": {
+      "pt": "rejeitar"
+    },
+    "provision": {
+      "pt": "trecho de uma lei"
+    },
+    "opened": {
+      "pt": "abrir"
+    },
+    "legalising": {
+      "pt": "tornando legal"
+    },
+    "e": {
+      "pt": "e, de eletrônico (e-cigarette)"
+    },
+    "cigarette": {
+      "pt": "cigarro"
+    },
+    "restraint": {
+      "pt": "contenção"
+    },
+    "worth": {
+      "pt": "no valor de"
+    },
+    "constitutional": {
+      "pt": "da Constituição"
+    },
+    "amendment": {
+      "pt": "emenda"
+    },
+    "congress": {
+      "pt": "Congresso"
+    },
+    "november": {
+      "pt": "novembro"
+    }
+  }
+}

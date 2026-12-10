@@ -1,0 +1,325 @@
+{
+  "id": "2026-12-10-apache-http2-rce",
+  "date": "2026-12-10",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+    "publishedAt": "2026-12-10T07:27:01Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A serious flaw in Apache web servers",
+      "text": "Apache fixed a serious flaw in its web server software. The flaw is in the part that handles HTTP/2. An attacker could crash the server. In some cases, the attacker could also run code on it. Only some servers are at risk. They must use HTTP/2 and look up the names of visitors. The fix is in version 2.4.72. The project asks users to update."
+    },
+    "2": {
+      "title": "Apache fixes a critical HTTP/2 flaw in its web server",
+      "text": "The Apache Software Foundation has fixed a critical flaw in Apache HTTP Server. The problem is in mod_http2, the part that handles HTTP/2 traffic. A remote attacker could damage the server's memory and crash one of its processes. The attacker could also, possibly, run code on the server.\n\nNot every server is at risk. The server must have HTTP/2 turned on, and it must look up the host name of each visitor's address. Neither setting is on by default. The flaw affects versions 2.4.17 through 2.4.71, and version 2.4.72 fixes it. The same release fixes 14 security flaws in all.\n\nThe project lists no temporary workaround. It is the second critical flaw in the server's HTTP/2 code in four weeks. No public attack code and no attacks had been reported when the article was written."
+    },
+    "3": {
+      "title": "Second critical Apache HTTP/2 bug in a month gets a fix",
+      "text": "The Apache Software Foundation has released version 2.4.72 of its web server to fix 14 security flaws, including a critical bug in the HTTP/2 module, mod_http2. Tracked as CVE-2026-137827, the bug lets a remote attacker corrupt the server's memory, crash a child process and, potentially, run code on the machine. It affects versions 2.4.17 through 2.4.71.\n\nTwo conditions limit the risk. HTTP/2 must be enabled, which is not the default, and the server must perform reverse DNS lookups on client addresses, for example through a \"Require host\" rule or the HostnameLookups setting. The advisory lists no workaround. Turning off HTTP/2 would avoid this bug, but other flaws in the release sit outside HTTP/2, so upgrading is still the recommended fix. Removing a \"Require host\" rule also removes an access control, so it needs a replacement.\n\nBartlomiej Dmitruk of striga.ai reported the flaw on November 24. It is the second critical HTTP/2 flaw in four weeks, after one fixed on November 11. No public exploit code or attacks had been reported when the article was written. Netcraft counted Apache on about 2.66 million web-facing computers in November, but nobody knows how many of them run the vulnerable setup."
+    }
+  },
+  "glossary": {
+    "serious": {
+      "pt": "grave"
+    },
+    "flaw": {
+      "pt": "falha",
+      "highlight": true
+    },
+    "apache": {
+      "pt": "Apache, programa que roda sites"
+    },
+    "web": {
+      "pt": "web, internet"
+    },
+    "servers": {
+      "pt": "servidores"
+    },
+    "fixed": {
+      "pt": "corrigiu"
+    },
+    "server": {
+      "pt": "servidor"
+    },
+    "software": {
+      "pt": "programa"
+    },
+    "handles": {
+      "pt": "trata, lida com"
+    },
+    "http": {
+      "pt": "HTTP, protocolo da web"
+    },
+    "attacker": {
+      "pt": "atacante, invasor",
+      "highlight": true
+    },
+    "crash": {
+      "pt": "travar; derrubar",
+      "highlight": true
+    },
+    "cases": {
+      "pt": "casos"
+    },
+    "code": {
+      "pt": "código (de programa)"
+    },
+    "risk": {
+      "pt": "risco"
+    },
+    "visitors": {
+      "pt": "visitantes"
+    },
+    "fix": {
+      "pt": "correção"
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "project": {
+      "pt": "projeto"
+    },
+    "users": {
+      "pt": "usuários"
+    },
+    "update": {
+      "pt": "atualização, atualizar"
+    },
+    "fixes": {
+      "pt": "corrige"
+    },
+    "critical": {
+      "pt": "crítico"
+    },
+    "foundation": {
+      "pt": "fundação"
+    },
+    "mod": {
+      "pt": "mod, de módulo"
+    },
+    "traffic": {
+      "pt": "tráfego"
+    },
+    "remote": {
+      "pt": "remoto"
+    },
+    "damage": {
+      "pt": "dano"
+    },
+    "memory": {
+      "pt": "memória",
+      "highlight": true
+    },
+    "processes": {
+      "pt": "processos (programas em execução)"
+    },
+    "possibly": {
+      "pt": "possivelmente"
+    },
+    "host": {
+      "pt": "nome do computador na rede"
+    },
+    "visitor": {
+      "pt": "visitante"
+    },
+    "address": {
+      "pt": "endereço"
+    },
+    "neither": {
+      "pt": "nenhum dos dois"
+    },
+    "setting": {
+      "pt": "configuração"
+    },
+    "default": {
+      "pt": "padrão"
+    },
+    "affects": {
+      "pt": "afetar"
+    },
+    "versions": {
+      "pt": "versões"
+    },
+    "release": {
+      "pt": "lançar; divulgar",
+      "highlight": true
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "flaws": {
+      "pt": "falhas"
+    },
+    "lists": {
+      "pt": "traz, lista"
+    },
+    "temporary": {
+      "pt": "temporário"
+    },
+    "workaround": {
+      "pt": "solução alternativa",
+      "highlight": true
+    },
+    "four": {
+      "pt": "quatro"
+    },
+    "public": {
+      "pt": "público"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "reported": {
+      "pt": "informado, relatado"
+    },
+    "article": {
+      "pt": "artigo"
+    },
+    "bug": {
+      "pt": "erro de programa"
+    },
+    "released": {
+      "pt": "lançou"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "module": {
+      "pt": "módulo"
+    },
+    "tracked": {
+      "pt": "identificado como"
+    },
+    "lets": {
+      "pt": "deixar; permitir"
+    },
+    "corrupt": {
+      "pt": "danificar, estragar"
+    },
+    "child": {
+      "pt": "filho (processo secundário do programa)"
+    },
+    "process": {
+      "pt": "processo (programa em execução)"
+    },
+    "potentially": {
+      "pt": "possivelmente"
+    },
+    "machine": {
+      "pt": "máquina"
+    },
+    "conditions": {
+      "pt": "condição"
+    },
+    "limit": {
+      "pt": "limitar, reduzir"
+    },
+    "enabled": {
+      "pt": "ligado, ativado"
+    },
+    "perform": {
+      "pt": "fazer, realizar"
+    },
+    "reverse": {
+      "pt": "inverso"
+    },
+    "dns": {
+      "pt": "DNS, sistema de nomes da internet"
+    },
+    "lookups": {
+      "pt": "consultas"
+    },
+    "client": {
+      "pt": "cliente"
+    },
+    "addresses": {
+      "pt": "endereços"
+    },
+    "example": {
+      "pt": "exemplo"
+    },
+    "require": {
+      "pt": "exigir"
+    },
+    "rule": {
+      "pt": "regra"
+    },
+    "hostnamelookups": {
+      "pt": "configuração do Apache que consulta o nome do visitante"
+    },
+    "advisory": {
+      "pt": "alerta de segurança"
+    },
+    "avoid": {
+      "pt": "evitar"
+    },
+    "sit": {
+      "pt": "ficar, estar"
+    },
+    "outside": {
+      "pt": "de fora"
+    },
+    "upgrading": {
+      "pt": "atualizar",
+      "highlight": true
+    },
+    "recommended": {
+      "pt": "recomendada"
+    },
+    "removing": {
+      "pt": "removendo"
+    },
+    "removes": {
+      "pt": "tira"
+    },
+    "access": {
+      "pt": "acesso"
+    },
+    "replacement": {
+      "pt": "substituto"
+    },
+    "bartlomiej": {
+      "pt": "Bartlomiej, nome do pesquisador"
+    },
+    "dmitruk": {
+      "pt": "Dmitruk, sobrenome do pesquisador"
+    },
+    "striga": {
+      "pt": "striga.ai, empresa de segurança"
+    },
+    "ai": {
+      "pt": "ai, parte do nome striga.ai"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "exploit": {
+      "pt": "código que explora uma falha"
+    },
+    "netcraft": {
+      "pt": "Netcraft, empresa que mede a internet"
+    },
+    "counted": {
+      "pt": "contou"
+    },
+    "facing": {
+      "pt": "enfrentando"
+    },
+    "computers": {
+      "pt": "computadores"
+    },
+    "vulnerable": {
+      "pt": "vulnerável, exposto a ataque",
+      "highlight": true
+    },
+    "setup": {
+      "pt": "configuração"
+    }
+  }
+}

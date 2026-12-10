@@ -1,0 +1,317 @@
+{
+  "id": "2026-12-10-nigeria-kogi-school-abduction",
+  "date": "2026-12-10",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-10T07:27:46Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Gunmen take students in Nigeria",
+      "text": "Gunmen attacked a secondary school in Kogi State, Nigeria, on Tuesday. They killed a teacher. They took at least 25 students. Police say 14 are girls and 11 are boys. The school has 85 students. No group has said it did this. Police are looking for the students."
+    },
+    "2": {
+      "title": "Gunmen kill a teacher and take 25 students in Nigeria",
+      "text": "Police in Nigeria say gunmen killed a teacher and took at least 25 students from Agunbelewo Secondary School in Kogi State. The attack was on Tuesday, but it only became public on Wednesday. The police say 14 girls and 11 boys were taken. The school had 85 students. The teacher who died was Seun Abraham.\n\nNo group has said it did the attack. Police do not know if the attackers are criminal gangs who want money or Islamist militants. Extra police have been sent to the area, and a search is under way to rescue the students.\n\nSchool kidnappings are a repeated problem in Nigeria. More than 40 children taken in Borno State have been in captivity since May. Insecurity is a big issue before the 2027 election."
+    },
+    "3": {
+      "title": "Gunmen abduct 25 pupils from a school in central Nigeria",
+      "text": "Gunmen killed a teacher and abducted at least 25 students in an attack on Agunbelewo Secondary School in Kogi State, in north-central Nigeria, police said. The raid took place on Tuesday but only became public on Wednesday. Police spokesperson Saliu Oyiza Afusat said 14 girls and 11 boys were taken, although officers were still trying to confirm the exact number. The school had 85 students enrolled. The teacher killed was identified as Seun Abraham.\n\nNo group has claimed responsibility, and it is unclear whether criminal gangs seeking ransom or Islamist militants were behind it. Police said extra security personnel have been deployed and a search operation is under way to rescue the students and arrest those responsible. They urged residents to stay calm and not to spread misinformation.\n\nMass kidnappings are a recurring threat in Nigeria, where armed groups often demand ransoms. More than 40 schoolchildren seized in Borno State in the north-east have remained in captivity since May. In Kogi, members of the National Youth Service were abducted in August and later rescued, and there is no confirmed link to this attack. Insecurity has become a major political issue ahead of the 2027 general election."
+    }
+  },
+  "glossary": {
+    "gunmen": {
+      "pt": "homens armados",
+      "highlight": true
+    },
+    "students": {
+      "pt": "estudantes"
+    },
+    "nigeria": {
+      "pt": "Nigéria"
+    },
+    "attacked": {
+      "pt": "ataque; atacar"
+    },
+    "secondary": {
+      "pt": "de ensino médio"
+    },
+    "school": {
+      "pt": "escola"
+    },
+    "kogi": {
+      "pt": "Kogi, estado da Nigéria"
+    },
+    "state": {
+      "pt": "estado"
+    },
+    "tuesday": {
+      "pt": "terça-feira"
+    },
+    "killed": {
+      "pt": "matou"
+    },
+    "teacher": {
+      "pt": "professor"
+    },
+    "least": {
+      "pt": "menos"
+    },
+    "girls": {
+      "pt": "meninas"
+    },
+    "boys": {
+      "pt": "meninos"
+    },
+    "kill": {
+      "pt": "matar"
+    },
+    "agunbelewo": {
+      "pt": "Agunbelewo, nome da escola"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "public": {
+      "pt": "público"
+    },
+    "wednesday": {
+      "pt": "quarta-feira"
+    },
+    "died": {
+      "pt": "morreram"
+    },
+    "seun": {
+      "pt": "Seun, nome do professor"
+    },
+    "abraham": {
+      "pt": "Abraham, sobrenome do professor"
+    },
+    "attackers": {
+      "pt": "atacantes, invasores"
+    },
+    "criminal": {
+      "pt": "criminoso"
+    },
+    "gangs": {
+      "pt": "gangues"
+    },
+    "islamist": {
+      "pt": "islamitas"
+    },
+    "militants": {
+      "pt": "militantes",
+      "highlight": true
+    },
+    "extra": {
+      "pt": "extra"
+    },
+    "area": {
+      "pt": "área"
+    },
+    "search": {
+      "pt": "busca em andamento",
+      "highlight": true
+    },
+    "rescue": {
+      "pt": "resgatar, salvar",
+      "highlight": true
+    },
+    "kidnappings": {
+      "pt": "sequestros"
+    },
+    "repeated": {
+      "pt": "repetidos"
+    },
+    "children": {
+      "pt": "crianças"
+    },
+    "borno": {
+      "pt": "Borno, estado da Nigéria"
+    },
+    "captivity": {
+      "pt": "cativeiro",
+      "highlight": true
+    },
+    "insecurity": {
+      "pt": "insegurança",
+      "highlight": true
+    },
+    "issue": {
+      "pt": "problema"
+    },
+    "election": {
+      "pt": "eleição"
+    },
+    "abduct": {
+      "pt": "sequestrar"
+    },
+    "pupils": {
+      "pt": "alunos"
+    },
+    "central": {
+      "pt": "central"
+    },
+    "abducted": {
+      "pt": "sequestrou, sequestrados",
+      "highlight": true
+    },
+    "north": {
+      "pt": "norte"
+    },
+    "raid": {
+      "pt": "ataque surpresa"
+    },
+    "place": {
+      "pt": "aconteceu"
+    },
+    "spokesperson": {
+      "pt": "porta-voz"
+    },
+    "saliu": {
+      "pt": "Saliu, nome da porta-voz"
+    },
+    "oyiza": {
+      "pt": "Oyiza, nome da porta-voz"
+    },
+    "afusat": {
+      "pt": "Afusat, nome da porta-voz"
+    },
+    "officers": {
+      "pt": "policiais"
+    },
+    "confirm": {
+      "pt": "confirmar"
+    },
+    "exact": {
+      "pt": "exato"
+    },
+    "enrolled": {
+      "pt": "matriculados"
+    },
+    "identified": {
+      "pt": "identificar"
+    },
+    "claimed": {
+      "pt": "assumiu (a autoria)",
+      "highlight": true
+    },
+    "responsibility": {
+      "pt": "responsabilidade"
+    },
+    "unclear": {
+      "pt": "incerto, pouco claro"
+    },
+    "whether": {
+      "pt": "se"
+    },
+    "seeking": {
+      "pt": "procurando"
+    },
+    "ransom": {
+      "pt": "resgate",
+      "highlight": true
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "personnel": {
+      "pt": "funcionários"
+    },
+    "deployed": {
+      "pt": "instalou"
+    },
+    "operation": {
+      "pt": "operação"
+    },
+    "arrest": {
+      "pt": "prisão"
+    },
+    "responsible": {
+      "pt": "responsável"
+    },
+    "urged": {
+      "pt": "pediu"
+    },
+    "residents": {
+      "pt": "morador"
+    },
+    "stay": {
+      "pt": "ficar, continuar"
+    },
+    "calm": {
+      "pt": "calmo"
+    },
+    "spread": {
+      "pt": "espalhado"
+    },
+    "misinformation": {
+      "pt": "informação falsa"
+    },
+    "mass": {
+      "pt": "em massa"
+    },
+    "recurring": {
+      "pt": "que se repete"
+    },
+    "threat": {
+      "pt": "ameaça"
+    },
+    "armed": {
+      "pt": "armados"
+    },
+    "demand": {
+      "pt": "exigir"
+    },
+    "ransoms": {
+      "pt": "resgates"
+    },
+    "schoolchildren": {
+      "pt": "crianças da escola"
+    },
+    "seized": {
+      "pt": "apreender"
+    },
+    "east": {
+      "pt": "leste"
+    },
+    "remained": {
+      "pt": "ficaram"
+    },
+    "national": {
+      "pt": "nacional"
+    },
+    "youth": {
+      "pt": "jovens"
+    },
+    "service": {
+      "pt": "serviço"
+    },
+    "august": {
+      "pt": "agosto"
+    },
+    "rescued": {
+      "pt": "resgatado"
+    },
+    "confirmed": {
+      "pt": "confirmados"
+    },
+    "link": {
+      "pt": "ligação, relação"
+    },
+    "major": {
+      "pt": "grande, importante"
+    },
+    "political": {
+      "pt": "político"
+    },
+    "ahead": {
+      "pt": "à frente de"
+    },
+    "general": {
+      "pt": "geral (eleição geral)"
+    }
+  }
+}

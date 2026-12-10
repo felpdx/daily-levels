@@ -1,0 +1,323 @@
+{
+  "id": "2026-12-10-jpmorgan-drops-argentina",
+  "date": "2026-12-10",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/09/j.p.-morgan-drops-argentina-from-its-preferred-markets-for-2027-citing-election-risk?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-09T17:03:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "J.P. Morgan is less positive about Argentina",
+      "text": "J.P. Morgan is a US bank. It removed Argentina from its list of favorite markets in Latin America for 2027. The bank is worried about the economy and the election next October. Its favorites are now Chile and Peru. It is neutral on Argentina, Brazil and Mexico."
+    },
+    "2": {
+      "title": "J.P. Morgan drops Argentina from its favorite markets",
+      "text": "The US bank J.P. Morgan has removed Argentina from its list of preferred Latin American markets for 2027. It named doubts about the economy, the government's ability to meet its financial commitments, and the presidential election next October. The bank chose Chile and Peru as its favorites. It is neutral on Argentina, Brazil and Mexico.\n\nArgentine stocks are cheap. The local market is down 26.8% this year, and shares trade at 5.4 times earnings. J.P. Morgan says these low prices do not cancel the risks. It expects company earnings to grow 6.1% in 2027.\n\nThe bank also expects inflation to end 2026 near 31%. In October inflation was 2.2%, higher than the 1.8% that the central bank's survey expected. Country risk rose 28 points to 951 basis points."
+    },
+    "3": {
+      "title": "J.P. Morgan takes Argentina off its 2027 preferred list",
+      "text": "J.P. Morgan has dropped Argentina from its list of preferred Latin American markets for 2027, pointing to doubts about the economy, the government's ability to meet its financial commitments and uncertainty around next October's presidential election. In its regional strategy, the bank named Chile and Peru as its favourites and gave Argentina, Brazil and Mexico a neutral recommendation.\n\nThe decision comes as emerging markets face expectations of tighter US monetary policy, a possible fall in oil prices and more caution over corporate earnings. Argentine stocks are at historically low levels: the market is down 26.8% in 2026 and shares trade at 5.4 times earnings, about 43% below the historical average. For J.P. Morgan, those prices do not outweigh the macroeconomic and political risks. It expects earnings to grow 6.1% in 2027.\n\nIts economists Lucila Barbeito and Diego Pereira expect inflation to finish 2026 near 31%, and to stay close to 2% a month until the election. October inflation was 2.2%, above the 1.8% forecast in the central bank's survey. Country risk rose 28 points in the latest session to 951 basis points. Market talk of a possible debt buyback, an option President Javier Milei raised on Tuesday, is also circulating."
+    }
+  },
+  "glossary": {
+    "j": {
+      "pt": "J, inicial do nome do banco J.P. Morgan"
+    },
+    "p": {
+      "pt": "P, inicial do nome do banco J.P. Morgan"
+    },
+    "morgan": {
+      "pt": "Morgan, banco dos EUA (J.P. Morgan)"
+    },
+    "positive": {
+      "pt": "positivo"
+    },
+    "argentina": {
+      "pt": "Argentina, país vizinho do Brasil"
+    },
+    "bank": {
+      "pt": "banco"
+    },
+    "removed": {
+      "pt": "removeu"
+    },
+    "list": {
+      "pt": "listar"
+    },
+    "favorite": {
+      "pt": "favorito"
+    },
+    "markets": {
+      "pt": "mercado"
+    },
+    "latin": {
+      "pt": "latina"
+    },
+    "america": {
+      "pt": "América"
+    },
+    "worried": {
+      "pt": "preocupado"
+    },
+    "economy": {
+      "pt": "economia"
+    },
+    "election": {
+      "pt": "eleição",
+      "highlight": true
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "favorites": {
+      "pt": "favoritos"
+    },
+    "chile": {
+      "pt": "Chile, país"
+    },
+    "peru": {
+      "pt": "Peru"
+    },
+    "neutral": {
+      "pt": "neutro",
+      "highlight": true
+    },
+    "brazil": {
+      "pt": "Brasil"
+    },
+    "mexico": {
+      "pt": "México"
+    },
+    "drops": {
+      "pt": "tira, retira"
+    },
+    "preferred": {
+      "pt": "preferidos",
+      "highlight": true
+    },
+    "american": {
+      "pt": "americano"
+    },
+    "doubts": {
+      "pt": "dúvidas",
+      "highlight": true
+    },
+    "ability": {
+      "pt": "capacidade"
+    },
+    "financial": {
+      "pt": "financeiro"
+    },
+    "commitments": {
+      "pt": "compromissos"
+    },
+    "chose": {
+      "pt": "escolheu"
+    },
+    "argentine": {
+      "pt": "argentinas"
+    },
+    "stocks": {
+      "pt": "ações de empresas"
+    },
+    "cheap": {
+      "pt": "barata"
+    },
+    "local": {
+      "pt": "locais"
+    },
+    "market": {
+      "pt": "mercado"
+    },
+    "shares": {
+      "pt": "ações de empresas",
+      "highlight": true
+    },
+    "trade": {
+      "pt": "são negociadas"
+    },
+    "earnings": {
+      "pt": "lucros",
+      "highlight": true
+    },
+    "cancel": {
+      "pt": "cancelar"
+    },
+    "risks": {
+      "pt": "riscos",
+      "highlight": true
+    },
+    "expects": {
+      "pt": "esperar, prever"
+    },
+    "inflation": {
+      "pt": "inflação",
+      "highlight": true
+    },
+    "near": {
+      "pt": "perto de"
+    },
+    "central": {
+      "pt": "central"
+    },
+    "survey": {
+      "pt": "pesquisa"
+    },
+    "expected": {
+      "pt": "esperar, prever"
+    },
+    "risk": {
+      "pt": "risco"
+    },
+    "rose": {
+      "pt": "subiu"
+    },
+    "points": {
+      "pt": "pontos"
+    },
+    "basis": {
+      "pt": "base"
+    },
+    "dropped": {
+      "pt": "tirou, retirou"
+    },
+    "pointing": {
+      "pt": "apontando"
+    },
+    "uncertainty": {
+      "pt": "incerteza"
+    },
+    "regional": {
+      "pt": "regional"
+    },
+    "strategy": {
+      "pt": "estratégia"
+    },
+    "favourites": {
+      "pt": "favoritos"
+    },
+    "recommendation": {
+      "pt": "recomendação"
+    },
+    "decision": {
+      "pt": "decisão"
+    },
+    "emerging": {
+      "pt": "emergentes",
+      "highlight": true
+    },
+    "face": {
+      "pt": "enfrentar"
+    },
+    "expectations": {
+      "pt": "expectativa"
+    },
+    "tighter": {
+      "pt": "mais apertada, mais rígida"
+    },
+    "monetary": {
+      "pt": "monetário"
+    },
+    "policy": {
+      "pt": "política, regra"
+    },
+    "possible": {
+      "pt": "possível"
+    },
+    "oil": {
+      "pt": "petróleo"
+    },
+    "caution": {
+      "pt": "cautela"
+    },
+    "corporate": {
+      "pt": "de empresas"
+    },
+    "historically": {
+      "pt": "historicamente"
+    },
+    "levels": {
+      "pt": "níveis"
+    },
+    "below": {
+      "pt": "abaixo de"
+    },
+    "historical": {
+      "pt": "histórica"
+    },
+    "average": {
+      "pt": "média"
+    },
+    "outweigh": {
+      "pt": "pesar mais que"
+    },
+    "macroeconomic": {
+      "pt": "da economia em geral"
+    },
+    "political": {
+      "pt": "político"
+    },
+    "economists": {
+      "pt": "economistas"
+    },
+    "lucila": {
+      "pt": "Lucila, economista do banco"
+    },
+    "barbeito": {
+      "pt": "Barbeito, economista do banco"
+    },
+    "diego": {
+      "pt": "Diego, economista do banco"
+    },
+    "pereira": {
+      "pt": "Pereira, economista do banco"
+    },
+    "expect": {
+      "pt": "esperar, prever"
+    },
+    "finish": {
+      "pt": "terminar"
+    },
+    "stay": {
+      "pt": "ficar, continuar"
+    },
+    "above": {
+      "pt": "acima de"
+    },
+    "forecast": {
+      "pt": "prever, projetar"
+    },
+    "latest": {
+      "pt": "mais recente"
+    },
+    "session": {
+      "pt": "sessão"
+    },
+    "debt": {
+      "pt": "dívida"
+    },
+    "buyback": {
+      "pt": "recompra"
+    },
+    "option": {
+      "pt": "opção"
+    },
+    "javier": {
+      "pt": "Javier"
+    },
+    "milei": {
+      "pt": "Milei, presidente da Argentina"
+    },
+    "raised": {
+      "pt": "levantou, mencionou"
+    },
+    "tuesday": {
+      "pt": "terça-feira"
+    },
+    "circulating": {
+      "pt": "circulando"
+    }
+  }
+}

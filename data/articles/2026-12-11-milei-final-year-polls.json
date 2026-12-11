@@ -1,0 +1,355 @@
+{
+  "id": "2026-12-11-milei-final-year-polls",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/11/milei-enters-final-year-in-office-with-disapproval-near-60-polls-show?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-11T02:49:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Many Argentines are unhappy with Milei",
+      "text": "Javier Milei is the president of Argentina. This week he starts the last year of his term. New polls say that almost 60% of people do not approve of him. Many people are unhappy with the economy. Inflation is lower, but poverty is higher. He may still win in October 2027."
+    },
+    "2": {
+      "title": "Milei starts his last year with low support",
+      "text": "Argentine President Javier Milei starts the last year of his term with disapproval close to 60%, according to recent polls. Between 30% and 40% of people support him. The polls say the economy is the main reason.\n\nIn three years, Milei cut inflation to about 2% a month, reduced the deficit and rebuilt reserves. But the economy is in a technical recession, and poverty has risen again. A Catholic University group says it is now 43%.\n\nA poll by AtlasIntel and Bloomberg found that 57.2% disapprove of him and 40.4% approve. Even so, the polls do not rule out his re-election in October 2027."
+    },
+    "3": {
+      "title": "Milei enters final year in office with disapproval near 60%",
+      "text": "Argentine President Javier Milei begins the last year of his term with disapproval close to or above 60%, according to most recent polls, while support ranges between 30% and 40%. The surveys point to the economy as the main cause of the decline, although they do not rule out his re-election in October 2027.\n\nDuring his three years in office, Milei brought inflation down to around 2% a month, cut the fiscal deficit and rebuilt reserves. However, the economy has entered a technical recession and poverty has risen again. The national statistics agency, Indec, put it at 32.3% in mid-year, while a Catholic University observatory estimates 43%.\n\nA late-November poll by AtlasIntel and Bloomberg of 4,063 people found 57.2% disapproval and 40.4% approval, an improvement on September, when 61% disapproved. Another poll found that 53.8% of respondents would vote for a change of government, against 30.5% who would back Milei's continuity.\n\nMilei is so far the only confirmed candidate. Possible Peronist contenders include Buenos Aires governor Axel Kicillof and former minister Sergio Massa. Analysts at one pollster said his secure vote is a good floor, but a low ceiling for winning in the first round."
+    }
+  },
+  "glossary": {
+    "university": {
+      "pt": "universidade"
+    },
+    "people": {
+      "pt": "pessoas, povo"
+    },
+    "election": {
+      "pt": "eleição"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "according": {
+      "pt": "de acordo com"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "include": {
+      "pt": "incluir",
+      "forms": [
+        "including",
+        "includes"
+      ]
+    },
+    "reduce": {
+      "pt": "reduzir",
+      "forms": [
+        "reduced"
+      ]
+    },
+    "point": {
+      "pt": "ponto, apontar",
+      "forms": [
+        "points",
+        "pointed"
+      ]
+    },
+    "approve": {
+      "pt": "aprovar",
+      "forms": [
+        "approved"
+      ]
+    },
+    "economy": {
+      "pt": "economia"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "office": {
+      "pt": "escritório, órgão"
+    },
+    "national": {
+      "pt": "nacional"
+    },
+    "statistics": {
+      "pt": "estatísticas"
+    },
+    "analyst": {
+      "pt": "analista",
+      "forms": [
+        "analysts"
+      ]
+    },
+    "september": {
+      "pt": "setembro"
+    },
+    "rise": {
+      "pt": "alta; subir",
+      "forms": [
+        "rises",
+        "risen"
+      ]
+    },
+    "argentine": {
+      "pt": "argentino",
+      "forms": [
+        "argentines"
+      ]
+    },
+    "unhappy": {
+      "pt": "insatisfeito"
+    },
+    "milei": {
+      "pt": "Milei, presidente da Argentina"
+    },
+    "javier": {
+      "pt": "Javier, nome de homem"
+    },
+    "argentina": {
+      "pt": "Argentina, país vizinho do Brasil"
+    },
+    "term": {
+      "pt": "mandato"
+    },
+    "poll": {
+      "pt": "pesquisa de opinião",
+      "forms": [
+        "polls",
+        "pollster"
+      ],
+      "highlight": true
+    },
+    "inflation": {
+      "pt": "inflação",
+      "highlight": true
+    },
+    "poverty": {
+      "pt": "pobreza",
+      "highlight": true
+    },
+    "win": {
+      "pt": "vencer",
+      "forms": [
+        "won"
+      ]
+    },
+    "support": {
+      "pt": "apoio, apoiar"
+    },
+    "disapproval": {
+      "pt": "desaprovação",
+      "highlight": true
+    },
+    "recent": {
+      "pt": "recente"
+    },
+    "cut": {
+      "pt": "cortar, reduzir"
+    },
+    "deficit": {
+      "pt": "déficit",
+      "highlight": true
+    },
+    "rebuild": {
+      "pt": "reconstruir",
+      "forms": [
+        "rebuilt"
+      ]
+    },
+    "reserve": {
+      "pt": "reserva",
+      "forms": [
+        "reserves"
+      ],
+      "highlight": true
+    },
+    "technical": {
+      "pt": "técnico"
+    },
+    "recession": {
+      "pt": "recessão",
+      "highlight": true
+    },
+    "catholic": {
+      "pt": "católico"
+    },
+    "atlasintel": {
+      "pt": "AtlasIntel, empresa de pesquisas"
+    },
+    "bloomberg": {
+      "pt": "Bloomberg, agência de notícias financeiras"
+    },
+    "disapprove": {
+      "pt": "desaprovar",
+      "forms": [
+        "disapproved"
+      ]
+    },
+    "rule": {
+      "pt": "regra; descartar",
+      "forms": [
+        "rule out"
+      ]
+    },
+    "re": {
+      "pt": "re-, de novo (em re-eleição)"
+    },
+    "enter": {
+      "pt": "entrar",
+      "forms": [
+        "enters",
+        "entered"
+      ]
+    },
+    "final": {
+      "pt": "último, final"
+    },
+    "near": {
+      "pt": "perto"
+    },
+    "above": {
+      "pt": "acima"
+    },
+    "range": {
+      "pt": "variar",
+      "forms": [
+        "ranges"
+      ]
+    },
+    "survey": {
+      "pt": "pesquisa",
+      "forms": [
+        "surveys"
+      ]
+    },
+    "cause": {
+      "pt": "causa"
+    },
+    "decline": {
+      "pt": "queda"
+    },
+    "bring": {
+      "pt": "trazer",
+      "forms": [
+        "brought"
+      ]
+    },
+    "fiscal": {
+      "pt": "fiscal, das contas públicas"
+    },
+    "agency": {
+      "pt": "agência, órgão"
+    },
+    "indec": {
+      "pt": "Indec, órgão de estatísticas da Argentina"
+    },
+    "mid": {
+      "pt": "meio de"
+    },
+    "observatory": {
+      "pt": "observatório"
+    },
+    "estimate": {
+      "pt": "estimar",
+      "forms": [
+        "estimates"
+      ]
+    },
+    "late": {
+      "pt": "final, tarde"
+    },
+    "approval": {
+      "pt": "aprovação"
+    },
+    "improvement": {
+      "pt": "melhora"
+    },
+    "respondent": {
+      "pt": "entrevistado",
+      "forms": [
+        "respondents"
+      ]
+    },
+    "vote": {
+      "pt": "voto, votar",
+      "forms": [
+        "voted",
+        "votes"
+      ]
+    },
+    "continuity": {
+      "pt": "continuidade"
+    },
+    "confirm": {
+      "pt": "confirmar",
+      "forms": [
+        "confirmed"
+      ]
+    },
+    "candidate": {
+      "pt": "candidato",
+      "highlight": true
+    },
+    "possible": {
+      "pt": "possível"
+    },
+    "peronist": {
+      "pt": "peronista, do movimento político argentino"
+    },
+    "contender": {
+      "pt": "concorrente",
+      "forms": [
+        "contenders"
+      ]
+    },
+    "buenos": {
+      "pt": "Buenos, parte de Buenos Aires"
+    },
+    "aires": {
+      "pt": "Aires, parte de Buenos Aires"
+    },
+    "governor": {
+      "pt": "governador"
+    },
+    "axel": {
+      "pt": "Axel, nome de homem"
+    },
+    "kicillof": {
+      "pt": "Kicillof, político argentino"
+    },
+    "former": {
+      "pt": "ex-, antigo"
+    },
+    "minister": {
+      "pt": "ministro"
+    },
+    "sergio": {
+      "pt": "Sergio, nome de homem"
+    },
+    "massa": {
+      "pt": "Massa, político argentino"
+    },
+    "secure": {
+      "pt": "garantido"
+    },
+    "floor": {
+      "pt": "piso, base"
+    },
+    "ceiling": {
+      "pt": "teto"
+    },
+    "winning": {
+      "pt": "vencer, vitória"
+    },
+    "round": {
+      "pt": "turno"
+    }
+  },
+  "date": "2026-12-11"
+}

@@ -1,0 +1,428 @@
+{
+  "id": "2026-12-11-chrome-extension-bank-fraud",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+    "publishedAt": "2026-12-11T06:35:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A bad Chrome add-on steals bank money",
+      "text": "A security company says criminals use a bad Chrome add-on to steal money. The company is Cleafy. The add-on changes the bank account in a payment. The victim still sees the right account on the screen. So the victim does not notice. It targets 14 banking apps in Italy and Germany."
+    },
+    "2": {
+      "title": "Fake Chrome extension changes bank payments",
+      "text": "The security company Cleafy says criminals are using a harmful Chrome extension to take over online banking sessions. It is called WalletLink. It works on Windows computers and in Chrome and Edge.\n\nWhen a victim makes a payment, the extension changes the account that receives the money. Sometimes it also raises the amount. Then it changes the next screens, so the victim still sees the right details. It also blocks the bank's receipt downloads, so there is no record of the fraud.\n\nSo far, it targets 14 banking apps in Italy and Germany. Cleafy has not said how many people were hit or how much money was lost. If people find the extension, they should wipe the computer and change their bank passwords from a clean device."
+    },
+    "3": {
+      "title": "WalletLink extension hijacks online bank transfers in Italy and Germany",
+      "text": "The Milan-based fraud-prevention company Cleafy says attackers are using a malicious Chrome extension, which it calls WalletLink, to take over online banking sessions and quietly reroute money. The kit runs inside the browser on a victim's Windows computer, in Chrome or the closely related Edge, and changes the recipient, and sometimes the amount, of a transfer that the victim makes personally.\n\nIt then rewrites the following screens so the victim still sees their own payment details, and it blocks the bank's receipt and PDF downloads, so the evidence is never saved. Some modules also get around two-step checks with fake overlay screens that pass one-time codes to the attacker. So far, the kit targets 14 banking apps in Italy and Germany.\n\nThe extension does not come from the Chrome Web Store. Windows malware installs it by abusing Chrome's enterprise policy settings, so it looks approved by an IT department. In June, the Italian firm D3Lab described one delivery route: emails posing as invoices, with an attachment that was really a script.\n\nCleafy has not published the number of victims or the money lost, and it names no attacker. It advises anyone who finds the extension to wipe the device and reset banking passwords from a clean one."
+    }
+  },
+  "glossary": {
+    "june": {
+      "pt": "junho"
+    },
+    "hit": {
+      "pt": "atingir",
+      "forms": [
+        "hits"
+      ]
+    },
+    "lab": {
+      "pt": "laboratório"
+    },
+    "people": {
+      "pt": "pessoas, povo"
+    },
+    "steal": {
+      "pt": "roubar",
+      "forms": [
+        "steals"
+      ]
+    },
+    "app": {
+      "pt": "aplicativo",
+      "forms": [
+        "apps"
+      ]
+    },
+    "attacker": {
+      "pt": "atacante",
+      "forms": [
+        "attackers"
+      ]
+    },
+    "chrome": {
+      "pt": "Chrome, navegador do Google"
+    },
+    "add": {
+      "pt": "adicionar",
+      "forms": [
+        "add-on"
+      ]
+    },
+    "bank": {
+      "pt": "banco",
+      "forms": [
+        "banks",
+        "banking"
+      ]
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "criminal": {
+      "pt": "criminoso",
+      "forms": [
+        "criminals"
+      ]
+    },
+    "cleafy": {
+      "pt": "Cleafy, empresa de segurança da Itália"
+    },
+    "account": {
+      "pt": "conta"
+    },
+    "payment": {
+      "pt": "pagamento",
+      "forms": [
+        "payments"
+      ]
+    },
+    "victim": {
+      "pt": "vítima",
+      "forms": [
+        "victims"
+      ],
+      "highlight": true
+    },
+    "screen": {
+      "pt": "tela",
+      "forms": [
+        "screens"
+      ]
+    },
+    "notice": {
+      "pt": "perceber"
+    },
+    "target": {
+      "pt": "alvo, ter como alvo",
+      "forms": [
+        "targets"
+      ]
+    },
+    "italy": {
+      "pt": "Itália"
+    },
+    "germany": {
+      "pt": "Alemanha"
+    },
+    "fake": {
+      "pt": "falso"
+    },
+    "extension": {
+      "pt": "extensão",
+      "highlight": true
+    },
+    "harmful": {
+      "pt": "prejudicial"
+    },
+    "session": {
+      "pt": "sessão",
+      "forms": [
+        "sessions"
+      ]
+    },
+    "walletlink": {
+      "pt": "WalletLink, nome do programa malicioso"
+    },
+    "windows": {
+      "pt": "Windows, sistema da Microsoft"
+    },
+    "computer": {
+      "pt": "computador",
+      "forms": [
+        "computers"
+      ]
+    },
+    "edge": {
+      "pt": "Edge, navegador da Microsoft"
+    },
+    "receive": {
+      "pt": "receber",
+      "forms": [
+        "receives"
+      ]
+    },
+    "sometimes": {
+      "pt": "às vezes"
+    },
+    "raise": {
+      "pt": "aumentar",
+      "forms": [
+        "raises"
+      ]
+    },
+    "amount": {
+      "pt": "quantia"
+    },
+    "detail": {
+      "pt": "detalhe",
+      "forms": [
+        "details"
+      ]
+    },
+    "block": {
+      "pt": "bloquear",
+      "forms": [
+        "blocks"
+      ]
+    },
+    "receipt": {
+      "pt": "recibo",
+      "highlight": true
+    },
+    "download": {
+      "pt": "download, baixar",
+      "forms": [
+        "downloads"
+      ]
+    },
+    "record": {
+      "pt": "registro; registrar",
+      "forms": [
+        "recorded"
+      ]
+    },
+    "fraud": {
+      "pt": "fraude",
+      "highlight": true
+    },
+    "wipe": {
+      "pt": "apagar tudo",
+      "highlight": true
+    },
+    "password": {
+      "pt": "senha",
+      "forms": [
+        "passwords"
+      ]
+    },
+    "clean": {
+      "pt": "limpo"
+    },
+    "device": {
+      "pt": "aparelho"
+    },
+    "hijack": {
+      "pt": "sequestrar, tomar o controle",
+      "forms": [
+        "hijacks"
+      ]
+    },
+    "transfer": {
+      "pt": "transferência",
+      "forms": [
+        "transfers"
+      ]
+    },
+    "milan": {
+      "pt": "Milão, cidade da Itália"
+    },
+    "based": {
+      "pt": "com sede"
+    },
+    "prevention": {
+      "pt": "prevenção"
+    },
+    "malicious": {
+      "pt": "malicioso",
+      "highlight": true
+    },
+    "quietly": {
+      "pt": "em silêncio"
+    },
+    "reroute": {
+      "pt": "desviar",
+      "highlight": true
+    },
+    "kit": {
+      "pt": "kit, conjunto de ferramentas"
+    },
+    "inside": {
+      "pt": "dentro de"
+    },
+    "browser": {
+      "pt": "navegador"
+    },
+    "closely": {
+      "pt": "de perto"
+    },
+    "related": {
+      "pt": "relacionado"
+    },
+    "recipient": {
+      "pt": "destinatário"
+    },
+    "personally": {
+      "pt": "pessoalmente"
+    },
+    "rewrite": {
+      "pt": "reescrever",
+      "forms": [
+        "rewrites"
+      ]
+    },
+    "following": {
+      "pt": "seguinte"
+    },
+    "pdf": {
+      "pt": "PDF, tipo de arquivo"
+    },
+    "evidence": {
+      "pt": "prova",
+      "highlight": true
+    },
+    "save": {
+      "pt": "salvar",
+      "forms": [
+        "saved"
+      ]
+    },
+    "module": {
+      "pt": "módulo",
+      "forms": [
+        "modules"
+      ]
+    },
+    "step": {
+      "pt": "etapa, passo"
+    },
+    "check": {
+      "pt": "verificação",
+      "forms": [
+        "checks"
+      ]
+    },
+    "overlay": {
+      "pt": "camada sobreposta"
+    },
+    "pass": {
+      "pt": "passar",
+      "forms": [
+        "passes"
+      ]
+    },
+    "code": {
+      "pt": "código",
+      "forms": [
+        "codes"
+      ]
+    },
+    "web": {
+      "pt": "web, internet"
+    },
+    "store": {
+      "pt": "loja"
+    },
+    "malware": {
+      "pt": "programa malicioso"
+    },
+    "install": {
+      "pt": "instalar",
+      "forms": [
+        "installs"
+      ]
+    },
+    "abuse": {
+      "pt": "abusar",
+      "forms": [
+        "abusing"
+      ]
+    },
+    "enterprise": {
+      "pt": "empresa (corporativo)"
+    },
+    "policy": {
+      "pt": "política, regra"
+    },
+    "setting": {
+      "pt": "configuração",
+      "forms": [
+        "settings"
+      ]
+    },
+    "approve": {
+      "pt": "aprovar",
+      "forms": [
+        "approved"
+      ]
+    },
+    "department": {
+      "pt": "departamento"
+    },
+    "italian": {
+      "pt": "italiano"
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "describe": {
+      "pt": "descrever",
+      "forms": [
+        "described"
+      ]
+    },
+    "delivery": {
+      "pt": "entrega"
+    },
+    "route": {
+      "pt": "rota, caminho"
+    },
+    "email": {
+      "pt": "e-mail",
+      "forms": [
+        "emails"
+      ]
+    },
+    "pose": {
+      "pt": "fingir ser",
+      "forms": [
+        "posing"
+      ]
+    },
+    "invoice": {
+      "pt": "fatura",
+      "forms": [
+        "invoices"
+      ]
+    },
+    "attachment": {
+      "pt": "anexo"
+    },
+    "script": {
+      "pt": "script, pequeno programa"
+    },
+    "publish": {
+      "pt": "publicar",
+      "forms": [
+        "published"
+      ]
+    },
+    "advise": {
+      "pt": "aconselhar",
+      "forms": [
+        "advises"
+      ]
+    },
+    "anyone": {
+      "pt": "qualquer pessoa"
+    },
+    "reset": {
+      "pt": "redefinir"
+    }
+  },
+  "date": "2026-12-11"
+}

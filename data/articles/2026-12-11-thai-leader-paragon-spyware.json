@@ -1,0 +1,402 @@
+{
+  "id": "2026-12-11-thai-leader-paragon-spyware",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+    "publishedAt": "2026-12-11T07:19:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A Thai leader's phone was hacked",
+      "text": "A group of experts says a Thai opposition leader's iPhone was hacked. His name is Natthaphong Ruengpanyawut. The spyware came from a company called Paragon. It hacked his phone at least five times, from February to June. Some parts of it stayed on the phone after a restart. The experts do not say who used the spyware."
+    },
+    "2": {
+      "title": "Spyware hits the iPhone of a Thai opposition leader",
+      "text": "Citizen Lab, a research group at the University of Toronto, says the iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least five times between February and June. The spyware was made by a company called Paragon. Some of its functions were built to stay on the phone after a restart or an update of iOS.\n\nNatthaphong leads the People's Party, which came second in the election on February 8. In November, he showed a warning from Apple about a spyware attack. His party said the state could be behind it, but a government spokesman called that claim baseless.\n\nThe spyware could steal call history and messages from apps such as Signal and WhatsApp. Citizen Lab does not say which customer of Paragon used it. Paragon did not answer questions, and the investigation is still going."
+    },
+    "3": {
+      "title": "Citizen Lab links Paragon spyware to attacks on Thai opposition leader",
+      "text": "Citizen Lab, a research group at the University of Toronto, says the iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least five times between February and June with spyware made by Paragon. The group says it has high confidence in this finding, but it has not named any customer of the company behind the attacks.\n\nNatthaphong leads the People's Party, which finished second in the February 8 election. In November he posted a screenshot of an Apple warning about \"mercenary spyware\". His party suggested that the state was responsible, a claim a government spokesman rejected as baseless at the time.\n\nAccording to the report, the first two infections changed iOS system files, and the three later ones used those changes. Some functions, including the theft of messages, were designed to survive restarts and software updates. The spyware could upload call history and chats from apps such as Signal and WhatsApp.\n\nCitizen Lab believes the February access came through an Apple service, which it did not name, and says later Apple changes reduce those entry points. Paragon did not answer requests for comment, and Apple said its warnings are meant to inform users without alerting attackers. The investigation, done with the Thai groups iLaw and Digital Reach, continues."
+    }
+  },
+  "glossary": {
+    "thai": {
+      "pt": "tailandês, da Tailândia"
+    },
+    "leader": {
+      "pt": "líder",
+      "forms": [
+        "leaders"
+      ]
+    },
+    "phone": {
+      "pt": "celular",
+      "forms": [
+        "phones"
+      ]
+    },
+    "hack": {
+      "pt": "invadir (hackear)",
+      "forms": [
+        "hacked",
+        "hacks",
+        "hacking",
+        "hacker"
+      ],
+      "highlight": true
+    },
+    "expert": {
+      "pt": "especialista",
+      "forms": [
+        "experts"
+      ]
+    },
+    "opposition": {
+      "pt": "oposição",
+      "highlight": true
+    },
+    "iphone": {
+      "pt": "iPhone, celular da Apple"
+    },
+    "natthaphong": {
+      "pt": "Natthaphong Ruengpanyawut, líder da oposição na Tailândia"
+    },
+    "ruengpanyawut": {
+      "pt": "sobrenome de Natthaphong, líder da oposição na Tailândia"
+    },
+    "spyware": {
+      "pt": "programa espião",
+      "highlight": true
+    },
+    "paragon": {
+      "pt": "Paragon, empresa que faz programas espiões"
+    },
+    "least": {
+      "pt": "o mínimo"
+    },
+    "five": {
+      "pt": "cinco"
+    },
+    "february": {
+      "pt": "fevereiro"
+    },
+    "june": {
+      "pt": "junho"
+    },
+    "stay": {
+      "pt": "ficar, permanecer",
+      "forms": [
+        "stayed"
+      ]
+    },
+    "restart": {
+      "pt": "reinício, reiniciar",
+      "forms": [
+        "restarts"
+      ]
+    },
+    "hit": {
+      "pt": "atingir",
+      "forms": [
+        "hits"
+      ]
+    },
+    "citizen": {
+      "pt": "cidadão",
+      "forms": [
+        "citizens"
+      ]
+    },
+    "lab": {
+      "pt": "laboratório"
+    },
+    "research": {
+      "pt": "pesquisa"
+    },
+    "university": {
+      "pt": "universidade"
+    },
+    "toronto": {
+      "pt": "Toronto, cidade do Canadá"
+    },
+    "function": {
+      "pt": "função",
+      "forms": [
+        "functions"
+      ]
+    },
+    "build": {
+      "pt": "construir",
+      "forms": [
+        "built"
+      ]
+    },
+    "update": {
+      "pt": "atualização",
+      "forms": [
+        "updates"
+      ]
+    },
+    "ios": {
+      "pt": "iOS, sistema do iPhone"
+    },
+    "people": {
+      "pt": "pessoas, povo"
+    },
+    "party": {
+      "pt": "partido",
+      "forms": [
+        "parties"
+      ]
+    },
+    "election": {
+      "pt": "eleição"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "warning": {
+      "pt": "aviso",
+      "forms": [
+        "warnings"
+      ]
+    },
+    "apple": {
+      "pt": "Apple, fabricante do iPhone"
+    },
+    "attack": {
+      "pt": "ataque, atacar",
+      "forms": [
+        "attacks"
+      ]
+    },
+    "state": {
+      "pt": "Estado, governo"
+    },
+    "spokesman": {
+      "pt": "porta-voz"
+    },
+    "claim": {
+      "pt": "afirmação",
+      "highlight": true
+    },
+    "baseless": {
+      "pt": "sem base, sem provas",
+      "highlight": true
+    },
+    "steal": {
+      "pt": "roubar",
+      "forms": [
+        "steals"
+      ],
+      "highlight": true
+    },
+    "history": {
+      "pt": "histórico"
+    },
+    "message": {
+      "pt": "mensagem",
+      "forms": [
+        "messages"
+      ]
+    },
+    "app": {
+      "pt": "aplicativo",
+      "forms": [
+        "apps"
+      ]
+    },
+    "signal": {
+      "pt": "Signal, aplicativo de mensagens"
+    },
+    "whatsapp": {
+      "pt": "WhatsApp, aplicativo de mensagens"
+    },
+    "customer": {
+      "pt": "cliente"
+    },
+    "answer": {
+      "pt": "responder, resposta"
+    },
+    "question": {
+      "pt": "pergunta",
+      "forms": [
+        "questions"
+      ]
+    },
+    "investigation": {
+      "pt": "investigação",
+      "highlight": true
+    },
+    "link": {
+      "pt": "ligar, ligação",
+      "forms": [
+        "links"
+      ]
+    },
+    "confidence": {
+      "pt": "confiança"
+    },
+    "finish": {
+      "pt": "terminar",
+      "forms": [
+        "finished"
+      ]
+    },
+    "post": {
+      "pt": "publicar",
+      "forms": [
+        "posted"
+      ]
+    },
+    "screenshot": {
+      "pt": "captura de tela"
+    },
+    "mercenary": {
+      "pt": "mercenário, pago para agir"
+    },
+    "suggest": {
+      "pt": "sugerir",
+      "forms": [
+        "suggested"
+      ]
+    },
+    "responsible": {
+      "pt": "responsável"
+    },
+    "reject": {
+      "pt": "rejeitar",
+      "forms": [
+        "rejected"
+      ]
+    },
+    "according": {
+      "pt": "de acordo com"
+    },
+    "report": {
+      "pt": "relatório"
+    },
+    "infection": {
+      "pt": "infecção",
+      "forms": [
+        "infections"
+      ]
+    },
+    "system": {
+      "pt": "sistema"
+    },
+    "file": {
+      "pt": "arquivo",
+      "forms": [
+        "files"
+      ]
+    },
+    "three": {
+      "pt": "três"
+    },
+    "include": {
+      "pt": "incluir",
+      "forms": [
+        "including",
+        "includes"
+      ]
+    },
+    "theft": {
+      "pt": "roubo"
+    },
+    "design": {
+      "pt": "projetar",
+      "forms": [
+        "designed"
+      ]
+    },
+    "survive": {
+      "pt": "sobreviver",
+      "highlight": true
+    },
+    "software": {
+      "pt": "programa de computador"
+    },
+    "upload": {
+      "pt": "enviar (dados)"
+    },
+    "chat": {
+      "pt": "conversa",
+      "forms": [
+        "chats"
+      ]
+    },
+    "access": {
+      "pt": "acesso"
+    },
+    "service": {
+      "pt": "serviço",
+      "forms": [
+        "services"
+      ]
+    },
+    "reduce": {
+      "pt": "reduzir",
+      "forms": [
+        "reduced"
+      ]
+    },
+    "entry": {
+      "pt": "entrada"
+    },
+    "point": {
+      "pt": "ponto, apontar",
+      "forms": [
+        "points",
+        "pointed"
+      ]
+    },
+    "comment": {
+      "pt": "comentário"
+    },
+    "request": {
+      "pt": "pedido",
+      "forms": [
+        "requests"
+      ]
+    },
+    "inform": {
+      "pt": "informar"
+    },
+    "user": {
+      "pt": "usuário",
+      "forms": [
+        "users"
+      ]
+    },
+    "alert": {
+      "pt": "alertar",
+      "forms": [
+        "alerting"
+      ]
+    },
+    "attacker": {
+      "pt": "atacante",
+      "forms": [
+        "attackers"
+      ]
+    },
+    "ilaw": {
+      "pt": "iLaw, grupo tailandês de direitos"
+    },
+    "digital": {
+      "pt": "digital"
+    },
+    "reach": {
+      "pt": "alcance"
+    },
+    "continue": {
+      "pt": "continuar",
+      "forms": [
+        "continues"
+      ]
+    }
+  },
+  "date": "2026-12-11"
+}

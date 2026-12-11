@@ -1,0 +1,329 @@
+{
+  "id": "2026-12-11-uk-economy-october-stalls",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-11T09:00:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "The UK economy did not grow in October",
+      "text": "The UK economy did not grow in October. The official numbers say so, and experts did not expect it. But in the three months to October, it grew by 0.6%. The new numbers show that AI helped. Experts think the Bank of England may raise interest rates again next week."
+    },
+    "2": {
+      "title": "UK economy stops growing in October",
+      "text": "The UK economy did not grow in October, the Office for National Statistics said. Production and construction grew, but services, the biggest part of the economy, fell. Experts had expected growth of 0.1%.\n\nOver the three months to October, however, the economy grew by 0.6%. The office said AI gave the economy a boost, and that computer programming and consulting were among the biggest helpers. AI-related services grew by 2.2%, while other services grew only 0.4%.\n\nInvestors now bet that the Bank of England will raise interest rates next week. Rob Wood, an economist at Pantheon Macroeconomics, thinks growth will slow when higher rates start to bite."
+    },
+    "3": {
+      "title": "UK economy stalls in October, but three-month growth stays robust",
+      "text": "The UK economy recorded zero growth in October, the Office for National Statistics said, as gains in production and construction were cancelled out by a fall in the dominant services sector. Most analysts had expected growth of 0.1%, and September had seen an expansion of 0.2%.\n\nOver the three months to October, a less volatile measure, the economy grew by 0.6% compared with the previous three months. ONS director Liz McKeown said AI had given the economy a boost, with computer programming and consultancy among the largest contributors. AI-related services grew by 2.2% in that period, against 0.4% for the rest of services.\n\nChancellor John Healey pointed to pressure from global uncertainty, but said Britain had shown real resilience. Sanjay Raja of Deutsche Bank said October was a breather, not the start of a stalling economy.\n\nInvestors now bet that the Bank of England will raise interest rates again next week, after a rise in November. Rob Wood of Pantheon Macroeconomics said the small miss would not stop a hike, but could make the bank more careful about further rises next year. He expects growth to slow as higher rates bite."
+    }
+  },
+  "glossary": {
+    "expert": {
+      "pt": "especialista",
+      "forms": [
+        "experts"
+      ]
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "service": {
+      "pt": "serviço",
+      "forms": [
+        "services"
+      ]
+    },
+    "point": {
+      "pt": "ponto, apontar",
+      "forms": [
+        "points",
+        "pointed"
+      ]
+    },
+    "bank": {
+      "pt": "banco",
+      "forms": [
+        "banks",
+        "banking"
+      ]
+    },
+    "computer": {
+      "pt": "computador",
+      "forms": [
+        "computers"
+      ]
+    },
+    "raise": {
+      "pt": "aumentar",
+      "forms": [
+        "raises"
+      ]
+    },
+    "record": {
+      "pt": "registro; registrar",
+      "forms": [
+        "recorded"
+      ]
+    },
+    "related": {
+      "pt": "relacionado"
+    },
+    "uk": {
+      "pt": "Reino Unido"
+    },
+    "economy": {
+      "pt": "economia"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "official": {
+      "pt": "oficial"
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "england": {
+      "pt": "Inglaterra"
+    },
+    "interest": {
+      "pt": "juros",
+      "highlight": true
+    },
+    "rate": {
+      "pt": "taxa",
+      "forms": [
+        "rates"
+      ]
+    },
+    "office": {
+      "pt": "escritório, órgão"
+    },
+    "national": {
+      "pt": "nacional"
+    },
+    "statistics": {
+      "pt": "estatísticas"
+    },
+    "production": {
+      "pt": "produção"
+    },
+    "construction": {
+      "pt": "construção civil"
+    },
+    "expect": {
+      "pt": "esperar",
+      "forms": [
+        "expected",
+        "expects"
+      ],
+      "highlight": true
+    },
+    "growth": {
+      "pt": "crescimento",
+      "highlight": true
+    },
+    "boost": {
+      "pt": "impulso",
+      "highlight": true
+    },
+    "programming": {
+      "pt": "programação"
+    },
+    "consulting": {
+      "pt": "consultoria"
+    },
+    "among": {
+      "pt": "entre"
+    },
+    "helper": {
+      "pt": "ajudante",
+      "forms": [
+        "helpers"
+      ]
+    },
+    "investor": {
+      "pt": "investidor",
+      "forms": [
+        "investors"
+      ],
+      "highlight": true
+    },
+    "bet": {
+      "pt": "apostar"
+    },
+    "rob": {
+      "pt": "Rob, nome de homem"
+    },
+    "wood": {
+      "pt": "Wood, sobrenome"
+    },
+    "economist": {
+      "pt": "economista"
+    },
+    "pantheon": {
+      "pt": "Pantheon, empresa de pesquisa econômica"
+    },
+    "macroeconomics": {
+      "pt": "Macroeconomics, parte do nome de uma consultoria"
+    },
+    "slow": {
+      "pt": "desacelerar"
+    },
+    "bite": {
+      "pt": "pesar, morder"
+    },
+    "stall": {
+      "pt": "estagnar",
+      "forms": [
+        "stalls",
+        "stalling"
+      ],
+      "highlight": true
+    },
+    "stays": {
+      "pt": "continua"
+    },
+    "robust": {
+      "pt": "forte, sólido",
+      "highlight": true
+    },
+    "zero": {
+      "pt": "zero"
+    },
+    "gain": {
+      "pt": "ganho",
+      "forms": [
+        "gains"
+      ]
+    },
+    "cancel": {
+      "pt": "cancelar",
+      "forms": [
+        "cancelled"
+      ]
+    },
+    "dominant": {
+      "pt": "dominante"
+    },
+    "sector": {
+      "pt": "setor"
+    },
+    "analyst": {
+      "pt": "analista",
+      "forms": [
+        "analysts"
+      ]
+    },
+    "september": {
+      "pt": "setembro"
+    },
+    "expansion": {
+      "pt": "expansão"
+    },
+    "volatile": {
+      "pt": "instável"
+    },
+    "measure": {
+      "pt": "medida"
+    },
+    "compare": {
+      "pt": "comparar",
+      "forms": [
+        "compared"
+      ]
+    },
+    "previous": {
+      "pt": "anterior"
+    },
+    "ons": {
+      "pt": "ONS, órgão de estatísticas do Reino Unido"
+    },
+    "director": {
+      "pt": "diretor"
+    },
+    "liz": {
+      "pt": "Liz, nome de mulher"
+    },
+    "mckeown": {
+      "pt": "McKeown, sobrenome"
+    },
+    "consultancy": {
+      "pt": "consultoria"
+    },
+    "contributor": {
+      "pt": "colaborador, fator",
+      "forms": [
+        "contributors"
+      ]
+    },
+    "period": {
+      "pt": "período"
+    },
+    "rest": {
+      "pt": "resto"
+    },
+    "chancellor": {
+      "pt": "ministro das Finanças do Reino Unido"
+    },
+    "john": {
+      "pt": "John, nome de homem"
+    },
+    "healey": {
+      "pt": "Healey, sobrenome"
+    },
+    "pressure": {
+      "pt": "pressão"
+    },
+    "global": {
+      "pt": "global"
+    },
+    "uncertainty": {
+      "pt": "incerteza"
+    },
+    "britain": {
+      "pt": "Grã-Bretanha"
+    },
+    "resilience": {
+      "pt": "resistência"
+    },
+    "sanjay": {
+      "pt": "Sanjay, nome de homem"
+    },
+    "raja": {
+      "pt": "Raja, sobrenome"
+    },
+    "deutsche": {
+      "pt": "Deutsche, parte do nome do banco Deutsche Bank"
+    },
+    "breather": {
+      "pt": "pausa para respirar"
+    },
+    "rise": {
+      "pt": "alta; subir",
+      "forms": [
+        "rises",
+        "risen"
+      ]
+    },
+    "miss": {
+      "pt": "erro, ficar abaixo do esperado"
+    },
+    "hike": {
+      "pt": "aumento"
+    },
+    "careful": {
+      "pt": "cuidadoso"
+    },
+    "further": {
+      "pt": "mais, adicional"
+    }
+  },
+  "date": "2026-12-11"
+}

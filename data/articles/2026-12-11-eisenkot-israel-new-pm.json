@@ -1,0 +1,349 @@
+{
+  "id": "2026-12-11-eisenkot-israel-new-pm",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-11T04:22:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Israel has a new prime minister",
+      "text": "Israel has a new prime minister. His name is Gadi Eisenkot. He was the head of the army before. Parliament voted for his government on Thursday. Benjamin Netanyahu is no longer prime minister. He was in the job for many years. He says he will fight the new government."
+    },
+    "2": {
+      "title": "Gadi Eisenkot becomes Israel's prime minister",
+      "text": "Gadi Eisenkot, a former army chief, is Israel's new prime minister. His government won a confidence vote in parliament on Thursday, six weeks after an unclear election. This ended the time in office of Benjamin Netanyahu, the longest-serving prime minister in Israel's history.\n\nEisenkot's government has 58 votes for it, 50 against and 11 abstentions. It did not reach the 61 votes needed for a majority, so it is a minority government. His coalition includes right-wing, religious, centrist and left-wing parties.\n\nHe wants an inquiry into the failures before the attack of October 7, 2023. He also wants to work with the US plan for Gaza. Netanyahu, who still leads the biggest party, says he will fight to bring the government down."
+    },
+    "3": {
+      "title": "Gadi Eisenkot sworn in as Israel's prime minister after ousting Netanyahu",
+      "text": "Gadi Eisenkot, Israel's former military chief, has been sworn in as prime minister after his minority government won a confidence vote in parliament on Thursday, six weeks after an inconclusive election. The result ended the tenure of Benjamin Netanyahu, the longest-serving prime minister in Israeli history.\n\nThe coalition, which spans right-wing, ultra-Orthodox, centrist and left-wing parties, won 58 votes. Fifty members voted against and 11 abstained, so it fell short of the 61 needed for an outright majority. The session was repeatedly interrupted by heckling.\n\nEisenkot, 66, promised to \"change the course\" of the country and to work for all citizens. One of his key policies is a state commission of inquiry into the security failures before the Hamas-led attacks of October 7, 2023. On Gaza, he said he would work to implement US President Donald Trump's 20-point peace plan, and he vowed to mend ties with allies. Trump congratulated him.\n\nNetanyahu, who still leads the largest party in parliament, called the coalition a \"government of fraud and lies\" and said he would lead a daily struggle to bring it down. His far-right partners have also promised protests."
+    }
+  },
+  "glossary": {
+    "citizen": {
+      "pt": "cidadão",
+      "forms": [
+        "citizens"
+      ]
+    },
+    "party": {
+      "pt": "partido",
+      "forms": [
+        "parties"
+      ]
+    },
+    "election": {
+      "pt": "eleição"
+    },
+    "attack": {
+      "pt": "ataque, atacar",
+      "forms": [
+        "attacks"
+      ]
+    },
+    "state": {
+      "pt": "Estado, governo"
+    },
+    "history": {
+      "pt": "histórico"
+    },
+    "confidence": {
+      "pt": "confiança"
+    },
+    "include": {
+      "pt": "incluir",
+      "forms": [
+        "including",
+        "includes"
+      ]
+    },
+    "point": {
+      "pt": "ponto, apontar",
+      "forms": [
+        "points",
+        "pointed"
+      ]
+    },
+    "reach": {
+      "pt": "alcance"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "session": {
+      "pt": "sessão",
+      "forms": [
+        "sessions"
+      ]
+    },
+    "fraud": {
+      "pt": "fraude"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "office": {
+      "pt": "escritório, órgão"
+    },
+    "win": {
+      "pt": "vencer",
+      "forms": [
+        "won"
+      ]
+    },
+    "bring": {
+      "pt": "trazer",
+      "forms": [
+        "brought"
+      ]
+    },
+    "vote": {
+      "pt": "voto, votar",
+      "forms": [
+        "voted",
+        "votes"
+      ]
+    },
+    "former": {
+      "pt": "ex-, antigo"
+    },
+    "minister": {
+      "pt": "ministro"
+    },
+    "israel": {
+      "pt": "Israel"
+    },
+    "prime": {
+      "pt": "principal; primeiro-ministro (prime minister)"
+    },
+    "gadi": {
+      "pt": "Gadi, nome de homem"
+    },
+    "eisenkot": {
+      "pt": "Eisenkot, novo primeiro-ministro de Israel"
+    },
+    "head": {
+      "pt": "chefe"
+    },
+    "army": {
+      "pt": "exército"
+    },
+    "parliament": {
+      "pt": "parlamento",
+      "highlight": true
+    },
+    "thursday": {
+      "pt": "quinta-feira"
+    },
+    "benjamin": {
+      "pt": "Benjamin, nome de homem"
+    },
+    "netanyahu": {
+      "pt": "Netanyahu, ex-primeiro-ministro de Israel"
+    },
+    "job": {
+      "pt": "cargo, emprego"
+    },
+    "fight": {
+      "pt": "lutar"
+    },
+    "six": {
+      "pt": "seis"
+    },
+    "chief": {
+      "pt": "chefe"
+    },
+    "unclear": {
+      "pt": "pouco claro"
+    },
+    "longest": {
+      "pt": "mais longo"
+    },
+    "serving": {
+      "pt": "no cargo"
+    },
+    "abstention": {
+      "pt": "abstenção",
+      "forms": [
+        "abstentions",
+        "abstained"
+      ]
+    },
+    "majority": {
+      "pt": "maioria",
+      "highlight": true
+    },
+    "minority": {
+      "pt": "minoria",
+      "highlight": true
+    },
+    "coalition": {
+      "pt": "coalizão",
+      "highlight": true
+    },
+    "wing": {
+      "pt": "ala"
+    },
+    "religious": {
+      "pt": "religioso"
+    },
+    "centrist": {
+      "pt": "de centro"
+    },
+    "inquiry": {
+      "pt": "investigação oficial",
+      "highlight": true
+    },
+    "failure": {
+      "pt": "falha",
+      "forms": [
+        "failures"
+      ]
+    },
+    "gaza": {
+      "pt": "Gaza, região no Oriente Médio"
+    },
+    "sworn": {
+      "pt": "empossado"
+    },
+    "oust": {
+      "pt": "tirar do poder",
+      "forms": [
+        "ousting"
+      ]
+    },
+    "military": {
+      "pt": "militar"
+    },
+    "inconclusive": {
+      "pt": "sem resultado claro"
+    },
+    "result": {
+      "pt": "resultado"
+    },
+    "tenure": {
+      "pt": "tempo no cargo"
+    },
+    "israeli": {
+      "pt": "israelense"
+    },
+    "span": {
+      "pt": "abranger",
+      "forms": [
+        "spans"
+      ]
+    },
+    "ultra": {
+      "pt": "ultra-"
+    },
+    "orthodox": {
+      "pt": "ortodoxo"
+    },
+    "fifty": {
+      "pt": "cinquenta"
+    },
+    "outright": {
+      "pt": "total, claro"
+    },
+    "repeatedly": {
+      "pt": "repetidamente"
+    },
+    "interrupt": {
+      "pt": "interromper",
+      "forms": [
+        "interrupted"
+      ]
+    },
+    "heckling": {
+      "pt": "vaias e gritos"
+    },
+    "promise": {
+      "pt": "prometer",
+      "forms": [
+        "promised"
+      ]
+    },
+    "course": {
+      "pt": "rumo"
+    },
+    "key": {
+      "pt": "principal, chave"
+    },
+    "policies": {
+      "pt": "políticas"
+    },
+    "commission": {
+      "pt": "comissão"
+    },
+    "hamas": {
+      "pt": "Hamas, grupo armado palestino"
+    },
+    "implement": {
+      "pt": "colocar em prática"
+    },
+    "donald": {
+      "pt": "Donald, nome de homem"
+    },
+    "trump": {
+      "pt": "Trump, presidente dos EUA"
+    },
+    "peace": {
+      "pt": "paz"
+    },
+    "vow": {
+      "pt": "jurar",
+      "forms": [
+        "vowed"
+      ],
+      "highlight": true
+    },
+    "mend": {
+      "pt": "consertar"
+    },
+    "tie": {
+      "pt": "laço, relação",
+      "forms": [
+        "ties"
+      ]
+    },
+    "ally": {
+      "pt": "aliado",
+      "forms": [
+        "allies"
+      ]
+    },
+    "congratulate": {
+      "pt": "parabenizar",
+      "forms": [
+        "congratulated"
+      ]
+    },
+    "lie": {
+      "pt": "mentira",
+      "forms": [
+        "lies"
+      ]
+    },
+    "daily": {
+      "pt": "diário"
+    },
+    "struggle": {
+      "pt": "luta"
+    },
+    "partner": {
+      "pt": "parceiro",
+      "forms": [
+        "partners"
+      ]
+    },
+    "protest": {
+      "pt": "protesto",
+      "forms": [
+        "protests"
+      ],
+      "highlight": true
+    }
+  },
+  "date": "2026-12-11"
+}

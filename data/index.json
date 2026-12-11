@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-11-chrome-extension-bank-fraud",
+      "date": "2026-12-11",
+      "topic": "hacking",
+      "title": "A bad Chrome add-on steals bank money",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-11-thai-leader-paragon-spyware",
+      "date": "2026-12-11",
+      "topic": "hacking",
+      "title": "A Thai leader's phone was hacked",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-11-milei-final-year-polls",
+      "date": "2026-12-11",
+      "topic": "bolsa",
+      "title": "Many Argentines are unhappy with Milei",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-11-uk-economy-october-stalls",
+      "date": "2026-12-11",
+      "topic": "bolsa",
+      "title": "The UK economy did not grow in October",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-11-eisenkot-israel-new-pm",
+      "date": "2026-12-11",
+      "topic": "mundo",
+      "title": "Israel has a new prime minister",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-10-apache-http2-rce",
       "date": "2026-12-10",
       "topic": "hacking",

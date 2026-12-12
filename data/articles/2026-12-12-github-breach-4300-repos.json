@@ -1,0 +1,387 @@
+{
+  "id": "2026-12-12-github-breach-4300-repos",
+  "date": "2026-12-12",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "publishedAt": "2026-12-11T12:00:03Z"
+  },
+  "levels": {
+    "1": {
+      "title": "GitHub says hackers took customer data",
+      "text": "GitHub says hackers took more data than it first said. They copied about 4,300 internal repositories in May. Some files had customer information, like names and business contact details. GitHub told the affected customers on Thursday. It says no data inside customer accounts was touched. The company also changed a key that signs updates for GitHub Enterprise Server."
+    },
+    "2": {
+      "title": "GitHub confirms breach exposed some customer data",
+      "text": "GitHub has finished its review of a break-in from May. The attacker copied about 4,300 internal repositories, around 500 more than the company first reported.\n\nSome of those repositories held information that customers gave to GitHub, mostly about account setup, support and settings. Some records include names and business contact details. GitHub says the amount is limited, and it told the affected customers on Thursday. It says no data inside customer accounts was touched.\n\nOne copied repository also held the private key that signs updates for GitHub Enterprise Server. GitHub replaced the key in May and says it has seen no misuse. Administrators of their own servers should follow the instructions to change the key if they have not done it yet."
+    },
+    "3": {
+      "title": "GitHub confirms breach exposed limited customer information",
+      "text": "GitHub has completed its review of the May intrusion and now puts the number of stolen internal repositories at about 4,300, roughly 500 more than first reported. The company told affected organizations on Thursday that some customer-provided information was stored in those repositories.\n\nAccording to GitHub, the exposed data is mostly operational and administrative, covering account setup, support and platform settings. Some records include names and business contact details. The company calls the amount limited and has not said how many customers are affected. It stresses that no data hosted inside customer accounts, organizations or repositories was impacted.\n\nOne of the copied repositories held the private key used to sign update packages for GitHub Enterprise Server. GitHub replaced that key in May and says it has found no misuse. Administrators of self-hosted servers who have not yet changed the key should do it now.\n\nThe attack began with a poisoned extension for Visual Studio Code. A malicious version was installed automatically on a GitHub employee's laptop, and it stole a token that the attacker then used to copy the repositories. A group calling itself TeamPCP claimed the attack, but GitHub has not named the attacker. The company says it contained the intrusion on 23 May and is adding new protections."
+    }
+  },
+  "glossary": {
+    "according": {
+      "pt": "de acordo (com)"
+    },
+    "account": {
+      "pt": "conta",
+      "forms": [
+        "accounts"
+      ]
+    },
+    "add": {
+      "pt": "adicionar",
+      "forms": [
+        "adding"
+      ]
+    },
+    "administrative": {
+      "pt": "administrativo"
+    },
+    "administrator": {
+      "pt": "administrador",
+      "forms": [
+        "administrators"
+      ],
+      "highlight": true
+    },
+    "affect": {
+      "pt": "afetar",
+      "forms": [
+        "affected"
+      ]
+    },
+    "amount": {
+      "pt": "quantidade"
+    },
+    "attack": {
+      "pt": "ataque; atacar"
+    },
+    "attacker": {
+      "pt": "atacante, invasor"
+    },
+    "automatically": {
+      "pt": "automaticamente"
+    },
+    "breach": {
+      "pt": "violação, invasão de dados",
+      "highlight": true
+    },
+    "break": {
+      "pt": "quebrar, invadir"
+    },
+    "claim": {
+      "pt": "afirmar, assumir a autoria",
+      "forms": [
+        "claimed"
+      ]
+    },
+    "code": {
+      "pt": "código"
+    },
+    "complete": {
+      "pt": "completar, concluir",
+      "forms": [
+        "completed"
+      ]
+    },
+    "confirm": {
+      "pt": "confirmar",
+      "forms": [
+        "confirms"
+      ]
+    },
+    "contact": {
+      "pt": "contato"
+    },
+    "contain": {
+      "pt": "conter; controlar",
+      "forms": [
+        "contained"
+      ],
+      "highlight": true
+    },
+    "copy": {
+      "pt": "copiar",
+      "forms": [
+        "copied"
+      ]
+    },
+    "cover": {
+      "pt": "cobrir, abranger",
+      "forms": [
+        "covering"
+      ]
+    },
+    "customer": {
+      "pt": "cliente",
+      "forms": [
+        "customers"
+      ]
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "detail": {
+      "pt": "detalhe",
+      "forms": [
+        "details"
+      ]
+    },
+    "employee": {
+      "pt": "funcionário",
+      "forms": [
+        "employee's"
+      ]
+    },
+    "enterprise": {
+      "pt": "empresa (versão corporativa)"
+    },
+    "expose": {
+      "pt": "expor",
+      "forms": [
+        "exposed"
+      ],
+      "highlight": true
+    },
+    "extension": {
+      "pt": "extensão (programa extra)"
+    },
+    "file": {
+      "pt": "arquivo",
+      "forms": [
+        "files"
+      ]
+    },
+    "finish": {
+      "pt": "terminar",
+      "forms": [
+        "finished"
+      ]
+    },
+    "follow": {
+      "pt": "seguir"
+    },
+    "github": {
+      "pt": "GitHub, plataforma de código"
+    },
+    "hacker": {
+      "pt": "hacker",
+      "forms": [
+        "hackers"
+      ]
+    },
+    "hold": {
+      "pt": "manter, ter",
+      "forms": [
+        "held"
+      ]
+    },
+    "host": {
+      "pt": "hospedar, armazenar",
+      "forms": [
+        "hosted"
+      ]
+    },
+    "impact": {
+      "pt": "afetar",
+      "forms": [
+        "impacted"
+      ]
+    },
+    "include": {
+      "pt": "incluir"
+    },
+    "information": {
+      "pt": "informação"
+    },
+    "inside": {
+      "pt": "dentro de"
+    },
+    "install": {
+      "pt": "instalar",
+      "forms": [
+        "installed"
+      ]
+    },
+    "instruction": {
+      "pt": "instrução",
+      "forms": [
+        "instructions"
+      ]
+    },
+    "internal": {
+      "pt": "interno"
+    },
+    "intrusion": {
+      "pt": "invasão"
+    },
+    "key": {
+      "pt": "chave"
+    },
+    "laptop": {
+      "pt": "notebook"
+    },
+    "limited": {
+      "pt": "limitado"
+    },
+    "malicious": {
+      "pt": "malicioso",
+      "highlight": true
+    },
+    "misuse": {
+      "pt": "mau uso"
+    },
+    "mostly": {
+      "pt": "na maior parte"
+    },
+    "operational": {
+      "pt": "operacional"
+    },
+    "organization": {
+      "pt": "organização",
+      "forms": [
+        "organizations"
+      ]
+    },
+    "package": {
+      "pt": "pacote",
+      "forms": [
+        "packages"
+      ]
+    },
+    "platform": {
+      "pt": "plataforma"
+    },
+    "poison": {
+      "pt": "envenenar, contaminar",
+      "forms": [
+        "poisoned"
+      ]
+    },
+    "private": {
+      "pt": "privado"
+    },
+    "protection": {
+      "pt": "proteção",
+      "forms": [
+        "protections"
+      ]
+    },
+    "provide": {
+      "pt": "fornecer",
+      "forms": [
+        "provided"
+      ]
+    },
+    "record": {
+      "pt": "registro",
+      "forms": [
+        "records"
+      ]
+    },
+    "replace": {
+      "pt": "substituir",
+      "forms": [
+        "replaced"
+      ]
+    },
+    "report": {
+      "pt": "relatar",
+      "forms": [
+        "reported"
+      ]
+    },
+    "repository": {
+      "pt": "repositório (local de código)",
+      "forms": [
+        "repositories"
+      ],
+      "highlight": true
+    },
+    "review": {
+      "pt": "revisão; revisar"
+    },
+    "roughly": {
+      "pt": "aproximadamente"
+    },
+    "self": {
+      "pt": "próprio"
+    },
+    "server": {
+      "pt": "servidor",
+      "forms": [
+        "servers"
+      ]
+    },
+    "setting": {
+      "pt": "configuração",
+      "forms": [
+        "settings"
+      ]
+    },
+    "setup": {
+      "pt": "configuração inicial"
+    },
+    "sign": {
+      "pt": "assinar",
+      "forms": [
+        "signs"
+      ]
+    },
+    "stole": {
+      "pt": "roubou",
+      "forms": [
+        "stolen"
+      ]
+    },
+    "store": {
+      "pt": "guardar",
+      "forms": [
+        "stored"
+      ]
+    },
+    "stress": {
+      "pt": "enfatizar",
+      "forms": [
+        "stresses"
+      ]
+    },
+    "studio": {
+      "pt": "estúdio (Visual Studio Code, editor de código)"
+    },
+    "support": {
+      "pt": "apoio; apoiar"
+    },
+    "teampcp": {
+      "pt": "TeamPCP, grupo que assumiu o ataque"
+    },
+    "thursday": {
+      "pt": "quinta-feira"
+    },
+    "token": {
+      "pt": "ficha; criptomoeda",
+      "highlight": true
+    },
+    "touch": {
+      "pt": "tocar",
+      "forms": [
+        "touched"
+      ]
+    },
+    "update": {
+      "pt": "atualização; atualizar",
+      "forms": [
+        "updates"
+      ]
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "visual": {
+      "pt": "visual"
+    }
+  }
+}

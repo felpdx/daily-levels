@@ -1,0 +1,439 @@
+{
+  "id": "2026-12-12-oil-falls-iran-war-hopes",
+  "date": "2026-12-12",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-11T13:53:36Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Oil price falls on hopes for peace with Iran",
+      "text": "The price of oil fell sharply on Friday. Brent crude dropped 6% at one point, to below $85 a barrel. That is the lowest level since August. Investors hope the war with Iran may end soon. On Thursday, the US House voted to try to stop the war. Also, Israel has a new prime minister. Shares of BP and Shell fell about 4%."
+    },
+    "2": {
+      "title": "Oil falls to lowest price since August",
+      "text": "Oil prices fell sharply on Friday on hopes that the war with Iran may end. Brent crude dropped 6% at one point, to below $85 a barrel. This is still above the price of about $72 before the war began.\n\nTwo events helped push the price down. On Thursday the US House of Representatives voted for a resolution to stop the war unless Congress approves it. Also, Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister. Analysts say he may be less eager to attack Iran again.\n\nShares in BP and Shell fell about 4%, and the UK's FTSE 100 index dropped 1%. In the US, the main stock indexes rose after falling on Thursday."
+    },
+    "3": {
+      "title": "Oil slides to lowest since August on hopes of Iran war de-escalation",
+      "text": "Oil prices fell sharply on Friday as investors bet on a way out of the war with Iran, which has disrupted global energy supplies. Brent crude dropped 6% at one point to below $85 a barrel, its lowest level since August, although it remains above the roughly $72 it traded at before the war.\n\nThe drop followed a vote in the US House of Representatives on Thursday backing a resolution to stop the war unless Congress authorises it, and the replacement of Benjamin Netanyahu by former army chief Gadi Eisenkot as Israel's prime minister. Analysts say Eisenkot's more restrained style could mean fewer calls to renew strikes on Iran. Chris Beauchamp of IG said the Trump-Netanyahu coalition that began the war had been weakened by elections in both countries.\n\nThe International Energy Agency expects oil demand next year to stay well below 2025 levels because of disruption in the Strait of Hormuz.\n\nBP and Shell lost about 4% each, pulling the FTSE 100 down 1%. Asian markets suffered from worries about returns on AI investment, with South Korea's Kospi down 5.4% and Japan's Nikkei down 3.8%, while US indexes rebounded."
+    }
+  },
+  "glossary": {
+    "above": {
+      "pt": "acima de"
+    },
+    "agency": {
+      "pt": "agência"
+    },
+    "ai": {
+      "pt": "inteligência artificial"
+    },
+    "analyst": {
+      "pt": "analista",
+      "forms": [
+        "analysts"
+      ],
+      "highlight": true
+    },
+    "approve": {
+      "pt": "aprovar",
+      "forms": [
+        "approves"
+      ]
+    },
+    "army": {
+      "pt": "exército"
+    },
+    "asian": {
+      "pt": "asiático"
+    },
+    "attack": {
+      "pt": "ataque; atacar"
+    },
+    "august": {
+      "pt": "agosto"
+    },
+    "authorise": {
+      "pt": "autorizar",
+      "forms": [
+        "authorises"
+      ]
+    },
+    "back": {
+      "pt": "apoiar; voltar",
+      "forms": [
+        "backing"
+      ]
+    },
+    "barrel": {
+      "pt": "barril",
+      "highlight": true
+    },
+    "beauchamp": {
+      "pt": "Chris Beauchamp, analista do IG"
+    },
+    "below": {
+      "pt": "abaixo de"
+    },
+    "benjamin": {
+      "pt": "Benjamin, nome de pessoa (Netanyahu)"
+    },
+    "bet": {
+      "pt": "apostar"
+    },
+    "bp": {
+      "pt": "BP, grande petrolífera britânica"
+    },
+    "brent": {
+      "pt": "Brent, tipo de petróleo usado como referência de preço"
+    },
+    "chief": {
+      "pt": "chefe"
+    },
+    "chris": {
+      "pt": "Chris, nome de pessoa"
+    },
+    "coalition": {
+      "pt": "coalizão"
+    },
+    "congress": {
+      "pt": "Congresso"
+    },
+    "crude": {
+      "pt": "petróleo bruto",
+      "highlight": true
+    },
+    "de": {
+      "pt": "prefixo \"des-\" (de-escalation = desescalada)"
+    },
+    "demand": {
+      "pt": "demanda"
+    },
+    "disrupt": {
+      "pt": "atrapalhar, interromper",
+      "forms": [
+        "disrupted"
+      ],
+      "highlight": true
+    },
+    "disruption": {
+      "pt": "interrupção"
+    },
+    "drop": {
+      "pt": "queda; cair",
+      "forms": [
+        "dropped"
+      ]
+    },
+    "eager": {
+      "pt": "ansioso, disposto"
+    },
+    "eisenkot": {
+      "pt": "Gadi Eisenkot, novo primeiro-ministro de Israel",
+      "forms": [
+        "eisenkot's"
+      ]
+    },
+    "election": {
+      "pt": "eleição",
+      "forms": [
+        "elections"
+      ]
+    },
+    "energy": {
+      "pt": "energia"
+    },
+    "escalation": {
+      "pt": "escalada"
+    },
+    "event": {
+      "pt": "evento, fato",
+      "forms": [
+        "events"
+      ]
+    },
+    "expect": {
+      "pt": "esperar",
+      "forms": [
+        "expects"
+      ]
+    },
+    "few": {
+      "pt": "poucos",
+      "forms": [
+        "fewer"
+      ]
+    },
+    "follow": {
+      "pt": "seguir",
+      "forms": [
+        "followed"
+      ]
+    },
+    "former": {
+      "pt": "ex-, antigo"
+    },
+    "friday": {
+      "pt": "sexta-feira"
+    },
+    "ftse": {
+      "pt": "FTSE 100, índice da bolsa de Londres"
+    },
+    "gadi": {
+      "pt": "Gadi, nome de pessoa (Eisenkot)"
+    },
+    "global": {
+      "pt": "global, mundial"
+    },
+    "hope": {
+      "pt": "esperança; esperar",
+      "forms": [
+        "hopes"
+      ]
+    },
+    "hormuz": {
+      "pt": "Ormuz, estreito por onde passa muito petróleo"
+    },
+    "house": {
+      "pt": "Câmara (dos Deputados dos EUA)"
+    },
+    "ig": {
+      "pt": "IG, empresa de investimentos"
+    },
+    "index": {
+      "pt": "índice",
+      "forms": [
+        "indexes"
+      ],
+      "highlight": true
+    },
+    "international": {
+      "pt": "internacional"
+    },
+    "investment": {
+      "pt": "investimento"
+    },
+    "investor": {
+      "pt": "investidor",
+      "forms": [
+        "investors"
+      ]
+    },
+    "iran": {
+      "pt": "Irã"
+    },
+    "israel": {
+      "pt": "Israel",
+      "forms": [
+        "israel's"
+      ]
+    },
+    "japan": {
+      "pt": "Japão",
+      "forms": [
+        "japan's"
+      ]
+    },
+    "korea": {
+      "pt": "Coreia",
+      "forms": [
+        "korea's"
+      ]
+    },
+    "kospi": {
+      "pt": "Kospi, índice da bolsa da Coreia do Sul"
+    },
+    "level": {
+      "pt": "nível",
+      "forms": [
+        "levels"
+      ]
+    },
+    "market": {
+      "pt": "mercado",
+      "forms": [
+        "markets"
+      ]
+    },
+    "minister": {
+      "pt": "ministro"
+    },
+    "netanyahu": {
+      "pt": "Benjamin Netanyahu, ex-primeiro-ministro de Israel"
+    },
+    "nikkei": {
+      "pt": "Nikkei, índice da bolsa do Japão"
+    },
+    "oil": {
+      "pt": "petróleo"
+    },
+    "peace": {
+      "pt": "paz"
+    },
+    "point": {
+      "pt": "ponto"
+    },
+    "prime": {
+      "pt": "primeiro (primeiro-ministro)"
+    },
+    "pull": {
+      "pt": "puxar",
+      "forms": [
+        "pulling"
+      ]
+    },
+    "push": {
+      "pt": "empurrar"
+    },
+    "rebound": {
+      "pt": "recuperar-se",
+      "forms": [
+        "rebounded"
+      ],
+      "highlight": true
+    },
+    "remain": {
+      "pt": "continuar, permanecer",
+      "forms": [
+        "remains"
+      ]
+    },
+    "renew": {
+      "pt": "renovar, retomar"
+    },
+    "replace": {
+      "pt": "substituir",
+      "forms": [
+        "replaced"
+      ]
+    },
+    "replacement": {
+      "pt": "substituição"
+    },
+    "representative": {
+      "pt": "representante",
+      "forms": [
+        "representatives"
+      ]
+    },
+    "resolution": {
+      "pt": "resolução"
+    },
+    "restrained": {
+      "pt": "contido, moderado"
+    },
+    "return": {
+      "pt": "retorno",
+      "forms": [
+        "returns"
+      ]
+    },
+    "rise": {
+      "pt": "subir",
+      "forms": [
+        "rose"
+      ]
+    },
+    "roughly": {
+      "pt": "aproximadamente"
+    },
+    "share": {
+      "pt": "ação (da bolsa)",
+      "forms": [
+        "shares"
+      ],
+      "highlight": true
+    },
+    "sharply": {
+      "pt": "bruscamente",
+      "highlight": true
+    },
+    "shell": {
+      "pt": "Shell, grande petrolífera"
+    },
+    "slide": {
+      "pt": "cair, deslizar",
+      "forms": [
+        "slides"
+      ]
+    },
+    "south": {
+      "pt": "sul"
+    },
+    "stay": {
+      "pt": "ficar"
+    },
+    "stock": {
+      "pt": "ação; bolsa"
+    },
+    "strait": {
+      "pt": "estreito (de mar)"
+    },
+    "strike": {
+      "pt": "ataque",
+      "forms": [
+        "strikes"
+      ]
+    },
+    "style": {
+      "pt": "estilo"
+    },
+    "suffer": {
+      "pt": "sofrer",
+      "forms": [
+        "suffered"
+      ]
+    },
+    "supply": {
+      "pt": "suprimento",
+      "forms": [
+        "supplies"
+      ]
+    },
+    "thursday": {
+      "pt": "quinta-feira"
+    },
+    "trade": {
+      "pt": "negociar",
+      "forms": [
+        "traded"
+      ]
+    },
+    "trump": {
+      "pt": "Donald Trump, presidente dos EUA"
+    },
+    "uk": {
+      "pt": "Reino Unido",
+      "forms": [
+        "uk's"
+      ]
+    },
+    "unless": {
+      "pt": "a menos que"
+    },
+    "vote": {
+      "pt": "voto; votar",
+      "forms": [
+        "voted"
+      ]
+    },
+    "war": {
+      "pt": "guerra"
+    },
+    "weaken": {
+      "pt": "enfraquecer",
+      "forms": [
+        "weakened"
+      ]
+    },
+    "worry": {
+      "pt": "preocupação",
+      "forms": [
+        "worries"
+      ]
+    }
+  }
+}

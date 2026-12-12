@@ -1,0 +1,345 @@
+{
+  "id": "2026-12-12-citrix-netscaler-critical-patches",
+  "date": "2026-12-12",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "publishedAt": "2026-12-11T07:06:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Citrix fixes critical NetScaler flaws",
+      "text": "Citrix has released updates for serious security flaws in NetScaler. The flaws are in NetScaler ADC, NetScaler Gateway and NetScaler Console. Two flaws in the Console are rated critical. Citrix says it knows of no attacks yet. But attackers have targeted Citrix devices before. So users should install the updates quickly."
+    },
+    "2": {
+      "title": "Citrix patches critical flaws in NetScaler products",
+      "text": "Citrix has published security updates for several flaws in its NetScaler ADC, NetScaler Gateway and NetScaler Console products. Many of the flaws are rated critical, including two in the Console.\n\nCitrix says it found the problems with the help of code analysis tools that use AI. The company says this work helps it find weak points before attackers do.\n\nCitrix says it knows of no attacks that use these flaws. However, attackers have often chosen Citrix devices as targets in the past, so customers should update quickly. The Console flaws are fixed in version 14.1-74.36 and later versions."
+    },
+    "3": {
+      "title": "Citrix ships fixes for critical NetScaler vulnerabilities",
+      "text": "Citrix has released security updates covering multiple flaws in its customer-managed NetScaler ADC, NetScaler Gateway and NetScaler Console products. Several of the flaws are rated critical, and two of the critical ones affect NetScaler Console.\n\nAccording to Citrix, its parent, Cloud Software Group, has expanded its secure development process with AI-assisted code analysis. The company says the new reviews of its code helped the teams find weaknesses and harden the products before attackers could use them.\n\nCitrix says it is not aware of any exploitation of the newly announced vulnerabilities. Still, the company's devices have been an attractive target for attackers in the past, so administrators are urged to move quickly and install the fixes. The two Console flaws are fixed in NetScaler Console 14.1-74.36 and later releases.\n\nCitrix strongly recommends upgrading, because the new software also contains additional security fixes meant to improve the overall security of NetScaler. Citrix says the updates reflect these deeper reviews across its codebase."
+    }
+  },
+  "glossary": {
+    "according": {
+      "pt": "de acordo (com)"
+    },
+    "across": {
+      "pt": "em todo, por todo"
+    },
+    "adc": {
+      "pt": "sigla de um produto da Citrix"
+    },
+    "additional": {
+      "pt": "adicional"
+    },
+    "administrator": {
+      "pt": "administrador",
+      "forms": [
+        "administrators"
+      ]
+    },
+    "affect": {
+      "pt": "afetar"
+    },
+    "ai": {
+      "pt": "inteligência artificial"
+    },
+    "analysis": {
+      "pt": "análise"
+    },
+    "announce": {
+      "pt": "anunciar",
+      "forms": [
+        "announced"
+      ]
+    },
+    "assisted": {
+      "pt": "assistido, com ajuda"
+    },
+    "attack": {
+      "pt": "ataque; atacar",
+      "forms": [
+        "attacks"
+      ]
+    },
+    "attacker": {
+      "pt": "atacante, invasor",
+      "forms": [
+        "attackers"
+      ],
+      "highlight": true
+    },
+    "attractive": {
+      "pt": "atraente"
+    },
+    "aware": {
+      "pt": "ciente"
+    },
+    "chosen": {
+      "pt": "escolhido (de choose)"
+    },
+    "citrix": {
+      "pt": "Citrix, empresa de tecnologia"
+    },
+    "cloud": {
+      "pt": "nuvem"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "console": {
+      "pt": "painel de controle (software)"
+    },
+    "contain": {
+      "pt": "conter; controlar",
+      "forms": [
+        "contains"
+      ]
+    },
+    "cover": {
+      "pt": "cobrir, abranger",
+      "forms": [
+        "covering"
+      ]
+    },
+    "critical": {
+      "pt": "crítico, muito grave",
+      "highlight": true
+    },
+    "customer": {
+      "pt": "cliente",
+      "forms": [
+        "customers"
+      ]
+    },
+    "development": {
+      "pt": "desenvolvimento"
+    },
+    "device": {
+      "pt": "dispositivo",
+      "forms": [
+        "devices"
+      ]
+    },
+    "expand": {
+      "pt": "expandir",
+      "forms": [
+        "expanded"
+      ]
+    },
+    "exploitation": {
+      "pt": "exploração de uma falha"
+    },
+    "fix": {
+      "pt": "corrigir; correção",
+      "forms": [
+        "fixed",
+        "fixes"
+      ]
+    },
+    "flaw": {
+      "pt": "falha",
+      "forms": [
+        "flaws"
+      ],
+      "highlight": true
+    },
+    "gateway": {
+      "pt": "porta de entrada (produto de rede)"
+    },
+    "harden": {
+      "pt": "reforçar, fortalecer"
+    },
+    "improve": {
+      "pt": "melhorar"
+    },
+    "include": {
+      "pt": "incluir",
+      "forms": [
+        "including"
+      ]
+    },
+    "install": {
+      "pt": "instalar"
+    },
+    "managed": {
+      "pt": "gerenciado"
+    },
+    "multiple": {
+      "pt": "vários"
+    },
+    "netscaler": {
+      "pt": "NetScaler, produto de rede da Citrix"
+    },
+    "newly": {
+      "pt": "recentemente"
+    },
+    "overall": {
+      "pt": "geral"
+    },
+    "parent": {
+      "pt": "empresa-mãe"
+    },
+    "past": {
+      "pt": "passado"
+    },
+    "patch": {
+      "pt": "corrigir com atualização",
+      "forms": [
+        "patches"
+      ],
+      "highlight": true
+    },
+    "point": {
+      "pt": "ponto",
+      "forms": [
+        "points"
+      ]
+    },
+    "process": {
+      "pt": "processo"
+    },
+    "product": {
+      "pt": "produto",
+      "forms": [
+        "products"
+      ]
+    },
+    "publish": {
+      "pt": "publicar",
+      "forms": [
+        "published"
+      ]
+    },
+    "quickly": {
+      "pt": "rapidamente"
+    },
+    "rate": {
+      "pt": "classificar",
+      "forms": [
+        "rated"
+      ]
+    },
+    "recommend": {
+      "pt": "recomendar",
+      "forms": [
+        "recommends"
+      ]
+    },
+    "release": {
+      "pt": "lançar; lançamento",
+      "forms": [
+        "released",
+        "releases"
+      ]
+    },
+    "review": {
+      "pt": "revisão; revisar",
+      "forms": [
+        "reviews"
+      ]
+    },
+    "secure": {
+      "pt": "seguro"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "serious": {
+      "pt": "grave"
+    },
+    "several": {
+      "pt": "vários"
+    },
+    "ship": {
+      "pt": "enviar, lançar",
+      "forms": [
+        "ships"
+      ]
+    },
+    "software": {
+      "pt": "programa de computador"
+    },
+    "strongly": {
+      "pt": "fortemente"
+    },
+    "target": {
+      "pt": "alvo; ter como alvo",
+      "forms": [
+        "targeted",
+        "targets"
+      ],
+      "highlight": true
+    },
+    "team": {
+      "pt": "equipe",
+      "forms": [
+        "teams"
+      ]
+    },
+    "tool": {
+      "pt": "ferramenta",
+      "forms": [
+        "tools"
+      ]
+    },
+    "update": {
+      "pt": "atualização; atualizar",
+      "forms": [
+        "updates"
+      ],
+      "highlight": true
+    },
+    "upgrade": {
+      "pt": "atualizar para versão nova",
+      "forms": [
+        "upgrading"
+      ]
+    },
+    "urge": {
+      "pt": "pedir com insistência",
+      "forms": [
+        "urged"
+      ]
+    },
+    "user": {
+      "pt": "usuário",
+      "forms": [
+        "users"
+      ]
+    },
+    "version": {
+      "pt": "versão",
+      "forms": [
+        "versions"
+      ]
+    },
+    "vulnerability": {
+      "pt": "vulnerabilidade",
+      "forms": [
+        "vulnerabilities"
+      ],
+      "highlight": true
+    },
+    "weak": {
+      "pt": "fraco"
+    },
+    "weakness": {
+      "pt": "ponto fraco",
+      "forms": [
+        "weaknesses"
+      ]
+    },
+    "reflect": {
+      "pt": "refletir"
+    },
+    "deeper": {
+      "pt": "mais profundo"
+    },
+    "codebase": {
+      "pt": "conjunto de código de um programa"
+    }
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "id": "2026-12-12-ukraine-russia-holiday-ceasefires",
+  "date": "2026-12-12",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-12T06:02:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Ukraine and Russia support holiday ceasefires",
+      "text": "Ukraine and Russia both say they support short ceasefires. The ceasefires would be at Christmas and New Year. US President Donald Trump spoke by phone with both leaders. He said Putin agreed to two ceasefires. The first is from 31 December to 2 January. The second is from 6 to 8 January. Trump also said 3,404 prisoners may go home."
+    },
+    "2": {
+      "title": "Ukraine and Russia back Christmas and New Year ceasefires",
+      "text": "Ukraine and Russia have both said they support ceasefires over Christmas and New Year. The leaders spoke by phone with US President Donald Trump.\n\nTrump said Vladimir Putin agreed to two ceasefires, from 31 December to 2 January and from 6 to 8 January. The Kremlin said Putin suggested the idea. Volodymyr Zelensky said Ukraine supports the plan, but he did not say it was agreed. He also said talks on dates from 24 to 26 December are going on.\n\nTrump also talked about a prisoner exchange of 3,404 people, 1,702 from each country. Zelensky called it the largest exchange of the war. The news came on a day when 29 people died in attacks across Ukraine."
+    },
+    "3": {
+      "title": "Ukraine and Russia signal support for Christmas and New Year ceasefires",
+      "text": "Ukraine and Russia have signalled support for proposed ceasefires over the Christmas and New Year period, after their leaders held separate phone calls with US President Donald Trump.\n\nTrump said Vladimir Putin had agreed to two ceasefires, from 31 December to 2 January and from 6 to 8 January, which covers Orthodox Christmas in Russia. The Kremlin said Putin had suggested the idea. Volodymyr Zelensky said Ukraine supported the proposal but stopped short of saying it was agreed, adding that teams would work out the details quickly. He said dates from 24 to 26 December were also being discussed.\n\nTrump also said a prisoner exchange would bring 3,404 people home, 1,702 from each side. Zelensky described it as the largest exchange of the war.\n\nThe proposal came on a day when 29 people were killed in separate attacks across Ukraine, according to local officials. They included Russian strikes on two buses in Zaporizhzhia and a car bomb in Kyiv that killed three senior military figures and another person. Zelensky said the suspected organiser was a retired serviceman with ties to Russia. Russia has not publicly commented on the bus strikes."
+    }
+  },
+  "glossary": {
+    "according": {
+      "pt": "de acordo (com)"
+    },
+    "across": {
+      "pt": "em todo, por todo"
+    },
+    "add": {
+      "pt": "adicionar",
+      "forms": [
+        "adding"
+      ]
+    },
+    "agree": {
+      "pt": "concordar",
+      "forms": [
+        "agreed"
+      ]
+    },
+    "attack": {
+      "pt": "ataque; atacar",
+      "forms": [
+        "attacks"
+      ]
+    },
+    "back": {
+      "pt": "apoiar; voltar"
+    },
+    "bomb": {
+      "pt": "bomba"
+    },
+    "bring": {
+      "pt": "trazer"
+    },
+    "bus": {
+      "pt": "ônibus",
+      "forms": [
+        "buses"
+      ]
+    },
+    "car": {
+      "pt": "carro"
+    },
+    "ceasefire": {
+      "pt": "cessar-fogo",
+      "forms": [
+        "ceasefires"
+      ],
+      "highlight": true
+    },
+    "christmas": {
+      "pt": "Natal"
+    },
+    "comment": {
+      "pt": "comentar",
+      "forms": [
+        "commented"
+      ]
+    },
+    "cover": {
+      "pt": "cobrir, abranger",
+      "forms": [
+        "covers"
+      ]
+    },
+    "date": {
+      "pt": "data",
+      "forms": [
+        "dates"
+      ]
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "describe": {
+      "pt": "descrever",
+      "forms": [
+        "described"
+      ]
+    },
+    "detail": {
+      "pt": "detalhe",
+      "forms": [
+        "details"
+      ]
+    },
+    "die": {
+      "pt": "morrer",
+      "forms": [
+        "died"
+      ]
+    },
+    "discuss": {
+      "pt": "discutir",
+      "forms": [
+        "discussed"
+      ]
+    },
+    "donald": {
+      "pt": "Donald Trump, presidente dos EUA"
+    },
+    "exchange": {
+      "pt": "troca",
+      "highlight": true
+    },
+    "figure": {
+      "pt": "figura, pessoa importante",
+      "forms": [
+        "figures"
+      ]
+    },
+    "hold": {
+      "pt": "manter, ter",
+      "forms": [
+        "held"
+      ]
+    },
+    "holiday": {
+      "pt": "feriado, festas de fim de ano"
+    },
+    "home": {
+      "pt": "casa, de volta para casa"
+    },
+    "idea": {
+      "pt": "ideia"
+    },
+    "include": {
+      "pt": "incluir",
+      "forms": [
+        "included"
+      ]
+    },
+    "january": {
+      "pt": "janeiro"
+    },
+    "kill": {
+      "pt": "matar",
+      "forms": [
+        "killed"
+      ],
+      "highlight": true
+    },
+    "kremlin": {
+      "pt": "Kremlin, governo russo"
+    },
+    "kyiv": {
+      "pt": "Kiev, capital da Ucrânia"
+    },
+    "leader": {
+      "pt": "líder",
+      "forms": [
+        "leaders"
+      ],
+      "highlight": true
+    },
+    "local": {
+      "pt": "local"
+    },
+    "military": {
+      "pt": "militar"
+    },
+    "official": {
+      "pt": "autoridade",
+      "forms": [
+        "officials"
+      ]
+    },
+    "organiser": {
+      "pt": "organizador"
+    },
+    "orthodox": {
+      "pt": "ortodoxo"
+    },
+    "period": {
+      "pt": "período"
+    },
+    "phone": {
+      "pt": "telefone"
+    },
+    "prisoner": {
+      "pt": "prisioneiro",
+      "forms": [
+        "prisoners"
+      ],
+      "highlight": true
+    },
+    "proposal": {
+      "pt": "proposta",
+      "highlight": true
+    },
+    "propose": {
+      "pt": "propor",
+      "forms": [
+        "proposed"
+      ]
+    },
+    "publicly": {
+      "pt": "publicamente"
+    },
+    "putin": {
+      "pt": "Vladimir Putin, presidente da Rússia"
+    },
+    "quickly": {
+      "pt": "rapidamente"
+    },
+    "retired": {
+      "pt": "aposentado"
+    },
+    "russia": {
+      "pt": "Rússia"
+    },
+    "russian": {
+      "pt": "russo"
+    },
+    "senior": {
+      "pt": "de alto escalão"
+    },
+    "separate": {
+      "pt": "separado"
+    },
+    "serviceman": {
+      "pt": "militar"
+    },
+    "side": {
+      "pt": "lado"
+    },
+    "signal": {
+      "pt": "sinalizar",
+      "forms": [
+        "signalled"
+      ]
+    },
+    "speak": {
+      "pt": "falar",
+      "forms": [
+        "spoke"
+      ]
+    },
+    "strike": {
+      "pt": "ataque",
+      "forms": [
+        "strikes"
+      ]
+    },
+    "suggest": {
+      "pt": "sugerir",
+      "forms": [
+        "suggested"
+      ],
+      "highlight": true
+    },
+    "support": {
+      "pt": "apoio; apoiar",
+      "forms": [
+        "supported",
+        "supports"
+      ]
+    },
+    "suspect": {
+      "pt": "suspeitar",
+      "forms": [
+        "suspected"
+      ]
+    },
+    "team": {
+      "pt": "equipe",
+      "forms": [
+        "teams"
+      ]
+    },
+    "three": {
+      "pt": "três"
+    },
+    "tie": {
+      "pt": "ligação, vínculo",
+      "forms": [
+        "ties"
+      ]
+    },
+    "trump": {
+      "pt": "Donald Trump, presidente dos EUA"
+    },
+    "ukraine": {
+      "pt": "Ucrânia"
+    },
+    "vladimir": {
+      "pt": "Vladimir Putin, presidente da Rússia"
+    },
+    "volodymyr": {
+      "pt": "Volodymyr Zelensky, presidente da Ucrânia"
+    },
+    "war": {
+      "pt": "guerra"
+    },
+    "zaporizhzhia": {
+      "pt": "Zaporíjia, cidade da Ucrânia"
+    },
+    "zelensky": {
+      "pt": "Volodymyr Zelensky, presidente da Ucrânia"
+    }
+  }
+}

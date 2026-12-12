@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-12-citrix-netscaler-critical-patches",
+      "date": "2026-12-12",
+      "topic": "hacking",
+      "title": "Citrix fixes critical NetScaler flaws",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-12-github-breach-4300-repos",
+      "date": "2026-12-12",
+      "topic": "hacking",
+      "title": "GitHub says hackers took customer data",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-12-libra-investors-appeal-rejected",
+      "date": "2026-12-12",
+      "topic": "bolsa",
+      "title": "Court rejects $LIBRA investors' appeal",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-12-oil-falls-iran-war-hopes",
+      "date": "2026-12-12",
+      "topic": "bolsa",
+      "title": "Oil price falls on hopes for peace with Iran",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-12-ukraine-russia-holiday-ceasefires",
+      "date": "2026-12-12",
+      "topic": "mundo",
+      "title": "Ukraine and Russia support holiday ceasefires",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-11-chrome-extension-bank-fraud",
       "date": "2026-12-11",
       "topic": "hacking",

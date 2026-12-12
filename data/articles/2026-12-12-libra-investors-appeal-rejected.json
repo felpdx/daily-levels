@@ -1,0 +1,437 @@
+{
+  "id": "2026-12-12-libra-investors-appeal-rejected",
+  "date": "2026-12-12",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/12/argentine-court-blocks-investors-bid-to-challenge-dismissal-of-libra-case-against-milei?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-12T01:48:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Court rejects $LIBRA investors' appeal",
+      "text": "An Argentine court made a decision on Friday about the $LIBRA crypto case. Three investors wanted to challenge the end of the case against President Javier Milei. The court said no. In October, a judge closed the case. He said there was no fraud. The token's value rose and fell in a few hours in 2025."
+    },
+    "2": {
+      "title": "Argentine court blocks $LIBRA investors' appeal",
+      "text": "Argentina's top criminal appeals court ruled on Friday that appeals from three $LIBRA investors cannot go forward. The investors wanted to be plaintiffs again, so they could challenge the end of the case against President Javier Milei, his sister Karina and other people.\n\nTwo judges voted for the decision, and one judge disagreed. He said that rejecting the appeals could hurt the victims' right to justice.\n\nIn October, a federal judge closed the case. He agreed with the prosecutor that there was no proof of fraud. The case began in February 2025, when Milei promoted the token on X. Its value rose and then collapsed in a few hours. A request from a state office is still waiting for a decision."
+    },
+    "3": {
+      "title": "Argentine court blocks investors' bid to challenge dismissal of $LIBRA case",
+      "text": "Argentina's Federal Criminal Cassation Court ruled on Friday that appeals by three $LIBRA investors were inadmissible. The investors had sought to regain their status as plaintiffs, which would have allowed them to challenge the dismissal of charges against President Javier Milei, his sister Karina Milei and other defendants.\n\nThe decision was made by a majority. Judge Guillermo Yacobucci said the investors had only expressed disagreement with an earlier ruling, without refuting it, while Judge Gustavo Hornos stressed that the court was not deciding whether crimes had taken place. Judge Alejandro Slokar dissented, arguing that rejecting the appeals without a hearing undermined victims' access to justice.\n\nOn 23 October, a federal judge dismissed the case for absence of a crime, at the request of a prosecutor. The case began after the launch of $LIBRA on 14 February 2025, when Milei promoted the project on X. The token's value soared and collapsed within hours. According to the complaints, a small group of holders withdrew around $100 million while other buyers lost money. The judge agreed with the prosecution that no specific deceptive manoeuvre had been proven.\n\nA petition by an anti-corruption office, which wants to become a party to the case, is still pending."
+    }
+  },
+  "glossary": {
+    "absence": {
+      "pt": "ausência"
+    },
+    "access": {
+      "pt": "acesso"
+    },
+    "according": {
+      "pt": "de acordo (com)"
+    },
+    "agree": {
+      "pt": "concordar",
+      "forms": [
+        "agreed"
+      ]
+    },
+    "allow": {
+      "pt": "permitir",
+      "forms": [
+        "allowed"
+      ]
+    },
+    "anti": {
+      "pt": "contra"
+    },
+    "appeal": {
+      "pt": "recurso; recorrer",
+      "forms": [
+        "appeals"
+      ],
+      "highlight": true
+    },
+    "arguing": {
+      "pt": "argumentando (de argue, argumentar)"
+    },
+    "bid": {
+      "pt": "tentativa"
+    },
+    "block": {
+      "pt": "bloquear",
+      "forms": [
+        "blocks"
+      ]
+    },
+    "buyer": {
+      "pt": "comprador",
+      "forms": [
+        "buyers"
+      ]
+    },
+    "cassation": {
+      "pt": "cassação (tribunal de recursos)"
+    },
+    "challenge": {
+      "pt": "contestar; desafio"
+    },
+    "charge": {
+      "pt": "acusação",
+      "forms": [
+        "charges"
+      ]
+    },
+    "collapse": {
+      "pt": "desabar, despencar",
+      "forms": [
+        "collapsed"
+      ],
+      "highlight": true
+    },
+    "complaint": {
+      "pt": "queixa, denúncia",
+      "forms": [
+        "complaints"
+      ]
+    },
+    "corruption": {
+      "pt": "corrupção"
+    },
+    "court": {
+      "pt": "tribunal"
+    },
+    "crime": {
+      "pt": "crime",
+      "forms": [
+        "crimes"
+      ]
+    },
+    "criminal": {
+      "pt": "criminal"
+    },
+    "crypto": {
+      "pt": "criptomoeda"
+    },
+    "deceptive": {
+      "pt": "enganoso"
+    },
+    "decide": {
+      "pt": "decidir",
+      "forms": [
+        "deciding"
+      ]
+    },
+    "decision": {
+      "pt": "decisão"
+    },
+    "defendant": {
+      "pt": "réu",
+      "forms": [
+        "defendants"
+      ]
+    },
+    "disagree": {
+      "pt": "discordar",
+      "forms": [
+        "disagreed"
+      ]
+    },
+    "disagreement": {
+      "pt": "discordância"
+    },
+    "dismissal": {
+      "pt": "arquivamento, demissão",
+      "highlight": true
+    },
+    "dismiss": {
+      "pt": "arquivar (um caso)",
+      "forms": [
+        "dismissed"
+      ]
+    },
+    "dissent": {
+      "pt": "discordar (voto vencido)",
+      "forms": [
+        "dissented"
+      ],
+      "highlight": true
+    },
+    "earlier": {
+      "pt": "anterior"
+    },
+    "express": {
+      "pt": "expressar",
+      "forms": [
+        "expressed"
+      ]
+    },
+    "february": {
+      "pt": "fevereiro"
+    },
+    "federal": {
+      "pt": "federal"
+    },
+    "few": {
+      "pt": "poucos"
+    },
+    "forward": {
+      "pt": "para frente"
+    },
+    "fraud": {
+      "pt": "fraude",
+      "highlight": true
+    },
+    "friday": {
+      "pt": "sexta-feira"
+    },
+    "guillermo": {
+      "pt": "Guillermo, nome de pessoa (juiz)"
+    },
+    "gustavo": {
+      "pt": "Gustavo, nome de pessoa (juiz)"
+    },
+    "hearing": {
+      "pt": "audiência"
+    },
+    "holder": {
+      "pt": "detentor",
+      "forms": [
+        "holders"
+      ]
+    },
+    "hornos": {
+      "pt": "Hornos, sobrenome de um juiz"
+    },
+    "hour": {
+      "pt": "hora",
+      "forms": [
+        "hours"
+      ]
+    },
+    "hurt": {
+      "pt": "prejudicar"
+    },
+    "inadmissible": {
+      "pt": "não aceito (pela Justiça)"
+    },
+    "investor": {
+      "pt": "investidor",
+      "forms": [
+        "investors"
+      ]
+    },
+    "javier": {
+      "pt": "Javier Milei, presidente da Argentina"
+    },
+    "judge": {
+      "pt": "juiz",
+      "forms": [
+        "judges"
+      ],
+      "highlight": true
+    },
+    "justice": {
+      "pt": "justiça"
+    },
+    "karina": {
+      "pt": "Karina Milei, irmã do presidente"
+    },
+    "launch": {
+      "pt": "lançamento"
+    },
+    "libra": {
+      "pt": "$LIBRA, criptomoeda do caso"
+    },
+    "majority": {
+      "pt": "maioria"
+    },
+    "manoeuvre": {
+      "pt": "manobra"
+    },
+    "milei": {
+      "pt": "Javier Milei, presidente da Argentina"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "office": {
+      "pt": "escritório, órgão"
+    },
+    "party": {
+      "pt": "parte (em um processo)"
+    },
+    "pending": {
+      "pt": "pendente"
+    },
+    "petition": {
+      "pt": "pedido formal"
+    },
+    "place": {
+      "pt": "lugar; acontecer"
+    },
+    "plaintiff": {
+      "pt": "autor de uma ação",
+      "forms": [
+        "plaintiffs"
+      ],
+      "highlight": true
+    },
+    "project": {
+      "pt": "projeto"
+    },
+    "promote": {
+      "pt": "promover, divulgar",
+      "forms": [
+        "promoted"
+      ]
+    },
+    "proof": {
+      "pt": "prova"
+    },
+    "prosecution": {
+      "pt": "acusação (Ministério Público)"
+    },
+    "prosecutor": {
+      "pt": "promotor",
+      "highlight": true
+    },
+    "prove": {
+      "pt": "provar",
+      "forms": [
+        "proven"
+      ]
+    },
+    "refute": {
+      "pt": "refutar, rebater",
+      "forms": [
+        "refuting"
+      ]
+    },
+    "regain": {
+      "pt": "recuperar"
+    },
+    "reject": {
+      "pt": "rejeitar",
+      "forms": [
+        "rejects",
+        "rejecting"
+      ]
+    },
+    "request": {
+      "pt": "pedido"
+    },
+    "rise": {
+      "pt": "subir",
+      "forms": [
+        "rose"
+      ]
+    },
+    "rule": {
+      "pt": "decidir; regra",
+      "forms": [
+        "ruled"
+      ]
+    },
+    "ruling": {
+      "pt": "decisão judicial"
+    },
+    "sister": {
+      "pt": "irmã"
+    },
+    "slokar": {
+      "pt": "Slokar, sobrenome de um juiz"
+    },
+    "soar": {
+      "pt": "disparar, subir muito",
+      "forms": [
+        "soared"
+      ]
+    },
+    "sought": {
+      "pt": "procurou (de seek, buscar)"
+    },
+    "specific": {
+      "pt": "específico"
+    },
+    "state": {
+      "pt": "estado"
+    },
+    "status": {
+      "pt": "situação, condição"
+    },
+    "stress": {
+      "pt": "enfatizar",
+      "forms": [
+        "stressed"
+      ]
+    },
+    "three": {
+      "pt": "três"
+    },
+    "token": {
+      "pt": "ficha; criptomoeda",
+      "forms": [
+        "token's"
+      ]
+    },
+    "top": {
+      "pt": "principal, mais alto"
+    },
+    "undermine": {
+      "pt": "enfraquecer",
+      "forms": [
+        "undermined"
+      ]
+    },
+    "value": {
+      "pt": "valor"
+    },
+    "victim": {
+      "pt": "vítima",
+      "forms": [
+        "victims"
+      ]
+    },
+    "vote": {
+      "pt": "voto; votar",
+      "forms": [
+        "voted"
+      ]
+    },
+    "wait": {
+      "pt": "esperar",
+      "forms": [
+        "waiting"
+      ]
+    },
+    "whether": {
+      "pt": "se (dúvida)"
+    },
+    "withdraw": {
+      "pt": "sacar, retirar",
+      "forms": [
+        "withdrew"
+      ]
+    },
+    "x": {
+      "pt": "X, rede social"
+    },
+    "yacobucci": {
+      "pt": "Yacobucci, sobrenome de um juiz"
+    },
+    "argentine": {
+      "pt": "argentino",
+      "forms": [
+        "argentina's"
+      ]
+    },
+    "case": {
+      "pt": "caso"
+    },
+    "alejandro": {
+      "pt": "Alejandro, nome de pessoa (juiz)"
+    }
+  }
+}

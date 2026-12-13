@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "2026-12-13-hashicorp-hcp-terraform-breach",
+      "date": "2026-12-13",
+      "topic": "hacking",
+      "title": "HashiCorp says a breach hurt some customers",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-13-ledger-signing-flaw",
+      "date": "2026-12-13",
+      "topic": "hacking",
+      "title": "A flaw in Ledger crypto wallets",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-13-lego-owner-merlin-deal",
+      "date": "2026-12-13",
+      "topic": "bolsa",
+      "title": "Lego owner will buy Merlin",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-13-serbia-explosives-factory-blast",
+      "date": "2026-12-13",
+      "topic": "mundo",
+      "title": "A deadly blast at a factory in Serbia",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-12-citrix-netscaler-critical-patches",
       "date": "2026-12-12",
       "topic": "hacking",

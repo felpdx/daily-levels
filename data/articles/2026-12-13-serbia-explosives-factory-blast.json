@@ -1,0 +1,341 @@
+{
+  "id": "2026-12-13-serbia-explosives-factory-blast",
+  "date": "2026-12-13",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-13T06:34:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A deadly blast at a factory in Serbia",
+      "text": "There were big explosions at a factory in Serbia early on Saturday. The factory makes explosives. It is near the capital, Belgrade. Eleven people died. More than 1,700 people were hurt. Hundreds of people left their homes. The police are looking at what happened. They have not ruled out sabotage."
+    },
+    "2": {
+      "title": "Explosions at a Serbian factory kill 11",
+      "text": "Investigators in Serbia are looking into a series of explosions at an explosives factory near Belgrade, the capital. The blasts happened early on Saturday in the town of Barič. Eleven people died and more than 1,700 were injured.\n\nHundreds of people had to leave their homes. Some are now in temporary housing in schools. Firefighters stopped the fire before it reached a part of the factory with hundreds of tonnes of explosives.\n\nThe defence minister said that the cause is not yet known. He said that the possibility of sabotage has not been ruled out. Residents were told to keep windows closed and not to drink local water."
+    },
+    "3": {
+      "title": "Serbia investigates deadly explosives factory blast",
+      "text": "Investigators in Serbia are examining a deadly series of explosions at the Prva Iskra explosives factory in Barič, near Belgrade. The blasts, early on Saturday, killed 11 people and injured more than 1,700. Hundreds of residents were evacuated, and some were placed in temporary accommodation in primary schools.\n\nThe factory director, Stanoje Biocanin, told state broadcaster RTS that the first explosion happened in a building where explosives were dried by an automated process that should have been absolutely safe. He said flying equipment may then have set off other blasts. Firefighters kept the fire from reaching another block that held several hundred tonnes of explosives.\n\nActing defence minister Bratislav Gašić said every circumstance would be investigated and that sabotage had not been ruled out. Some European countries have blamed Russia for fires at weapons sites, which Moscow denies. Authorities said the air is safe, but residents were told to keep windows shut and not to drink local water."
+    }
+  },
+  "glossary": {
+    "Serbia": {
+      "pt": "Sérvia, país da Europa",
+      "forms": [
+        "Serbian"
+      ]
+    },
+    "Belgrade": {
+      "pt": "Belgrado, capital da Sérvia"
+    },
+    "Barič": {
+      "pt": "cidade perto de Belgrado"
+    },
+    "Prva": {
+      "pt": "Prva Iskra, nome da fábrica"
+    },
+    "Iskra": {
+      "pt": "Prva Iskra, fábrica de explosivos"
+    },
+    "explosive": {
+      "pt": "explosivo",
+      "forms": [
+        "explosives"
+      ],
+      "highlight": true
+    },
+    "explosion": {
+      "pt": "explosão",
+      "forms": [
+        "explosions"
+      ],
+      "highlight": true
+    },
+    "blast": {
+      "pt": "explosão forte",
+      "forms": [
+        "blasts"
+      ],
+      "highlight": true
+    },
+    "sabotage": {
+      "pt": "sabotagem",
+      "highlight": true
+    },
+    "investigator": {
+      "pt": "investigador",
+      "forms": [
+        "investigators"
+      ]
+    },
+    "investigate": {
+      "pt": "investigar",
+      "forms": [
+        "investigated"
+      ]
+    },
+    "evacuate": {
+      "pt": "retirar pessoas de um local perigoso",
+      "forms": [
+        "evacuated"
+      ],
+      "highlight": true
+    },
+    "firefighter": {
+      "pt": "bombeiro",
+      "forms": [
+        "firefighters"
+      ],
+      "highlight": true
+    },
+    "factory": {
+      "pt": "fábrica"
+    },
+    "Stanoje": {
+      "pt": "Stanoje Biocanin, diretor da fábrica"
+    },
+    "Biocanin": {
+      "pt": "Stanoje Biocanin, diretor da fábrica"
+    },
+    "RTS": {
+      "pt": "emissora estatal da Sérvia"
+    },
+    "broadcaster": {
+      "pt": "emissora de TV ou rádio"
+    },
+    "automated": {
+      "pt": "automático"
+    },
+    "tonne": {
+      "pt": "tonelada",
+      "forms": [
+        "tonnes"
+      ]
+    },
+    "Bratislav": {
+      "pt": "Bratislav Gašić, ministro da Defesa interino da Sérvia"
+    },
+    "Gašić": {
+      "pt": "Bratislav Gašić, ministro da Defesa interino da Sérvia"
+    },
+    "defence": {
+      "pt": "defesa"
+    },
+    "acting": {
+      "pt": "interino"
+    },
+    "accommodation": {
+      "pt": "alojamento"
+    },
+    "temporary": {
+      "pt": "temporário"
+    },
+    "resident": {
+      "pt": "morador",
+      "forms": [
+        "residents"
+      ]
+    },
+    "Moscow": {
+      "pt": "Moscou, governo da Rússia"
+    },
+    "deny": {
+      "pt": "negar",
+      "forms": [
+        "denies"
+      ]
+    },
+    "weapon": {
+      "pt": "arma",
+      "forms": [
+        "weapons"
+      ]
+    },
+    "dry": {
+      "pt": "secar",
+      "forms": [
+        "dried"
+      ]
+    },
+    "circumstance": {
+      "pt": "circunstância",
+      "forms": [
+        "circumstances"
+      ]
+    },
+    "rule": {
+      "pt": "descartar",
+      "forms": [
+        "ruled"
+      ]
+    },
+    "injure": {
+      "pt": "ferir",
+      "forms": [
+        "injured"
+      ]
+    },
+    "minister": {
+      "pt": "ministro"
+    },
+    "capital": {
+      "pt": "capital"
+    },
+    "director": {
+      "pt": "diretor"
+    },
+    "primary": {
+      "pt": "primário"
+    },
+    "Europe": {
+      "pt": "Europa",
+      "forms": [
+        "European"
+      ]
+    },
+    "Russia": {
+      "pt": "Rússia"
+    },
+    "deadly": {
+      "pt": "mortal"
+    },
+    "saturday": {
+      "pt": "sábado"
+    },
+    "near": {
+      "pt": "perto de"
+    },
+    "eleven": {
+      "pt": "onze"
+    },
+    "died": {
+      "pt": "morreram"
+    },
+    "hurt": {
+      "pt": "ferido; machucar"
+    },
+    "hundreds": {
+      "pt": "centenas"
+    },
+    "homes": {
+      "pt": "casas"
+    },
+    "kill": {
+      "pt": "matar"
+    },
+    "series": {
+      "pt": "série"
+    },
+    "town": {
+      "pt": "cidade pequena"
+    },
+    "bari": {
+      "pt": "cidade perto de Belgrado"
+    },
+    "housing": {
+      "pt": "moradia"
+    },
+    "schools": {
+      "pt": "escolas"
+    },
+    "fire": {
+      "pt": "fogo, incêndio"
+    },
+    "reached": {
+      "pt": "chegou a"
+    },
+    "cause": {
+      "pt": "causa"
+    },
+    "possibility": {
+      "pt": "possibilidade"
+    },
+    "windows": {
+      "pt": "janelas"
+    },
+    "drink": {
+      "pt": "beber"
+    },
+    "local": {
+      "pt": "local"
+    },
+    "water": {
+      "pt": "água"
+    },
+    "investigates": {
+      "pt": "investiga"
+    },
+    "examining": {
+      "pt": "examinando"
+    },
+    "killed": {
+      "pt": "matou"
+    },
+    "placed": {
+      "pt": "colocados"
+    },
+    "state": {
+      "pt": "estatal"
+    },
+    "building": {
+      "pt": "prédio"
+    },
+    "process": {
+      "pt": "processo"
+    },
+    "absolutely": {
+      "pt": "absolutamente"
+    },
+    "safe": {
+      "pt": "seguro"
+    },
+    "flying": {
+      "pt": "voando"
+    },
+    "equipment": {
+      "pt": "equipamento"
+    },
+    "set": {
+      "pt": "provocar"
+    },
+    "reaching": {
+      "pt": "chegando a"
+    },
+    "block": {
+      "pt": "bloco, setor"
+    },
+    "held": {
+      "pt": "guardava"
+    },
+    "several": {
+      "pt": "vários"
+    },
+    "hundred": {
+      "pt": "cem"
+    },
+    "ga": {
+      "pt": "parte do nome Gašić"
+    },
+    "blamed": {
+      "pt": "culparam"
+    },
+    "fires": {
+      "pt": "incêndios"
+    },
+    "sites": {
+      "pt": "locais"
+    },
+    "authorities": {
+      "pt": "autoridades"
+    },
+    "air": {
+      "pt": "ar"
+    },
+    "shut": {
+      "pt": "fechadas"
+    }
+  }
+}

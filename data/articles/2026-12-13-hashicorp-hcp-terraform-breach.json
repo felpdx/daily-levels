@@ -1,0 +1,327 @@
+{
+  "id": "2026-12-13-hashicorp-hcp-terraform-breach",
+  "date": "2026-12-13",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "publishedAt": "2026-12-12T10:53:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "HashiCorp says a breach hurt some customers",
+      "text": "HashiCorp is a software company. Its service HCP Terraform was attacked on Wednesday. The service is still offline. On Friday the company said some customers were affected. It said it was a small number. It told them directly. The company does not say if any data was taken. Software that customers run on their own computers is not affected."
+    },
+    "2": {
+      "title": "A break-in at HashiCorp hit some customers",
+      "text": "HashiCorp, a company owned by IBM, said on Friday that a breach of its HCP Terraform service affected some customers. It said they are a small group and that it has told them directly.\n\nThe service has been offline since Wednesday, when the company reported unauthorized access. The company does not know yet when it will come back. It says it is making security stronger first.\n\nThe service can hold sensitive data, such as passwords and tokens. The company has not said if any of it was accessed. Software that customers run themselves is not affected. The company also advises customers to check their logs and to pause automatic upgrades."
+    },
+    "3": {
+      "title": "HashiCorp confirms HCP Terraform breach affected customers",
+      "text": "HashiCorp, which is owned by IBM, confirmed on Friday that a breach of its HCP Terraform service affected some customers. The company described them as a small subset and said it had notified them directly. This is the first update to report any customer impact.\n\nThe service has been offline since Wednesday, when the company first reported unauthorized access, and no return date has been given. HashiCorp says it suspended the service to contain the activity and is hardening security before restoring it. The service can store sensitive data, including state files, credentials and tokens, but the company has not said whether any of it was accessed.\n\nSelf-managed versions of its tools, such as Vault and Terraform, are not affected, and the company says it checked that its published releases are authentic. Separately, security firm Aikido described an earlier attack on HashiCorp's automation systems. The company has not said whether the two incidents are connected. Customers are advised to check logs, use lock files and pause automatic upgrades."
+    }
+  },
+  "glossary": {
+    "HashiCorp": {
+      "pt": "empresa de software de infraestrutura",
+      "forms": [
+        "HashiCorp's"
+      ]
+    },
+    "HCP": {
+      "pt": "sigla de HashiCorp Cloud Platform"
+    },
+    "Terraform": {
+      "pt": "ferramenta de infraestrutura da HashiCorp"
+    },
+    "breach": {
+      "pt": "invasão, violação de segurança",
+      "forms": [
+        "breaches"
+      ],
+      "highlight": true
+    },
+    "IBM": {
+      "pt": "IBM, grande empresa de tecnologia"
+    },
+    "offline": {
+      "pt": "fora do ar",
+      "highlight": true
+    },
+    "unauthorized": {
+      "pt": "não autorizado",
+      "highlight": true
+    },
+    "access": {
+      "pt": "acesso",
+      "forms": [
+        "accessed"
+      ]
+    },
+    "subset": {
+      "pt": "parte pequena de um grupo"
+    },
+    "notify": {
+      "pt": "avisar",
+      "forms": [
+        "notified"
+      ],
+      "highlight": true
+    },
+    "directly": {
+      "pt": "diretamente"
+    },
+    "contain": {
+      "pt": "conter"
+    },
+    "harden": {
+      "pt": "reforçar, tornar mais seguro",
+      "forms": [
+        "hardening"
+      ]
+    },
+    "sensitive": {
+      "pt": "sensível, delicado",
+      "highlight": true
+    },
+    "credential": {
+      "pt": "credencial, dado de login",
+      "forms": [
+        "credentials"
+      ],
+      "highlight": true
+    },
+    "token": {
+      "pt": "código de acesso",
+      "forms": [
+        "tokens"
+      ]
+    },
+    "state": {
+      "pt": "estado"
+    },
+    "self-managed": {
+      "pt": "administrado pelo próprio cliente"
+    },
+    "Vault": {
+      "pt": "ferramenta da HashiCorp para guardar segredos"
+    },
+    "authentic": {
+      "pt": "autêntico, verdadeiro"
+    },
+    "Aikido": {
+      "pt": "empresa de segurança digital"
+    },
+    "automation": {
+      "pt": "automação"
+    },
+    "customer": {
+      "pt": "cliente",
+      "forms": [
+        "customers"
+      ]
+    },
+    "log": {
+      "pt": "registro de atividades",
+      "forms": [
+        "logs"
+      ],
+      "highlight": true
+    },
+    "upgrade": {
+      "pt": "atualização para versão nova",
+      "forms": [
+        "upgrades"
+      ]
+    },
+    "lock": {
+      "pt": "trava"
+    },
+    "describe": {
+      "pt": "descrever",
+      "forms": [
+        "described"
+      ]
+    },
+    "restore": {
+      "pt": "restaurar",
+      "forms": [
+        "restoring"
+      ]
+    },
+    "impact": {
+      "pt": "impacto"
+    },
+    "suspend": {
+      "pt": "suspender",
+      "forms": [
+        "suspended"
+      ]
+    },
+    "publish": {
+      "pt": "publicar",
+      "forms": [
+        "published"
+      ]
+    },
+    "release": {
+      "pt": "versão lançada",
+      "forms": [
+        "releases"
+      ]
+    },
+    "service": {
+      "pt": "serviço"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "automatic": {
+      "pt": "automático"
+    },
+    "Wednesday": {
+      "pt": "quarta-feira"
+    },
+    "Friday": {
+      "pt": "sexta-feira"
+    },
+    "password": {
+      "pt": "senha",
+      "forms": [
+        "passwords"
+      ]
+    },
+    "files": {
+      "pt": "arquivos",
+      "forms": [
+        "file"
+      ]
+    },
+    "incident": {
+      "pt": "incidente",
+      "forms": [
+        "incidents"
+      ]
+    },
+    "connect": {
+      "pt": "conectar",
+      "forms": [
+        "connected"
+      ]
+    },
+    "company": {
+      "pt": "empresa"
+    },
+    "company's": {
+      "pt": "empresa"
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "software": {
+      "pt": "programa de computador"
+    },
+    "unauthorised": {
+      "pt": "não autorizado"
+    },
+    "hurt": {
+      "pt": "ferido; machucar"
+    },
+    "attacked": {
+      "pt": "atacado"
+    },
+    "affected": {
+      "pt": "afetado"
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "computers": {
+      "pt": "computadores"
+    },
+    "break": {
+      "pt": "invasão (break-in)"
+    },
+    "hit": {
+      "pt": "atingiu"
+    },
+    "owned": {
+      "pt": "que pertence a"
+    },
+    "reported": {
+      "pt": "relatou"
+    },
+    "hold": {
+      "pt": "guardar"
+    },
+    "advises": {
+      "pt": "aconselha"
+    },
+    "check": {
+      "pt": "verificar"
+    },
+    "pause": {
+      "pt": "pausar"
+    },
+    "confirms": {
+      "pt": "confirma"
+    },
+    "confirmed": {
+      "pt": "confirmou"
+    },
+    "update": {
+      "pt": "atualização"
+    },
+    "report": {
+      "pt": "informar"
+    },
+    "return": {
+      "pt": "volta"
+    },
+    "date": {
+      "pt": "data"
+    },
+    "activity": {
+      "pt": "atividade"
+    },
+    "store": {
+      "pt": "guardar"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "whether": {
+      "pt": "se"
+    },
+    "self": {
+      "pt": "próprio"
+    },
+    "managed": {
+      "pt": "administrado"
+    },
+    "versions": {
+      "pt": "versões"
+    },
+    "tools": {
+      "pt": "ferramentas"
+    },
+    "checked": {
+      "pt": "verificou"
+    },
+    "separately": {
+      "pt": "separadamente"
+    },
+    "earlier": {
+      "pt": "antes, anterior"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "systems": {
+      "pt": "sistemas"
+    },
+    "advised": {
+      "pt": "aconselhados"
+    }
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "id": "2026-12-13-lego-owner-merlin-deal",
+  "date": "2026-12-13",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-12T07:25:38Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Lego owner will buy Merlin",
+      "text": "Kirkbi owns the Lego company. It wants to buy all of Merlin Entertainments. Merlin runs Alton Towers, Legoland and Thorpe Park. Kirkbi has owned part of Merlin since 2005. It will buy the other 52.5%. The deal should finish in the first half of 2027."
+    },
+    "2": {
+      "title": "The Lego family firm will buy Merlin Entertainments",
+      "text": "Kirkbi, the company that owns Lego Holding, said on Friday that it will buy the rest of Merlin Entertainments. Merlin runs some of the biggest attractions in the UK, such as Alton Towers, Cadbury World, Warwick Castle, Legoland and Thorpe Park.\n\nKirkbi has been a shareholder in Merlin since 2005. It will now buy the 52.5% of shares that it does not own. Merlin has attractions in 20 countries and more than 60 million visitors a year.\n\nThe deal still needs approval from regulators. The companies expect it to finish in the first half of 2027."
+    },
+    "3": {
+      "title": "Lego's owner moves to take full control of Merlin",
+      "text": "Kirkbi, the owner of Lego Holding, announced on Friday that it plans to acquire the 52.5% of Merlin Entertainments that it does not already own. Merlin operates attractions in 20 countries, including Alton Towers, Cadbury World, Warwick Castle, Legoland and Thorpe Park, and draws more than 60 million visitors a year.\n\nKirkbi has been a shareholder since 2005. Thomas Kirk Kristiansen, its chair, said the group was excited about creating even more playful experiences. Niels B. Christiansen, chief executive of Lego Holding and the Lego Group, said he saw significant potential and wanted to bring the Legoland and Lego brands closer together.\n\nOnce the deal is complete, Merlin will be fully owned by Lego Holding. The transaction is subject to merger control and foreign investment clearances, and it is expected to complete in the first half of 2027.\n\nKristiansen is the fourth generation of his family to lead the Lego owner. He said the group had been part of Merlin for more than 20 years and that the Legoland resorts have always been especially close to its heart."
+    }
+  },
+  "glossary": {
+    "Kirkbi": {
+      "pt": "empresa da família dona da Lego"
+    },
+    "Lego": {
+      "pt": "marca de blocos de montar"
+    },
+    "Merlin": {
+      "pt": "Merlin Entertainments, empresa de parques de diversão"
+    },
+    "Entertainments": {
+      "pt": "entretenimento"
+    },
+    "Alton": {
+      "pt": "Alton Towers, parque de diversão no Reino Unido"
+    },
+    "Towers": {
+      "pt": "Alton Towers, parque no Reino Unido"
+    },
+    "Legoland": {
+      "pt": "parque temático da Lego"
+    },
+    "Thorpe": {
+      "pt": "Thorpe Park, parque no Reino Unido"
+    },
+    "Park": {
+      "pt": "parque"
+    },
+    "Cadbury": {
+      "pt": "Cadbury World, atração de chocolate"
+    },
+    "World": {
+      "pt": "mundo"
+    },
+    "Warwick": {
+      "pt": "Warwick Castle, castelo no Reino Unido"
+    },
+    "Castle": {
+      "pt": "castelo"
+    },
+    "Holding": {
+      "pt": "empresa controladora"
+    },
+    "shareholder": {
+      "pt": "acionista",
+      "highlight": true
+    },
+    "acquire": {
+      "pt": "adquirir, comprar",
+      "highlight": true
+    },
+    "attraction": {
+      "pt": "atração",
+      "forms": [
+        "attractions"
+      ],
+      "highlight": true
+    },
+    "deal": {
+      "pt": "acordo, negócio",
+      "highlight": true
+    },
+    "regulator": {
+      "pt": "órgão regulador",
+      "forms": [
+        "regulators"
+      ],
+      "highlight": true
+    },
+    "approval": {
+      "pt": "aprovação"
+    },
+    "transaction": {
+      "pt": "transação"
+    },
+    "merger": {
+      "pt": "fusão de empresas"
+    },
+    "clearance": {
+      "pt": "autorização",
+      "forms": [
+        "clearances"
+      ]
+    },
+    "foreign": {
+      "pt": "estrangeiro"
+    },
+    "investment": {
+      "pt": "investimento"
+    },
+    "Thomas": {
+      "pt": "Thomas Kirk Kristiansen, presidente do conselho da Kirkbi"
+    },
+    "Kirk": {
+      "pt": "Thomas Kirk Kristiansen"
+    },
+    "Kristiansen": {
+      "pt": "Thomas Kirk Kristiansen, presidente do conselho da Kirkbi"
+    },
+    "Niels": {
+      "pt": "Niels B. Christiansen, presidente-executivo da Lego"
+    },
+    "B.": {
+      "pt": "inicial do nome"
+    },
+    "Christiansen": {
+      "pt": "Niels B. Christiansen, presidente-executivo da Lego"
+    },
+    "playful": {
+      "pt": "divertido"
+    },
+    "chair": {
+      "pt": "presidente do conselho"
+    },
+    "chief": {
+      "pt": "principal"
+    },
+    "executive": {
+      "pt": "executivo"
+    },
+    "brand": {
+      "pt": "marca",
+      "forms": [
+        "brands"
+      ]
+    },
+    "UK": {
+      "pt": "Reino Unido"
+    },
+    "visitor": {
+      "pt": "visitante",
+      "forms": [
+        "visitors"
+      ]
+    },
+    "announce": {
+      "pt": "anunciar",
+      "forms": [
+        "announced"
+      ]
+    },
+    "operate": {
+      "pt": "operar",
+      "forms": [
+        "operates"
+      ]
+    },
+    "draw": {
+      "pt": "atrair",
+      "forms": [
+        "draws"
+      ]
+    },
+    "expect": {
+      "pt": "esperar",
+      "forms": [
+        "expected"
+      ]
+    },
+    "complete": {
+      "pt": "concluir"
+    },
+    "Group": {
+      "pt": "grupo"
+    },
+    "owner": {
+      "pt": "dono"
+    },
+    "owns": {
+      "pt": "possui"
+    },
+    "owned": {
+      "pt": "que pertence a"
+    },
+    "finish": {
+      "pt": "terminar"
+    },
+    "half": {
+      "pt": "metade"
+    },
+    "family": {
+      "pt": "família"
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "friday": {
+      "pt": "sexta-feira"
+    },
+    "rest": {
+      "pt": "resto"
+    },
+    "shares": {
+      "pt": "ações"
+    },
+    "full": {
+      "pt": "total"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "excited": {
+      "pt": "animado"
+    },
+    "creating": {
+      "pt": "criando"
+    },
+    "experiences": {
+      "pt": "experiências"
+    },
+    "b": {
+      "pt": "inicial de nome"
+    },
+    "significant": {
+      "pt": "importante"
+    },
+    "potential": {
+      "pt": "potencial"
+    },
+    "bring": {
+      "pt": "trazer"
+    },
+    "fully": {
+      "pt": "totalmente"
+    },
+    "subject": {
+      "pt": "sujeito a"
+    },
+    "fourth": {
+      "pt": "quarto"
+    },
+    "generation": {
+      "pt": "geração"
+    },
+    "resorts": {
+      "pt": "resorts, complexos de lazer"
+    },
+    "especially": {
+      "pt": "especialmente"
+    },
+    "heart": {
+      "pt": "coração"
+    }
+  }
+}

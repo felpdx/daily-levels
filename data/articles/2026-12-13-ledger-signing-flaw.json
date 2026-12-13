@@ -1,0 +1,308 @@
+{
+  "id": "2026-12-13-ledger-signing-flaw",
+  "date": "2026-12-13",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "publishedAt": "2026-12-12T11:48:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A flaw in Ledger crypto wallets",
+      "text": "Ledger makes devices that keep crypto safe. The company found a flaw. The flaw can show a private key. A private key opens a crypto account. The risk is for some Taproot bitcoin accounts. Users should update the app and move their money. Ledger found about 1 BTC in bad transactions. Two other firms found more."
+    },
+    "2": {
+      "title": "Ledger tells users to move their bitcoin",
+      "text": "Ledger, a company that makes hardware wallets for crypto, says a flaw can let an attacker find a private key. This happens after the key has signed enough transactions.\n\nThe risk is mainly for Taproot bitcoin accounts that sent money with a Bitcoin app older than version 2.6.0. Seven other apps are also affected. Ledger says users should install the update and then move their funds. Their recovery phrases are not affected.\n\nLedger found about 1 BTC in transactions that may be thefts. Galaxy Research counted 25 withdrawals worth 5.67 BTC that fit the pattern. Bitquery counted 422 more Taproot addresses emptied since a public warning this week."
+    },
+    "3": {
+      "title": "Ledger warns users to move funds after signing flaw",
+      "text": "Ledger, which makes hardware wallets for crypto, said a flaw in its software can let an attacker recover a private key once that key has signed enough transactions. The cause is a randomness function in the company's software development kit, which did not spread the values it creates evenly. The company said the bias is small, but enough signatures from one key can be used to exploit it.\n\nOn Bitcoin, the risk is limited to Taproot accounts, with addresses starting with bc1p, that sent funds using an app older than version 2.6.0. Seven other apps, including Kaspa and Qtum, are also affected. Updating is not enough, because old signatures stay public on the blockchain, so Ledger advises users to move their funds afterward. Recovery phrases are not affected.\n\nLedger said it had found about 1 BTC in transactions consistent with possible exploitation. Galaxy Research counted 25 withdrawals worth 5.67 BTC that fit the pattern, while Bitquery counted 422 more Taproot addresses emptied since researcher Robert Clarke's public warning. Ledger has not yet published a technical report."
+    }
+  },
+  "glossary": {
+    "Ledger": {
+      "pt": "empresa que faz carteiras físicas de criptomoedas"
+    },
+    "flaw": {
+      "pt": "falha",
+      "forms": [
+        "flaws"
+      ],
+      "highlight": true
+    },
+    "wallet": {
+      "pt": "carteira (para guardar criptomoedas)",
+      "forms": [
+        "wallets"
+      ],
+      "highlight": true
+    },
+    "crypto": {
+      "pt": "criptomoeda"
+    },
+    "bitcoin": {
+      "pt": "moeda digital famosa"
+    },
+    "private": {
+      "pt": "privado"
+    },
+    "key": {
+      "pt": "chave",
+      "forms": [
+        "keys"
+      ],
+      "highlight": true
+    },
+    "Taproot": {
+      "pt": "tipo de conta de bitcoin"
+    },
+    "BTC": {
+      "pt": "unidade do bitcoin"
+    },
+    "update": {
+      "pt": "atualizar; atualização",
+      "forms": [
+        "updates"
+      ],
+      "highlight": true
+    },
+    "recover": {
+      "pt": "recuperar",
+      "highlight": true
+    },
+    "attacker": {
+      "pt": "atacante",
+      "highlight": true
+    },
+    "withdrawal": {
+      "pt": "saque, retirada de dinheiro",
+      "forms": [
+        "withdrawals"
+      ],
+      "highlight": true
+    },
+    "Galaxy": {
+      "pt": "Galaxy Research, empresa de pesquisa de ativos digitais"
+    },
+    "Research": {
+      "pt": "pesquisa"
+    },
+    "Bitquery": {
+      "pt": "empresa que analisa dados de blockchain"
+    },
+    "Kaspa": {
+      "pt": "criptomoeda"
+    },
+    "Qtum": {
+      "pt": "criptomoeda"
+    },
+    "Robert": {
+      "pt": "Robert Clarke, pesquisador que deu o alerta"
+    },
+    "Clarke": {
+      "pt": "Robert Clarke, pesquisador que deu o alerta"
+    },
+    "blockchain": {
+      "pt": "registro público das transações de criptomoedas",
+      "highlight": true
+    },
+    "hardware": {
+      "pt": "equipamento físico"
+    },
+    "software": {
+      "pt": "programa de computador"
+    },
+    "randomness": {
+      "pt": "aleatoriedade"
+    },
+    "bias": {
+      "pt": "desvio, tendência"
+    },
+    "exploit": {
+      "pt": "explorar uma falha",
+      "forms": [
+        "exploitation"
+      ],
+      "highlight": true
+    },
+    "bc1p": {
+      "pt": "início de endereço Taproot"
+    },
+    "signature": {
+      "pt": "assinatura digital",
+      "forms": [
+        "signatures",
+        "signed",
+        "sign"
+      ]
+    },
+    "transaction": {
+      "pt": "transação",
+      "forms": [
+        "transactions"
+      ]
+    },
+    "recovery": {
+      "pt": "recuperação"
+    },
+    "phrase": {
+      "pt": "frase",
+      "forms": [
+        "phrases"
+      ]
+    },
+    "affect": {
+      "pt": "afetar",
+      "forms": [
+        "affected",
+        "affects"
+      ]
+    },
+    "function": {
+      "pt": "função"
+    },
+    "development": {
+      "pt": "desenvolvimento"
+    },
+    "kit": {
+      "pt": "conjunto de ferramentas"
+    },
+    "advise": {
+      "pt": "aconselhar",
+      "forms": [
+        "advises"
+      ]
+    },
+    "devices": {
+      "pt": "aparelhos"
+    },
+    "safe": {
+      "pt": "seguro"
+    },
+    "opens": {
+      "pt": "abre"
+    },
+    "account": {
+      "pt": "conta"
+    },
+    "risk": {
+      "pt": "risco"
+    },
+    "accounts": {
+      "pt": "contas"
+    },
+    "users": {
+      "pt": "usuários"
+    },
+    "app": {
+      "pt": "aplicativo"
+    },
+    "firms": {
+      "pt": "empresas"
+    },
+    "let": {
+      "pt": "deixar, permitir"
+    },
+    "enough": {
+      "pt": "suficiente"
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "seven": {
+      "pt": "sete"
+    },
+    "apps": {
+      "pt": "aplicativos"
+    },
+    "install": {
+      "pt": "instalar"
+    },
+    "funds": {
+      "pt": "dinheiro, fundos"
+    },
+    "thefts": {
+      "pt": "roubos"
+    },
+    "counted": {
+      "pt": "contou"
+    },
+    "worth": {
+      "pt": "no valor de"
+    },
+    "fit": {
+      "pt": "combinar com"
+    },
+    "pattern": {
+      "pt": "padrão"
+    },
+    "addresses": {
+      "pt": "endereços"
+    },
+    "emptied": {
+      "pt": "esvaziados"
+    },
+    "public": {
+      "pt": "público"
+    },
+    "warning": {
+      "pt": "alerta"
+    },
+    "warns": {
+      "pt": "avisa"
+    },
+    "signing": {
+      "pt": "assinatura, ato de assinar"
+    },
+    "cause": {
+      "pt": "causa"
+    },
+    "spread": {
+      "pt": "distribuir"
+    },
+    "values": {
+      "pt": "valores"
+    },
+    "creates": {
+      "pt": "cria"
+    },
+    "evenly": {
+      "pt": "de forma igual"
+    },
+    "limited": {
+      "pt": "limitado"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "stay": {
+      "pt": "ficar"
+    },
+    "afterward": {
+      "pt": "depois"
+    },
+    "consistent": {
+      "pt": "compatível"
+    },
+    "possible": {
+      "pt": "possível"
+    },
+    "researcher": {
+      "pt": "pesquisador"
+    },
+    "published": {
+      "pt": "publicado"
+    },
+    "technical": {
+      "pt": "técnico"
+    },
+    "report": {
+      "pt": "informar"
+    },
+    "updating": {
+      "pt": "atualizando"
+    }
+  }
+}

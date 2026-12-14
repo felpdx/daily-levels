@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "2026-12-14-mitel-micollab-hardening-script",
+      "date": "2026-12-14",
+      "topic": "hacking",
+      "title": "Mitel warns about attacks on its phone software",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-14-vite-flaw-ai-tool-theft",
+      "date": "2026-12-14",
+      "topic": "hacking",
+      "title": "Hackers attack Vite to steal AI tool logins",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-14-bp-exits-north-sea",
+      "date": "2026-12-14",
+      "topic": "bolsa",
+      "title": "BP will leave the North Sea",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-14-china-gansu-earthquake",
+      "date": "2026-12-14",
+      "topic": "mundo",
+      "title": "A strong earthquake hits north-west China",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-13-hashicorp-hcp-terraform-breach",
       "date": "2026-12-13",
       "topic": "hacking",

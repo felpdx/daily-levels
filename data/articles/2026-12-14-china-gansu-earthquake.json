@@ -1,0 +1,381 @@
+{
+  "id": "2026-12-14-china-gansu-earthquake",
+  "date": "2026-12-14",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-14T05:33:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A strong earthquake hits north-west China",
+      "text": "An earthquake hit north-west China on Monday. At least 61 people died. More than 100 people are hurt. Many homes fell down. Rescue teams are working in snow and cold weather. Some people are still under the buildings. President Xi Jinping asked for a big rescue effort."
+    },
+    "2": {
+      "title": "Earthquake in north-west China kills at least 61",
+      "text": "A magnitude 5.8 earthquake hit Gansu province in north-west China early on Monday. State media say at least 61 people died, and 121 are hurt. Two of the dead were in the nearby region of Ningxia.\n\nMore than 6,300 houses were damaged. As many as 44 people may be under the buildings. Snow, ice and freezing weather make the rescue work hard.\n\nPresident Xi Jinping, who is in the US for the G20 summit, asked for an all-out rescue effort. The quake hit at 05:13 local time in Huining county, a rural area. The province gave 20 million yuan for the work."
+    },
+    "3": {
+      "title": "China earthquake kills 61 as rescuers search in freezing weather",
+      "text": "At least 61 people have died after a magnitude 5.8 earthquake struck Huining county, in Gansu province in north-west China, at 05:13 local time on Monday, according to state media. Fifty-nine of the dead were in Gansu and two in the nearby region of Ningxia. The state broadcaster CCTV said 121 people were injured.\n\nBuildings and homes collapsed in the rural area, and as many as 44 people are believed to be trapped. Rescue work is difficult because of snow, icy roads and sub-zero temperatures. Xinhua reported that more than 6,300 houses were damaged.\n\nPresident Xi Jinping, who is in the US for the G20 Leaders' Summit, called for all-out search and rescue efforts. Teams are sending tents, stoves and clothes to survivors, and Gansu authorities set aside 20 million yuan for relief.\n\nBaiyin, the city that includes Huining county, has about 1.5 million people and is known as the Copper City."
+    }
+  },
+  "glossary": {
+    "earthquake": {
+      "pt": "terremoto",
+      "forms": [
+        "earthquakes"
+      ],
+      "highlight": true
+    },
+    "hits": {
+      "pt": "atinge",
+      "forms": []
+    },
+    "north": {
+      "pt": "norte",
+      "forms": []
+    },
+    "west": {
+      "pt": "oeste",
+      "forms": []
+    },
+    "china": {
+      "pt": "China",
+      "forms": []
+    },
+    "hit": {
+      "pt": "atingir",
+      "forms": []
+    },
+    "monday": {
+      "pt": "segunda-feira",
+      "forms": []
+    },
+    "least": {
+      "pt": "pelo menos",
+      "forms": []
+    },
+    "died": {
+      "pt": "morreu",
+      "forms": [
+        "die",
+        "dead"
+      ]
+    },
+    "hurt": {
+      "pt": "ferido",
+      "forms": []
+    },
+    "homes": {
+      "pt": "casas",
+      "forms": [
+        "home"
+      ]
+    },
+    "rescue": {
+      "pt": "resgate",
+      "forms": [],
+      "highlight": true
+    },
+    "teams": {
+      "pt": "equipes",
+      "forms": [
+        "team"
+      ]
+    },
+    "snow": {
+      "pt": "neve",
+      "forms": []
+    },
+    "cold": {
+      "pt": "frio",
+      "forms": []
+    },
+    "weather": {
+      "pt": "clima, tempo",
+      "forms": []
+    },
+    "buildings": {
+      "pt": "prédios",
+      "forms": [
+        "building"
+      ]
+    },
+    "xi": {
+      "pt": "Xi Jinping, presidente da China",
+      "forms": []
+    },
+    "jinping": {
+      "pt": "Xi Jinping, presidente da China",
+      "forms": []
+    },
+    "effort": {
+      "pt": "esforço",
+      "forms": [
+        "efforts"
+      ]
+    },
+    "kills": {
+      "pt": "mata",
+      "forms": [
+        "kill"
+      ]
+    },
+    "magnitude": {
+      "pt": "magnitude, força do terremoto",
+      "forms": []
+    },
+    "gansu": {
+      "pt": "Gansu, província do noroeste da China",
+      "forms": []
+    },
+    "province": {
+      "pt": "província",
+      "forms": []
+    },
+    "state": {
+      "pt": "do Estado",
+      "forms": []
+    },
+    "media": {
+      "pt": "meios de comunicação",
+      "forms": []
+    },
+    "nearby": {
+      "pt": "próximo",
+      "forms": []
+    },
+    "region": {
+      "pt": "região",
+      "forms": []
+    },
+    "ningxia": {
+      "pt": "Ningxia, região do noroeste da China",
+      "forms": []
+    },
+    "houses": {
+      "pt": "casas",
+      "forms": [
+        "house"
+      ]
+    },
+    "damaged": {
+      "pt": "danificado",
+      "forms": [
+        "damage"
+      ]
+    },
+    "ice": {
+      "pt": "gelo",
+      "forms": []
+    },
+    "freezing": {
+      "pt": "congelante",
+      "forms": []
+    },
+    "hard": {
+      "pt": "difícil",
+      "forms": []
+    },
+    "summit": {
+      "pt": "reunião de cúpula",
+      "forms": []
+    },
+    "quake": {
+      "pt": "terremoto",
+      "forms": []
+    },
+    "local": {
+      "pt": "local",
+      "forms": []
+    },
+    "huining": {
+      "pt": "Huining, condado da província de Gansu",
+      "forms": []
+    },
+    "county": {
+      "pt": "condado",
+      "forms": []
+    },
+    "rural": {
+      "pt": "rural, do campo",
+      "forms": []
+    },
+    "area": {
+      "pt": "área",
+      "forms": []
+    },
+    "yuan": {
+      "pt": "yuan, moeda da China",
+      "forms": []
+    },
+    "rescuers": {
+      "pt": "socorristas",
+      "forms": [
+        "rescuer"
+      ]
+    },
+    "search": {
+      "pt": "procurar",
+      "forms": []
+    },
+    "struck": {
+      "pt": "atingiu",
+      "forms": [
+        "strike"
+      ]
+    },
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "fifty": {
+      "pt": "cinquenta",
+      "forms": []
+    },
+    "nine": {
+      "pt": "nove",
+      "forms": []
+    },
+    "broadcaster": {
+      "pt": "emissora de TV",
+      "forms": []
+    },
+    "cctv": {
+      "pt": "CCTV, TV estatal da China",
+      "forms": []
+    },
+    "injured": {
+      "pt": "ferido",
+      "forms": [],
+      "highlight": true
+    },
+    "collapsed": {
+      "pt": "desabou",
+      "forms": [
+        "collapse"
+      ],
+      "highlight": true
+    },
+    "trapped": {
+      "pt": "preso",
+      "forms": [
+        "trap"
+      ],
+      "highlight": true
+    },
+    "difficult": {
+      "pt": "difícil",
+      "forms": []
+    },
+    "icy": {
+      "pt": "gelado",
+      "forms": []
+    },
+    "roads": {
+      "pt": "estradas",
+      "forms": [
+        "road"
+      ]
+    },
+    "sub": {
+      "pt": "abaixo",
+      "forms": []
+    },
+    "zero": {
+      "pt": "zero",
+      "forms": []
+    },
+    "temperatures": {
+      "pt": "temperaturas",
+      "forms": [
+        "temperature"
+      ]
+    },
+    "xinhua": {
+      "pt": "Xinhua, agência de notícias da China",
+      "forms": []
+    },
+    "reported": {
+      "pt": "informou",
+      "forms": [
+        "report",
+        "reports"
+      ]
+    },
+    "leaders": {
+      "pt": "líderes",
+      "forms": [
+        "leader"
+      ]
+    },
+    "tents": {
+      "pt": "barracas",
+      "forms": [
+        "tent"
+      ]
+    },
+    "stoves": {
+      "pt": "fogões, aquecedores",
+      "forms": [
+        "stove"
+      ]
+    },
+    "clothes": {
+      "pt": "roupas",
+      "forms": []
+    },
+    "survivors": {
+      "pt": "sobreviventes",
+      "forms": [
+        "survivor"
+      ],
+      "highlight": true
+    },
+    "authorities": {
+      "pt": "autoridades",
+      "forms": [
+        "authority"
+      ]
+    },
+    "set": {
+      "pt": "separar, reservar",
+      "forms": []
+    },
+    "aside": {
+      "pt": "de lado",
+      "forms": []
+    },
+    "relief": {
+      "pt": "ajuda em desastre",
+      "forms": [],
+      "highlight": true
+    },
+    "baiyin": {
+      "pt": "Baiyin, cidade do noroeste da China",
+      "forms": []
+    },
+    "city": {
+      "pt": "cidade",
+      "forms": []
+    },
+    "includes": {
+      "pt": "inclui",
+      "forms": [
+        "include"
+      ]
+    },
+    "known": {
+      "pt": "conhecido",
+      "forms": [
+        "know"
+      ]
+    },
+    "copper": {
+      "pt": "cobre, um metal",
+      "forms": []
+    }
+  }
+}

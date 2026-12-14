@@ -1,0 +1,309 @@
+{
+  "id": "2026-12-14-bp-exits-north-sea",
+  "date": "2026-12-14",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-14T08:45:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "BP will leave the North Sea",
+      "text": "BP will sell all its North Sea business. The price is $3.6bn. The buyer is Serica Energy. BP has worked there for more than 60 years. About 1,100 people work in the business. BP says it does not need this business now. The deal should finish by the end of next year."
+    },
+    "2": {
+      "title": "BP agrees to sell its North Sea business for $3.6bn",
+      "text": "The British oil company BP will sell all its North Sea assets for $3.6bn. The buyer is Serica Energy, a UK company. The deal ends more than 60 years of work by BP in UK waters. It should finish by the end of next year.\n\nThe business has 1,100 workers. BP's chief executive, Meg O'Neill, said the deal is an important step to make BP simpler. She said this business does not compete for money inside BP.\n\nNick Butler, a former BP manager, said high taxes make the North Sea a hard place for oil firms. He called it a disappointing day for the UK."
+    },
+    "3": {
+      "title": "BP agrees $3.6bn deal to end 60 years in the North Sea",
+      "text": "BP has announced that it will sell its remaining North Sea assets to the UK company Serica Energy for $3.6bn, ending more than 60 years of operations in UK waters. The company expects to complete the deal by the end of next year.\n\nThe business employs 1,100 people. Meg O'Neill, BP's chief executive, called the sale an important step in simplifying BP and said the business does not compete for capital in the group's global portfolio. Serica's chief executive called it a transformational deal.\n\nNick Butler, a former BP strategy executive, said heavy taxes make the North Sea a hostile place for oil and gas firms. He said it was a bad day for workers in Aberdeen and in the supply chain, and he expects Serica to cut costs. The exit is likely to restart the debate about UK energy policy, and a decision on the Rosebank oil field could be delayed until next year."
+    }
+  },
+  "glossary": {
+    "bp": {
+      "pt": "BP, grande empresa de petróleo",
+      "forms": []
+    },
+    "north": {
+      "pt": "norte",
+      "forms": []
+    },
+    "sea": {
+      "pt": "mar",
+      "forms": []
+    },
+    "buyer": {
+      "pt": "comprador",
+      "forms": []
+    },
+    "serica": {
+      "pt": "Serica Energy, empresa de energia do Reino Unido",
+      "forms": []
+    },
+    "energy": {
+      "pt": "energia",
+      "forms": []
+    },
+    "deal": {
+      "pt": "acordo, negócio",
+      "forms": []
+    },
+    "finish": {
+      "pt": "terminar",
+      "forms": []
+    },
+    "end": {
+      "pt": "encerrar; fim",
+      "forms": [
+        "ends",
+        "ending",
+        "ended"
+      ]
+    },
+    "agrees": {
+      "pt": "concorda",
+      "forms": [
+        "agree",
+        "agreed"
+      ]
+    },
+    "british": {
+      "pt": "britânico",
+      "forms": []
+    },
+    "oil": {
+      "pt": "petróleo",
+      "forms": []
+    },
+    "assets": {
+      "pt": "bens, ativos",
+      "forms": [
+        "asset"
+      ],
+      "highlight": true
+    },
+    "uk": {
+      "pt": "Reino Unido",
+      "forms": []
+    },
+    "waters": {
+      "pt": "águas",
+      "forms": [
+        "water"
+      ]
+    },
+    "chief": {
+      "pt": "principal, chefe",
+      "forms": []
+    },
+    "executive": {
+      "pt": "executivo, diretor",
+      "forms": []
+    },
+    "meg": {
+      "pt": "Meg O'Neill, presidente-executiva da BP",
+      "forms": []
+    },
+    "o'neill": {
+      "pt": "O'Neill, presidente-executiva da BP",
+      "forms": []
+    },
+    "step": {
+      "pt": "passo",
+      "forms": []
+    },
+    "simpler": {
+      "pt": "mais simples",
+      "forms": []
+    },
+    "compete": {
+      "pt": "competir",
+      "forms": [],
+      "highlight": true
+    },
+    "inside": {
+      "pt": "dentro de",
+      "forms": []
+    },
+    "nick": {
+      "pt": "Nick Butler, ex-executivo da BP",
+      "forms": []
+    },
+    "butler": {
+      "pt": "Butler, ex-executivo da BP",
+      "forms": []
+    },
+    "former": {
+      "pt": "ex-, antigo",
+      "forms": []
+    },
+    "manager": {
+      "pt": "gerente",
+      "forms": []
+    },
+    "taxes": {
+      "pt": "impostos",
+      "forms": [
+        "tax"
+      ],
+      "highlight": true
+    },
+    "hard": {
+      "pt": "difícil",
+      "forms": []
+    },
+    "place": {
+      "pt": "lugar",
+      "forms": []
+    },
+    "firms": {
+      "pt": "empresas",
+      "forms": []
+    },
+    "disappointing": {
+      "pt": "decepcionante",
+      "forms": []
+    },
+    "announced": {
+      "pt": "anunciou",
+      "forms": [
+        "announce"
+      ]
+    },
+    "remaining": {
+      "pt": "restante",
+      "forms": []
+    },
+    "operations": {
+      "pt": "operações",
+      "forms": [
+        "operation"
+      ]
+    },
+    "expects": {
+      "pt": "espera",
+      "forms": [
+        "expect",
+        "expected"
+      ]
+    },
+    "complete": {
+      "pt": "completar, concluir",
+      "forms": [
+        "completed"
+      ]
+    },
+    "employs": {
+      "pt": "emprega",
+      "forms": [
+        "employ"
+      ]
+    },
+    "sale": {
+      "pt": "venda",
+      "forms": []
+    },
+    "simplifying": {
+      "pt": "simplificar",
+      "forms": [
+        "simplify"
+      ],
+      "highlight": true
+    },
+    "capital": {
+      "pt": "dinheiro para investir",
+      "forms": [],
+      "highlight": true
+    },
+    "global": {
+      "pt": "global, mundial",
+      "forms": []
+    },
+    "portfolio": {
+      "pt": "conjunto de negócios",
+      "forms": [],
+      "highlight": true
+    },
+    "transformational": {
+      "pt": "que muda tudo",
+      "forms": []
+    },
+    "strategy": {
+      "pt": "estratégia",
+      "forms": []
+    },
+    "heavy": {
+      "pt": "pesado",
+      "forms": []
+    },
+    "hostile": {
+      "pt": "hostil, difícil",
+      "forms": [],
+      "highlight": true
+    },
+    "gas": {
+      "pt": "gás",
+      "forms": []
+    },
+    "aberdeen": {
+      "pt": "Aberdeen, cidade da Escócia",
+      "forms": []
+    },
+    "supply": {
+      "pt": "fornecimento",
+      "forms": []
+    },
+    "chain": {
+      "pt": "cadeia",
+      "forms": []
+    },
+    "cut": {
+      "pt": "cortar",
+      "forms": []
+    },
+    "costs": {
+      "pt": "custos",
+      "forms": [
+        "cost"
+      ]
+    },
+    "exit": {
+      "pt": "saída",
+      "forms": []
+    },
+    "likely": {
+      "pt": "provável",
+      "forms": []
+    },
+    "restart": {
+      "pt": "recomeçar",
+      "forms": []
+    },
+    "debate": {
+      "pt": "debate",
+      "forms": []
+    },
+    "policy": {
+      "pt": "política, plano do governo",
+      "forms": []
+    },
+    "decision": {
+      "pt": "decisão",
+      "forms": []
+    },
+    "rosebank": {
+      "pt": "Rosebank, grande campo de petróleo no mar do Reino Unido",
+      "forms": []
+    },
+    "field": {
+      "pt": "campo (de petróleo)",
+      "forms": []
+    },
+    "delayed": {
+      "pt": "adiado",
+      "forms": []
+    }
+  }
+}

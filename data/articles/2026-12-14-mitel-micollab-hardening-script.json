@@ -1,0 +1,405 @@
+{
+  "id": "2026-12-14-mitel-micollab-hardening-script",
+  "date": "2026-12-14",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+    "publishedAt": "2026-12-14T07:48:35Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Mitel warns about attacks on its phone software",
+      "text": "Mitel says hackers are using flaws in its MiCollab software. The company has no fix yet. It made a new script to lower the risk. Customers should use it now. The company said the flaws are critical. It did not say who the hackers are. Mitel is now working on security updates."
+    },
+    "2": {
+      "title": "Mitel shares a new script after attacks on MiCollab",
+      "text": "Mitel says hackers are using flaws in two of its products, MiCollab and MiVoice Business Solution Virtual Instance. The company says the flaws are critical.\n\nThere is no fix yet, so Mitel made a hardening script that lowers the risk. On December 10, it released a new version of the script. Mitel asks customers to use it without delay, especially if their systems can be reached from untrusted networks.\n\nMitel did not say how the attacks work, who is behind them or how many companies they hit. The company is now building security updates."
+    },
+    "3": {
+      "title": "Mitel releases revised hardening script for exploited MiCollab flaws",
+      "text": "Mitel has released an updated hardening script for customers of MiCollab and MiVoice Business Solution Virtual Instance, after it said that flaws in the products are being actively exploited. The company called the overall severity critical.\n\nThe script covers MiCollab versions 10.3 and R2.1.0.9. The new version, released on December 10, adds more compatibility. The company listed the affected products as MiCollab and MiVB SVI. It said the hardening guidance reduces exposure to attacks, but it is not a full fix.\n\nMitel urged partners and customers, especially those whose systems can be reached from untrusted networks, to apply the mitigations without delay while it develops security updates.\n\nMitel did not share details about the attacks, the threat actors or their scale. Weeks ago, the US agency CISA added five MiCollab flaws to its list of exploited bugs, after Accenture reported that an unknown actor may have used them as zero-days in an AI-assisted data theft campaign."
+    }
+  },
+  "glossary": {
+    "mitel": {
+      "pt": "Mitel, empresa de telefonia e comunicação",
+      "forms": []
+    },
+    "warns": {
+      "pt": "avisa",
+      "forms": [
+        "warn",
+        "warned"
+      ]
+    },
+    "attack": {
+      "pt": "ataque; atacar",
+      "forms": [
+        "attacks",
+        "attacked",
+        "attacker",
+        "attackers"
+      ]
+    },
+    "phone": {
+      "pt": "telefone",
+      "forms": []
+    },
+    "software": {
+      "pt": "programa de computador",
+      "forms": []
+    },
+    "hackers": {
+      "pt": "hacker, pessoa que invade sistemas",
+      "forms": [
+        "hacker"
+      ]
+    },
+    "flaw": {
+      "pt": "falha",
+      "forms": [
+        "flaws"
+      ],
+      "highlight": true
+    },
+    "micollab": {
+      "pt": "MiCollab, programa de comunicação da Mitel",
+      "forms": []
+    },
+    "fix": {
+      "pt": "correção; corrigir",
+      "forms": []
+    },
+    "script": {
+      "pt": "script, pequeno programa automático",
+      "forms": []
+    },
+    "lowers": {
+      "pt": "diminui",
+      "forms": [
+        "lower"
+      ]
+    },
+    "risk": {
+      "pt": "risco",
+      "forms": []
+    },
+    "customers": {
+      "pt": "clientes",
+      "forms": [
+        "customer"
+      ]
+    },
+    "critical": {
+      "pt": "crítico, muito grave",
+      "forms": [],
+      "highlight": true
+    },
+    "security": {
+      "pt": "segurança",
+      "forms": []
+    },
+    "updates": {
+      "pt": "atualizações",
+      "forms": [
+        "update"
+      ]
+    },
+    "shares": {
+      "pt": "compartilha",
+      "forms": [
+        "share",
+        "shared"
+      ]
+    },
+    "products": {
+      "pt": "produtos",
+      "forms": [
+        "product"
+      ]
+    },
+    "mivoice": {
+      "pt": "MiVoice, produto de telefonia da Mitel",
+      "forms": []
+    },
+    "solution": {
+      "pt": "solução",
+      "forms": []
+    },
+    "virtual": {
+      "pt": "virtual",
+      "forms": []
+    },
+    "instance": {
+      "pt": "instância, cópia de um sistema",
+      "forms": []
+    },
+    "hardening": {
+      "pt": "fortalecimento da segurança",
+      "forms": [],
+      "highlight": true
+    },
+    "december": {
+      "pt": "dezembro",
+      "forms": []
+    },
+    "released": {
+      "pt": "lançou",
+      "forms": [
+        "release",
+        "releases"
+      ]
+    },
+    "versions": {
+      "pt": "versões",
+      "forms": [
+        "version"
+      ]
+    },
+    "delay": {
+      "pt": "demora, atraso",
+      "forms": []
+    },
+    "especially": {
+      "pt": "especialmente",
+      "forms": []
+    },
+    "systems": {
+      "pt": "sistemas",
+      "forms": [
+        "system"
+      ]
+    },
+    "reached": {
+      "pt": "alcançado",
+      "forms": [
+        "reach"
+      ]
+    },
+    "untrusted": {
+      "pt": "não confiável",
+      "forms": []
+    },
+    "network": {
+      "pt": "rede",
+      "forms": [
+        "networks"
+      ]
+    },
+    "hit": {
+      "pt": "atingir",
+      "forms": []
+    },
+    "building": {
+      "pt": "construindo",
+      "forms": [
+        "build"
+      ]
+    },
+    "revised": {
+      "pt": "revisado, atualizado",
+      "forms": []
+    },
+    "exploit": {
+      "pt": "explorar uma falha; usar uma falha para atacar",
+      "forms": [
+        "exploits",
+        "exploiting",
+        "exploited"
+      ],
+      "highlight": true
+    },
+    "updated": {
+      "pt": "atualizado",
+      "forms": []
+    },
+    "actively": {
+      "pt": "ativamente",
+      "forms": []
+    },
+    "overall": {
+      "pt": "no geral",
+      "forms": []
+    },
+    "severity": {
+      "pt": "gravidade",
+      "forms": []
+    },
+    "covers": {
+      "pt": "cobre",
+      "forms": [
+        "cover"
+      ]
+    },
+    "adds": {
+      "pt": "adiciona",
+      "forms": []
+    },
+    "compatibility": {
+      "pt": "compatibilidade",
+      "forms": []
+    },
+    "listed": {
+      "pt": "listou",
+      "forms": [
+        "list"
+      ]
+    },
+    "affected": {
+      "pt": "afetado",
+      "forms": [
+        "affect"
+      ]
+    },
+    "mivb": {
+      "pt": "MiVB, sigla de um produto da Mitel",
+      "forms": []
+    },
+    "svi": {
+      "pt": "SVI, sigla de um produto da Mitel",
+      "forms": []
+    },
+    "guidance": {
+      "pt": "orientação",
+      "forms": []
+    },
+    "reduces": {
+      "pt": "reduz",
+      "forms": [
+        "reduce"
+      ]
+    },
+    "exposure": {
+      "pt": "exposição, risco de ser atacado",
+      "forms": []
+    },
+    "full": {
+      "pt": "completo",
+      "forms": []
+    },
+    "urged": {
+      "pt": "pediu com insistência",
+      "forms": [
+        "urge"
+      ],
+      "highlight": true
+    },
+    "partners": {
+      "pt": "parceiros",
+      "forms": [
+        "partner"
+      ]
+    },
+    "apply": {
+      "pt": "aplicar",
+      "forms": [],
+      "highlight": true
+    },
+    "mitigations": {
+      "pt": "medidas para reduzir o risco",
+      "forms": [
+        "mitigation"
+      ],
+      "highlight": true
+    },
+    "develops": {
+      "pt": "desenvolve",
+      "forms": [
+        "develop",
+        "developing"
+      ]
+    },
+    "details": {
+      "pt": "detalhes",
+      "forms": [
+        "detail"
+      ]
+    },
+    "threat": {
+      "pt": "ameaça",
+      "forms": []
+    },
+    "actors": {
+      "pt": "agentes, pessoas ou grupos",
+      "forms": [
+        "actor"
+      ]
+    },
+    "scale": {
+      "pt": "tamanho, escala",
+      "forms": []
+    },
+    "ago": {
+      "pt": "atrás",
+      "forms": []
+    },
+    "agency": {
+      "pt": "agência",
+      "forms": []
+    },
+    "cisa": {
+      "pt": "CISA, agência de segurança digital dos EUA",
+      "forms": []
+    },
+    "added": {
+      "pt": "adicionou",
+      "forms": [
+        "add"
+      ]
+    },
+    "five": {
+      "pt": "cinco",
+      "forms": []
+    },
+    "list": {
+      "pt": "lista",
+      "forms": []
+    },
+    "bugs": {
+      "pt": "bugs, erros em programas",
+      "forms": [
+        "bug"
+      ]
+    },
+    "accenture": {
+      "pt": "Accenture, empresa de consultoria",
+      "forms": []
+    },
+    "reported": {
+      "pt": "informou",
+      "forms": [
+        "report",
+        "reports"
+      ]
+    },
+    "unknown": {
+      "pt": "desconhecido",
+      "forms": []
+    },
+    "zero": {
+      "pt": "zero",
+      "forms": []
+    },
+    "ai": {
+      "pt": "inteligência artificial",
+      "forms": []
+    },
+    "assisted": {
+      "pt": "ajudado",
+      "forms": []
+    },
+    "data": {
+      "pt": "dados",
+      "forms": []
+    },
+    "theft": {
+      "pt": "roubo",
+      "forms": []
+    },
+    "campaign": {
+      "pt": "campanha, série de ataques",
+      "forms": []
+    }
+  }
+}

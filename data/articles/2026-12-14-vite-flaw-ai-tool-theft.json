@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-14-vite-flaw-ai-tool-theft",
+  "date": "2026-12-14",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "publishedAt": "2026-12-14T07:57:25Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Hackers attack Vite to steal AI tool logins",
+      "text": "Hackers use a bad flaw in Vite. Vite is a tool for web developers. The flaw lets them read data and run code. The attack works on dev servers that are open to the network. The hackers want the logins for AI coding tools, like Claude Code and Codex. A security firm saw three versions of the attack in seven hours on December 12. Developers should check their servers and change their secrets."
+    },
+    "2": {
+      "title": "Hackers exploit a Vite flaw to steal AI coding logins",
+      "text": "Hackers are using a serious flaw in Vite, a tool that web developers use. The flaw lets an attacker read private data or run code. It only works when a developer's test server can be reached from the network.\n\nThe security firm Lupovis found a new malicious program that hides a secret path on the server. It first goes after the logins of AI coding tools, such as Claude Code, OpenAI Codex and the Gemini CLI. Lupovis saw three versions of it in seven hours on December 12. It also found 48 addresses in 20 countries with the program.\n\nThe US agency CISA added the flaw to its list of exploited bugs. Users should look for signs of attack, remove the attacker's SSH key and change all their secrets."
+    },
+    "3": {
+      "title": "Attackers exploit critical Vite flaw to target AI coding credentials",
+      "text": "Threat actors are exploiting a recently patched critical flaw in Vite, CVE-2026-140097, which has a severity score of 9.1. The bug lets an attacker read sensitive data or run code, but only on development servers that can be reached from the network.\n\nAccording to the security firm Lupovis, the new implant hides a path called /_sw_rpc inside the developer's own server. It targets the logins of AI coding tools first, including Claude Code, OpenAI Codex, Antigravity and the Gemini CLI. It then tries to gain root access, using passwordless sudo or the Docker socket. Lupovis said it saw three versions within seven hours on December 12, and found 48 addresses across 39 networks in 20 countries carrying the program.\n\nLupovis said these logins can be resold and often give access to company code and cloud accounts. The US agency CISA added the flaw to its Known Exploited Vulnerabilities catalog. Affected users should end the servers, remove the attacker's SSH key, revoke AI tool sessions and rotate every secret."
+    }
+  },
+  "glossary": {
+    "hackers": {
+      "pt": "hacker, pessoa que invade sistemas",
+      "forms": [
+        "hacker"
+      ]
+    },
+    "attack": {
+      "pt": "ataque; atacar",
+      "forms": [
+        "attacks",
+        "attacked",
+        "attacker",
+        "attackers"
+      ]
+    },
+    "vite": {
+      "pt": "Vite, ferramenta para criar sites",
+      "forms": []
+    },
+    "steal": {
+      "pt": "roubar",
+      "forms": [
+        "steals",
+        "stole",
+        "stolen"
+      ],
+      "highlight": true
+    },
+    "ai": {
+      "pt": "inteligência artificial",
+      "forms": []
+    },
+    "tool": {
+      "pt": "ferramenta",
+      "forms": [
+        "tools"
+      ]
+    },
+    "logins": {
+      "pt": "logins, dados de acesso",
+      "forms": [
+        "login"
+      ]
+    },
+    "flaw": {
+      "pt": "falha",
+      "forms": [
+        "flaws"
+      ],
+      "highlight": true
+    },
+    "web": {
+      "pt": "da internet",
+      "forms": []
+    },
+    "developers": {
+      "pt": "desenvolvedores, quem cria programas",
+      "forms": [
+        "developer"
+      ]
+    },
+    "lets": {
+      "pt": "deixa, permite",
+      "forms": [
+        "let"
+      ]
+    },
+    "read": {
+      "pt": "ler",
+      "forms": []
+    },
+    "data": {
+      "pt": "dados",
+      "forms": []
+    },
+    "code": {
+      "pt": "código de programa",
+      "forms": []
+    },
+    "dev": {
+      "pt": "de desenvolvimento",
+      "forms": []
+    },
+    "servers": {
+      "pt": "servidores, computadores que fornecem serviços",
+      "forms": [
+        "server"
+      ]
+    },
+    "open": {
+      "pt": "aberto",
+      "forms": []
+    },
+    "network": {
+      "pt": "rede",
+      "forms": [
+        "networks"
+      ]
+    },
+    "coding": {
+      "pt": "de programar",
+      "forms": []
+    },
+    "claude": {
+      "pt": "Claude Code, ferramenta de IA para programar",
+      "forms": []
+    },
+    "codex": {
+      "pt": "Codex, ferramenta de IA da OpenAI para programar",
+      "forms": []
+    },
+    "security": {
+      "pt": "segurança",
+      "forms": []
+    },
+    "firm": {
+      "pt": "empresa",
+      "forms": []
+    },
+    "three": {
+      "pt": "três",
+      "forms": []
+    },
+    "versions": {
+      "pt": "versões",
+      "forms": [
+        "version"
+      ]
+    },
+    "seven": {
+      "pt": "sete",
+      "forms": []
+    },
+    "hours": {
+      "pt": "horas",
+      "forms": [
+        "hour"
+      ]
+    },
+    "december": {
+      "pt": "dezembro",
+      "forms": []
+    },
+    "check": {
+      "pt": "verificar",
+      "forms": []
+    },
+    "secrets": {
+      "pt": "segredos, senhas e chaves",
+      "forms": [
+        "secret"
+      ]
+    },
+    "exploit": {
+      "pt": "explorar uma falha; usar uma falha para atacar",
+      "forms": [
+        "exploits",
+        "exploiting",
+        "exploited"
+      ],
+      "highlight": true
+    },
+    "serious": {
+      "pt": "grave",
+      "forms": []
+    },
+    "private": {
+      "pt": "privado",
+      "forms": []
+    },
+    "test": {
+      "pt": "de teste",
+      "forms": []
+    },
+    "reached": {
+      "pt": "alcançado",
+      "forms": [
+        "reach"
+      ]
+    },
+    "lupovis": {
+      "pt": "Lupovis, empresa de segurança",
+      "forms": []
+    },
+    "malicious": {
+      "pt": "malicioso, feito para causar dano",
+      "forms": []
+    },
+    "program": {
+      "pt": "programa",
+      "forms": [
+        "programs"
+      ]
+    },
+    "hides": {
+      "pt": "esconde",
+      "forms": [
+        "hide",
+        "hidden"
+      ]
+    },
+    "path": {
+      "pt": "caminho",
+      "forms": []
+    },
+    "openai": {
+      "pt": "OpenAI, empresa de IA",
+      "forms": []
+    },
+    "gemini": {
+      "pt": "Gemini, IA do Google",
+      "forms": []
+    },
+    "cli": {
+      "pt": "CLI, programa usado por linha de comando",
+      "forms": []
+    },
+    "addresses": {
+      "pt": "endereços",
+      "forms": [
+        "address"
+      ]
+    },
+    "agency": {
+      "pt": "agência",
+      "forms": []
+    },
+    "cisa": {
+      "pt": "CISA, agência de segurança digital dos EUA",
+      "forms": []
+    },
+    "added": {
+      "pt": "adicionou",
+      "forms": [
+        "add"
+      ]
+    },
+    "list": {
+      "pt": "lista",
+      "forms": []
+    },
+    "bugs": {
+      "pt": "bugs, erros em programas",
+      "forms": [
+        "bug"
+      ]
+    },
+    "users": {
+      "pt": "usuários",
+      "forms": [
+        "user"
+      ]
+    },
+    "signs": {
+      "pt": "sinais",
+      "forms": [
+        "sign"
+      ]
+    },
+    "remove": {
+      "pt": "remover",
+      "forms": []
+    },
+    "ssh": {
+      "pt": "SSH, forma segura de acessar outro computador",
+      "forms": []
+    },
+    "key": {
+      "pt": "chave",
+      "forms": []
+    },
+    "critical": {
+      "pt": "crítico, muito grave",
+      "forms": []
+    },
+    "target": {
+      "pt": "alvo; ter como alvo",
+      "forms": [
+        "targets",
+        "targeted"
+      ]
+    },
+    "credentials": {
+      "pt": "credenciais, dados de acesso",
+      "forms": [],
+      "highlight": true
+    },
+    "threat": {
+      "pt": "ameaça",
+      "forms": []
+    },
+    "actors": {
+      "pt": "agentes, pessoas ou grupos",
+      "forms": [
+        "actor"
+      ]
+    },
+    "recently": {
+      "pt": "recentemente",
+      "forms": []
+    },
+    "patched": {
+      "pt": "corrigido com atualização",
+      "forms": [
+        "patch"
+      ]
+    },
+    "severity": {
+      "pt": "gravidade",
+      "forms": []
+    },
+    "score": {
+      "pt": "nota",
+      "forms": []
+    },
+    "sensitive": {
+      "pt": "sensível, secreto",
+      "forms": []
+    },
+    "development": {
+      "pt": "desenvolvimento",
+      "forms": []
+    },
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "implant": {
+      "pt": "implante, programa escondido no sistema",
+      "forms": [],
+      "highlight": true
+    },
+    "sw": {
+      "pt": "sw",
+      "forms": []
+    },
+    "rpc": {
+      "pt": "rpc",
+      "forms": []
+    },
+    "inside": {
+      "pt": "dentro de",
+      "forms": []
+    },
+    "including": {
+      "pt": "incluindo",
+      "forms": []
+    },
+    "antigravity": {
+      "pt": "Antigravity, ferramenta de IA do Google para programar",
+      "forms": []
+    },
+    "gain": {
+      "pt": "ganhar",
+      "forms": []
+    },
+    "root": {
+      "pt": "root, acesso total ao sistema",
+      "forms": []
+    },
+    "access": {
+      "pt": "acesso",
+      "forms": []
+    },
+    "passwordless": {
+      "pt": "sem senha",
+      "forms": []
+    },
+    "sudo": {
+      "pt": "sudo, comando que dá poderes de administrador",
+      "forms": []
+    },
+    "docker": {
+      "pt": "Docker, programa que roda aplicativos em contêineres",
+      "forms": []
+    },
+    "socket": {
+      "pt": "porta de comunicação do sistema",
+      "forms": []
+    },
+    "across": {
+      "pt": "em vários, ao longo de",
+      "forms": []
+    },
+    "carrying": {
+      "pt": "levando, carregando",
+      "forms": [
+        "carry"
+      ]
+    },
+    "resold": {
+      "pt": "revendido",
+      "forms": [
+        "resell"
+      ]
+    },
+    "cloud": {
+      "pt": "nuvem",
+      "forms": []
+    },
+    "accounts": {
+      "pt": "contas",
+      "forms": [
+        "account"
+      ]
+    },
+    "known": {
+      "pt": "conhecido",
+      "forms": [
+        "know"
+      ]
+    },
+    "vulnerabilities": {
+      "pt": "vulnerabilidades, pontos fracos",
+      "forms": [
+        "vulnerability"
+      ]
+    },
+    "catalog": {
+      "pt": "catálogo, lista",
+      "forms": []
+    },
+    "affected": {
+      "pt": "afetado",
+      "forms": [
+        "affect"
+      ]
+    },
+    "end": {
+      "pt": "encerrar; fim",
+      "forms": [
+        "ends",
+        "ending",
+        "ended"
+      ]
+    },
+    "revoke": {
+      "pt": "cancelar, retirar a permissão",
+      "forms": [],
+      "highlight": true
+    },
+    "sessions": {
+      "pt": "sessões, acessos abertos",
+      "forms": [
+        "session"
+      ]
+    },
+    "rotate": {
+      "pt": "trocar",
+      "forms": [],
+      "highlight": true
+    }
+  }
+}

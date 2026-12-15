@@ -1,0 +1,410 @@
+{
+  "id": "2026-12-15-softseal-microsoft-365-spoofing",
+  "date": "2026-12-15",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+    "publishedAt": "2026-12-14T17:01:55Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Hackers fake big brands in Microsoft email",
+      "text": "Hackers sent fake emails that looked real. They pretended to be more than 100 big brands. Some were GitHub, Cisco and Hilton. The attack began in October. It used a weak point in Microsoft 365. The emails passed the usual security checks. A firm called Guardio found the problem. Microsoft fixed it on December 6."
+    },
+    "2": {
+      "title": "Hackers abuse Microsoft 365 to fake more than 100 brands",
+      "text": "Hackers sent fake emails that seemed to come from more than 100 trusted brands, such as GitHub, Cisco, Accenture and Hilton. The campaign began in October. The security firm Guardio named it SoftSeal and said it sent tens of millions of emails.\n\nThe attackers used their own Microsoft 365 account and a rented server. Microsoft's system treated the server as part of a company, so the fake emails passed the checks called SPF, DMARC and ARC.\n\nGuardio told Microsoft about the problem on November 9. Microsoft released a fix on December 6 and acted against the accounts used. It said it found no sign that customer data was reached."
+    },
+    "3": {
+      "title": "Microsoft 365 flaw let attackers spoof more than 100 brands",
+      "text": "Attackers impersonated more than 100 well-known brands, including GitHub, Cisco, Accenture, Hilton and UBS, in a campaign that abused Microsoft 365 to get past email authentication. The security firm Guardio, which named the campaign SoftSeal, estimates that tens of millions of fully authenticated messages were sent since October.\n\nAccording to Guardio, the attacker controls a Microsoft 365 account and sets up a rented server as a hybrid mail server through a special inbound connector. Exchange then marks the mail as internal and relays it with the forged domain, so it passes SPF, DMARC and ARC even though the real brands had set up their protection correctly.\n\nGuardio reported the issue on November 9. Microsoft shipped a fix for Defender for Office 365 on December 6 and said it acted against the accounts involved. It added that it found no evidence of unauthorized access to customer data. Guardio says it reproduced the problem on free trial accounts, which Microsoft says are not meant to allow this."
+    }
+  },
+  "glossary": {
+    "abuse": {
+      "pt": "usar de forma errada",
+      "forms": []
+    },
+    "abused": {
+      "pt": "usou de forma errada",
+      "forms": []
+    },
+    "accenture": {
+      "pt": "Accenture, empresa de consultoria",
+      "forms": []
+    },
+    "access": {
+      "pt": "acesso",
+      "forms": []
+    },
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "account": {
+      "pt": "conta; levar em conta",
+      "forms": []
+    },
+    "accounts": {
+      "pt": "contas",
+      "forms": []
+    },
+    "acted": {
+      "pt": "agiu",
+      "forms": []
+    },
+    "added": {
+      "pt": "acrescentou",
+      "forms": []
+    },
+    "allow": {
+      "pt": "permitir",
+      "forms": []
+    },
+    "arc": {
+      "pt": "ARC, checagem de e-mail",
+      "forms": []
+    },
+    "attack": {
+      "pt": "ataque",
+      "forms": []
+    },
+    "attacker": {
+      "pt": "atacante",
+      "forms": []
+    },
+    "attackers": {
+      "pt": "atacantes",
+      "forms": [],
+      "highlight": true
+    },
+    "authenticated": {
+      "pt": "autenticado, confirmado como real",
+      "forms": []
+    },
+    "authentication": {
+      "pt": "autenticação, confirmação de identidade",
+      "forms": []
+    },
+    "brands": {
+      "pt": "marcas",
+      "forms": []
+    },
+    "campaign": {
+      "pt": "campanha",
+      "forms": [],
+      "highlight": true
+    },
+    "checks": {
+      "pt": "verificações",
+      "forms": []
+    },
+    "cisco": {
+      "pt": "Cisco, empresa de tecnologia",
+      "forms": []
+    },
+    "connector": {
+      "pt": "conector, ligação entre sistemas",
+      "forms": []
+    },
+    "correctly": {
+      "pt": "corretamente",
+      "forms": []
+    },
+    "customer": {
+      "pt": "cliente",
+      "forms": []
+    },
+    "data": {
+      "pt": "dados",
+      "forms": []
+    },
+    "december": {
+      "pt": "dezembro",
+      "forms": []
+    },
+    "defender": {
+      "pt": "Defender, programa de segurança da Microsoft",
+      "forms": []
+    },
+    "dmarc": {
+      "pt": "DMARC, checagem de e-mail",
+      "forms": []
+    },
+    "domain": {
+      "pt": "domínio, endereço de site",
+      "forms": []
+    },
+    "email": {
+      "pt": "e-mail",
+      "forms": []
+    },
+    "emails": {
+      "pt": "e-mails",
+      "forms": []
+    },
+    "estimates": {
+      "pt": "estima",
+      "forms": []
+    },
+    "evidence": {
+      "pt": "prova, indício",
+      "forms": [],
+      "highlight": true
+    },
+    "exchange": {
+      "pt": "Exchange, serviço de e-mail da Microsoft",
+      "forms": []
+    },
+    "fake": {
+      "pt": "falso",
+      "forms": []
+    },
+    "firm": {
+      "pt": "empresa",
+      "forms": []
+    },
+    "fix": {
+      "pt": "correção",
+      "forms": [],
+      "highlight": true
+    },
+    "fixed": {
+      "pt": "corrigiu",
+      "forms": []
+    },
+    "flaw": {
+      "pt": "falha",
+      "forms": []
+    },
+    "forged": {
+      "pt": "falsificado",
+      "forms": [],
+      "highlight": true
+    },
+    "free": {
+      "pt": "grátis",
+      "forms": []
+    },
+    "fully": {
+      "pt": "totalmente",
+      "forms": []
+    },
+    "github": {
+      "pt": "GitHub, site de programação",
+      "forms": []
+    },
+    "guardio": {
+      "pt": "Guardio, empresa de segurança",
+      "forms": []
+    },
+    "hackers": {
+      "pt": "hackers",
+      "forms": []
+    },
+    "hilton": {
+      "pt": "Hilton, rede de hotéis",
+      "forms": []
+    },
+    "hybrid": {
+      "pt": "híbrido",
+      "forms": []
+    },
+    "impersonated": {
+      "pt": "fingiu ser",
+      "forms": [],
+      "highlight": true
+    },
+    "inbound": {
+      "pt": "de entrada",
+      "forms": []
+    },
+    "including": {
+      "pt": "incluindo",
+      "forms": []
+    },
+    "internal": {
+      "pt": "interno",
+      "forms": []
+    },
+    "involved": {
+      "pt": "envolvido",
+      "forms": []
+    },
+    "issue": {
+      "pt": "problema",
+      "forms": []
+    },
+    "let": {
+      "pt": "deixou, permitiu",
+      "forms": []
+    },
+    "mail": {
+      "pt": "correio, e-mail",
+      "forms": []
+    },
+    "marks": {
+      "pt": "marca",
+      "forms": []
+    },
+    "messages": {
+      "pt": "mensagens",
+      "forms": []
+    },
+    "microsoft": {
+      "pt": "Microsoft, empresa de tecnologia",
+      "forms": []
+    },
+    "microsoft's": {
+      "pt": "da Microsoft",
+      "forms": []
+    },
+    "november": {
+      "pt": "novembro",
+      "forms": []
+    },
+    "october": {
+      "pt": "outubro",
+      "forms": []
+    },
+    "office": {
+      "pt": "escritório",
+      "forms": []
+    },
+    "passed": {
+      "pt": "passou",
+      "forms": []
+    },
+    "passes": {
+      "pt": "passa",
+      "forms": []
+    },
+    "past": {
+      "pt": "passado, além de",
+      "forms": []
+    },
+    "point": {
+      "pt": "ponto",
+      "forms": []
+    },
+    "pretended": {
+      "pt": "fingiu",
+      "forms": []
+    },
+    "protection": {
+      "pt": "proteção",
+      "forms": []
+    },
+    "reached": {
+      "pt": "alcançado",
+      "forms": []
+    },
+    "relays": {
+      "pt": "repassa",
+      "forms": []
+    },
+    "released": {
+      "pt": "divulgado",
+      "forms": []
+    },
+    "rented": {
+      "pt": "alugado",
+      "forms": [],
+      "highlight": true
+    },
+    "reported": {
+      "pt": "relatou",
+      "forms": []
+    },
+    "reproduced": {
+      "pt": "reproduziu",
+      "forms": []
+    },
+    "security": {
+      "pt": "segurança",
+      "forms": []
+    },
+    "seemed": {
+      "pt": "parecia",
+      "forms": []
+    },
+    "server": {
+      "pt": "servidor",
+      "forms": []
+    },
+    "set": {
+      "pt": "montou",
+      "forms": []
+    },
+    "sets": {
+      "pt": "monta",
+      "forms": []
+    },
+    "shipped": {
+      "pt": "lançou",
+      "forms": []
+    },
+    "sign": {
+      "pt": "sinal",
+      "forms": []
+    },
+    "softseal": {
+      "pt": "SoftSeal, nome do ataque",
+      "forms": []
+    },
+    "special": {
+      "pt": "especial",
+      "forms": []
+    },
+    "spf": {
+      "pt": "SPF, checagem de e-mail",
+      "forms": []
+    },
+    "spoof": {
+      "pt": "falsificar a origem",
+      "forms": [],
+      "highlight": true
+    },
+    "system": {
+      "pt": "sistema",
+      "forms": []
+    },
+    "tens": {
+      "pt": "dezenas",
+      "forms": []
+    },
+    "though": {
+      "pt": "embora",
+      "forms": []
+    },
+    "treated": {
+      "pt": "tratou",
+      "forms": []
+    },
+    "trial": {
+      "pt": "teste",
+      "forms": []
+    },
+    "trusted": {
+      "pt": "confiável",
+      "forms": []
+    },
+    "ubs": {
+      "pt": "UBS, banco suíço",
+      "forms": []
+    },
+    "unauthorized": {
+      "pt": "não autorizado",
+      "forms": []
+    },
+    "usual": {
+      "pt": "comum",
+      "forms": []
+    },
+    "weak": {
+      "pt": "fraco",
+      "forms": []
+    }
+  }
+}

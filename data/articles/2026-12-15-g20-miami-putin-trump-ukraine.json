@@ -1,0 +1,342 @@
+{
+  "id": "2026-12-15-g20-miami-putin-trump-ukraine",
+  "date": "2026-12-15",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-15T08:08:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Trump on Ukraine: \"It takes two to tango\"",
+      "text": "At the G20 meeting in Miami, Putin spoke by video. He said Russia did not invade Ukraine. European leaders said Putin could stop the war. Donald Trump said both sides must work for peace. Zelensky was not invited. Russia says it will stop fighting for the holidays."
+    },
+    "2": {
+      "title": "Trump says \"it takes two to tango\" on Ukraine after Putin speaks at G20",
+      "text": "Donald Trump said \"it takes two to tango\" to end the war in Ukraine. He spoke after Russian President Vladimir Putin talked to the G20 leaders by video in Miami. Putin said the war was not an invasion.\n\nEuropean leaders criticised Putin. British Prime Minister Andy Burnham said he was the one person who could end the killing now. Trump said Ukrainian President Volodymyr Zelensky must also work for peace. Zelensky was not invited, and he said only pressure from the world, especially America, can end the war.\n\nRussia says it will stop fighting for Christmas and New Year."
+    },
+    "3": {
+      "title": "Trump says \"it takes two to tango\" on Ukraine after Putin addresses G20",
+      "text": "US President Donald Trump has said \"it takes two to tango\" to end the war in Ukraine, pushing back against criticism of Russian President Vladimir Putin at the G20 summit in Miami. Putin appeared by video link and denied that Russia had invaded Ukraine, arguing that the conflict was about self-determination. He also said Russia was ready to work towards a settlement.\n\nLeaders of the UK, Germany, Italy, France, Canada, Australia and the EU criticised him. British Prime Minister Andy Burnham called Putin the one person who could end the killing now. Trump said Ukraine's Volodymyr Zelensky must also work on a deal. Zelensky, who was not invited because Ukraine is not a G20 member, thanked leaders who supported his country and said only pressure from America and the world can end the war.\n\nThe summit opened as Russia's defence ministry said it would observe a ceasefire over Catholic Christmas, the New Year and Orthodox Christmas. The summit is being held at Trump's Doral resort, with a dinner at Mar-a-Lago."
+    }
+  },
+  "glossary": {
+    "addresses": {
+      "pt": "endereços",
+      "forms": []
+    },
+    "america": {
+      "pt": "Estados Unidos",
+      "forms": []
+    },
+    "andy": {
+      "pt": "Andy (Burnham)",
+      "forms": []
+    },
+    "appeared": {
+      "pt": "apareceu",
+      "forms": []
+    },
+    "arguing": {
+      "pt": "argumentando",
+      "forms": []
+    },
+    "australia": {
+      "pt": "Austrália",
+      "forms": []
+    },
+    "british": {
+      "pt": "britânico",
+      "forms": []
+    },
+    "burnham": {
+      "pt": "Andy Burnham, primeiro-ministro do Reino Unido",
+      "forms": []
+    },
+    "canada": {
+      "pt": "Canadá",
+      "forms": []
+    },
+    "catholic": {
+      "pt": "católico",
+      "forms": []
+    },
+    "ceasefire": {
+      "pt": "cessar-fogo",
+      "forms": [],
+      "highlight": true
+    },
+    "christmas": {
+      "pt": "Natal",
+      "forms": []
+    },
+    "conflict": {
+      "pt": "conflito",
+      "forms": []
+    },
+    "criticised": {
+      "pt": "criticou",
+      "forms": [],
+      "highlight": true
+    },
+    "criticism": {
+      "pt": "crítica",
+      "forms": []
+    },
+    "deal": {
+      "pt": "acordo",
+      "forms": []
+    },
+    "defence": {
+      "pt": "defesa",
+      "forms": []
+    },
+    "denied": {
+      "pt": "negou",
+      "forms": [],
+      "highlight": true
+    },
+    "determination": {
+      "pt": "determinação",
+      "forms": []
+    },
+    "dinner": {
+      "pt": "jantar",
+      "forms": []
+    },
+    "donald": {
+      "pt": "Donald (Trump)",
+      "forms": []
+    },
+    "doral": {
+      "pt": "Doral, resort de Trump na Flórida",
+      "forms": []
+    },
+    "especially": {
+      "pt": "especialmente",
+      "forms": []
+    },
+    "eu": {
+      "pt": "União Europeia",
+      "forms": []
+    },
+    "european": {
+      "pt": "europeu",
+      "forms": []
+    },
+    "fighting": {
+      "pt": "combate",
+      "forms": []
+    },
+    "france": {
+      "pt": "França",
+      "forms": []
+    },
+    "germany": {
+      "pt": "Alemanha",
+      "forms": []
+    },
+    "held": {
+      "pt": "realizado",
+      "forms": []
+    },
+    "holidays": {
+      "pt": "feriados",
+      "forms": []
+    },
+    "invade": {
+      "pt": "invadir",
+      "forms": []
+    },
+    "invaded": {
+      "pt": "invadiu",
+      "forms": []
+    },
+    "invasion": {
+      "pt": "invasão",
+      "forms": [],
+      "highlight": true
+    },
+    "invited": {
+      "pt": "convidado",
+      "forms": [],
+      "highlight": true
+    },
+    "italy": {
+      "pt": "Itália",
+      "forms": []
+    },
+    "killing": {
+      "pt": "mortes",
+      "forms": []
+    },
+    "lago": {
+      "pt": "Lago (Mar-a-Lago, residência de Trump)",
+      "forms": []
+    },
+    "leaders": {
+      "pt": "líderes",
+      "forms": []
+    },
+    "link": {
+      "pt": "ligação",
+      "forms": []
+    },
+    "mar": {
+      "pt": "Mar (Mar-a-Lago, residência de Trump)",
+      "forms": []
+    },
+    "miami": {
+      "pt": "Miami, cidade dos EUA",
+      "forms": []
+    },
+    "minister": {
+      "pt": "ministro",
+      "forms": []
+    },
+    "ministry": {
+      "pt": "ministério",
+      "forms": []
+    },
+    "opened": {
+      "pt": "começou",
+      "forms": []
+    },
+    "observe": {
+      "pt": "respeitar",
+      "forms": []
+    },
+    "orthodox": {
+      "pt": "ortodoxo",
+      "forms": []
+    },
+    "peace": {
+      "pt": "paz",
+      "forms": [],
+      "highlight": true
+    },
+    "pressure": {
+      "pt": "pressão",
+      "forms": [],
+      "highlight": true
+    },
+    "prime": {
+      "pt": "primeiro",
+      "forms": []
+    },
+    "pushing": {
+      "pt": "empurrando",
+      "forms": []
+    },
+    "putin": {
+      "pt": "Putin, presidente da Rússia",
+      "forms": []
+    },
+    "ready": {
+      "pt": "pronto",
+      "forms": []
+    },
+    "resort": {
+      "pt": "resort",
+      "forms": []
+    },
+    "russia": {
+      "pt": "Rússia",
+      "forms": []
+    },
+    "russia's": {
+      "pt": "da Rússia",
+      "forms": []
+    },
+    "russian": {
+      "pt": "russo",
+      "forms": []
+    },
+    "self": {
+      "pt": "próprio",
+      "forms": []
+    },
+    "settlement": {
+      "pt": "acordo de paz",
+      "forms": []
+    },
+    "sides": {
+      "pt": "lados",
+      "forms": []
+    },
+    "speaks": {
+      "pt": "fala",
+      "forms": []
+    },
+    "spoke": {
+      "pt": "falou",
+      "forms": []
+    },
+    "summit": {
+      "pt": "cúpula",
+      "forms": [],
+      "highlight": true
+    },
+    "supported": {
+      "pt": "apoiou",
+      "forms": []
+    },
+    "tango": {
+      "pt": "tango, dança",
+      "forms": []
+    },
+    "thanked": {
+      "pt": "agradeceu",
+      "forms": []
+    },
+    "towards": {
+      "pt": "em direção a",
+      "forms": []
+    },
+    "trump": {
+      "pt": "Donald Trump, presidente dos EUA",
+      "forms": []
+    },
+    "trump's": {
+      "pt": "de Trump",
+      "forms": []
+    },
+    "uk": {
+      "pt": "Reino Unido",
+      "forms": []
+    },
+    "ukraine": {
+      "pt": "Ucrânia",
+      "forms": []
+    },
+    "ukraine's": {
+      "pt": "da Ucrânia",
+      "forms": []
+    },
+    "ukrainian": {
+      "pt": "ucraniano",
+      "forms": []
+    },
+    "video": {
+      "pt": "vídeo",
+      "forms": []
+    },
+    "vladimir": {
+      "pt": "Vladimir (Putin)",
+      "forms": []
+    },
+    "volodymyr": {
+      "pt": "Volodymyr (Zelensky)",
+      "forms": []
+    },
+    "war": {
+      "pt": "guerra",
+      "forms": []
+    },
+    "zelensky": {
+      "pt": "Zelensky, presidente da Ucrânia",
+      "forms": []
+    }
+  }
+}

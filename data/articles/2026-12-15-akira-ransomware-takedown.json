@@ -1,0 +1,314 @@
+{
+  "id": "2026-12-15-akira-ransomware-takedown",
+  "date": "2026-12-15",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "publishedAt": "2026-12-14T16:52:05Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Police take down Akira ransomware servers",
+      "text": "Police from many countries stopped the Akira ransomware gang. On December 9, they took over 300 servers and websites. They also took about 3 million euros. A 25-year-old man was arrested in Romania. He helped run hosting for the gang. Akira has hurt many schools and hospitals."
+    },
+    "2": {
+      "title": "Police seize Akira ransomware servers and money",
+      "text": "Police from 12 countries took down the systems of Akira, a ransomware gang. The operation, called Dystopia, happened on December 9. Police took over 300 servers and websites and about 3 million euros in money and crypto.\n\nA 25-year-old Ukrainian man was arrested in Romania. Officials say he ran a hosting service for the gang and for other criminals.\n\nThe US government says Akira made at least 1,830 attacks in the US. It hit schools, hospitals and banks. Europol says the gang has made about 355 million euros since 2023. The FBI also warned more than 1,000 possible victims, and dozens avoided attacks."
+    },
+    "3": {
+      "title": "Police seize more than 300 servers in Akira ransomware takedown",
+      "text": "An international operation called Dystopia has taken down infrastructure used by Akira, a ransomware group blamed for hundreds of millions of dollars in extortion. Officials said the action took place on December 9 and led to the seizure of more than 300 servers and domains, plus about 3 million euros in cryptocurrency and cash.\n\nA 25-year-old Ukrainian citizen was arrested in Romania in connection with a bulletproof hosting service used by the gang and other criminals. Swiss authorities had issued the arrest warrant. Authorities from 12 countries took part, together with private firms such as Bitdefender.\n\nThe US Justice Department said Akira was behind at least 1,830 confirmed attacks in the US, mostly on schools, hospitals, banks and critical infrastructure. Europol estimates the group has taken about 355 million euros since 2023. The FBI said it warned more than 1,000 possible victims, and dozens avoided having their files locked. An expert quoted in the report warned that members may return under new names."
+    }
+  },
+  "glossary": {
+    "action": {
+      "pt": "ação",
+      "forms": []
+    },
+    "akira": {
+      "pt": "Akira, grupo de ransomware",
+      "forms": []
+    },
+    "arrest": {
+      "pt": "prisão",
+      "forms": []
+    },
+    "arrested": {
+      "pt": "preso",
+      "forms": [],
+      "highlight": true
+    },
+    "attacks": {
+      "pt": "ataques",
+      "forms": []
+    },
+    "authorities": {
+      "pt": "autoridades",
+      "forms": []
+    },
+    "avoided": {
+      "pt": "evitou",
+      "forms": []
+    },
+    "banks": {
+      "pt": "bancos",
+      "forms": []
+    },
+    "bitdefender": {
+      "pt": "Bitdefender, empresa de segurança",
+      "forms": []
+    },
+    "blamed": {
+      "pt": "culpado",
+      "forms": []
+    },
+    "bulletproof": {
+      "pt": "à prova de bala; hospedagem que ignora a lei",
+      "forms": []
+    },
+    "cash": {
+      "pt": "dinheiro vivo",
+      "forms": []
+    },
+    "citizen": {
+      "pt": "cidadão",
+      "forms": []
+    },
+    "confirmed": {
+      "pt": "confirmado",
+      "forms": []
+    },
+    "connection": {
+      "pt": "ligação",
+      "forms": []
+    },
+    "criminals": {
+      "pt": "criminosos",
+      "forms": []
+    },
+    "critical": {
+      "pt": "crítico, muito grave",
+      "forms": []
+    },
+    "crypto": {
+      "pt": "criptomoeda",
+      "forms": []
+    },
+    "cryptocurrency": {
+      "pt": "criptomoeda",
+      "forms": []
+    },
+    "december": {
+      "pt": "dezembro",
+      "forms": []
+    },
+    "department": {
+      "pt": "departamento",
+      "forms": []
+    },
+    "dollars": {
+      "pt": "dólares",
+      "forms": []
+    },
+    "domains": {
+      "pt": "domínios, endereços de sites",
+      "forms": []
+    },
+    "dozens": {
+      "pt": "dezenas",
+      "forms": []
+    },
+    "dystopia": {
+      "pt": "Dystopia, nome da operação policial",
+      "forms": []
+    },
+    "estimates": {
+      "pt": "estima",
+      "forms": []
+    },
+    "europol": {
+      "pt": "Europol, polícia europeia",
+      "forms": []
+    },
+    "euros": {
+      "pt": "euros",
+      "forms": []
+    },
+    "expert": {
+      "pt": "especialista",
+      "forms": []
+    },
+    "extortion": {
+      "pt": "extorsão",
+      "forms": [],
+      "highlight": true
+    },
+    "fbi": {
+      "pt": "FBI, polícia federal dos EUA",
+      "forms": []
+    },
+    "files": {
+      "pt": "arquivos",
+      "forms": []
+    },
+    "firms": {
+      "pt": "empresas",
+      "forms": []
+    },
+    "gang": {
+      "pt": "gangue",
+      "forms": [],
+      "highlight": true
+    },
+    "hit": {
+      "pt": "atingiu",
+      "forms": []
+    },
+    "hospitals": {
+      "pt": "hospitais",
+      "forms": []
+    },
+    "hosting": {
+      "pt": "hospedagem de sites",
+      "forms": []
+    },
+    "hundreds": {
+      "pt": "centenas",
+      "forms": []
+    },
+    "hurt": {
+      "pt": "prejudicou",
+      "forms": []
+    },
+    "infrastructure": {
+      "pt": "infraestrutura",
+      "forms": []
+    },
+    "international": {
+      "pt": "internacional",
+      "forms": []
+    },
+    "issued": {
+      "pt": "emitiu",
+      "forms": []
+    },
+    "justice": {
+      "pt": "justiça",
+      "forms": []
+    },
+    "least": {
+      "pt": "pelo menos",
+      "forms": []
+    },
+    "locked": {
+      "pt": "bloqueado",
+      "forms": []
+    },
+    "mostly": {
+      "pt": "principalmente",
+      "forms": []
+    },
+    "officials": {
+      "pt": "autoridades",
+      "forms": []
+    },
+    "operation": {
+      "pt": "operação",
+      "forms": []
+    },
+    "place": {
+      "pt": "lugar",
+      "forms": []
+    },
+    "plus": {
+      "pt": "mais, além de",
+      "forms": []
+    },
+    "possible": {
+      "pt": "possível",
+      "forms": []
+    },
+    "private": {
+      "pt": "privado",
+      "forms": []
+    },
+    "quoted": {
+      "pt": "citado",
+      "forms": []
+    },
+    "ransomware": {
+      "pt": "ransomware, vírus que sequestra arquivos",
+      "forms": [],
+      "highlight": true
+    },
+    "report": {
+      "pt": "relatório",
+      "forms": []
+    },
+    "return": {
+      "pt": "voltar",
+      "forms": []
+    },
+    "romania": {
+      "pt": "Romênia",
+      "forms": []
+    },
+    "schools": {
+      "pt": "escolas",
+      "forms": []
+    },
+    "seize": {
+      "pt": "apreender",
+      "forms": [],
+      "highlight": true
+    },
+    "seizure": {
+      "pt": "apreensão",
+      "forms": []
+    },
+    "servers": {
+      "pt": "servidores",
+      "forms": []
+    },
+    "service": {
+      "pt": "serviço",
+      "forms": []
+    },
+    "swiss": {
+      "pt": "suíço",
+      "forms": []
+    },
+    "systems": {
+      "pt": "sistemas",
+      "forms": []
+    },
+    "takedown": {
+      "pt": "derrubada",
+      "forms": [],
+      "highlight": true
+    },
+    "ukrainian": {
+      "pt": "ucraniano",
+      "forms": []
+    },
+    "victims": {
+      "pt": "vítimas",
+      "forms": [],
+      "highlight": true
+    },
+    "warned": {
+      "pt": "alertou",
+      "forms": []
+    },
+    "warrant": {
+      "pt": "mandado",
+      "forms": [],
+      "highlight": true
+    },
+    "websites": {
+      "pt": "sites",
+      "forms": []
+    }
+  }
+}

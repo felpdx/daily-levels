@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-15-akira-ransomware-takedown",
+      "date": "2026-12-15",
+      "topic": "hacking",
+      "title": "Police take down Akira ransomware servers",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-15-softseal-microsoft-365-spoofing",
+      "date": "2026-12-15",
+      "topic": "hacking",
+      "title": "Hackers fake big brands in Microsoft email",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-15-uk-pay-growth-below-inflation",
+      "date": "2026-12-15",
+      "topic": "bolsa",
+      "title": "UK pay rises slow below prices",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-15-us-trade-deals-india-vietnam",
+      "date": "2026-12-15",
+      "topic": "bolsa",
+      "title": "US signs trade deals with India and Vietnam",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-15-g20-miami-putin-trump-ukraine",
+      "date": "2026-12-15",
+      "topic": "mundo",
+      "title": "Trump on Ukraine: \"It takes two to tango\"",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-14-mitel-micollab-hardening-script",
       "date": "2026-12-14",
       "topic": "hacking",

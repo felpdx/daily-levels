@@ -1,0 +1,282 @@
+{
+  "id": "2026-12-15-us-trade-deals-india-vietnam",
+  "date": "2026-12-15",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-15T04:05:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "US signs trade deals with India and Vietnam",
+      "text": "Donald Trump signed trade deals with India and Vietnam. He did this at the G20 meeting in Miami. Trump said the India deal is worth at least $500 billion. India will buy Boeing planes. Vietnam will also buy Boeing planes and US farm goods. Few details are public yet."
+    },
+    "2": {
+      "title": "Trump announces trade deals with India and Vietnam at the G20",
+      "text": "US President Donald Trump announced early trade deals with India and Vietnam at the G20 meeting in Miami. He said the India deal is worth at least $500 billion, but the White House gave few details. India will buy new Boeing planes.\n\nVietnam will remove its tariffs on most US goods and buy US farm products and Boeing planes. The White House said these deals are worth $19.2 billion. Trump did not say what tariff the US will charge on Vietnamese goods.\n\nIndia said it will keep protections for its farmers, such as for dairy and corn, and give US seafood, rice and tea more access to its market."
+    },
+    "3": {
+      "title": "Trump announces interim trade deals with India and Vietnam at G20",
+      "text": "US President Donald Trump has announced interim trade agreements with India and Vietnam on the sidelines of the G20 summit in Miami. Few details of the India deal were released, but Trump said it was worth \"at least $500 billion\" and included Indian purchases of new Boeing aircraft.\n\nUnder the Vietnam deal, Vietnam would remove tariffs on most US exports and buy US farm products and Boeing planes. The White House said Vietnam signed deals worth $19.2 billion. Trump did not say what tariff the US will place on Vietnamese goods, after warning last month that it could reach 35%. Trump also said he had no role in talks about a $916 million Trump Tower project in Hanoi.\n\nOn India, US officials said the aim is to raise yearly trade to $500 billion by 2030. Trump raised tariffs on Indian goods to 50% last year, then cut them to 18%. India said the agreement keeps protections for its dairy, meat and corn farmers while giving US seafood, rice and tea more access."
+    }
+  },
+  "glossary": {
+    "access": {
+      "pt": "acesso",
+      "forms": []
+    },
+    "agreement": {
+      "pt": "acordo",
+      "forms": []
+    },
+    "agreements": {
+      "pt": "acordos",
+      "forms": []
+    },
+    "aim": {
+      "pt": "objetivo",
+      "forms": []
+    },
+    "aircraft": {
+      "pt": "avião, aeronave",
+      "forms": []
+    },
+    "announced": {
+      "pt": "anunciou",
+      "forms": [],
+      "highlight": true
+    },
+    "announces": {
+      "pt": "anuncia",
+      "forms": []
+    },
+    "boeing": {
+      "pt": "Boeing, fabricante de aviões",
+      "forms": []
+    },
+    "charge": {
+      "pt": "cobrar",
+      "forms": []
+    },
+    "corn": {
+      "pt": "milho",
+      "forms": []
+    },
+    "cut": {
+      "pt": "cortou",
+      "forms": []
+    },
+    "dairy": {
+      "pt": "laticínios",
+      "forms": []
+    },
+    "deal": {
+      "pt": "acordo",
+      "forms": [],
+      "highlight": true
+    },
+    "deals": {
+      "pt": "acordos",
+      "forms": []
+    },
+    "details": {
+      "pt": "detalhes",
+      "forms": []
+    },
+    "donald": {
+      "pt": "Donald (Trump)",
+      "forms": []
+    },
+    "exports": {
+      "pt": "exportações",
+      "forms": []
+    },
+    "farm": {
+      "pt": "agrícola, da fazenda",
+      "forms": []
+    },
+    "farmers": {
+      "pt": "agricultores",
+      "forms": [],
+      "highlight": true
+    },
+    "goods": {
+      "pt": "mercadorias",
+      "forms": [],
+      "highlight": true
+    },
+    "hanoi": {
+      "pt": "Hanói, capital do Vietnã",
+      "forms": []
+    },
+    "house": {
+      "pt": "casa",
+      "forms": []
+    },
+    "included": {
+      "pt": "incluiu",
+      "forms": []
+    },
+    "india": {
+      "pt": "Índia",
+      "forms": []
+    },
+    "indian": {
+      "pt": "indiano",
+      "forms": []
+    },
+    "interim": {
+      "pt": "provisório",
+      "forms": [],
+      "highlight": true
+    },
+    "least": {
+      "pt": "pelo menos",
+      "forms": []
+    },
+    "market": {
+      "pt": "mercado",
+      "forms": []
+    },
+    "meat": {
+      "pt": "carne",
+      "forms": []
+    },
+    "miami": {
+      "pt": "Miami, cidade dos EUA",
+      "forms": []
+    },
+    "officials": {
+      "pt": "autoridades",
+      "forms": []
+    },
+    "place": {
+      "pt": "lugar",
+      "forms": []
+    },
+    "planes": {
+      "pt": "aviões",
+      "forms": []
+    },
+    "products": {
+      "pt": "produtos",
+      "forms": []
+    },
+    "project": {
+      "pt": "projeto",
+      "forms": []
+    },
+    "protections": {
+      "pt": "proteções",
+      "forms": []
+    },
+    "public": {
+      "pt": "público",
+      "forms": []
+    },
+    "purchases": {
+      "pt": "compras",
+      "forms": []
+    },
+    "raise": {
+      "pt": "aumentar",
+      "forms": []
+    },
+    "raised": {
+      "pt": "aumentou",
+      "forms": []
+    },
+    "reach": {
+      "pt": "alcançar",
+      "forms": []
+    },
+    "released": {
+      "pt": "divulgado",
+      "forms": []
+    },
+    "remove": {
+      "pt": "remover",
+      "forms": [],
+      "highlight": true
+    },
+    "rice": {
+      "pt": "arroz",
+      "forms": []
+    },
+    "role": {
+      "pt": "papel",
+      "forms": []
+    },
+    "seafood": {
+      "pt": "frutos do mar",
+      "forms": []
+    },
+    "sidelines": {
+      "pt": "à margem",
+      "forms": []
+    },
+    "signed": {
+      "pt": "assinou",
+      "forms": []
+    },
+    "signs": {
+      "pt": "assina",
+      "forms": []
+    },
+    "summit": {
+      "pt": "cúpula",
+      "forms": []
+    },
+    "tariff": {
+      "pt": "tarifa, imposto de importação",
+      "forms": []
+    },
+    "tariffs": {
+      "pt": "tarifas, impostos de importação",
+      "forms": [],
+      "highlight": true
+    },
+    "tea": {
+      "pt": "chá",
+      "forms": []
+    },
+    "tower": {
+      "pt": "torre",
+      "forms": []
+    },
+    "trade": {
+      "pt": "comércio",
+      "forms": [],
+      "highlight": true
+    },
+    "trump": {
+      "pt": "Donald Trump, presidente dos EUA",
+      "forms": []
+    },
+    "vietnam": {
+      "pt": "Vietnã",
+      "forms": []
+    },
+    "vietnamese": {
+      "pt": "vietnamita",
+      "forms": []
+    },
+    "warning": {
+      "pt": "alerta",
+      "forms": []
+    },
+    "white": {
+      "pt": "branco",
+      "forms": []
+    },
+    "worth": {
+      "pt": "no valor de",
+      "forms": []
+    },
+    "yearly": {
+      "pt": "anual",
+      "forms": []
+    }
+  }
+}

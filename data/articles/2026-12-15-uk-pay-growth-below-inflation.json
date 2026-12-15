@@ -1,0 +1,342 @@
+{
+  "id": "2026-12-15-uk-pay-growth-below-inflation",
+  "date": "2026-12-15",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-15T08:44:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "UK pay rises slow below prices",
+      "text": "In the UK, pay grew by 3.4%. Prices grew faster. This is the first time in more than three years. Unemployment went up to 4.7%. Energy costs are higher because of the war with Iran. Many experts think the Bank of England will raise rates on Thursday."
+    },
+    "2": {
+      "title": "UK wages fail to keep up with rising prices",
+      "text": "For the first time in more than three years, pay in the UK is not growing faster than prices. Official figures show that regular pay grew by 3.4% in the three months to October. After inflation, it did not grow at all.\n\nUnemployment rose slightly to 4.7%. The number of jobs on company payrolls stayed almost the same, and job openings fell a little to 704,000.\n\nInflation rose to 3.6% in October. Higher energy costs from the Iran war are one reason. Many economists expect the Bank of England to raise interest rates from 4% to 4.25% on Thursday."
+    },
+    "3": {
+      "title": "UK pay growth fails to outstrip inflation for first time in over three years",
+      "text": "Pay growth in the UK has failed to outstrip price rises for the first time in more than three years, according to the Office for National Statistics. Regular earnings grew by 3.4% in the three months to October, which was unchanged once inflation is taken into account.\n\nThe ONS described the jobs market as a \"mixed picture\". Unemployment edged up to 4.7% from 4.6%, payroll numbers were broadly flat and vacancies fell by 3,000 to 704,000. Inflation rose to 3.6% in October as the Iran war pushed energy costs higher, and it is forecast to rise again in the new year.\n\nNye Cominetti of the Resolution Foundation said workers taking the hit in their pay packets could ease pressure on the Bank of England to raise rates further. Many economists still expect the Bank to lift rates from 4% to 4.25% on Thursday. KPMG UK's chief economist said the soft labour market is likely to continue into next year."
+    }
+  },
+  "glossary": {
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "account": {
+      "pt": "conta; levar em conta",
+      "forms": []
+    },
+    "bank": {
+      "pt": "banco",
+      "forms": []
+    },
+    "below": {
+      "pt": "abaixo",
+      "forms": []
+    },
+    "broadly": {
+      "pt": "em geral",
+      "forms": []
+    },
+    "chief": {
+      "pt": "principal, chefe",
+      "forms": []
+    },
+    "cominetti": {
+      "pt": "Nye Cominetti, economista",
+      "forms": []
+    },
+    "continue": {
+      "pt": "continuar",
+      "forms": []
+    },
+    "costs": {
+      "pt": "custos",
+      "forms": []
+    },
+    "described": {
+      "pt": "descreveu",
+      "forms": []
+    },
+    "earnings": {
+      "pt": "ganhos, salários",
+      "forms": []
+    },
+    "ease": {
+      "pt": "aliviar",
+      "forms": []
+    },
+    "economist": {
+      "pt": "economista",
+      "forms": []
+    },
+    "economists": {
+      "pt": "economistas",
+      "forms": [],
+      "highlight": true
+    },
+    "edged": {
+      "pt": "subiu um pouco",
+      "forms": []
+    },
+    "energy": {
+      "pt": "energia",
+      "forms": [],
+      "highlight": true
+    },
+    "england": {
+      "pt": "Inglaterra",
+      "forms": []
+    },
+    "expect": {
+      "pt": "esperar",
+      "forms": []
+    },
+    "experts": {
+      "pt": "especialistas",
+      "forms": []
+    },
+    "fail": {
+      "pt": "falhar",
+      "forms": []
+    },
+    "failed": {
+      "pt": "falhou",
+      "forms": []
+    },
+    "fails": {
+      "pt": "falha",
+      "forms": []
+    },
+    "faster": {
+      "pt": "mais rápido",
+      "forms": []
+    },
+    "figures": {
+      "pt": "números",
+      "forms": []
+    },
+    "flat": {
+      "pt": "estável, sem mudança",
+      "forms": []
+    },
+    "forecast": {
+      "pt": "previsão",
+      "forms": []
+    },
+    "foundation": {
+      "pt": "fundação",
+      "forms": []
+    },
+    "further": {
+      "pt": "mais",
+      "forms": []
+    },
+    "growth": {
+      "pt": "crescimento",
+      "forms": []
+    },
+    "hit": {
+      "pt": "atingiu",
+      "forms": []
+    },
+    "inflation": {
+      "pt": "inflação",
+      "forms": [],
+      "highlight": true
+    },
+    "interest": {
+      "pt": "juros",
+      "forms": []
+    },
+    "iran": {
+      "pt": "Irã",
+      "forms": []
+    },
+    "job": {
+      "pt": "vaga, emprego",
+      "forms": []
+    },
+    "jobs": {
+      "pt": "empregos",
+      "forms": []
+    },
+    "kpmg": {
+      "pt": "KPMG, empresa de consultoria",
+      "forms": []
+    },
+    "labour": {
+      "pt": "trabalho",
+      "forms": []
+    },
+    "lift": {
+      "pt": "aumentar",
+      "forms": []
+    },
+    "likely": {
+      "pt": "provável",
+      "forms": []
+    },
+    "market": {
+      "pt": "mercado",
+      "forms": []
+    },
+    "mixed": {
+      "pt": "misto",
+      "forms": []
+    },
+    "national": {
+      "pt": "nacional",
+      "forms": []
+    },
+    "nye": {
+      "pt": "Nye (Cominetti), economista",
+      "forms": []
+    },
+    "october": {
+      "pt": "outubro",
+      "forms": []
+    },
+    "office": {
+      "pt": "escritório",
+      "forms": []
+    },
+    "official": {
+      "pt": "oficial",
+      "forms": []
+    },
+    "ons": {
+      "pt": "ONS, instituto de estatísticas do Reino Unido",
+      "forms": []
+    },
+    "openings": {
+      "pt": "vagas abertas",
+      "forms": []
+    },
+    "outstrip": {
+      "pt": "crescer mais que",
+      "forms": [],
+      "highlight": true
+    },
+    "packets": {
+      "pt": "pacotes",
+      "forms": []
+    },
+    "payroll": {
+      "pt": "folha de pagamento",
+      "forms": []
+    },
+    "payrolls": {
+      "pt": "folhas de pagamento",
+      "forms": []
+    },
+    "picture": {
+      "pt": "quadro, imagem",
+      "forms": []
+    },
+    "pressure": {
+      "pt": "pressão",
+      "forms": []
+    },
+    "pushed": {
+      "pt": "empurrou",
+      "forms": []
+    },
+    "raise": {
+      "pt": "aumentar",
+      "forms": []
+    },
+    "rates": {
+      "pt": "taxas, juros",
+      "forms": [],
+      "highlight": true
+    },
+    "regular": {
+      "pt": "regular, normal",
+      "forms": []
+    },
+    "resolution": {
+      "pt": "resolução",
+      "forms": []
+    },
+    "rise": {
+      "pt": "subir",
+      "forms": []
+    },
+    "rises": {
+      "pt": "aumentos",
+      "forms": []
+    },
+    "rising": {
+      "pt": "em alta",
+      "forms": []
+    },
+    "rose": {
+      "pt": "subiu",
+      "forms": []
+    },
+    "slightly": {
+      "pt": "um pouco",
+      "forms": []
+    },
+    "slow": {
+      "pt": "lento",
+      "forms": []
+    },
+    "soft": {
+      "pt": "fraco",
+      "forms": []
+    },
+    "statistics": {
+      "pt": "estatísticas",
+      "forms": []
+    },
+    "stayed": {
+      "pt": "ficou",
+      "forms": []
+    },
+    "three": {
+      "pt": "três",
+      "forms": []
+    },
+    "thursday": {
+      "pt": "quinta-feira",
+      "forms": []
+    },
+    "uk": {
+      "pt": "Reino Unido",
+      "forms": []
+    },
+    "uk's": {
+      "pt": "do Reino Unido",
+      "forms": []
+    },
+    "unchanged": {
+      "pt": "sem mudança",
+      "forms": []
+    },
+    "unemployment": {
+      "pt": "desemprego",
+      "forms": [],
+      "highlight": true
+    },
+    "vacancies": {
+      "pt": "vagas",
+      "forms": [],
+      "highlight": true
+    },
+    "wages": {
+      "pt": "salários",
+      "forms": [],
+      "highlight": true
+    },
+    "war": {
+      "pt": "guerra",
+      "forms": []
+    }
+  }
+}

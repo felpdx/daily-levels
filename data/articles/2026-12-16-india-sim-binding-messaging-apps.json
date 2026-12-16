@@ -1,0 +1,382 @@
+{
+  "id": "2026-12-16-india-sim-binding-messaging-apps",
+  "date": "2026-12-16",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+    "publishedAt": "2026-12-14T09:28:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "India wants chat apps tied to SIM cards",
+      "text": "India has a new rule for WhatsApp, Telegram and Signal. From January 1, 2027, new accounts need a SIM card. The apps must also check old accounts. The government wants to stop scams and fraud. Some criminals use accounts without the SIM card. The apps must follow the rule."
+    },
+    "2": {
+      "title": "India orders chat apps to link accounts to SIM cards",
+      "text": "India's government has told apps like WhatsApp, Telegram and Signal to link accounts to a SIM card. From January 1, 2027, new accounts can only be created with this link. Apps must also check accounts that already exist on December 31, 2026.\n\nThe government says criminals sometimes create an account with a SIM and later use it without the SIM to commit fraud. The new rule is meant to reduce scams and phishing.\n\nThe ministry wants a gentle approach, with messages inside the app. If the check fails, apps can limit use and later log out the account. The web version on a computer can still be used."
+    },
+    "3": {
+      "title": "India orders messaging apps to bind accounts to SIM cards from January 2027",
+      "text": "India's Ministry of Communications has ordered major messaging apps, including WhatsApp, Telegram and Signal, to create new accounts only with SIM binding from January 1, 2027. Accounts that already exist on December 31, 2026 must also be bound, using an automated check inside the app for the presence of the SIM that matches the registered number.\n\nThe plan, first proposed in November 2025, aims to curb phishing, scams and online fraud. The ministry says criminals create accounts with a SIM and then use them without it, so the rule is meant to prevent misuse of mobile numbers.\n\nThe ministry asks providers to take a \"graded, non-intrusive approach\", combining automated checks, in-app guidance and phased restrictions. Apps should warn users on dual-SIM devices, on devices with no SIM, or with a different SIM. If automated binding is not possible, a non-compliant account can be logged out after several prompts and restored once the user complies. Web versions on computers may keep working after being linked to a SIM-based device, and no SIM is needed in the computer."
+    }
+  },
+  "glossary": {
+    "india": {
+      "pt": "Índia",
+      "forms": []
+    },
+    "chat": {
+      "pt": "conversa; bate-papo",
+      "forms": []
+    },
+    "apps": {
+      "pt": "aplicativos",
+      "forms": []
+    },
+    "tied": {
+      "pt": "ligado",
+      "forms": []
+    },
+    "sim": {
+      "pt": "SIM (chip do celular)",
+      "forms": []
+    },
+    "cards": {
+      "pt": "cartões",
+      "forms": []
+    },
+    "rule": {
+      "pt": "regra",
+      "forms": []
+    },
+    "whatsapp": {
+      "pt": "WhatsApp, aplicativo de mensagens",
+      "forms": []
+    },
+    "telegram": {
+      "pt": "Telegram, aplicativo de mensagens",
+      "forms": []
+    },
+    "signal": {
+      "pt": "Signal, aplicativo de mensagens",
+      "forms": []
+    },
+    "january": {
+      "pt": "janeiro",
+      "forms": []
+    },
+    "accounts": {
+      "pt": "contas",
+      "forms": []
+    },
+    "card": {
+      "pt": "cartão",
+      "forms": []
+    },
+    "check": {
+      "pt": "verificação; verificar",
+      "forms": []
+    },
+    "scams": {
+      "pt": "golpes",
+      "forms": [],
+      "highlight": true
+    },
+    "fraud": {
+      "pt": "fraude",
+      "forms": [],
+      "highlight": true
+    },
+    "criminals": {
+      "pt": "criminosos",
+      "forms": []
+    },
+    "follow": {
+      "pt": "seguir",
+      "forms": []
+    },
+    "orders": {
+      "pt": "ordena",
+      "forms": []
+    },
+    "link": {
+      "pt": "vincular; ligação",
+      "forms": []
+    },
+    "india's": {
+      "pt": "da Índia",
+      "forms": []
+    },
+    "created": {
+      "pt": "criado",
+      "forms": []
+    },
+    "exist": {
+      "pt": "existir",
+      "forms": []
+    },
+    "december": {
+      "pt": "dezembro",
+      "forms": []
+    },
+    "sometimes": {
+      "pt": "às vezes",
+      "forms": []
+    },
+    "create": {
+      "pt": "criar",
+      "forms": []
+    },
+    "account": {
+      "pt": "conta",
+      "forms": []
+    },
+    "commit": {
+      "pt": "cometer (um crime)",
+      "forms": []
+    },
+    "reduce": {
+      "pt": "reduzir",
+      "forms": []
+    },
+    "phishing": {
+      "pt": "golpe por mensagem falsa",
+      "forms": [],
+      "highlight": true
+    },
+    "ministry": {
+      "pt": "ministério",
+      "forms": []
+    },
+    "gentle": {
+      "pt": "suave",
+      "forms": []
+    },
+    "approach": {
+      "pt": "abordagem; abordar",
+      "forms": []
+    },
+    "messages": {
+      "pt": "mensagens",
+      "forms": []
+    },
+    "inside": {
+      "pt": "dentro",
+      "forms": []
+    },
+    "app": {
+      "pt": "aplicativo",
+      "forms": []
+    },
+    "fails": {
+      "pt": "falha",
+      "forms": []
+    },
+    "limit": {
+      "pt": "limitar",
+      "forms": []
+    },
+    "log": {
+      "pt": "sair (log out: deslogar)",
+      "forms": []
+    },
+    "web": {
+      "pt": "web (internet)",
+      "forms": []
+    },
+    "version": {
+      "pt": "versão",
+      "forms": []
+    },
+    "computer": {
+      "pt": "computador",
+      "forms": []
+    },
+    "messaging": {
+      "pt": "de mensagens",
+      "forms": []
+    },
+    "bind": {
+      "pt": "vincular",
+      "forms": [],
+      "highlight": true
+    },
+    "communications": {
+      "pt": "comunicações",
+      "forms": []
+    },
+    "ordered": {
+      "pt": "ordenou",
+      "forms": []
+    },
+    "major": {
+      "pt": "principal",
+      "forms": []
+    },
+    "including": {
+      "pt": "incluindo",
+      "forms": []
+    },
+    "binding": {
+      "pt": "vinculação",
+      "forms": []
+    },
+    "bound": {
+      "pt": "vinculado",
+      "forms": []
+    },
+    "automated": {
+      "pt": "automático",
+      "forms": []
+    },
+    "presence": {
+      "pt": "presença",
+      "forms": []
+    },
+    "matches": {
+      "pt": "corresponde",
+      "forms": []
+    },
+    "registered": {
+      "pt": "registrado",
+      "forms": []
+    },
+    "proposed": {
+      "pt": "proposto",
+      "forms": []
+    },
+    "november": {
+      "pt": "novembro",
+      "forms": []
+    },
+    "aims": {
+      "pt": "tem como objetivo",
+      "forms": []
+    },
+    "curb": {
+      "pt": "frear; conter",
+      "forms": [],
+      "highlight": true
+    },
+    "prevent": {
+      "pt": "evitar",
+      "forms": []
+    },
+    "misuse": {
+      "pt": "mau uso",
+      "forms": [],
+      "highlight": true
+    },
+    "mobile": {
+      "pt": "celular",
+      "forms": []
+    },
+    "providers": {
+      "pt": "empresas que oferecem o serviço",
+      "forms": []
+    },
+    "graded": {
+      "pt": "gradual",
+      "forms": []
+    },
+    "non": {
+      "pt": "não (non-intrusive: não invasivo)",
+      "forms": []
+    },
+    "intrusive": {
+      "pt": "invasivo",
+      "forms": []
+    },
+    "combining": {
+      "pt": "combinando",
+      "forms": []
+    },
+    "checks": {
+      "pt": "verificações",
+      "forms": []
+    },
+    "guidance": {
+      "pt": "orientação",
+      "forms": []
+    },
+    "phased": {
+      "pt": "em etapas",
+      "forms": [],
+      "highlight": true
+    },
+    "restrictions": {
+      "pt": "restrições",
+      "forms": []
+    },
+    "warn": {
+      "pt": "avisar",
+      "forms": []
+    },
+    "users": {
+      "pt": "usuários",
+      "forms": []
+    },
+    "dual": {
+      "pt": "duplo",
+      "forms": []
+    },
+    "devices": {
+      "pt": "dispositivos",
+      "forms": []
+    },
+    "possible": {
+      "pt": "possível",
+      "forms": []
+    },
+    "compliant": {
+      "pt": "que cumpre a regra",
+      "forms": [],
+      "highlight": true
+    },
+    "logged": {
+      "pt": "desconectado",
+      "forms": []
+    },
+    "several": {
+      "pt": "vários",
+      "forms": []
+    },
+    "prompts": {
+      "pt": "avisos na tela",
+      "forms": []
+    },
+    "restored": {
+      "pt": "restaurado",
+      "forms": []
+    },
+    "user": {
+      "pt": "usuário",
+      "forms": []
+    },
+    "complies": {
+      "pt": "cumpre a regra",
+      "forms": []
+    },
+    "versions": {
+      "pt": "versões",
+      "forms": []
+    },
+    "computers": {
+      "pt": "computadores",
+      "forms": []
+    },
+    "linked": {
+      "pt": "vinculado",
+      "forms": []
+    },
+    "based": {
+      "pt": "baseado",
+      "forms": []
+    },
+    "device": {
+      "pt": "dispositivo",
+      "forms": []
+    }
+  }
+}

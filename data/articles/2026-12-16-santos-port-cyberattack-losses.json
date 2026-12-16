@@ -1,0 +1,406 @@
+{
+  "id": "2026-12-16-santos-port-cyberattack-losses",
+  "date": "2026-12-16",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/16/cyberattack-leaves-brazil-s-main-port-limping-during-several-days-in-november?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-16T06:10:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A cyberattack hurts Brazil's biggest port",
+      "text": "A cyberattack hit the Port of Santos in November. Folha says companies lost more than 100 million reais. Ships still worked, but workers used paper and manual work. The port says it had no financial loss. The Federal Police are now looking into the attack. The port is working again."
+    },
+    "2": {
+      "title": "Cyberattack costs Brazil's main port over 100 million reais",
+      "text": "A cyberattack hit the Port of Santos, Brazil's busiest port, in early November. Folha de São Paulo reports that companies may have lost more than 100 million reais because of delays and extra costs.\n\nThe port authority says it had no financial losses and did not stop work. It also says more than 90% of the affected systems are working again. Companies in the sector disagree. They say many tasks, like cargo registration, had to be done by hand.\n\nThe Federal Police are investigating how the ransomware entered the system. The authority says no one asked for a ransom, and it built its systems again with help from government companies."
+    },
+    "3": {
+      "title": "Cyberattack leaves Brazil's main port limping for days in November",
+      "text": "A cyberattack on the Port of Santos, Brazil's busiest port, in early November is believed to have caused more than 100 million reais in operational losses, according to Folha de São Paulo, citing industry sources who called the estimate optimistic. Santos handles about 42.44% of Brazil's container throughput.\n\nThe Santos Port Authority says it recorded no financial losses, that operations were never suspended, and that more than 90% of the affected systems have been restored. Companies in the sector question this, saying cargo registration and other services had to be handled manually, which caused delays, queues and extra costs such as demurrage charges. The authority replies that only internal systems, like corporate Wi-Fi, remain unavailable.\n\nThe problems began on November 6 with a power fluctuation, and two days later computers lost access to data storage. The Federal Police are investigating how the ransomware got in, and the authority denies that any ransom was demanded or paid. The infrastructure was rebuilt with help from Serpro and Itaipu Parquetec. Rafael Pedrosa, a professor in Santos, said the case should push Brazilian ports to invest more in cybersecurity."
+    }
+  },
+  "glossary": {
+    "cyberattack": {
+      "pt": "ataque cibernético",
+      "forms": [],
+      "highlight": true
+    },
+    "hurts": {
+      "pt": "prejudica",
+      "forms": []
+    },
+    "brazil's": {
+      "pt": "do Brasil",
+      "forms": []
+    },
+    "port": {
+      "pt": "porto",
+      "forms": []
+    },
+    "hit": {
+      "pt": "atingiu",
+      "forms": []
+    },
+    "santos": {
+      "pt": "Santos, cidade e porto do Brasil",
+      "forms": []
+    },
+    "november": {
+      "pt": "novembro",
+      "forms": []
+    },
+    "folha": {
+      "pt": "Folha de S.Paulo, jornal brasileiro",
+      "forms": []
+    },
+    "reais": {
+      "pt": "reais, moeda do Brasil",
+      "forms": []
+    },
+    "ships": {
+      "pt": "navios",
+      "forms": []
+    },
+    "paper": {
+      "pt": "papel",
+      "forms": []
+    },
+    "manual": {
+      "pt": "manual",
+      "forms": []
+    },
+    "financial": {
+      "pt": "financeiro",
+      "forms": []
+    },
+    "loss": {
+      "pt": "perda",
+      "forms": []
+    },
+    "federal": {
+      "pt": "federal",
+      "forms": []
+    },
+    "attack": {
+      "pt": "ataque",
+      "forms": []
+    },
+    "costs": {
+      "pt": "custos",
+      "forms": []
+    },
+    "busiest": {
+      "pt": "mais movimentado",
+      "forms": []
+    },
+    "de": {
+      "pt": "de (em nomes brasileiros)",
+      "forms": []
+    },
+    "s": {
+      "pt": "s (de 's)",
+      "forms": []
+    },
+    "o": {
+      "pt": "o (em nomes como São Paulo)",
+      "forms": []
+    },
+    "paulo": {
+      "pt": "Paulo (São Paulo)",
+      "forms": []
+    },
+    "reports": {
+      "pt": "informa",
+      "forms": []
+    },
+    "delays": {
+      "pt": "atrasos",
+      "forms": []
+    },
+    "extra": {
+      "pt": "extra",
+      "forms": []
+    },
+    "authority": {
+      "pt": "autoridade",
+      "forms": []
+    },
+    "losses": {
+      "pt": "perdas",
+      "forms": []
+    },
+    "affected": {
+      "pt": "afetado",
+      "forms": []
+    },
+    "systems": {
+      "pt": "sistemas",
+      "forms": []
+    },
+    "sector": {
+      "pt": "setor",
+      "forms": []
+    },
+    "disagree": {
+      "pt": "discordar",
+      "forms": []
+    },
+    "tasks": {
+      "pt": "tarefas",
+      "forms": []
+    },
+    "cargo": {
+      "pt": "carga",
+      "forms": []
+    },
+    "registration": {
+      "pt": "registro",
+      "forms": []
+    },
+    "hand": {
+      "pt": "mão (à mão: manualmente)",
+      "forms": []
+    },
+    "investigating": {
+      "pt": "investigando",
+      "forms": []
+    },
+    "ransomware": {
+      "pt": "vírus que sequestra dados",
+      "forms": [],
+      "highlight": true
+    },
+    "entered": {
+      "pt": "entrou",
+      "forms": []
+    },
+    "system": {
+      "pt": "sistema",
+      "forms": []
+    },
+    "ransom": {
+      "pt": "resgate (dinheiro exigido por hackers)",
+      "forms": [],
+      "highlight": true
+    },
+    "built": {
+      "pt": "construiu",
+      "forms": []
+    },
+    "limping": {
+      "pt": "mancando; funcionando mal",
+      "forms": [],
+      "highlight": true
+    },
+    "caused": {
+      "pt": "causou",
+      "forms": []
+    },
+    "operational": {
+      "pt": "operacional",
+      "forms": []
+    },
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "citing": {
+      "pt": "citando",
+      "forms": []
+    },
+    "industry": {
+      "pt": "setor; indústria",
+      "forms": []
+    },
+    "sources": {
+      "pt": "fontes",
+      "forms": []
+    },
+    "estimate": {
+      "pt": "estimativa",
+      "forms": []
+    },
+    "optimistic": {
+      "pt": "otimista",
+      "forms": []
+    },
+    "handles": {
+      "pt": "movimenta; trata",
+      "forms": []
+    },
+    "container": {
+      "pt": "contêiner",
+      "forms": []
+    },
+    "throughput": {
+      "pt": "volume movimentado",
+      "forms": [],
+      "highlight": true
+    },
+    "recorded": {
+      "pt": "registrou",
+      "forms": []
+    },
+    "operations": {
+      "pt": "operações",
+      "forms": []
+    },
+    "suspended": {
+      "pt": "suspensas",
+      "forms": []
+    },
+    "restored": {
+      "pt": "restaurado",
+      "forms": [],
+      "highlight": true
+    },
+    "question": {
+      "pt": "questionar",
+      "forms": []
+    },
+    "services": {
+      "pt": "serviços",
+      "forms": []
+    },
+    "handled": {
+      "pt": "tratado",
+      "forms": []
+    },
+    "manually": {
+      "pt": "à mão",
+      "forms": [],
+      "highlight": true
+    },
+    "queues": {
+      "pt": "filas",
+      "forms": []
+    },
+    "demurrage": {
+      "pt": "sobrestadia (multa por navio ou carga parada)",
+      "forms": [],
+      "highlight": true
+    },
+    "charges": {
+      "pt": "cobranças; taxas",
+      "forms": []
+    },
+    "replies": {
+      "pt": "responde",
+      "forms": []
+    },
+    "internal": {
+      "pt": "interno",
+      "forms": []
+    },
+    "corporate": {
+      "pt": "corporativo; de empresas",
+      "forms": []
+    },
+    "wi": {
+      "pt": "wi (de Wi-Fi)",
+      "forms": []
+    },
+    "fi": {
+      "pt": "fi (de Wi-Fi)",
+      "forms": []
+    },
+    "remain": {
+      "pt": "continuar",
+      "forms": []
+    },
+    "unavailable": {
+      "pt": "indisponível",
+      "forms": []
+    },
+    "power": {
+      "pt": "energia elétrica",
+      "forms": []
+    },
+    "fluctuation": {
+      "pt": "oscilação",
+      "forms": []
+    },
+    "computers": {
+      "pt": "computadores",
+      "forms": []
+    },
+    "access": {
+      "pt": "acesso; acessar",
+      "forms": []
+    },
+    "data": {
+      "pt": "dados",
+      "forms": []
+    },
+    "storage": {
+      "pt": "armazenamento",
+      "forms": []
+    },
+    "denies": {
+      "pt": "nega",
+      "forms": []
+    },
+    "demanded": {
+      "pt": "exigiu",
+      "forms": []
+    },
+    "infrastructure": {
+      "pt": "infraestrutura",
+      "forms": []
+    },
+    "rebuilt": {
+      "pt": "reconstruído",
+      "forms": []
+    },
+    "serpro": {
+      "pt": "Serpro, empresa de tecnologia do governo",
+      "forms": []
+    },
+    "itaipu": {
+      "pt": "Itaipu, empresa de energia brasileira",
+      "forms": []
+    },
+    "parquetec": {
+      "pt": "Parquetec, centro de tecnologia",
+      "forms": []
+    },
+    "rafael": {
+      "pt": "Rafael (Pedrosa)",
+      "forms": []
+    },
+    "pedrosa": {
+      "pt": "Pedrosa, professor em Santos",
+      "forms": []
+    },
+    "professor": {
+      "pt": "professor",
+      "forms": []
+    },
+    "case": {
+      "pt": "caso",
+      "forms": []
+    },
+    "push": {
+      "pt": "empurrar; levar",
+      "forms": []
+    },
+    "brazilian": {
+      "pt": "brasileiro",
+      "forms": []
+    },
+    "ports": {
+      "pt": "portos",
+      "forms": []
+    },
+    "invest": {
+      "pt": "investir",
+      "forms": []
+    },
+    "cybersecurity": {
+      "pt": "segurança cibernética",
+      "forms": []
+    }
+  }
+}

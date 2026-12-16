@@ -1,0 +1,370 @@
+{
+  "id": "2026-12-16-russia-ukraine-prisoner-swap",
+  "date": "2026-12-16",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-15T21:32:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Russia and Ukraine swap prisoners",
+      "text": "Russia and Ukraine began a big prisoner swap in Belarus. Each side freed 500 people on Tuesday. Hundreds more will be freed on Wednesday. In the end, more than 3,000 people may go home. Some men were ill or hurt. Many had been prisoners for years."
+    },
+    "2": {
+      "title": "Russia and Ukraine begin their largest prisoner swap",
+      "text": "Russia and Ukraine started a large exchange of prisoners in Belarus on Tuesday. Each side freed 500 people. Hundreds more will be exchanged on Wednesday, and the total may be more than 3,000.\n\nPresident Zelensky said some Ukrainians were very ill or badly hurt, and many had been in Russian captivity since 2022. Ukraine says this was the 78th swap of the war.\n\nRussia also said it will observe three two-day truces over Catholic Christmas, New Year and Orthodox Christmas. But on Tuesday a Russian missile attack on Kyiv killed at least seven people, according to the mayor."
+    },
+    "3": {
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "text": "The first stage of a large prisoner-of-war swap between Russia and Ukraine took place in Belarus on Tuesday, with 500 people exchanged on each side. Hundreds more are due to be freed on Wednesday, for an expected total of more than 3,000.\n\nUkrainian President Volodymyr Zelensky said \"seriously ill and severely wounded\" people were among those freed, and others had been held since the full-scale invasion began in 2022. The exchange, the 78th according to Ukraine, was agreed at the last trilateral talks between Russia, Ukraine and the US in Abu Dhabi last month. US envoys Steve Witkoff and Jared Kushner are expected to attend Wednesday's exchange.\n\nDonald Trump said the swap would go ahead after a phone call with Vladimir Putin, and Russia confirmed it would observe three separate two-day truces over Catholic Christmas, New Year and Orthodox Christmas. The hope is that truces and exchanges could build trust. Still, most Ukrainians find it difficult to see a path to peace: on Tuesday a Russian ballistic missile attack on Kyiv killed at least seven people and injured 10 others, according to Mayor Vitali Klitschko, and caused power cuts."
+    }
+  },
+  "glossary": {
+    "russia": {
+      "pt": "Rússia",
+      "forms": []
+    },
+    "ukraine": {
+      "pt": "Ucrânia",
+      "forms": []
+    },
+    "swap": {
+      "pt": "troca",
+      "forms": [],
+      "highlight": true
+    },
+    "prisoners": {
+      "pt": "prisioneiros",
+      "forms": []
+    },
+    "prisoner": {
+      "pt": "prisioneiro",
+      "forms": []
+    },
+    "belarus": {
+      "pt": "Belarus, país vizinho da Rússia e da Ucrânia",
+      "forms": []
+    },
+    "side": {
+      "pt": "lado",
+      "forms": []
+    },
+    "freed": {
+      "pt": "libertados",
+      "forms": [],
+      "highlight": true
+    },
+    "tuesday": {
+      "pt": "terça-feira",
+      "forms": []
+    },
+    "hundreds": {
+      "pt": "centenas",
+      "forms": []
+    },
+    "wednesday": {
+      "pt": "quarta-feira",
+      "forms": []
+    },
+    "home": {
+      "pt": "casa",
+      "forms": []
+    },
+    "ill": {
+      "pt": "doente",
+      "forms": []
+    },
+    "hurt": {
+      "pt": "ferido",
+      "forms": []
+    },
+    "exchange": {
+      "pt": "troca",
+      "forms": []
+    },
+    "exchanged": {
+      "pt": "trocados",
+      "forms": []
+    },
+    "total": {
+      "pt": "total",
+      "forms": []
+    },
+    "zelensky": {
+      "pt": "Zelensky, presidente da Ucrânia",
+      "forms": []
+    },
+    "ukrainians": {
+      "pt": "ucranianos",
+      "forms": []
+    },
+    "badly": {
+      "pt": "gravemente",
+      "forms": []
+    },
+    "russian": {
+      "pt": "russo",
+      "forms": []
+    },
+    "captivity": {
+      "pt": "cativeiro",
+      "forms": [],
+      "highlight": true
+    },
+    "war": {
+      "pt": "guerra",
+      "forms": []
+    },
+    "observe": {
+      "pt": "respeitar",
+      "forms": []
+    },
+    "three": {
+      "pt": "três",
+      "forms": []
+    },
+    "truces": {
+      "pt": "tréguas",
+      "forms": [],
+      "highlight": true
+    },
+    "catholic": {
+      "pt": "católico",
+      "forms": []
+    },
+    "christmas": {
+      "pt": "Natal",
+      "forms": []
+    },
+    "orthodox": {
+      "pt": "ortodoxo",
+      "forms": []
+    },
+    "missile": {
+      "pt": "míssil",
+      "forms": []
+    },
+    "attack": {
+      "pt": "ataque",
+      "forms": []
+    },
+    "kyiv": {
+      "pt": "Kiev, capital da Ucrânia",
+      "forms": []
+    },
+    "killed": {
+      "pt": "morreram",
+      "forms": []
+    },
+    "least": {
+      "pt": "menos (at least: pelo menos)",
+      "forms": []
+    },
+    "seven": {
+      "pt": "sete",
+      "forms": []
+    },
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "mayor": {
+      "pt": "prefeito",
+      "forms": []
+    },
+    "stage": {
+      "pt": "etapa",
+      "forms": []
+    },
+    "place": {
+      "pt": "lugar (take place: acontecer)",
+      "forms": []
+    },
+    "due": {
+      "pt": "previsto",
+      "forms": []
+    },
+    "expected": {
+      "pt": "esperado",
+      "forms": []
+    },
+    "ukrainian": {
+      "pt": "ucraniano",
+      "forms": []
+    },
+    "volodymyr": {
+      "pt": "Volodymyr (Zelensky)",
+      "forms": []
+    },
+    "seriously": {
+      "pt": "gravemente",
+      "forms": []
+    },
+    "severely": {
+      "pt": "muito",
+      "forms": []
+    },
+    "wounded": {
+      "pt": "ferido",
+      "forms": [],
+      "highlight": true
+    },
+    "among": {
+      "pt": "entre",
+      "forms": []
+    },
+    "held": {
+      "pt": "mantidos presos",
+      "forms": []
+    },
+    "full": {
+      "pt": "completo",
+      "forms": []
+    },
+    "scale": {
+      "pt": "escala (full scale: em larga escala)",
+      "forms": []
+    },
+    "invasion": {
+      "pt": "invasão",
+      "forms": []
+    },
+    "agreed": {
+      "pt": "combinado; acordado",
+      "forms": []
+    },
+    "trilateral": {
+      "pt": "com três países",
+      "forms": []
+    },
+    "abu": {
+      "pt": "Abu (de Abu Dhabi)",
+      "forms": []
+    },
+    "dhabi": {
+      "pt": "Dhabi (de Abu Dhabi, capital dos Emirados Árabes)",
+      "forms": []
+    },
+    "envoys": {
+      "pt": "enviados",
+      "forms": [],
+      "highlight": true
+    },
+    "steve": {
+      "pt": "Steve (Witkoff)",
+      "forms": []
+    },
+    "witkoff": {
+      "pt": "Witkoff, enviado dos EUA",
+      "forms": []
+    },
+    "jared": {
+      "pt": "Jared (Kushner)",
+      "forms": []
+    },
+    "kushner": {
+      "pt": "Kushner, enviado dos EUA",
+      "forms": []
+    },
+    "attend": {
+      "pt": "comparecer",
+      "forms": []
+    },
+    "wednesday's": {
+      "pt": "de quarta-feira",
+      "forms": []
+    },
+    "donald": {
+      "pt": "Donald (Trump)",
+      "forms": []
+    },
+    "trump": {
+      "pt": "Trump, presidente dos EUA",
+      "forms": []
+    },
+    "ahead": {
+      "pt": "à frente; antes",
+      "forms": []
+    },
+    "phone": {
+      "pt": "telefone",
+      "forms": []
+    },
+    "vladimir": {
+      "pt": "Vladimir (Putin)",
+      "forms": []
+    },
+    "putin": {
+      "pt": "Putin, presidente da Rússia",
+      "forms": []
+    },
+    "confirmed": {
+      "pt": "confirmou",
+      "forms": []
+    },
+    "separate": {
+      "pt": "separado",
+      "forms": []
+    },
+    "hope": {
+      "pt": "esperança",
+      "forms": []
+    },
+    "exchanges": {
+      "pt": "trocas",
+      "forms": []
+    },
+    "build": {
+      "pt": "construir",
+      "forms": []
+    },
+    "trust": {
+      "pt": "confiança",
+      "forms": [],
+      "highlight": true
+    },
+    "difficult": {
+      "pt": "difícil",
+      "forms": []
+    },
+    "path": {
+      "pt": "caminho",
+      "forms": []
+    },
+    "peace": {
+      "pt": "paz",
+      "forms": []
+    },
+    "ballistic": {
+      "pt": "balístico",
+      "forms": [],
+      "highlight": true
+    },
+    "injured": {
+      "pt": "ferido",
+      "forms": []
+    },
+    "vitali": {
+      "pt": "Vitali (Klitschko)",
+      "forms": []
+    },
+    "klitschko": {
+      "pt": "Klitschko, prefeito de Kiev",
+      "forms": []
+    },
+    "caused": {
+      "pt": "causou",
+      "forms": []
+    },
+    "power": {
+      "pt": "energia elétrica",
+      "forms": []
+    },
+    "cuts": {
+      "pt": "cortes",
+      "forms": []
+    }
+  }
+}

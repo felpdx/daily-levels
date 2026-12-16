@@ -1,0 +1,406 @@
+{
+  "id": "2026-12-16-brazil-refuses-g20-doral-declaration",
+  "date": "2026-12-16",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/15/brazil-refuses-to-sign-g20-doral-declaration-as-lula-says-summit-ignored-climate?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-15T22:06:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Brazil does not sign the G20 text",
+      "text": "The G20 meeting ended in Florida. Brazil did not sign the final text. All other countries signed it. President Lula said the meeting forgot about climate change. He also said fossil fuels are a poison for the world economy. Lula made a new trade plan with Canada and Mexico."
+    },
+    "2": {
+      "title": "Brazil refuses to sign the G20 declaration",
+      "text": "The G20 summit ended in Doral, Florida, without the usual shared final text. Brazil refused to support the Doral Declaration. The White House published it, and every other member signed, including the United States, China, Russia and the European Union.\n\nPresident Lula said the summit ignored climate change for the first time in 18 years. He called fossil fuels a poison for the world economy. The text says each country can choose its own energy mix and has no targets to reduce oil and gas.\n\nLula also announced a new plan with Canada and Mexico to increase trade and investment. All three countries face high US tariffs."
+    },
+    "3": {
+      "title": "Brazil refuses to sign G20 Doral Declaration as Lula says summit ignored climate",
+      "text": "The G20 summit in Doral, Florida, ended without the unanimous final declaration the group traditionally adopts, after Brazil refused to back the text. The White House instead issued the Doral Declaration, signed by all other participants, including the United States, China, Russia and the European Union, as well as 17 invited countries.\n\nPresident Luiz Inácio Lula da Silva said the summit had ignored climate change for the first time in 18 years and described dependence on fossil fuels as a poison for the world economy. According to Reuters, Brazil led the resistance to US proposals on energy and trade before the summit. The eight-page text upholds each country's right to choose its energy mix and sets no targets for phasing out hydrocarbons. It also calls for minimal regulation of artificial intelligence, and Lula warned that cross-financing between companies in the sector could be inflating a bubble.\n\nOn the sidelines, Lula announced a cooperation framework with Canada and Mexico to expand trade and investment, covering critical minerals, food security and climate change. All three face high US tariffs. The United Kingdom will hold the G20 presidency in 2027."
+    }
+  },
+  "glossary": {
+    "brazil": {
+      "pt": "Brasil",
+      "forms": []
+    },
+    "sign": {
+      "pt": "assinar",
+      "forms": []
+    },
+    "text": {
+      "pt": "texto; mensagem de texto",
+      "forms": []
+    },
+    "florida": {
+      "pt": "Flórida, estado dos EUA",
+      "forms": []
+    },
+    "final": {
+      "pt": "final",
+      "forms": []
+    },
+    "signed": {
+      "pt": "assinou",
+      "forms": []
+    },
+    "lula": {
+      "pt": "Lula, presidente do Brasil",
+      "forms": []
+    },
+    "forgot": {
+      "pt": "esqueceu",
+      "forms": []
+    },
+    "climate": {
+      "pt": "clima",
+      "forms": []
+    },
+    "fossil": {
+      "pt": "fóssil",
+      "forms": [],
+      "highlight": true
+    },
+    "fuels": {
+      "pt": "combustíveis",
+      "forms": []
+    },
+    "poison": {
+      "pt": "veneno",
+      "forms": []
+    },
+    "economy": {
+      "pt": "economia",
+      "forms": []
+    },
+    "trade": {
+      "pt": "comércio",
+      "forms": []
+    },
+    "canada": {
+      "pt": "Canadá",
+      "forms": []
+    },
+    "mexico": {
+      "pt": "México",
+      "forms": []
+    },
+    "refuses": {
+      "pt": "recusa",
+      "forms": [],
+      "highlight": true
+    },
+    "declaration": {
+      "pt": "declaração",
+      "forms": []
+    },
+    "summit": {
+      "pt": "cúpula",
+      "forms": []
+    },
+    "doral": {
+      "pt": "Doral, cidade da Flórida",
+      "forms": []
+    },
+    "usual": {
+      "pt": "de costume",
+      "forms": []
+    },
+    "shared": {
+      "pt": "compartilhado",
+      "forms": []
+    },
+    "refused": {
+      "pt": "recusou",
+      "forms": []
+    },
+    "support": {
+      "pt": "suporte",
+      "forms": []
+    },
+    "white": {
+      "pt": "branco (White House: Casa Branca)",
+      "forms": []
+    },
+    "house": {
+      "pt": "casa (White House: Casa Branca)",
+      "forms": []
+    },
+    "published": {
+      "pt": "publicado",
+      "forms": []
+    },
+    "including": {
+      "pt": "incluindo",
+      "forms": []
+    },
+    "united": {
+      "pt": "unido",
+      "forms": []
+    },
+    "states": {
+      "pt": "estados (United States: Estados Unidos)",
+      "forms": []
+    },
+    "china": {
+      "pt": "China",
+      "forms": []
+    },
+    "russia": {
+      "pt": "Rússia",
+      "forms": []
+    },
+    "european": {
+      "pt": "europeu",
+      "forms": []
+    },
+    "union": {
+      "pt": "união (European Union: União Europeia)",
+      "forms": []
+    },
+    "ignored": {
+      "pt": "ignorou",
+      "forms": [],
+      "highlight": true
+    },
+    "choose": {
+      "pt": "escolher",
+      "forms": []
+    },
+    "energy": {
+      "pt": "energia",
+      "forms": []
+    },
+    "mix": {
+      "pt": "mistura (de fontes de energia)",
+      "forms": []
+    },
+    "targets": {
+      "pt": "alvos",
+      "forms": []
+    },
+    "reduce": {
+      "pt": "reduzir",
+      "forms": []
+    },
+    "oil": {
+      "pt": "petróleo",
+      "forms": []
+    },
+    "gas": {
+      "pt": "gás",
+      "forms": []
+    },
+    "announced": {
+      "pt": "anunciou",
+      "forms": []
+    },
+    "increase": {
+      "pt": "aumentar",
+      "forms": []
+    },
+    "investment": {
+      "pt": "investimento",
+      "forms": []
+    },
+    "three": {
+      "pt": "três",
+      "forms": []
+    },
+    "face": {
+      "pt": "enfrentar",
+      "forms": []
+    },
+    "tariffs": {
+      "pt": "tarifas",
+      "forms": [],
+      "highlight": true
+    },
+    "unanimous": {
+      "pt": "unânime",
+      "forms": [],
+      "highlight": true
+    },
+    "traditionally": {
+      "pt": "tradicionalmente",
+      "forms": []
+    },
+    "adopts": {
+      "pt": "adota",
+      "forms": []
+    },
+    "instead": {
+      "pt": "em vez disso",
+      "forms": []
+    },
+    "issued": {
+      "pt": "emitiu",
+      "forms": []
+    },
+    "participants": {
+      "pt": "participantes",
+      "forms": []
+    },
+    "invited": {
+      "pt": "convidado",
+      "forms": []
+    },
+    "luiz": {
+      "pt": "Luiz (Lula)",
+      "forms": []
+    },
+    "cio": {
+      "pt": "parte de Inácio (nome de Lula)",
+      "forms": []
+    },
+    "da": {
+      "pt": "da (em nomes brasileiros)",
+      "forms": []
+    },
+    "silva": {
+      "pt": "Silva (sobrenome de Lula)",
+      "forms": []
+    },
+    "described": {
+      "pt": "descreveu",
+      "forms": []
+    },
+    "dependence": {
+      "pt": "dependência",
+      "forms": []
+    },
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "reuters": {
+      "pt": "Reuters, agência de notícias",
+      "forms": []
+    },
+    "resistance": {
+      "pt": "resistência",
+      "forms": []
+    },
+    "proposals": {
+      "pt": "propostas",
+      "forms": []
+    },
+    "eight": {
+      "pt": "oito",
+      "forms": []
+    },
+    "page": {
+      "pt": "página",
+      "forms": []
+    },
+    "upholds": {
+      "pt": "defende",
+      "forms": [],
+      "highlight": true
+    },
+    "sets": {
+      "pt": "define",
+      "forms": []
+    },
+    "phasing": {
+      "pt": "eliminação gradual",
+      "forms": []
+    },
+    "hydrocarbons": {
+      "pt": "hidrocarbonetos (petróleo e gás)",
+      "forms": []
+    },
+    "minimal": {
+      "pt": "mínimo",
+      "forms": []
+    },
+    "regulation": {
+      "pt": "regulação",
+      "forms": []
+    },
+    "artificial": {
+      "pt": "artificial",
+      "forms": []
+    },
+    "intelligence": {
+      "pt": "inteligência",
+      "forms": []
+    },
+    "warned": {
+      "pt": "alertou",
+      "forms": []
+    },
+    "cross": {
+      "pt": "cruzado",
+      "forms": []
+    },
+    "financing": {
+      "pt": "financiamento",
+      "forms": []
+    },
+    "sector": {
+      "pt": "setor",
+      "forms": []
+    },
+    "inflating": {
+      "pt": "inflando",
+      "forms": []
+    },
+    "bubble": {
+      "pt": "bolha",
+      "forms": [],
+      "highlight": true
+    },
+    "sidelines": {
+      "pt": "à margem (do evento)",
+      "forms": [],
+      "highlight": true
+    },
+    "cooperation": {
+      "pt": "cooperação",
+      "forms": []
+    },
+    "framework": {
+      "pt": "estrutura; acordo-quadro",
+      "forms": []
+    },
+    "expand": {
+      "pt": "ampliar",
+      "forms": []
+    },
+    "covering": {
+      "pt": "cobrindo",
+      "forms": []
+    },
+    "critical": {
+      "pt": "crítico",
+      "forms": []
+    },
+    "minerals": {
+      "pt": "minerais",
+      "forms": []
+    },
+    "food": {
+      "pt": "comida; alimentos",
+      "forms": []
+    },
+    "security": {
+      "pt": "segurança",
+      "forms": []
+    },
+    "kingdom": {
+      "pt": "reino (United Kingdom: Reino Unido)",
+      "forms": []
+    },
+    "hold": {
+      "pt": "ocupar; segurar",
+      "forms": []
+    },
+    "presidency": {
+      "pt": "presidência",
+      "forms": []
+    }
+  }
+}

@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-16-firefox-addons-banco-do-brasil",
+      "date": "2026-12-16",
+      "topic": "hacking",
+      "title": "Fake Firefox add-ons target a Brazilian bank",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-16-india-sim-binding-messaging-apps",
+      "date": "2026-12-16",
+      "topic": "hacking",
+      "title": "India wants chat apps tied to SIM cards",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-16-brazil-refuses-g20-doral-declaration",
+      "date": "2026-12-16",
+      "topic": "bolsa",
+      "title": "Brazil does not sign the G20 text",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-16-santos-port-cyberattack-losses",
+      "date": "2026-12-16",
+      "topic": "bolsa",
+      "title": "A cyberattack hurts Brazil's biggest port",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-16-russia-ukraine-prisoner-swap",
+      "date": "2026-12-16",
+      "topic": "mundo",
+      "title": "Russia and Ukraine swap prisoners",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-15-akira-ransomware-takedown",
       "date": "2026-12-15",
       "topic": "hacking",

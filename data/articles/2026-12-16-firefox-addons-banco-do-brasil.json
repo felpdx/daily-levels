@@ -1,0 +1,414 @@
+{
+  "id": "2026-12-16-firefox-addons-banco-do-brasil",
+  "date": "2026-12-16",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+    "publishedAt": "2026-12-15T08:46:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Fake Firefox add-ons target a Brazilian bank",
+      "text": "Researchers found 19 bad add-ons for Firefox. They steal data from business customers of Banco do Brasil. The add-ons pretend to be tools that fix problems. They can take passwords and one-time codes. They were online from February to December 2026. The bank says criminals call people and pretend to be support."
+    },
+    "2": {
+      "title": "19 malicious Firefox add-ons target Banco do Brasil customers",
+      "text": "Security researchers at Socket found 19 malicious add-ons for Firefox. They pretend to be tools that fix problems, but they steal passwords, cookies and one-time codes from business customers of Banco do Brasil.\n\nThe add-ons came from 19 throwaway accounts and had 89 public versions between February 11 and December 7, 2026. Over nine months, the code became more dangerous, and criminals could control it from far away.\n\nThe bank says criminals contact people by email, text message, WhatsApp or phone, and pretend to be support workers. Socket thinks the attackers speak Portuguese and focus on Brazil."
+    },
+    "3": {
+      "title": "Nineteen malicious Firefox extensions go after Banco do Brasil business customers",
+      "text": "Researchers at Socket have uncovered 19 malicious Firefox extensions designed to steal banking credentials from corporate customers of Banco do Brasil. The extensions were listed on the official add-ons site, posing as diagnostic tools, and were published from 19 throwaway developer accounts in 89 public versions between February 11 and December 7, 2026.\n\nAccording to Socket researcher Kush Pandya, the code grew from a simple login sniffer into a remote-controlled trojan over nine months. Once installed, it can harvest session cookies and one-time codes, and it can even display a dialog asking the victim for the code needed to approve an operation. The campaign used 53 rotating command-and-control domains.\n\nBanco do Brasil says in a blog post that criminals approach targets by email, text message, WhatsApp or phone, pretending to be support staff, and sometimes threaten to close accounts within 24 hours. Socket found no link to a known group, but says Portuguese code comments and the targeting suggest a Portuguese-speaking actor focused on Brazil."
+    }
+  },
+  "glossary": {
+    "fake": {
+      "pt": "falso",
+      "forms": []
+    },
+    "firefox": {
+      "pt": "Firefox, navegador de internet",
+      "forms": []
+    },
+    "add": {
+      "pt": "adicionar (add-on: extensão)",
+      "forms": []
+    },
+    "ons": {
+      "pt": "extensões (add-ons)",
+      "forms": []
+    },
+    "target": {
+      "pt": "alvo; atacar",
+      "forms": []
+    },
+    "brazilian": {
+      "pt": "brasileiro",
+      "forms": []
+    },
+    "bank": {
+      "pt": "banco",
+      "forms": []
+    },
+    "researchers": {
+      "pt": "pesquisadores",
+      "forms": []
+    },
+    "steal": {
+      "pt": "roubar",
+      "forms": [],
+      "highlight": true
+    },
+    "data": {
+      "pt": "dados",
+      "forms": []
+    },
+    "customers": {
+      "pt": "clientes",
+      "forms": []
+    },
+    "banco": {
+      "pt": "banco (em português)",
+      "forms": []
+    },
+    "brasil": {
+      "pt": "Brasil (em português)",
+      "forms": []
+    },
+    "pretend": {
+      "pt": "fingir",
+      "forms": []
+    },
+    "tools": {
+      "pt": "ferramentas",
+      "forms": []
+    },
+    "fix": {
+      "pt": "consertar",
+      "forms": []
+    },
+    "passwords": {
+      "pt": "senhas",
+      "forms": []
+    },
+    "codes": {
+      "pt": "códigos",
+      "forms": []
+    },
+    "february": {
+      "pt": "fevereiro",
+      "forms": []
+    },
+    "december": {
+      "pt": "dezembro",
+      "forms": []
+    },
+    "criminals": {
+      "pt": "criminosos",
+      "forms": []
+    },
+    "support": {
+      "pt": "suporte",
+      "forms": []
+    },
+    "malicious": {
+      "pt": "malicioso",
+      "forms": [],
+      "highlight": true
+    },
+    "security": {
+      "pt": "segurança",
+      "forms": []
+    },
+    "socket": {
+      "pt": "Socket, empresa de segurança digital",
+      "forms": []
+    },
+    "cookies": {
+      "pt": "cookies (dados salvos pelo navegador)",
+      "forms": [],
+      "highlight": true
+    },
+    "throwaway": {
+      "pt": "descartável",
+      "forms": [],
+      "highlight": true
+    },
+    "accounts": {
+      "pt": "contas",
+      "forms": []
+    },
+    "public": {
+      "pt": "público",
+      "forms": []
+    },
+    "versions": {
+      "pt": "versões",
+      "forms": []
+    },
+    "nine": {
+      "pt": "nove",
+      "forms": []
+    },
+    "code": {
+      "pt": "código",
+      "forms": []
+    },
+    "dangerous": {
+      "pt": "perigoso",
+      "forms": []
+    },
+    "contact": {
+      "pt": "contatar",
+      "forms": []
+    },
+    "email": {
+      "pt": "e-mail",
+      "forms": []
+    },
+    "text": {
+      "pt": "texto; mensagem de texto",
+      "forms": []
+    },
+    "message": {
+      "pt": "mensagem",
+      "forms": []
+    },
+    "whatsapp": {
+      "pt": "WhatsApp, aplicativo de mensagens",
+      "forms": []
+    },
+    "phone": {
+      "pt": "telefone",
+      "forms": []
+    },
+    "attackers": {
+      "pt": "atacantes",
+      "forms": []
+    },
+    "speak": {
+      "pt": "falar",
+      "forms": []
+    },
+    "portuguese": {
+      "pt": "português",
+      "forms": []
+    },
+    "focus": {
+      "pt": "foco; focar",
+      "forms": []
+    },
+    "brazil": {
+      "pt": "Brasil",
+      "forms": []
+    },
+    "nineteen": {
+      "pt": "dezenove",
+      "forms": []
+    },
+    "extensions": {
+      "pt": "extensões (programas que se adicionam ao navegador)",
+      "forms": []
+    },
+    "uncovered": {
+      "pt": "descobriu",
+      "forms": []
+    },
+    "designed": {
+      "pt": "projetado",
+      "forms": []
+    },
+    "banking": {
+      "pt": "bancário",
+      "forms": []
+    },
+    "credentials": {
+      "pt": "credenciais (login e senha)",
+      "forms": [],
+      "highlight": true
+    },
+    "corporate": {
+      "pt": "corporativo; de empresas",
+      "forms": []
+    },
+    "listed": {
+      "pt": "listado",
+      "forms": []
+    },
+    "official": {
+      "pt": "oficial",
+      "forms": []
+    },
+    "site": {
+      "pt": "site",
+      "forms": []
+    },
+    "posing": {
+      "pt": "fingindo ser",
+      "forms": [],
+      "highlight": true
+    },
+    "diagnostic": {
+      "pt": "de diagnóstico",
+      "forms": []
+    },
+    "published": {
+      "pt": "publicado",
+      "forms": []
+    },
+    "developer": {
+      "pt": "desenvolvedor",
+      "forms": []
+    },
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "researcher": {
+      "pt": "pesquisador",
+      "forms": []
+    },
+    "kush": {
+      "pt": "Kush (Pandya)",
+      "forms": []
+    },
+    "pandya": {
+      "pt": "Pandya, pesquisador da Socket",
+      "forms": []
+    },
+    "simple": {
+      "pt": "simples",
+      "forms": []
+    },
+    "login": {
+      "pt": "entrada com senha",
+      "forms": []
+    },
+    "sniffer": {
+      "pt": "farejador (programa que espia dados)",
+      "forms": []
+    },
+    "remote": {
+      "pt": "remoto; à distância",
+      "forms": []
+    },
+    "trojan": {
+      "pt": "vírus que parece um programa útil",
+      "forms": [],
+      "highlight": true
+    },
+    "installed": {
+      "pt": "instalado",
+      "forms": []
+    },
+    "harvest": {
+      "pt": "coletar",
+      "forms": [],
+      "highlight": true
+    },
+    "session": {
+      "pt": "sessão",
+      "forms": []
+    },
+    "display": {
+      "pt": "mostrar",
+      "forms": []
+    },
+    "dialog": {
+      "pt": "janela de diálogo",
+      "forms": []
+    },
+    "victim": {
+      "pt": "vítima",
+      "forms": []
+    },
+    "approve": {
+      "pt": "aprovar",
+      "forms": []
+    },
+    "operation": {
+      "pt": "operação",
+      "forms": []
+    },
+    "campaign": {
+      "pt": "campanha",
+      "forms": []
+    },
+    "rotating": {
+      "pt": "que muda sempre",
+      "forms": []
+    },
+    "command": {
+      "pt": "comando",
+      "forms": []
+    },
+    "domains": {
+      "pt": "domínios (endereços de sites)",
+      "forms": []
+    },
+    "blog": {
+      "pt": "blog",
+      "forms": []
+    },
+    "post": {
+      "pt": "publicação",
+      "forms": []
+    },
+    "approach": {
+      "pt": "abordagem; abordar",
+      "forms": []
+    },
+    "targets": {
+      "pt": "alvos",
+      "forms": []
+    },
+    "pretending": {
+      "pt": "fingindo",
+      "forms": []
+    },
+    "staff": {
+      "pt": "funcionários",
+      "forms": []
+    },
+    "sometimes": {
+      "pt": "às vezes",
+      "forms": []
+    },
+    "threaten": {
+      "pt": "ameaçar",
+      "forms": []
+    },
+    "hours": {
+      "pt": "horas",
+      "forms": []
+    },
+    "link": {
+      "pt": "vincular; ligação",
+      "forms": []
+    },
+    "comments": {
+      "pt": "comentários",
+      "forms": []
+    },
+    "targeting": {
+      "pt": "escolha de alvos",
+      "forms": []
+    },
+    "suggest": {
+      "pt": "sugerir",
+      "forms": []
+    },
+    "speaking": {
+      "pt": "que fala",
+      "forms": []
+    },
+    "actor": {
+      "pt": "agente (pessoa ou grupo que ataca)",
+      "forms": []
+    },
+    "focused": {
+      "pt": "focado",
+      "forms": []
+    }
+  }
+}

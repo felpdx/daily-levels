@@ -1,0 +1,418 @@
+{
+  "id": "2026-12-17-cisco-asa-ftd-vpn-flaw",
+  "date": "2026-12-17",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "publishedAt": "2026-12-16T18:49:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Hackers use a serious Cisco firewall flaw",
+      "text": "Cisco found a serious problem in some of its firewalls. Hackers are already using it. An attacker can run code on a device without a password. Cisco learned about the attacks in November. A fix came out in September. Companies should check their firewalls and update them. An update does not remove a hacker who is already inside."
+    },
+    "2": {
+      "title": "Cisco warns about a firewall flaw that hackers already use",
+      "text": "Cisco has warned about a very serious flaw in its Secure Firewall software, known as ASA and FTD. The flaw has a score of 10.0 out of 10. It is in the VPN web server, so it matters when remote-access VPN is turned on. An attacker with no login could run code as root or crash the device.\n\nCisco says it learned about the attacks in November. The fix came out on September 16, but it was part of a group of updates, so the flaw did not get its own public alert until this week. The company has not said who is attacking or how many organizations were hit.\n\nCisco also announced four other VPN flaws. There is no workaround for any of the five, so devices must be updated. Updating closes the hole, but it does not remove an intruder who already got in."
+    },
+    "3": {
+      "title": "Cisco discloses a top-severity firewall flaw already used in attacks",
+      "text": "Cisco has disclosed a critical flaw in its Secure Firewall ASA and FTD software that attackers are already exploiting. The bug, rated 10.0 on the CVSS scale, sits in the VPN web server, which runs when remote-access VPN is enabled. A remote attacker with no login could run code as root or crash the device.\n\nCisco says it became aware of the attacks in November. The fix has existed since September 16, when it shipped in a scheduled hardening release. Under the company's disclosure model, such releases group bugs together, so this flaw received its own CVE and public advisory only this week. Cisco has not said who is behind the attacks, how many organizations were affected or what the attackers achieved. The U.S. cyber agency CISA added the flaw to its catalog of exploited vulnerabilities and gave federal agencies until Saturday to apply the fixes.\n\nCisco also disclosed four other flaws in the SSL VPN login. The most serious, rated 7.4, could let an attacker connect without authentication. Cisco says it knows of no malicious use of those four. There is no workaround for any of the five flaws. Updating removes the flaw, not an intruder who already used it, so an exposed firewall needs a review as well as an update."
+    }
+  },
+  "glossary": {
+    "access": {
+      "pt": "acesso",
+      "forms": []
+    },
+    "achieved": {
+      "pt": "conseguiu",
+      "forms": []
+    },
+    "added": {
+      "pt": "adicionou",
+      "forms": []
+    },
+    "advisory": {
+      "pt": "alerta oficial",
+      "forms": []
+    },
+    "affected": {
+      "pt": "afetado",
+      "forms": [
+        "affecting"
+      ]
+    },
+    "agency": {
+      "pt": "agência",
+      "forms": [
+        "agencies"
+      ]
+    },
+    "alert": {
+      "pt": "alerta",
+      "forms": []
+    },
+    "announced": {
+      "pt": "anunciou",
+      "forms": []
+    },
+    "apply": {
+      "pt": "aplicar",
+      "forms": []
+    },
+    "asa": {
+      "pt": "ASA, software de firewall da Cisco",
+      "forms": []
+    },
+    "attack": {
+      "pt": "ataque; atacar",
+      "forms": [
+        "attacks",
+        "attacking"
+      ]
+    },
+    "attacker": {
+      "pt": "atacante",
+      "forms": [
+        "attackers"
+      ]
+    },
+    "authentication": {
+      "pt": "autenticação",
+      "forms": []
+    },
+    "aware": {
+      "pt": "ciente",
+      "forms": []
+    },
+    "bug": {
+      "pt": "erro de programa",
+      "forms": [
+        "bugs"
+      ]
+    },
+    "catalog": {
+      "pt": "catálogo; lista",
+      "forms": []
+    },
+    "check": {
+      "pt": "verificar",
+      "forms": []
+    },
+    "cisa": {
+      "pt": "CISA, agência de segurança cibernética dos EUA",
+      "forms": []
+    },
+    "cisco": {
+      "pt": "Cisco, empresa de equipamentos de rede",
+      "forms": []
+    },
+    "code": {
+      "pt": "código",
+      "forms": []
+    },
+    "connect": {
+      "pt": "conectar",
+      "forms": []
+    },
+    "crash": {
+      "pt": "travar",
+      "forms": []
+    },
+    "critical": {
+      "pt": "crítico",
+      "forms": []
+    },
+    "cve": {
+      "pt": "CVE, código que identifica uma falha",
+      "forms": []
+    },
+    "cvss": {
+      "pt": "CVSS, nota de gravidade de falhas",
+      "forms": []
+    },
+    "cyber": {
+      "pt": "cibernético",
+      "forms": []
+    },
+    "device": {
+      "pt": "aparelho; dispositivo",
+      "forms": [
+        "devices",
+        "device's"
+      ]
+    },
+    "disclosed": {
+      "pt": "divulgou",
+      "forms": [
+        "discloses"
+      ]
+    },
+    "disclosure": {
+      "pt": "divulgação",
+      "forms": [],
+      "highlight": true
+    },
+    "enabled": {
+      "pt": "ativado",
+      "forms": []
+    },
+    "existed": {
+      "pt": "existia",
+      "forms": []
+    },
+    "exploit": {
+      "pt": "explorar uma falha",
+      "forms": [
+        "exploited",
+        "exploiting",
+        "exploitation"
+      ],
+      "highlight": true
+    },
+    "exposed": {
+      "pt": "exposto",
+      "forms": []
+    },
+    "federal": {
+      "pt": "federal",
+      "forms": []
+    },
+    "firewall": {
+      "pt": "firewall (barreira de segurança de rede)",
+      "forms": [
+        "firewalls"
+      ],
+      "highlight": true
+    },
+    "five": {
+      "pt": "cinco",
+      "forms": []
+    },
+    "fix": {
+      "pt": "correção; corrigir",
+      "forms": [
+        "fixes"
+      ]
+    },
+    "flaw": {
+      "pt": "falha",
+      "forms": [
+        "flaws"
+      ],
+      "highlight": true
+    },
+    "four": {
+      "pt": "quatro",
+      "forms": []
+    },
+    "ftd": {
+      "pt": "FTD, software de firewall da Cisco",
+      "forms": []
+    },
+    "hacker": {
+      "pt": "hacker",
+      "forms": [
+        "hackers"
+      ]
+    },
+    "hardening": {
+      "pt": "reforço de segurança",
+      "forms": [],
+      "highlight": true
+    },
+    "hit": {
+      "pt": "atingido; atingiu",
+      "forms": []
+    },
+    "hole": {
+      "pt": "buraco; brecha",
+      "forms": []
+    },
+    "inside": {
+      "pt": "dentro",
+      "forms": []
+    },
+    "intruder": {
+      "pt": "invasor",
+      "forms": [],
+      "highlight": true
+    },
+    "learned": {
+      "pt": "soube",
+      "forms": []
+    },
+    "let": {
+      "pt": "deixar",
+      "forms": [
+        "lets"
+      ]
+    },
+    "login": {
+      "pt": "senha de acesso; entrada no sistema",
+      "forms": []
+    },
+    "malicious": {
+      "pt": "malicioso",
+      "forms": []
+    },
+    "matters": {
+      "pt": "importa",
+      "forms": []
+    },
+    "model": {
+      "pt": "modelo",
+      "forms": []
+    },
+    "november": {
+      "pt": "novembro",
+      "forms": []
+    },
+    "organizations": {
+      "pt": "organizações",
+      "forms": []
+    },
+    "password": {
+      "pt": "senha",
+      "forms": [
+        "passwords"
+      ]
+    },
+    "public": {
+      "pt": "público",
+      "forms": []
+    },
+    "rated": {
+      "pt": "avaliado com nota",
+      "forms": []
+    },
+    "received": {
+      "pt": "recebeu",
+      "forms": []
+    },
+    "release": {
+      "pt": "lançamento; lançar",
+      "forms": [
+        "released",
+        "releases"
+      ]
+    },
+    "remote": {
+      "pt": "remoto",
+      "forms": []
+    },
+    "remove": {
+      "pt": "remover",
+      "forms": [
+        "removes"
+      ]
+    },
+    "review": {
+      "pt": "revisão",
+      "forms": []
+    },
+    "root": {
+      "pt": "acesso total ao sistema (root)",
+      "forms": []
+    },
+    "s": {
+      "pt": "s (de U.S. ou de 's)",
+      "forms": []
+    },
+    "saturday": {
+      "pt": "sábado",
+      "forms": []
+    },
+    "scale": {
+      "pt": "escala",
+      "forms": []
+    },
+    "scheduled": {
+      "pt": "programado",
+      "forms": []
+    },
+    "score": {
+      "pt": "nota",
+      "forms": []
+    },
+    "secure": {
+      "pt": "seguro",
+      "forms": []
+    },
+    "september": {
+      "pt": "setembro",
+      "forms": []
+    },
+    "serious": {
+      "pt": "grave",
+      "forms": []
+    },
+    "server": {
+      "pt": "servidor",
+      "forms": []
+    },
+    "severity": {
+      "pt": "gravidade",
+      "forms": []
+    },
+    "shipped": {
+      "pt": "foi lançado",
+      "forms": []
+    },
+    "sits": {
+      "pt": "fica",
+      "forms": []
+    },
+    "software": {
+      "pt": "programa de computador",
+      "forms": []
+    },
+    "ssl": {
+      "pt": "SSL, tipo de conexão segura",
+      "forms": []
+    },
+    "top": {
+      "pt": "máximo; de topo",
+      "forms": []
+    },
+    "u": {
+      "pt": "U (de U.S., Estados Unidos)",
+      "forms": []
+    },
+    "update": {
+      "pt": "atualizar; atualização",
+      "forms": [
+        "updated",
+        "updates",
+        "updating"
+      ]
+    },
+    "vpn": {
+      "pt": "VPN, rede privada virtual",
+      "forms": []
+    },
+    "vulnerability": {
+      "pt": "falha de segurança",
+      "forms": [
+        "vulnerabilities"
+      ]
+    },
+    "warned": {
+      "pt": "avisou",
+      "forms": [
+        "warns"
+      ]
+    },
+    "web": {
+      "pt": "web",
+      "forms": []
+    },
+    "workaround": {
+      "pt": "solução alternativa",
+      "forms": [],
+      "highlight": true
+    }
+  }
+}

@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "2026-12-17-cisco-asa-ftd-vpn-flaw",
+      "date": "2026-12-17",
+      "topic": "hacking",
+      "title": "Hackers use a serious Cisco firewall flaw",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-17-fortiweb-backdoor-admin-accounts",
+      "date": "2026-12-17",
+      "topic": "hacking",
+      "title": "Hackers attack a Fortinet web firewall",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-17-brazil-india-trade-report",
+      "date": "2026-12-17",
+      "topic": "bolsa",
+      "title": "Brazil and India trade more",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-17-nigeria-nationwide-blackout",
+      "date": "2026-12-17",
+      "topic": "mundo",
+      "title": "Nigeria loses power across the country",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-16-firefox-addons-banco-do-brasil",
       "date": "2026-12-16",
       "topic": "hacking",

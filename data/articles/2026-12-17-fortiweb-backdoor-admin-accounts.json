@@ -1,0 +1,430 @@
+{
+  "id": "2026-12-17-fortiweb-backdoor-admin-accounts",
+  "date": "2026-12-17",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "publishedAt": "2026-12-17T05:16:22Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Hackers attack a Fortinet web firewall",
+      "text": "Hackers are using a new flaw in Fortinet FortiWeb. The flaw lets them skip the login and act as an admin. They create secret admin accounts on the device. A company called Lava Security saw the first attacks on December 15. Fortinet released a fix last week. A fix does not remove the secret accounts. Users should also check their devices."
+    },
+    "2": {
+      "title": "Hackers use a FortiWeb flaw to create secret admin accounts",
+      "text": "Hackers are attacking a serious flaw in Fortinet FortiWeb, a web application firewall. The flaw has a score of 9.8 out of 10. It lets an attacker with no login bypass authentication and send requests as an administrator.\n\nFortinet released patches last week. Lava Security says it saw the first attacks on December 15, when attackers created secret admin accounts. A day later, one intruder used such an account. In less than two hours, it stole the device's settings, found saved passwords and logged in to an internal application.\n\nThe U.S. agency CISA added the flaw to its list of exploited bugs. Federal agencies must apply the fix by December 19. Updating closes the flaw but does not remove accounts that were already added, so users should check their devices and take the management page off the internet."
+    },
+    "3": {
+      "title": "Hackers exploit a critical FortiWeb flaw to plant backdoor admin accounts",
+      "text": "A critical flaw in Fortinet FortiWeb is now being exploited in the wild. The bug, rated 9.8 on the CVSS scale, is a path traversal problem in the GUI. It lets a remote attacker with no login bypass authentication and run requests as an administrator.\n\nFortinet released patches last week. According to Lava Security, its honeypots detected the first signs of exploitation on December 15, with unknown attackers creating backdoor administrator accounts. A day later, an intruder logged in with one of those accounts. In under two hours, it stole the device's configuration, recovered the stored passwords and signed in to an internal application behind the firewall. The researchers also saw more than 120 password guesses against a second internal server, whose console is used to deploy applications.\n\nThe U.S. agency CISA added the flaw to its catalog of known exploited vulnerabilities and told federal agencies to apply the fix by December 19. Updating closes the vulnerability but does not remove backdoor accounts already planted, so administrators are advised to take the management interface off the internet and rotate secrets if they find signs of compromise."
+    }
+  },
+  "glossary": {
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "account": {
+      "pt": "conta",
+      "forms": [
+        "accounts"
+      ]
+    },
+    "act": {
+      "pt": "agir",
+      "forms": []
+    },
+    "added": {
+      "pt": "adicionou",
+      "forms": []
+    },
+    "admin": {
+      "pt": "administrador (admin)",
+      "forms": []
+    },
+    "administrator": {
+      "pt": "administrador",
+      "forms": [
+        "administrators"
+      ]
+    },
+    "advised": {
+      "pt": "aconselhados",
+      "forms": []
+    },
+    "agency": {
+      "pt": "agência",
+      "forms": [
+        "agencies"
+      ]
+    },
+    "application": {
+      "pt": "aplicativo; sistema",
+      "forms": [
+        "applications"
+      ]
+    },
+    "apply": {
+      "pt": "aplicar",
+      "forms": []
+    },
+    "attack": {
+      "pt": "ataque; atacar",
+      "forms": [
+        "attacks",
+        "attacking"
+      ]
+    },
+    "attacker": {
+      "pt": "atacante",
+      "forms": [
+        "attackers"
+      ]
+    },
+    "authentication": {
+      "pt": "autenticação",
+      "forms": [],
+      "highlight": true
+    },
+    "backdoor": {
+      "pt": "porta dos fundos (acesso secreto)",
+      "forms": [],
+      "highlight": true
+    },
+    "bug": {
+      "pt": "erro de programa",
+      "forms": [
+        "bugs"
+      ]
+    },
+    "bypass": {
+      "pt": "contornar",
+      "forms": [],
+      "highlight": true
+    },
+    "catalog": {
+      "pt": "catálogo; lista",
+      "forms": []
+    },
+    "check": {
+      "pt": "verificar",
+      "forms": []
+    },
+    "cisa": {
+      "pt": "CISA, agência de segurança cibernética dos EUA",
+      "forms": []
+    },
+    "compromise": {
+      "pt": "invasão; comprometimento",
+      "forms": []
+    },
+    "configuration": {
+      "pt": "configuração",
+      "forms": []
+    },
+    "console": {
+      "pt": "painel de controle",
+      "forms": []
+    },
+    "create": {
+      "pt": "criar",
+      "forms": [
+        "created",
+        "creating"
+      ]
+    },
+    "critical": {
+      "pt": "crítico",
+      "forms": []
+    },
+    "cvss": {
+      "pt": "CVSS, nota de gravidade de falhas",
+      "forms": []
+    },
+    "december": {
+      "pt": "dezembro",
+      "forms": []
+    },
+    "deploy": {
+      "pt": "instalar e colocar para funcionar",
+      "forms": []
+    },
+    "detected": {
+      "pt": "detectou",
+      "forms": []
+    },
+    "device": {
+      "pt": "aparelho; dispositivo",
+      "forms": [
+        "devices",
+        "device's"
+      ]
+    },
+    "exploit": {
+      "pt": "explorar uma falha",
+      "forms": [
+        "exploited",
+        "exploiting",
+        "exploitation"
+      ],
+      "highlight": true
+    },
+    "federal": {
+      "pt": "federal",
+      "forms": []
+    },
+    "firewall": {
+      "pt": "firewall (barreira de segurança de rede)",
+      "forms": [
+        "firewalls"
+      ]
+    },
+    "fix": {
+      "pt": "correção; corrigir",
+      "forms": [
+        "fixes"
+      ]
+    },
+    "flaw": {
+      "pt": "falha",
+      "forms": [
+        "flaws"
+      ],
+      "highlight": true
+    },
+    "fortinet": {
+      "pt": "Fortinet, empresa de segurança digital",
+      "forms": []
+    },
+    "fortiweb": {
+      "pt": "FortiWeb, firewall para sites da Fortinet",
+      "forms": []
+    },
+    "guesses": {
+      "pt": "tentativas de adivinhar",
+      "forms": []
+    },
+    "gui": {
+      "pt": "GUI, tela de controle do programa",
+      "forms": []
+    },
+    "hacker": {
+      "pt": "hacker",
+      "forms": [
+        "hackers"
+      ]
+    },
+    "honeypots": {
+      "pt": "iscas para atrair hackers",
+      "forms": [],
+      "highlight": true
+    },
+    "hours": {
+      "pt": "horas",
+      "forms": []
+    },
+    "interface": {
+      "pt": "interface",
+      "forms": []
+    },
+    "internal": {
+      "pt": "interno",
+      "forms": []
+    },
+    "internet": {
+      "pt": "internet",
+      "forms": []
+    },
+    "intruder": {
+      "pt": "invasor",
+      "forms": [],
+      "highlight": true
+    },
+    "lava": {
+      "pt": "Lava (Security), empresa de segurança digital",
+      "forms": []
+    },
+    "let": {
+      "pt": "deixar",
+      "forms": [
+        "lets"
+      ]
+    },
+    "list": {
+      "pt": "lista",
+      "forms": []
+    },
+    "logged": {
+      "pt": "entrou (no sistema)",
+      "forms": []
+    },
+    "login": {
+      "pt": "senha de acesso; entrada no sistema",
+      "forms": []
+    },
+    "management": {
+      "pt": "gerenciamento",
+      "forms": []
+    },
+    "page": {
+      "pt": "página",
+      "forms": []
+    },
+    "password": {
+      "pt": "senha",
+      "forms": [
+        "passwords"
+      ]
+    },
+    "patches": {
+      "pt": "correções de segurança",
+      "forms": []
+    },
+    "path": {
+      "pt": "caminho",
+      "forms": []
+    },
+    "plant": {
+      "pt": "plantar (instalar em segredo)",
+      "forms": [
+        "planted"
+      ]
+    },
+    "rated": {
+      "pt": "avaliado com nota",
+      "forms": []
+    },
+    "recovered": {
+      "pt": "recuperou",
+      "forms": []
+    },
+    "release": {
+      "pt": "lançamento; lançar",
+      "forms": [
+        "released",
+        "releases"
+      ]
+    },
+    "remote": {
+      "pt": "remoto",
+      "forms": []
+    },
+    "remove": {
+      "pt": "remover",
+      "forms": [
+        "removes"
+      ]
+    },
+    "requests": {
+      "pt": "pedidos",
+      "forms": []
+    },
+    "researchers": {
+      "pt": "pesquisadores",
+      "forms": []
+    },
+    "rotate": {
+      "pt": "trocar",
+      "forms": [],
+      "highlight": true
+    },
+    "s": {
+      "pt": "s (de U.S. ou de 's)",
+      "forms": []
+    },
+    "saved": {
+      "pt": "salvas",
+      "forms": []
+    },
+    "scale": {
+      "pt": "escala",
+      "forms": []
+    },
+    "score": {
+      "pt": "nota",
+      "forms": []
+    },
+    "secret": {
+      "pt": "secreto",
+      "forms": [
+        "secrets"
+      ]
+    },
+    "security": {
+      "pt": "segurança",
+      "forms": []
+    },
+    "serious": {
+      "pt": "grave",
+      "forms": []
+    },
+    "server": {
+      "pt": "servidor",
+      "forms": []
+    },
+    "settings": {
+      "pt": "configurações",
+      "forms": []
+    },
+    "signed": {
+      "pt": "entrou (no sistema)",
+      "forms": []
+    },
+    "signs": {
+      "pt": "sinais",
+      "forms": []
+    },
+    "skip": {
+      "pt": "pular",
+      "forms": []
+    },
+    "stole": {
+      "pt": "roubou",
+      "forms": []
+    },
+    "stored": {
+      "pt": "guardadas",
+      "forms": []
+    },
+    "traversal": {
+      "pt": "travessia de pastas",
+      "forms": []
+    },
+    "u": {
+      "pt": "U (de U.S., Estados Unidos)",
+      "forms": []
+    },
+    "unknown": {
+      "pt": "desconhecidos",
+      "forms": []
+    },
+    "update": {
+      "pt": "atualizar; atualização",
+      "forms": [
+        "updated",
+        "updates",
+        "updating"
+      ]
+    },
+    "users": {
+      "pt": "usuários",
+      "forms": []
+    },
+    "vulnerability": {
+      "pt": "falha de segurança",
+      "forms": [
+        "vulnerabilities"
+      ]
+    },
+    "web": {
+      "pt": "web",
+      "forms": []
+    },
+    "wild": {
+      "pt": "solto; (in the wild: em uso real)",
+      "forms": []
+    }
+  }
+}

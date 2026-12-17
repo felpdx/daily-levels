@@ -1,0 +1,381 @@
+{
+  "id": "2026-12-17-nigeria-nationwide-blackout",
+  "date": "2026-12-17",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-17T08:13:32Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Nigeria loses power across the country",
+      "text": "Nigeria had a blackout in the whole country on Wednesday. The power grid collapsed. Four power lines stopped at the same time. The blackout affected more than 240 million people. The grid operator says it is working to bring the power back. Many people in Nigeria already use fuel generators because power often fails."
+    },
+    "2": {
+      "title": "Nigeria has a nationwide blackout after its power grid collapses",
+      "text": "Nigeria was hit by a nationwide blackout on Wednesday after its national power grid collapsed. The grid operator, NISO, says it began at 13:05 local time, when four transmission lines stopped at the same time. More than 838MW of electricity was lost, and the problem affected the whole population of more than 240 million people. NISO says it is working to restore power.\n\nThis is not the first time. The grid had two major collapses within four days in January 2026. Many homes and businesses use petrol or diesel generators, which cost a lot.\n\nChinazo Okafor, who sells yoghurt in Enugu, says fuel is very expensive and she cannot pass all the cost on to customers. Health workers say many clinics do not have constant electricity."
+    },
+    "3": {
+      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "text": "Nigeria has been hit by a nationwide blackout after its national electricity grid collapsed, the Nigerian Independent System Operator (NISO) says. The outage began at 13:05 local time on Wednesday, when four transmission lines tripped simultaneously. More than 838MW of generation was cut from the grid, affecting the entire population of over 240 million people. NISO said it was working to restore power and stabilise the system.\n\nThe country has long struggled with unreliable supply. According to the electricity regulator, the grid suffered two major collapses within four days in January 2026. Experts link the problem to ageing infrastructure, poor maintenance, gas supply limits and funding challenges. The regulator's data shows the country produced an average of just 4,223MW in 2024, far below its installed capacity of 13,625MW.\n\nThe cost falls on ordinary people. Chinazo Okafor, who runs a yoghurt business in Enugu, said fuel is very expensive and she cannot pass the extra cost to customers without losing them. A health worker in Abuja said most primary health centres lack constant electricity, and larger hospitals depend on powerful generators, which makes care more expensive for patients."
+    }
+  },
+  "glossary": {
+    "abuja": {
+      "pt": "Abuja, capital da Nigéria",
+      "forms": []
+    },
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "across": {
+      "pt": "por todo",
+      "forms": []
+    },
+    "affected": {
+      "pt": "afetado",
+      "forms": [
+        "affecting"
+      ]
+    },
+    "ageing": {
+      "pt": "envelhecido",
+      "forms": []
+    },
+    "average": {
+      "pt": "média",
+      "forms": []
+    },
+    "below": {
+      "pt": "abaixo",
+      "forms": []
+    },
+    "blackout": {
+      "pt": "apagão",
+      "forms": [],
+      "highlight": true
+    },
+    "bring": {
+      "pt": "trazer",
+      "forms": []
+    },
+    "businesses": {
+      "pt": "empresas",
+      "forms": []
+    },
+    "capacity": {
+      "pt": "capacidade",
+      "forms": []
+    },
+    "care": {
+      "pt": "cuidado de saúde",
+      "forms": []
+    },
+    "centres": {
+      "pt": "centros",
+      "forms": []
+    },
+    "challenges": {
+      "pt": "desafios",
+      "forms": []
+    },
+    "chinazo": {
+      "pt": "Chinazo (Okafor), empresária nigeriana",
+      "forms": []
+    },
+    "clinics": {
+      "pt": "clínicas",
+      "forms": []
+    },
+    "collapse": {
+      "pt": "colapso; entrar em colapso",
+      "forms": [
+        "collapsed",
+        "collapses"
+      ],
+      "highlight": true
+    },
+    "constant": {
+      "pt": "constante",
+      "forms": []
+    },
+    "cost": {
+      "pt": "custo",
+      "forms": []
+    },
+    "customers": {
+      "pt": "clientes",
+      "forms": []
+    },
+    "cut": {
+      "pt": "cortado",
+      "forms": []
+    },
+    "data": {
+      "pt": "dados",
+      "forms": []
+    },
+    "depend": {
+      "pt": "depender",
+      "forms": []
+    },
+    "diesel": {
+      "pt": "diesel",
+      "forms": []
+    },
+    "electricity": {
+      "pt": "eletricidade",
+      "forms": []
+    },
+    "entire": {
+      "pt": "inteiro",
+      "forms": []
+    },
+    "enugu": {
+      "pt": "Enugu, cidade da Nigéria",
+      "forms": []
+    },
+    "expensive": {
+      "pt": "caro",
+      "forms": []
+    },
+    "experts": {
+      "pt": "especialistas",
+      "forms": []
+    },
+    "extra": {
+      "pt": "extra",
+      "forms": []
+    },
+    "fails": {
+      "pt": "falha",
+      "forms": []
+    },
+    "four": {
+      "pt": "quatro",
+      "forms": []
+    },
+    "fuel": {
+      "pt": "combustível",
+      "forms": []
+    },
+    "funding": {
+      "pt": "financiamento",
+      "forms": []
+    },
+    "gas": {
+      "pt": "gás",
+      "forms": []
+    },
+    "generation": {
+      "pt": "geração de energia",
+      "forms": []
+    },
+    "generators": {
+      "pt": "geradores",
+      "forms": [],
+      "highlight": true
+    },
+    "grid": {
+      "pt": "rede elétrica",
+      "forms": [],
+      "highlight": true
+    },
+    "health": {
+      "pt": "saúde",
+      "forms": []
+    },
+    "hit": {
+      "pt": "atingido; atingiu",
+      "forms": []
+    },
+    "homes": {
+      "pt": "casas",
+      "forms": []
+    },
+    "hospitals": {
+      "pt": "hospitais",
+      "forms": []
+    },
+    "independent": {
+      "pt": "independente",
+      "forms": []
+    },
+    "infrastructure": {
+      "pt": "infraestrutura",
+      "forms": [],
+      "highlight": true
+    },
+    "installed": {
+      "pt": "instalada",
+      "forms": []
+    },
+    "january": {
+      "pt": "janeiro",
+      "forms": []
+    },
+    "lack": {
+      "pt": "falta",
+      "forms": []
+    },
+    "limits": {
+      "pt": "limites",
+      "forms": []
+    },
+    "lines": {
+      "pt": "linhas",
+      "forms": []
+    },
+    "link": {
+      "pt": "ligar; relacionar",
+      "forms": []
+    },
+    "local": {
+      "pt": "local",
+      "forms": []
+    },
+    "maintenance": {
+      "pt": "manutenção",
+      "forms": []
+    },
+    "major": {
+      "pt": "grande",
+      "forms": []
+    },
+    "national": {
+      "pt": "nacional",
+      "forms": []
+    },
+    "nationwide": {
+      "pt": "no país todo",
+      "forms": []
+    },
+    "nigeria": {
+      "pt": "Nigéria, país da África",
+      "forms": []
+    },
+    "nigerian": {
+      "pt": "nigeriano",
+      "forms": []
+    },
+    "niso": {
+      "pt": "NISO, operador da rede elétrica da Nigéria",
+      "forms": []
+    },
+    "okafor": {
+      "pt": "Okafor, empresária nigeriana",
+      "forms": []
+    },
+    "operator": {
+      "pt": "operador",
+      "forms": []
+    },
+    "ordinary": {
+      "pt": "comum",
+      "forms": []
+    },
+    "outage": {
+      "pt": "queda de energia",
+      "forms": [],
+      "highlight": true
+    },
+    "pass": {
+      "pt": "repassar",
+      "forms": []
+    },
+    "patients": {
+      "pt": "pacientes",
+      "forms": []
+    },
+    "petrol": {
+      "pt": "gasolina",
+      "forms": []
+    },
+    "poor": {
+      "pt": "ruim",
+      "forms": []
+    },
+    "population": {
+      "pt": "população",
+      "forms": []
+    },
+    "power": {
+      "pt": "energia elétrica",
+      "forms": []
+    },
+    "powerful": {
+      "pt": "potentes",
+      "forms": []
+    },
+    "primary": {
+      "pt": "básico; primário",
+      "forms": []
+    },
+    "produced": {
+      "pt": "produziu",
+      "forms": []
+    },
+    "regulator": {
+      "pt": "órgão regulador",
+      "forms": [
+        "regulator's"
+      ]
+    },
+    "restore": {
+      "pt": "restabelecer",
+      "forms": [],
+      "highlight": true
+    },
+    "simultaneously": {
+      "pt": "ao mesmo tempo",
+      "forms": []
+    },
+    "stabilise": {
+      "pt": "estabilizar",
+      "forms": []
+    },
+    "struggled": {
+      "pt": "teve dificuldade",
+      "forms": []
+    },
+    "suffered": {
+      "pt": "sofreu",
+      "forms": []
+    },
+    "supply": {
+      "pt": "fornecimento",
+      "forms": []
+    },
+    "system": {
+      "pt": "sistema",
+      "forms": []
+    },
+    "transmission": {
+      "pt": "transmissão",
+      "forms": []
+    },
+    "tripped": {
+      "pt": "desarmaram",
+      "forms": []
+    },
+    "unreliable": {
+      "pt": "pouco confiável",
+      "forms": [],
+      "highlight": true
+    },
+    "wednesday": {
+      "pt": "quarta-feira",
+      "forms": []
+    },
+    "whole": {
+      "pt": "inteiro",
+      "forms": []
+    },
+    "yoghurt": {
+      "pt": "iogurte",
+      "forms": []
+    }
+  }
+}

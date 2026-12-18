@@ -1,0 +1,289 @@
+{
+  "id": "2026-12-18-uruguay-brazil-canada-trade",
+  "date": "2026-12-18",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-17T22:32:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Uruguay likes the Brazil and Canada trade talks",
+      "text": "Brazil and Canada want to talk about a free trade deal. They will do it outside Mercosur. Uruguay says this is good. Uruguay wants a more flexible bloc. Its foreign minister is Mario Lubetkin. He says Mercosur should still be the main path for trade talks. But he says each country should also be free to move on its own."
+    },
+    "2": {
+      "title": "Uruguay welcomes Brazil and Canada trade talks outside Mercosur",
+      "text": "Uruguay's government has welcomed talks on a free trade deal between Brazil and Canada outside Mercosur. In Montevideo, many see this as a step toward a more flexible bloc, something Uruguay has wanted for a long time.\n\nPresident Lula raised the idea at the Mercosur summit in early December. This week, at the G20 summit in Florida, he announced a new cooperation plan with Canada and Mexico. Foreign Minister Mario Lubetkin says Mercosur should remain the main channel for trade talks, but each member should have room to act alone when the group cannot agree. He also mentioned that Uruguay wants to join the CPTPP trade agreement."
+    },
+    "3": {
+      "title": "Uruguay welcomes Brazil-Canada trade talks outside Mercosur",
+      "text": "Uruguay's government has welcomed negotiations on a free trade agreement between Brazil and Canada outside Mercosur. In Montevideo, the move is seen as a step toward a more flexible bloc, something Uruguay has long demanded.\n\nBrazilian President Lula raised the possibility of negotiating with Canada outside the bloc at the Mercosur summit in early December. This week, at the G20 summit in Florida, he announced a new cooperation framework with Canada and Mexico to expand trade and investment.\n\nForeign Minister Mario Lubetkin told a local radio station that Mercosur should remain the main channel for trade talks, but with room for each member to move forward on its own. He cited Uruguay's bid to join the CPTPP and said the aim is to strengthen Mercosur, not leave it.\n\nUruguay's President Orsi will travel to the Brazilian capital on January 5 for Lula's inauguration, then to Panama, and to Japan in March."
+    }
+  },
+  "glossary": {
+    "act": {
+      "pt": "agir",
+      "forms": []
+    },
+    "agree": {
+      "pt": "concordar",
+      "forms": []
+    },
+    "agreement": {
+      "pt": "acordo",
+      "forms": [],
+      "highlight": true
+    },
+    "aim": {
+      "pt": "objetivo",
+      "forms": []
+    },
+    "alone": {
+      "pt": "sozinho",
+      "forms": []
+    },
+    "announced": {
+      "pt": "anunciou",
+      "forms": []
+    },
+    "bid": {
+      "pt": "tentativa; candidatura",
+      "forms": []
+    },
+    "bloc": {
+      "pt": "bloco (de países)",
+      "forms": [],
+      "highlight": true
+    },
+    "brazil": {
+      "pt": "Brasil",
+      "forms": []
+    },
+    "brazilian": {
+      "pt": "brasileiro",
+      "forms": []
+    },
+    "canada": {
+      "pt": "Canadá",
+      "forms": []
+    },
+    "capital": {
+      "pt": "capital",
+      "forms": []
+    },
+    "channel": {
+      "pt": "canal; caminho",
+      "forms": []
+    },
+    "cited": {
+      "pt": "citou",
+      "forms": []
+    },
+    "cooperation": {
+      "pt": "cooperação",
+      "forms": []
+    },
+    "cptpp": {
+      "pt": "CPTPP, grande acordo comercial entre países do Pacífico",
+      "forms": []
+    },
+    "deal": {
+      "pt": "acordo",
+      "forms": []
+    },
+    "december": {
+      "pt": "dezembro",
+      "forms": []
+    },
+    "demanded": {
+      "pt": "exigiu; pediu",
+      "forms": []
+    },
+    "expand": {
+      "pt": "ampliar",
+      "forms": []
+    },
+    "flexible": {
+      "pt": "flexível",
+      "forms": [],
+      "highlight": true
+    },
+    "florida": {
+      "pt": "Flórida, estado dos EUA",
+      "forms": []
+    },
+    "foreign": {
+      "pt": "estrangeiro; das relações exteriores",
+      "forms": []
+    },
+    "forward": {
+      "pt": "para a frente",
+      "forms": []
+    },
+    "framework": {
+      "pt": "estrutura; plano",
+      "forms": [],
+      "highlight": true
+    },
+    "free": {
+      "pt": "livre",
+      "forms": []
+    },
+    "idea": {
+      "pt": "ideia",
+      "forms": []
+    },
+    "inauguration": {
+      "pt": "posse (de presidente)",
+      "forms": []
+    },
+    "investment": {
+      "pt": "investimento",
+      "forms": []
+    },
+    "january": {
+      "pt": "janeiro",
+      "forms": []
+    },
+    "japan": {
+      "pt": "Japão",
+      "forms": []
+    },
+    "join": {
+      "pt": "entrar em",
+      "forms": []
+    },
+    "local": {
+      "pt": "local",
+      "forms": []
+    },
+    "lubetkin": {
+      "pt": "Lubetkin, Mario Lubetkin, ministro das Relações Exteriores do Uruguai",
+      "forms": []
+    },
+    "lula": {
+      "pt": "Lula, presidente do Brasil",
+      "forms": [
+        "lula's"
+      ]
+    },
+    "march": {
+      "pt": "março",
+      "forms": []
+    },
+    "mario": {
+      "pt": "Mario (Lubetkin), ministro do Uruguai",
+      "forms": []
+    },
+    "mentioned": {
+      "pt": "mencionou",
+      "forms": []
+    },
+    "mercosur": {
+      "pt": "Mercosul, bloco econômico sul-americano",
+      "forms": []
+    },
+    "mexico": {
+      "pt": "México",
+      "forms": []
+    },
+    "minister": {
+      "pt": "ministro",
+      "forms": []
+    },
+    "montevideo": {
+      "pt": "Montevidéu, capital do Uruguai",
+      "forms": []
+    },
+    "negotiating": {
+      "pt": "negociando",
+      "forms": [
+        "negotiations"
+      ],
+      "highlight": true
+    },
+    "orsi": {
+      "pt": "Orsi, presidente do Uruguai",
+      "forms": []
+    },
+    "outside": {
+      "pt": "fora de",
+      "forms": []
+    },
+    "panama": {
+      "pt": "Panamá",
+      "forms": []
+    },
+    "path": {
+      "pt": "caminho",
+      "forms": []
+    },
+    "possibility": {
+      "pt": "possibilidade",
+      "forms": []
+    },
+    "radio": {
+      "pt": "rádio",
+      "forms": []
+    },
+    "raised": {
+      "pt": "levantou (um assunto)",
+      "forms": []
+    },
+    "remain": {
+      "pt": "continuar sendo",
+      "forms": []
+    },
+    "s": {
+      "pt": "parte de 's (de posse)",
+      "forms": []
+    },
+    "something": {
+      "pt": "algo",
+      "forms": []
+    },
+    "station": {
+      "pt": "emissora",
+      "forms": []
+    },
+    "step": {
+      "pt": "passo",
+      "forms": []
+    },
+    "strengthen": {
+      "pt": "fortalecer",
+      "forms": []
+    },
+    "summit": {
+      "pt": "cúpula (reunião de líderes)",
+      "forms": [],
+      "highlight": true
+    },
+    "toward": {
+      "pt": "em direção a",
+      "forms": []
+    },
+    "trade": {
+      "pt": "comércio",
+      "forms": [],
+      "highlight": true
+    },
+    "travel": {
+      "pt": "viajar",
+      "forms": []
+    },
+    "uruguay": {
+      "pt": "Uruguai",
+      "forms": [
+        "uruguay's"
+      ]
+    },
+    "welcomed": {
+      "pt": "recebeu bem",
+      "forms": [
+        "welcomes"
+      ]
+    }
+  }
+}

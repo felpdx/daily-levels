@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "2026-12-18-1password-fake-recruiter",
+      "date": "2026-12-18",
+      "topic": "hacking",
+      "title": "A fake job test led to a 1Password data theft",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-18-servicenow-sandbox-escape",
+      "date": "2026-12-18",
+      "topic": "hacking",
+      "title": "A serious ServiceNow flaw is used in attacks",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-18-uruguay-brazil-canada-trade",
+      "date": "2026-12-18",
+      "topic": "bolsa",
+      "title": "Uruguay likes the Brazil and Canada trade talks",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-18-crimea-bridge-attack",
+      "date": "2026-12-18",
+      "topic": "mundo",
+      "title": "Ukraine hits the bridge to Crimea again",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-17-cisco-asa-ftd-vpn-flaw",
       "date": "2026-12-17",
       "topic": "hacking",

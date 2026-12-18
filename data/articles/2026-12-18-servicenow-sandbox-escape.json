@@ -1,0 +1,299 @@
+{
+  "id": "2026-12-18-servicenow-sandbox-escape",
+  "date": "2026-12-18",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "publishedAt": "2026-12-18T05:21:43Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A serious ServiceNow flaw is used in attacks",
+      "text": "ServiceNow found a serious flaw in its AI Platform. The flaw has a score of 9.3 out of 10. A user without a login could run code on the system. The company says there was limited use of the flaw in attacks. It told the affected customers directly. ServiceNow has already updated hosted systems. Customers who run the software themselves must install the update."
+    },
+    "2": {
+      "title": "ServiceNow fixes a critical flaw that was used in attacks",
+      "text": "ServiceNow has released updates for three security flaws in its AI Platform. One of them is critical. It is tracked as CVE-2026-138442 and has a score of 9.3. The flaw lets a user without a login bypass the limits of a script sandbox and run any code on an affected system.\n\nThe company says it saw limited use of the flaw in attacks before the fix, and it told the affected customers directly. It did not say when the attacks began or how many organizations were affected. ServiceNow updated the hosted systems and gave the update to its partners and to customers who run the software themselves."
+    },
+    "3": {
+      "title": "ServiceNow patches critical AI Platform flaw exploited in limited attacks",
+      "text": "ServiceNow has shipped updates to fix three security flaws in its AI Platform, including one rated critical. The critical flaw, tracked as CVE-2026-138442, has a score of 9.3. It is a sandbox escape that could let an unauthenticated user bypass script sandbox restrictions and run arbitrary code on an affected instance.\n\nAccording to the description of the flaw on CVE.org, ServiceNow detected limited exploitation before the fix and told the customers it identified as affected directly. The company did not disclose when the attacks began, how many organizations are affected, or whether the attempts succeeded.\n\nServiceNow has deployed an update to hosted instances and provided it to its partners and to self-hosted customers. Self-hosted customers are advised to apply the right update or move to a patched release as soon as possible. The other two flaws were fixed in the same versions, but the company gave no more details about them in this report."
+    }
+  },
+  "glossary": {
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "advised": {
+      "pt": "aconselhado",
+      "forms": []
+    },
+    "affected": {
+      "pt": "afetado",
+      "forms": []
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial",
+      "forms": []
+    },
+    "apply": {
+      "pt": "aplicar; instalar",
+      "forms": []
+    },
+    "arbitrary": {
+      "pt": "qualquer; arbitrário",
+      "forms": []
+    },
+    "attack": {
+      "pt": "ataque; atacar",
+      "forms": [
+        "attacks",
+        "attempts"
+      ],
+      "highlight": true
+    },
+    "bypass": {
+      "pt": "contornar",
+      "forms": [],
+      "highlight": true
+    },
+    "code": {
+      "pt": "código (de programa)",
+      "forms": []
+    },
+    "critical": {
+      "pt": "crítico",
+      "forms": [],
+      "highlight": true
+    },
+    "customer": {
+      "pt": "cliente",
+      "forms": [
+        "customers"
+      ]
+    },
+    "cve": {
+      "pt": "CVE, código que identifica uma falha de segurança",
+      "forms": []
+    },
+    "deployed": {
+      "pt": "colocou no ar",
+      "forms": []
+    },
+    "description": {
+      "pt": "descrição",
+      "forms": []
+    },
+    "details": {
+      "pt": "detalhes",
+      "forms": []
+    },
+    "detected": {
+      "pt": "detectou",
+      "forms": []
+    },
+    "directly": {
+      "pt": "diretamente",
+      "forms": []
+    },
+    "disclose": {
+      "pt": "revelar",
+      "forms": []
+    },
+    "escape": {
+      "pt": "fuga; escapar",
+      "forms": []
+    },
+    "exploitation": {
+      "pt": "uso de uma falha para atacar",
+      "forms": [
+        "exploited"
+      ],
+      "highlight": true
+    },
+    "fix": {
+      "pt": "correção; corrigir",
+      "forms": [
+        "fixed",
+        "fixes"
+      ]
+    },
+    "flaw": {
+      "pt": "falha",
+      "forms": [
+        "flaws"
+      ],
+      "highlight": true
+    },
+    "hosted": {
+      "pt": "hospedado",
+      "forms": []
+    },
+    "identified": {
+      "pt": "identificado",
+      "forms": []
+    },
+    "including": {
+      "pt": "incluindo",
+      "forms": []
+    },
+    "install": {
+      "pt": "instalar",
+      "forms": []
+    },
+    "instance": {
+      "pt": "instância (cópia de um sistema)",
+      "forms": [
+        "instances"
+      ]
+    },
+    "let": {
+      "pt": "deixar; permitir",
+      "forms": [
+        "lets"
+      ]
+    },
+    "limited": {
+      "pt": "limitado",
+      "forms": []
+    },
+    "limits": {
+      "pt": "limites; restrições",
+      "forms": []
+    },
+    "login": {
+      "pt": "acesso com usuário e senha",
+      "forms": []
+    },
+    "org": {
+      "pt": "org (parte de um endereço de site)",
+      "forms": []
+    },
+    "organizations": {
+      "pt": "organizações",
+      "forms": []
+    },
+    "partners": {
+      "pt": "parceiros",
+      "forms": []
+    },
+    "patched": {
+      "pt": "corrigido",
+      "forms": [
+        "patches"
+      ],
+      "highlight": true
+    },
+    "platform": {
+      "pt": "plataforma",
+      "forms": []
+    },
+    "possible": {
+      "pt": "possível",
+      "forms": []
+    },
+    "provided": {
+      "pt": "forneceu",
+      "forms": []
+    },
+    "rated": {
+      "pt": "classificado",
+      "forms": []
+    },
+    "release": {
+      "pt": "lançamento; lançar",
+      "forms": [
+        "released"
+      ]
+    },
+    "report": {
+      "pt": "relatório",
+      "forms": []
+    },
+    "restrictions": {
+      "pt": "restrições",
+      "forms": []
+    },
+    "sandbox": {
+      "pt": "ambiente isolado de testes",
+      "forms": [],
+      "highlight": true
+    },
+    "score": {
+      "pt": "nota",
+      "forms": []
+    },
+    "script": {
+      "pt": "script, pequeno programa",
+      "forms": []
+    },
+    "security": {
+      "pt": "segurança",
+      "forms": []
+    },
+    "self": {
+      "pt": "próprio",
+      "forms": []
+    },
+    "serious": {
+      "pt": "grave",
+      "forms": []
+    },
+    "servicenow": {
+      "pt": "ServiceNow, empresa de software",
+      "forms": []
+    },
+    "shipped": {
+      "pt": "lançou; entregou",
+      "forms": []
+    },
+    "software": {
+      "pt": "software, programa",
+      "forms": []
+    },
+    "succeeded": {
+      "pt": "teve sucesso",
+      "forms": []
+    },
+    "system": {
+      "pt": "sistema",
+      "forms": [
+        "systems"
+      ]
+    },
+    "three": {
+      "pt": "três",
+      "forms": []
+    },
+    "tracked": {
+      "pt": "identificado (com um código)",
+      "forms": []
+    },
+    "unauthenticated": {
+      "pt": "sem fazer login",
+      "forms": [],
+      "highlight": true
+    },
+    "update": {
+      "pt": "atualização; atualizar",
+      "forms": [
+        "updated",
+        "updates"
+      ]
+    },
+    "user": {
+      "pt": "usuário",
+      "forms": []
+    },
+    "versions": {
+      "pt": "versões",
+      "forms": []
+    },
+    "whether": {
+      "pt": "se",
+      "forms": []
+    }
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "id": "2026-12-18-crimea-bridge-attack",
+  "date": "2026-12-18",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-18T08:07:32Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Ukraine hits the bridge to Crimea again",
+      "text": "Ukraine hit the bridge between Russia and Crimea, says a Russian-installed official. His name is Sergei Aksyonov. He says emergency teams are at the bridge. The train company says its trains have stopped. A month ago, Ukraine destroyed the road part of the bridge. Ukraine has not said anything yet."
+    },
+    "2": {
+      "title": "Ukraine hits the Crimean Bridge again, Russian-installed official says",
+      "text": "Ukraine has attacked the bridge that connects Russia to Crimea, says the Russian-installed head of the region, Sergei Aksyonov. He wrote on Telegram that emergency services were at the scene. The railway company that runs the bridge said its services were stopped.\n\nA month ago, Ukraine destroyed the road part of the bridge. It is not clear how much damage this new attack caused, and Ukraine has not commented yet. The attack comes a week before a short ceasefire between Russia and Ukraine is due to start over Christmas and New Year."
+    },
+    "3": {
+      "title": "Ukraine strikes Crimean Bridge again, Russian-installed official says",
+      "text": "Ukraine has attacked the landmark bridge that links Russia to occupied Crimea, according to the Russian-installed head of the region, Sergei Aksyonov. In a post on Telegram, he said emergency services were at the scene, while the railway company that operates the bridge said services were suspended.\n\nThe attack comes a month after Ukraine destroyed the road section of the double-arched bridge, which is 12 miles long. Russia built it after it invaded and annexed the peninsula, and Vladimir Putin opened it in 2018. The extent of the damage this time is unclear, and Ukraine has not commented on the attack so far.\n\nIn recent months, Kyiv has repeatedly targeted the bridge, which has become a vital route for Russia to move troops, fuel and weapons between Crimea and southern Ukraine. The new strike comes only a week before a temporary ceasefire is due to take effect over Christmas and New Year."
+    }
+  },
+  "glossary": {
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "ago": {
+      "pt": "atrás (no tempo)",
+      "forms": []
+    },
+    "aksyonov": {
+      "pt": "Aksyonov, Sergei Aksyonov, chefe da Crimeia indicado pela Rússia",
+      "forms": []
+    },
+    "annexed": {
+      "pt": "anexou",
+      "forms": []
+    },
+    "anything": {
+      "pt": "qualquer coisa",
+      "forms": []
+    },
+    "arched": {
+      "pt": "em arco",
+      "forms": []
+    },
+    "attack": {
+      "pt": "ataque; atacar",
+      "forms": [
+        "attacked"
+      ]
+    },
+    "bridge": {
+      "pt": "ponte",
+      "forms": [],
+      "highlight": true
+    },
+    "built": {
+      "pt": "construiu",
+      "forms": []
+    },
+    "caused": {
+      "pt": "causou",
+      "forms": []
+    },
+    "ceasefire": {
+      "pt": "cessar-fogo",
+      "forms": [],
+      "highlight": true
+    },
+    "christmas": {
+      "pt": "Natal",
+      "forms": []
+    },
+    "commented": {
+      "pt": "comentou",
+      "forms": []
+    },
+    "connects": {
+      "pt": "liga; conecta",
+      "forms": [
+        "links"
+      ]
+    },
+    "crimea": {
+      "pt": "Crimeia, península ocupada pela Rússia",
+      "forms": [
+        "crimean"
+      ]
+    },
+    "damage": {
+      "pt": "dano",
+      "forms": []
+    },
+    "destroyed": {
+      "pt": "destruiu",
+      "forms": [],
+      "highlight": true
+    },
+    "double": {
+      "pt": "duplo",
+      "forms": []
+    },
+    "due": {
+      "pt": "previsto",
+      "forms": []
+    },
+    "effect": {
+      "pt": "efeito",
+      "forms": []
+    },
+    "emergency": {
+      "pt": "de emergência",
+      "forms": []
+    },
+    "extent": {
+      "pt": "tamanho; alcance",
+      "forms": []
+    },
+    "fuel": {
+      "pt": "combustível",
+      "forms": []
+    },
+    "head": {
+      "pt": "chefe",
+      "forms": []
+    },
+    "hit": {
+      "pt": "atingiu; atacou",
+      "forms": [
+        "hits"
+      ]
+    },
+    "install": {
+      "pt": "instalar",
+      "forms": [
+        "installed"
+      ]
+    },
+    "invaded": {
+      "pt": "invadiu",
+      "forms": []
+    },
+    "kyiv": {
+      "pt": "Kiev, capital da Ucrânia",
+      "forms": []
+    },
+    "landmark": {
+      "pt": "marco; famoso",
+      "forms": [],
+      "highlight": true
+    },
+    "miles": {
+      "pt": "milhas",
+      "forms": []
+    },
+    "occupied": {
+      "pt": "ocupado",
+      "forms": [],
+      "highlight": true
+    },
+    "official": {
+      "pt": "autoridade; oficial",
+      "forms": []
+    },
+    "opened": {
+      "pt": "inaugurou",
+      "forms": []
+    },
+    "operates": {
+      "pt": "opera; administra",
+      "forms": []
+    },
+    "peninsula": {
+      "pt": "península",
+      "forms": []
+    },
+    "post": {
+      "pt": "publicação; publicar",
+      "forms": []
+    },
+    "putin": {
+      "pt": "Putin, presidente da Rússia",
+      "forms": []
+    },
+    "railway": {
+      "pt": "ferrovia",
+      "forms": []
+    },
+    "recent": {
+      "pt": "recente",
+      "forms": []
+    },
+    "region": {
+      "pt": "região",
+      "forms": []
+    },
+    "repeatedly": {
+      "pt": "repetidamente",
+      "forms": []
+    },
+    "road": {
+      "pt": "estrada",
+      "forms": []
+    },
+    "route": {
+      "pt": "rota",
+      "forms": []
+    },
+    "russia": {
+      "pt": "Rússia",
+      "forms": [
+        "russian"
+      ]
+    },
+    "scene": {
+      "pt": "local",
+      "forms": []
+    },
+    "section": {
+      "pt": "parte; trecho",
+      "forms": []
+    },
+    "sergei": {
+      "pt": "Sergei (Aksyonov)",
+      "forms": []
+    },
+    "service": {
+      "pt": "serviço",
+      "forms": [
+        "services"
+      ]
+    },
+    "southern": {
+      "pt": "do sul",
+      "forms": []
+    },
+    "strike": {
+      "pt": "ataque; atacar",
+      "forms": [
+        "strikes"
+      ],
+      "highlight": true
+    },
+    "suspended": {
+      "pt": "suspenso",
+      "forms": [],
+      "highlight": true
+    },
+    "targeted": {
+      "pt": "escolheu como alvo",
+      "forms": [],
+      "highlight": true
+    },
+    "teams": {
+      "pt": "equipes",
+      "forms": []
+    },
+    "telegram": {
+      "pt": "Telegram, aplicativo de mensagens",
+      "forms": []
+    },
+    "temporary": {
+      "pt": "temporário",
+      "forms": []
+    },
+    "train": {
+      "pt": "trem",
+      "forms": [
+        "trains"
+      ]
+    },
+    "troops": {
+      "pt": "tropas",
+      "forms": []
+    },
+    "ukraine": {
+      "pt": "Ucrânia",
+      "forms": []
+    },
+    "unclear": {
+      "pt": "pouco claro",
+      "forms": []
+    },
+    "vital": {
+      "pt": "essencial",
+      "forms": []
+    },
+    "vladimir": {
+      "pt": "Vladimir (Putin)",
+      "forms": []
+    },
+    "weapons": {
+      "pt": "armas",
+      "forms": []
+    }
+  }
+}

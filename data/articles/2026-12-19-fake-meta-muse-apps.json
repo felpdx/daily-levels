@@ -1,0 +1,377 @@
+{
+  "id": "2026-12-19-fake-meta-muse-apps",
+  "date": "2026-12-19",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "publishedAt": "2026-12-19T06:57:04Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Fake Muse apps stole Facebook accounts",
+      "text": "Five fake apps on Apple's App Store said they were Meta Muse. They were not real. They stole Facebook accounts. A researcher named Hussein Saleh found them. The apps looked safe at first. Later a server changed them into a Facebook login page. The criminals then took the user's session. Two-factor login did not stop this. Apple has removed all five apps."
+    },
+    "2": {
+      "title": "Five fake Meta Muse apps on the App Store hijacked Facebook accounts",
+      "text": "Security researcher Hussein Saleh found five fake apps on Apple's App Store that pretended to be Meta Muse, an AI agent. All five apps used the same backend and have now been removed.\n\nThe apps passed Apple's review because they looked like harmless AI tools. After that, a remote server changed them into a Meta login screen. The screen opened the real Facebook sign-in page, but the app captured the user's session once the person signed in.\n\nWith that session, the attacker can enter the account without a password and without a second two-factor check. Saleh said that changing your password may not be enough. Users who installed one of the apps should delete it, sign out of other sessions from a trusted device, and change their password."
+    },
+    "3": {
+      "title": "Five fake Meta Muse apps on Apple's App Store hijacked Facebook accounts, researcher says",
+      "text": "Security researcher Hussein Saleh has found five fake apps on Apple's App Store that pretended to be Meta Muse, the company's AI agent, and were used to steal Facebook accounts. All five ran from the same backend and have been removed as of writing.\n\nAccording to Saleh, each app passed Apple's review looking like a harmless AI tool. A remote setting then switched it into a Meta login, which contacted an outside server to get a Facebook login kit. The login page opened the genuine Facebook sign-in inside the app, so the operator's server captured the session as soon as the victim signed in.\n\nBecause the session was created after the real login, the attacker does not need the password and does not trigger two-factor authentication again. Saleh said the attacker can reach Pages, ad accounts and linked Instagram and WhatsApp accounts. He also warned that simply changing a password may not be enough.\n\nThe researcher said the apps look like part of a phishing service that other criminals can sign up for. Its control panel is written in Vietnamese. Users should uninstall the apps, sign out of other sessions from a trusted device, and change their passwords."
+    }
+  },
+  "glossary": {
+    "fake": {
+      "pt": "falso",
+      "forms": [],
+      "highlight": true
+    },
+    "muse": {
+      "pt": "Muse, assistente de IA da Meta",
+      "forms": []
+    },
+    "app": {
+      "pt": "aplicativo",
+      "forms": [
+        "apps"
+      ]
+    },
+    "steal": {
+      "pt": "roubar",
+      "forms": [
+        "stealing",
+        "steals",
+        "stole",
+        "stolen"
+      ],
+      "highlight": true
+    },
+    "facebook": {
+      "pt": "Facebook, rede social da Meta",
+      "forms": []
+    },
+    "account": {
+      "pt": "conta",
+      "forms": [
+        "accounts"
+      ]
+    },
+    "five": {
+      "pt": "cinco",
+      "forms": []
+    },
+    "store": {
+      "pt": "loja",
+      "forms": []
+    },
+    "meta": {
+      "pt": "Meta, empresa dona do Facebook",
+      "forms": []
+    },
+    "researcher": {
+      "pt": "pesquisador",
+      "forms": [
+        "researchers"
+      ]
+    },
+    "hussein": {
+      "pt": "Hussein, nome próprio",
+      "forms": []
+    },
+    "saleh": {
+      "pt": "Saleh, sobrenome do pesquisador",
+      "forms": []
+    },
+    "safe": {
+      "pt": "seguro",
+      "forms": []
+    },
+    "server": {
+      "pt": "servidor",
+      "forms": [
+        "servers"
+      ]
+    },
+    "login": {
+      "pt": "entrada com senha",
+      "forms": []
+    },
+    "page": {
+      "pt": "página",
+      "forms": [
+        "pages"
+      ]
+    },
+    "criminal": {
+      "pt": "criminoso",
+      "forms": [
+        "criminals"
+      ]
+    },
+    "session": {
+      "pt": "sessão, conexão ativa na conta",
+      "forms": [
+        "sessions"
+      ],
+      "highlight": true
+    },
+    "factor": {
+      "pt": "fator (two-factor: duas etapas)",
+      "forms": []
+    },
+    "apple": {
+      "pt": "Apple, fabricante do iPhone",
+      "forms": []
+    },
+    "remove": {
+      "pt": "remover",
+      "forms": [
+        "removed"
+      ],
+      "highlight": true
+    },
+    "hijack": {
+      "pt": "sequestrar (uma conta)",
+      "forms": [
+        "hijacked"
+      ],
+      "highlight": true
+    },
+    "security": {
+      "pt": "segurança",
+      "forms": []
+    },
+    "pretend": {
+      "pt": "fingir",
+      "forms": [
+        "pretended"
+      ]
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial",
+      "forms": []
+    },
+    "agent": {
+      "pt": "agente",
+      "forms": []
+    },
+    "backend": {
+      "pt": "sistema de servidor por trás do app",
+      "forms": []
+    },
+    "pass": {
+      "pt": "passar",
+      "forms": [
+        "passed"
+      ]
+    },
+    "review": {
+      "pt": "revisão, análise",
+      "forms": [],
+      "highlight": true
+    },
+    "harmless": {
+      "pt": "inofensivo",
+      "forms": []
+    },
+    "tool": {
+      "pt": "ferramenta",
+      "forms": [
+        "tools"
+      ]
+    },
+    "remote": {
+      "pt": "remoto, à distância",
+      "forms": []
+    },
+    "screen": {
+      "pt": "tela",
+      "forms": []
+    },
+    "open": {
+      "pt": "abrir",
+      "forms": [
+        "opened"
+      ]
+    },
+    "sign": {
+      "pt": "entrar na conta; assinar",
+      "forms": [
+        "signed"
+      ]
+    },
+    "capture": {
+      "pt": "capturar",
+      "forms": [
+        "captured"
+      ]
+    },
+    "attacker": {
+      "pt": "atacante",
+      "forms": [
+        "attackers"
+      ]
+    },
+    "enter": {
+      "pt": "entrar",
+      "forms": []
+    },
+    "password": {
+      "pt": "senha",
+      "forms": [
+        "passwords"
+      ]
+    },
+    "check": {
+      "pt": "verificação",
+      "forms": []
+    },
+    "enough": {
+      "pt": "suficiente",
+      "forms": []
+    },
+    "user": {
+      "pt": "usuário",
+      "forms": [
+        "users"
+      ]
+    },
+    "install": {
+      "pt": "instalar",
+      "forms": [
+        "installed"
+      ]
+    },
+    "delete": {
+      "pt": "apagar",
+      "forms": []
+    },
+    "trusted": {
+      "pt": "confiável",
+      "forms": []
+    },
+    "device": {
+      "pt": "aparelho",
+      "forms": []
+    },
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "setting": {
+      "pt": "configuração",
+      "forms": []
+    },
+    "switch": {
+      "pt": "trocar, mudar",
+      "forms": [
+        "switched"
+      ]
+    },
+    "contact": {
+      "pt": "contatar",
+      "forms": [
+        "contacted"
+      ]
+    },
+    "outside": {
+      "pt": "de fora",
+      "forms": []
+    },
+    "kit": {
+      "pt": "conjunto de ferramentas",
+      "forms": []
+    },
+    "genuine": {
+      "pt": "verdadeiro",
+      "forms": []
+    },
+    "inside": {
+      "pt": "dentro",
+      "forms": []
+    },
+    "operator": {
+      "pt": "operador, quem controla o esquema",
+      "forms": [
+        "operator's"
+      ]
+    },
+    "victim": {
+      "pt": "vítima",
+      "forms": []
+    },
+    "create": {
+      "pt": "criar",
+      "forms": [
+        "created"
+      ]
+    },
+    "trigger": {
+      "pt": "disparar, ativar",
+      "forms": [
+        "triggered"
+      ]
+    },
+    "authentication": {
+      "pt": "autenticação, confirmação de identidade",
+      "forms": []
+    },
+    "reach": {
+      "pt": "alcançar",
+      "forms": [
+        "reached"
+      ]
+    },
+    "ad": {
+      "pt": "anúncio",
+      "forms": [
+        "ads"
+      ]
+    },
+    "link": {
+      "pt": "ligar, conectar",
+      "forms": [
+        "linked"
+      ]
+    },
+    "instagram": {
+      "pt": "Instagram, rede social da Meta",
+      "forms": []
+    },
+    "whatsapp": {
+      "pt": "WhatsApp, aplicativo de mensagens",
+      "forms": []
+    },
+    "warn": {
+      "pt": "avisar",
+      "forms": [
+        "warned"
+      ]
+    },
+    "simply": {
+      "pt": "simplesmente",
+      "forms": []
+    },
+    "phishing": {
+      "pt": "golpe para roubar dados",
+      "forms": []
+    },
+    "service": {
+      "pt": "serviço",
+      "forms": []
+    },
+    "panel": {
+      "pt": "painel de controle",
+      "forms": []
+    },
+    "vietnamese": {
+      "pt": "vietnamita",
+      "forms": []
+    },
+    "uninstall": {
+      "pt": "desinstalar",
+      "forms": []
+    }
+  }
+}

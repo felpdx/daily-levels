@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-19-fake-meta-muse-apps",
+      "date": "2026-12-19",
+      "topic": "hacking",
+      "title": "Fake Muse apps stole Facebook accounts",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-19-linux-kernel-flaw-without-mptcp",
+      "date": "2026-12-19",
+      "topic": "hacking",
+      "title": "A Linux flaw can be reached without MPTCP",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-19-crypto-thefts-record-9-billion",
+      "date": "2026-12-19",
+      "topic": "bolsa",
+      "title": "Crypto thefts reach a new record",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-19-japan-third-rate-hike",
+      "date": "2026-12-19",
+      "topic": "bolsa",
+      "title": "Japan raises its interest rate again",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-19-tulum-tourism-bust",
+      "date": "2026-12-19",
+      "topic": "mundo",
+      "title": "Tulum's tourism boom has ended",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-18-1password-fake-recruiter",
       "date": "2026-12-18",
       "topic": "hacking",

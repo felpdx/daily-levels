@@ -1,0 +1,357 @@
+{
+  "id": "2026-12-19-japan-third-rate-hike",
+  "date": "2026-12-19",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-18T08:12:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Japan raises its interest rate again",
+      "text": "The Bank of Japan raised its interest rate on Friday. The new rate is 1.5%. Before, it was 1.25%. This is the third rise this year. It is the first time in 37 years that Japan did this. Prices in Japan are rising too fast. Energy costs went up after the Iran war."
+    },
+    "2": {
+      "title": "Bank of Japan raises interest rates for the third time this year",
+      "text": "The Bank of Japan raised its main interest rate to 1.5% from 1.25% on Friday. It is the third increase this year, after rises in June and September. This is the first time in 37 years that the bank has raised rates three times in one year.\n\nInflation in Japan is now above the bank's 2% target. One reason is the rise in global energy prices after the Iran war. Seven of the nine board members voted for the increase.\n\nGovernor Kazuo Ueda said the bank will keep raising rates, but the timing and speed are not fixed. Ulrike Schaede, a business professor, told the BBC that Japan has two good reasons to raise rates: inflation and the exchange rate."
+    },
+    "3": {
+      "title": "Bank of Japan lifts interest rates for third time this year",
+      "text": "The Bank of Japan has raised its policy rate to 1.5% from 1.25%, its third increase this year after moves in June and September. It is the first time in 37 years that the central bank has raised borrowing costs three times in a single year. The decision was widely expected, and the board backed it by a 7-2 vote.\n\nJapan had kept rates very low for decades to fight stagnation, and it ended negative rates in 2024. Inflation reached the 2% target in October, but it now stays above it. The bank has raised rates seven times since 2024, and a surge in global energy prices after the Iran war is a key reason for the pressure on prices.\n\nGovernor Kazuo Ueda said the bank would keep raising rates, although the timing and pace are not set. The bank's statement also named risks such as global AI-related demand and rising energy and chip prices. Ulrike Schaede, a business professor, told the BBC that inflation and the exchange rate give Japan two good reasons to act, but she said it is unclear the move will lift the yen much. The decision matters abroad because investors have long borrowed yen cheaply to invest elsewhere."
+    }
+  },
+  "glossary": {
+    "japan": {
+      "pt": "Japão",
+      "forms": []
+    },
+    "raise": {
+      "pt": "aumentar",
+      "forms": [
+        "raised",
+        "raises",
+        "raising"
+      ],
+      "highlight": true
+    },
+    "interest": {
+      "pt": "juros",
+      "forms": []
+    },
+    "rate": {
+      "pt": "taxa; juros",
+      "forms": [
+        "rated",
+        "rates"
+      ]
+    },
+    "bank": {
+      "pt": "banco",
+      "forms": [
+        "bank's"
+      ]
+    },
+    "friday": {
+      "pt": "sexta-feira",
+      "forms": []
+    },
+    "rise": {
+      "pt": "aumento; subir",
+      "forms": [
+        "rises",
+        "rising",
+        "rose"
+      ]
+    },
+    "energy": {
+      "pt": "energia",
+      "forms": []
+    },
+    "cost": {
+      "pt": "custo",
+      "forms": [
+        "costs"
+      ]
+    },
+    "iran": {
+      "pt": "Irã",
+      "forms": []
+    },
+    "war": {
+      "pt": "guerra",
+      "forms": []
+    },
+    "increase": {
+      "pt": "aumento",
+      "forms": []
+    },
+    "june": {
+      "pt": "junho",
+      "forms": []
+    },
+    "september": {
+      "pt": "setembro",
+      "forms": []
+    },
+    "three": {
+      "pt": "três",
+      "forms": []
+    },
+    "inflation": {
+      "pt": "inflação",
+      "forms": [],
+      "highlight": true
+    },
+    "above": {
+      "pt": "acima",
+      "forms": []
+    },
+    "target": {
+      "pt": "alvo; visar",
+      "forms": [
+        "targeted"
+      ],
+      "highlight": true
+    },
+    "global": {
+      "pt": "global, mundial",
+      "forms": []
+    },
+    "seven": {
+      "pt": "sete",
+      "forms": []
+    },
+    "nine": {
+      "pt": "nove",
+      "forms": []
+    },
+    "board": {
+      "pt": "conselho",
+      "forms": []
+    },
+    "vote": {
+      "pt": "votar; votação",
+      "forms": [
+        "voted"
+      ],
+      "highlight": true
+    },
+    "governor": {
+      "pt": "presidente do banco central",
+      "forms": []
+    },
+    "kazuo": {
+      "pt": "Kazuo, nome próprio",
+      "forms": []
+    },
+    "ueda": {
+      "pt": "Ueda, governador do banco central do Japão",
+      "forms": []
+    },
+    "timing": {
+      "pt": "momento certo",
+      "forms": []
+    },
+    "speed": {
+      "pt": "velocidade",
+      "forms": []
+    },
+    "fixed": {
+      "pt": "fixo",
+      "forms": []
+    },
+    "ulrike": {
+      "pt": "Ulrike, nome próprio",
+      "forms": []
+    },
+    "schaede": {
+      "pt": "Schaede, professora de negócios",
+      "forms": []
+    },
+    "professor": {
+      "pt": "professor",
+      "forms": []
+    },
+    "bbc": {
+      "pt": "BBC, emissora britânica",
+      "forms": []
+    },
+    "exchange": {
+      "pt": "câmbio; bolsa",
+      "forms": []
+    },
+    "lift": {
+      "pt": "elevar",
+      "forms": [
+        "lifts"
+      ]
+    },
+    "policy": {
+      "pt": "política (do banco)",
+      "forms": []
+    },
+    "central": {
+      "pt": "central",
+      "forms": [],
+      "highlight": true
+    },
+    "borrowing": {
+      "pt": "empréstimo",
+      "forms": [],
+      "highlight": true
+    },
+    "single": {
+      "pt": "único",
+      "forms": []
+    },
+    "decision": {
+      "pt": "decisão",
+      "forms": []
+    },
+    "widely": {
+      "pt": "amplamente",
+      "forms": []
+    },
+    "expect": {
+      "pt": "esperar",
+      "forms": [
+        "expected"
+      ]
+    },
+    "back": {
+      "pt": "apoiar",
+      "forms": [
+        "backed"
+      ]
+    },
+    "decade": {
+      "pt": "década",
+      "forms": [
+        "decades"
+      ]
+    },
+    "fight": {
+      "pt": "combater",
+      "forms": []
+    },
+    "stagnation": {
+      "pt": "estagnação",
+      "forms": []
+    },
+    "negative": {
+      "pt": "negativo",
+      "forms": []
+    },
+    "reach": {
+      "pt": "alcançar",
+      "forms": [
+        "reached"
+      ]
+    },
+    "october": {
+      "pt": "outubro",
+      "forms": []
+    },
+    "stay": {
+      "pt": "ficar",
+      "forms": [
+        "stays"
+      ]
+    },
+    "surge": {
+      "pt": "forte alta",
+      "forms": []
+    },
+    "key": {
+      "pt": "principal",
+      "forms": []
+    },
+    "pressure": {
+      "pt": "pressão",
+      "forms": []
+    },
+    "pace": {
+      "pt": "ritmo",
+      "forms": []
+    },
+    "set": {
+      "pt": "montar, configurar",
+      "forms": [
+        "sets"
+      ]
+    },
+    "statement": {
+      "pt": "comunicado",
+      "forms": []
+    },
+    "risk": {
+      "pt": "risco",
+      "forms": [
+        "risks"
+      ]
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial",
+      "forms": []
+    },
+    "related": {
+      "pt": "relacionado",
+      "forms": []
+    },
+    "demand": {
+      "pt": "demanda",
+      "forms": []
+    },
+    "chip": {
+      "pt": "chip, microprocessador",
+      "forms": []
+    },
+    "act": {
+      "pt": "agir",
+      "forms": []
+    },
+    "unclear": {
+      "pt": "incerto",
+      "forms": []
+    },
+    "yen": {
+      "pt": "iene, moeda do Japão",
+      "forms": []
+    },
+    "matter": {
+      "pt": "importar",
+      "forms": [
+        "matters"
+      ]
+    },
+    "abroad": {
+      "pt": "no exterior",
+      "forms": []
+    },
+    "investor": {
+      "pt": "investidor",
+      "forms": [
+        "investors"
+      ]
+    },
+    "borrow": {
+      "pt": "pedir emprestado",
+      "forms": [
+        "borrowed"
+      ]
+    },
+    "cheaply": {
+      "pt": "a baixo custo",
+      "forms": []
+    },
+    "invest": {
+      "pt": "investir",
+      "forms": []
+    },
+    "elsewhere": {
+      "pt": "em outro lugar",
+      "forms": []
+    }
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "id": "2026-12-19-crypto-thefts-record-9-billion",
+  "date": "2026-12-19",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-18T02:13:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Crypto thefts reach a new record",
+      "text": "Criminals stole at least $9 billion in crypto this year. This is more than twice as much as before. It is a record. The biggest theft was $6.3 billion from Binance in October. Researchers say North Korean hackers did much of it. North Korea says it did not do this."
+    },
+    "2": {
+      "title": "Crypto thefts pass $9 billion, a new record",
+      "text": "Thefts of cryptocurrency more than doubled in 2026 to at least $9 billion, say two research firms. It is a record year.\n\nPart of the money came from a $6.3 billion theft from the Binance exchange in October. It is believed to be the biggest crypto hack ever. Chainalysis says hackers linked to North Korea were behind nearly $8 billion this year, in more than 40 attacks. North Korea has denied any part in such thefts.\n\nThe firm TRM says losses from cyber-attacks rose by 210% from 2025, and the number of hacks almost tripled. It says AI helps attackers make their tricks more convincing."
+    },
+    "3": {
+      "title": "Crypto thefts soar past $9bn to a new high, researchers say",
+      "text": "Cryptocurrency thefts more than doubled in 2026 to at least $9bn, a record, according to two market intelligence firms. Part of the total came from a $6.3bn theft from the Binance exchange in October, believed to be the biggest crypto hack ever.\n\nChainalysis said on Thursday that hackers linked to North Korea were believed to be behind nearly $8bn in stolen funds this year, across more than 40 attacks. Pyongyang has repeatedly denied involvement and has called such claims a \"sinister attempt\" by the US to damage its image. The Binance attack was linked to a North Korean hacking unit called TraderTraitor, which targeted an engineer's laptop.\n\nThe firm TRM said 2026 was the biggest year in history for the total value stolen. It reported that losses from cyber-attacks rose by 210% from 2025, while the number of hacks nearly tripled. TRM said AI has helped attackers make their schemes more convincing.\n\nEarlier this month, Bitcoin fell to a two-year low because of fears about AI and online security. Its value has dropped by nearly 50% this year."
+    }
+  },
+  "glossary": {
+    "crypto": {
+      "pt": "criptomoeda",
+      "forms": []
+    },
+    "theft": {
+      "pt": "roubo",
+      "forms": [
+        "thefts"
+      ],
+      "highlight": true
+    },
+    "reach": {
+      "pt": "alcançar",
+      "forms": [
+        "reached"
+      ]
+    },
+    "record": {
+      "pt": "recorde",
+      "forms": [],
+      "highlight": true
+    },
+    "criminal": {
+      "pt": "criminoso",
+      "forms": [
+        "criminals"
+      ]
+    },
+    "steal": {
+      "pt": "roubar",
+      "forms": [
+        "stealing",
+        "steals",
+        "stole",
+        "stolen"
+      ],
+      "highlight": true
+    },
+    "least": {
+      "pt": "menos",
+      "forms": []
+    },
+    "twice": {
+      "pt": "duas vezes",
+      "forms": []
+    },
+    "binance": {
+      "pt": "Binance, corretora de criptomoedas",
+      "forms": []
+    },
+    "october": {
+      "pt": "outubro",
+      "forms": []
+    },
+    "researcher": {
+      "pt": "pesquisador",
+      "forms": [
+        "researchers"
+      ]
+    },
+    "north": {
+      "pt": "norte",
+      "forms": []
+    },
+    "korean": {
+      "pt": "coreano",
+      "forms": []
+    },
+    "hacker": {
+      "pt": "hacker, invasor",
+      "forms": [
+        "hackers"
+      ]
+    },
+    "korea": {
+      "pt": "Coreia",
+      "forms": []
+    },
+    "pass": {
+      "pt": "passar",
+      "forms": [
+        "passed"
+      ]
+    },
+    "cryptocurrency": {
+      "pt": "criptomoeda",
+      "forms": []
+    },
+    "double": {
+      "pt": "dobrar",
+      "forms": [
+        "doubled"
+      ]
+    },
+    "research": {
+      "pt": "pesquisa",
+      "forms": []
+    },
+    "firm": {
+      "pt": "empresa",
+      "forms": [
+        "firms"
+      ]
+    },
+    "exchange": {
+      "pt": "câmbio; bolsa",
+      "forms": []
+    },
+    "hack": {
+      "pt": "invasão",
+      "forms": [
+        "hacks"
+      ],
+      "highlight": true
+    },
+    "ever": {
+      "pt": "já, jamais",
+      "forms": []
+    },
+    "chainalysis": {
+      "pt": "Chainalysis, empresa de análise de blockchain",
+      "forms": []
+    },
+    "link": {
+      "pt": "ligar, conectar",
+      "forms": [
+        "linked"
+      ]
+    },
+    "nearly": {
+      "pt": "quase",
+      "forms": []
+    },
+    "attack": {
+      "pt": "ataque",
+      "forms": [
+        "attacks"
+      ],
+      "highlight": true
+    },
+    "deny": {
+      "pt": "negar",
+      "forms": [
+        "denied"
+      ]
+    },
+    "trm": {
+      "pt": "TRM, empresa de pesquisa de criptomoedas",
+      "forms": []
+    },
+    "loss": {
+      "pt": "perda",
+      "forms": [
+        "losses"
+      ],
+      "highlight": true
+    },
+    "cyber": {
+      "pt": "digital, de computadores",
+      "forms": []
+    },
+    "rise": {
+      "pt": "aumento; subir",
+      "forms": [
+        "rises",
+        "rising",
+        "rose"
+      ]
+    },
+    "triple": {
+      "pt": "triplicar",
+      "forms": [
+        "tripled"
+      ]
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial",
+      "forms": []
+    },
+    "attacker": {
+      "pt": "atacante",
+      "forms": [
+        "attackers"
+      ]
+    },
+    "trick": {
+      "pt": "truque",
+      "forms": [
+        "tricks"
+      ]
+    },
+    "convincing": {
+      "pt": "convincente",
+      "forms": []
+    },
+    "soar": {
+      "pt": "disparar, subir muito",
+      "forms": []
+    },
+    "past": {
+      "pt": "além de",
+      "forms": []
+    },
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "market": {
+      "pt": "mercado",
+      "forms": []
+    },
+    "intelligence": {
+      "pt": "inteligência",
+      "forms": []
+    },
+    "total": {
+      "pt": "total",
+      "forms": []
+    },
+    "thursday": {
+      "pt": "quinta-feira",
+      "forms": []
+    },
+    "fund": {
+      "pt": "dinheiro, fundos",
+      "forms": [
+        "funds"
+      ]
+    },
+    "across": {
+      "pt": "em, por todo",
+      "forms": []
+    },
+    "pyongyang": {
+      "pt": "Pyongyang, capital da Coreia do Norte",
+      "forms": []
+    },
+    "repeatedly": {
+      "pt": "repetidamente",
+      "forms": []
+    },
+    "involvement": {
+      "pt": "participação",
+      "forms": []
+    },
+    "claim": {
+      "pt": "afirmação",
+      "forms": [
+        "claims"
+      ]
+    },
+    "sinister": {
+      "pt": "sinistro",
+      "forms": []
+    },
+    "attempt": {
+      "pt": "tentativa",
+      "forms": []
+    },
+    "damage": {
+      "pt": "prejudicar, danificar",
+      "forms": []
+    },
+    "image": {
+      "pt": "imagem",
+      "forms": []
+    },
+    "hacking": {
+      "pt": "invasão de sistemas",
+      "forms": []
+    },
+    "unit": {
+      "pt": "unidade",
+      "forms": []
+    },
+    "tradertraitor": {
+      "pt": "TraderTraitor, grupo hacker",
+      "forms": []
+    },
+    "target": {
+      "pt": "alvo; visar",
+      "forms": [
+        "targeted"
+      ]
+    },
+    "engineer": {
+      "pt": "engenheiro",
+      "forms": [
+        "engineer's"
+      ]
+    },
+    "laptop": {
+      "pt": "notebook",
+      "forms": []
+    },
+    "history": {
+      "pt": "história",
+      "forms": []
+    },
+    "value": {
+      "pt": "valor",
+      "forms": []
+    },
+    "report": {
+      "pt": "relatório; relatar",
+      "forms": [
+        "reported"
+      ]
+    },
+    "scheme": {
+      "pt": "esquema",
+      "forms": [
+        "schemes"
+      ],
+      "highlight": true
+    },
+    "earlier": {
+      "pt": "antes",
+      "forms": []
+    },
+    "bitcoin": {
+      "pt": "Bitcoin, criptomoeda",
+      "forms": []
+    },
+    "fear": {
+      "pt": "medo",
+      "forms": [
+        "fears"
+      ]
+    },
+    "security": {
+      "pt": "segurança",
+      "forms": []
+    },
+    "drop": {
+      "pt": "cair",
+      "forms": [
+        "dropped"
+      ]
+    }
+  }
+}

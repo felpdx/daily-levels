@@ -1,0 +1,502 @@
+{
+  "id": "2026-12-19-tulum-tourism-bust",
+  "date": "2026-12-19",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T01:58:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Tulum's tourism boom has ended",
+      "text": "Tulum is a beach town in Mexico. Many tourists came after the pandemic. Now far fewer people visit. In June, the airport had 45% fewer passengers than a year before. The town had about 1,800 restaurants last year. Now it has about 800. People blame a strong peso, crime and seaweed on the beaches."
+    },
+    "2": {
+      "title": "How the tourism boom in Tulum went bust",
+      "text": "Tulum, a resort town on Mexico's Caribbean coast, became famous after the pandemic as a place for \"barefoot luxury\". Now it is in an economic crisis. Air traffic has been cut by almost half after airlines cancelled routes.\n\nIn June, the airport had 45% fewer passengers than in June 2025. Karla Medel, who leads the local restaurant chamber, says the town now has about 800 restaurants, down from about 1,800 last year.\n\nResidents and experts blame the strong peso, worries about organised crime and a lot of seaweed called Sargassum. Some locals hope the crisis will bring change. Manuel Rodríguez, a tour guide, says Tulum sold itself as \"eco\" and \"Maya\", but it was neither. Tourists are slowly coming back for the winter season."
+    },
+    "3": {
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "text": "Locals in Tulum, a resort town on Mexico's Caribbean coast, keep talking about a \"perfect storm\". Tourism exploded during the pandemic, driven by travellers who wanted a more authentic alternative to Cancun. Since then, air traffic has fallen by nearly half after several airlines cancelled routes.\n\nPassenger numbers at the airport fell by a third in the first half of 2026 compared with 2025, and by 45% in June, according to Mexico's civil aviation agency. Karla Medel, who heads the local restaurant chamber, estimates that the town has about 800 restaurants, down from roughly 1,800 last year. Residents and travel experts blame the strong peso, concern about organised crime and the seaweed Sargassum, which environmentalists link to warming seas and ocean pollution.\n\nSome people see a chance to reset. Manuel Rodríguez, a tour guide of Maya descent, says the words \"eco\" and \"Maya\" sold tourism, but the reality was neither. Activist Miggie Nerey says citizens should organise and press the authorities to rescue the place. BBC Mundo asked the municipal government for a response, but received no reply. Tourists are slowly returning, and hopes for the high season are big."
+    }
+  },
+  "glossary": {
+    "tulum": {
+      "pt": "Tulum, cidade turística no México",
+      "forms": [
+        "tulum's"
+      ]
+    },
+    "tourism": {
+      "pt": "turismo",
+      "forms": [],
+      "highlight": true
+    },
+    "boom": {
+      "pt": "grande alta, boom",
+      "forms": [],
+      "highlight": true
+    },
+    "beach": {
+      "pt": "praia",
+      "forms": [
+        "beaches"
+      ]
+    },
+    "town": {
+      "pt": "cidade pequena",
+      "forms": []
+    },
+    "mexico": {
+      "pt": "México",
+      "forms": [
+        "mexico's"
+      ]
+    },
+    "tourist": {
+      "pt": "turista",
+      "forms": [
+        "tourists"
+      ]
+    },
+    "pandemic": {
+      "pt": "pandemia",
+      "forms": []
+    },
+    "few": {
+      "pt": "poucos",
+      "forms": [
+        "fewer"
+      ]
+    },
+    "visit": {
+      "pt": "visitar",
+      "forms": []
+    },
+    "june": {
+      "pt": "junho",
+      "forms": []
+    },
+    "airport": {
+      "pt": "aeroporto",
+      "forms": []
+    },
+    "passenger": {
+      "pt": "passageiro",
+      "forms": [
+        "passengers"
+      ]
+    },
+    "restaurant": {
+      "pt": "restaurante",
+      "forms": [
+        "restaurants"
+      ]
+    },
+    "blame": {
+      "pt": "culpar",
+      "forms": [],
+      "highlight": true
+    },
+    "peso": {
+      "pt": "peso, moeda do México",
+      "forms": []
+    },
+    "crime": {
+      "pt": "crime",
+      "forms": []
+    },
+    "seaweed": {
+      "pt": "alga",
+      "forms": [],
+      "highlight": true
+    },
+    "bust": {
+      "pt": "queda, colapso",
+      "forms": [],
+      "highlight": true
+    },
+    "resort": {
+      "pt": "balneário",
+      "forms": [],
+      "highlight": true
+    },
+    "caribbean": {
+      "pt": "Caribe",
+      "forms": []
+    },
+    "coast": {
+      "pt": "costa",
+      "forms": []
+    },
+    "famous": {
+      "pt": "famoso",
+      "forms": []
+    },
+    "place": {
+      "pt": "lugar",
+      "forms": []
+    },
+    "barefoot": {
+      "pt": "descalço",
+      "forms": []
+    },
+    "luxury": {
+      "pt": "luxo",
+      "forms": []
+    },
+    "economic": {
+      "pt": "econômico",
+      "forms": []
+    },
+    "crisis": {
+      "pt": "crise",
+      "forms": [],
+      "highlight": true
+    },
+    "air": {
+      "pt": "aéreo",
+      "forms": []
+    },
+    "traffic": {
+      "pt": "tráfego",
+      "forms": []
+    },
+    "cut": {
+      "pt": "cortar",
+      "forms": []
+    },
+    "half": {
+      "pt": "metade",
+      "forms": []
+    },
+    "airline": {
+      "pt": "companhia aérea",
+      "forms": [
+        "airlines"
+      ]
+    },
+    "cancel": {
+      "pt": "cancelar",
+      "forms": [
+        "cancelled"
+      ]
+    },
+    "route": {
+      "pt": "rota",
+      "forms": [
+        "routes"
+      ]
+    },
+    "karla": {
+      "pt": "Karla, nome próprio",
+      "forms": []
+    },
+    "medel": {
+      "pt": "Medel, líder da associação de restaurantes",
+      "forms": []
+    },
+    "local": {
+      "pt": "local",
+      "forms": []
+    },
+    "chamber": {
+      "pt": "câmara, associação",
+      "forms": []
+    },
+    "resident": {
+      "pt": "morador",
+      "forms": [
+        "residents"
+      ]
+    },
+    "expert": {
+      "pt": "especialista",
+      "forms": [
+        "experts"
+      ]
+    },
+    "worry": {
+      "pt": "preocupação",
+      "forms": [
+        "worries"
+      ]
+    },
+    "organised": {
+      "pt": "organizado",
+      "forms": []
+    },
+    "sargassum": {
+      "pt": "sargaço, tipo de alga",
+      "forms": []
+    },
+    "locals": {
+      "pt": "moradores locais",
+      "forms": []
+    },
+    "hope": {
+      "pt": "esperança",
+      "forms": [
+        "hopes"
+      ]
+    },
+    "bring": {
+      "pt": "trazer",
+      "forms": []
+    },
+    "manuel": {
+      "pt": "Manuel, nome próprio",
+      "forms": []
+    },
+    "rodr": {
+      "pt": "Rodr (parte do sobrenome Rodríguez)",
+      "forms": []
+    },
+    "guez": {
+      "pt": "guez (parte do sobrenome Rodríguez)",
+      "forms": []
+    },
+    "tour": {
+      "pt": "passeio turístico",
+      "forms": []
+    },
+    "guide": {
+      "pt": "guia",
+      "forms": []
+    },
+    "eco": {
+      "pt": "ecológico",
+      "forms": []
+    },
+    "maya": {
+      "pt": "maia, povo indígena",
+      "forms": []
+    },
+    "neither": {
+      "pt": "nenhum dos dois",
+      "forms": []
+    },
+    "slowly": {
+      "pt": "devagar",
+      "forms": []
+    },
+    "winter": {
+      "pt": "inverno",
+      "forms": []
+    },
+    "season": {
+      "pt": "temporada",
+      "forms": []
+    },
+    "perfect": {
+      "pt": "perfeito",
+      "forms": []
+    },
+    "storm": {
+      "pt": "tempestade",
+      "forms": []
+    },
+    "explode": {
+      "pt": "explodir",
+      "forms": [
+        "exploded"
+      ]
+    },
+    "drive": {
+      "pt": "impulsionar",
+      "forms": [
+        "driven"
+      ]
+    },
+    "traveller": {
+      "pt": "viajante",
+      "forms": [
+        "travellers"
+      ]
+    },
+    "authentic": {
+      "pt": "autêntico",
+      "forms": []
+    },
+    "alternative": {
+      "pt": "alternativa",
+      "forms": []
+    },
+    "cancun": {
+      "pt": "Cancún, cidade turística no México",
+      "forms": []
+    },
+    "nearly": {
+      "pt": "quase",
+      "forms": []
+    },
+    "several": {
+      "pt": "vários",
+      "forms": []
+    },
+    "compare": {
+      "pt": "comparar",
+      "forms": [
+        "compared"
+      ]
+    },
+    "according": {
+      "pt": "segundo",
+      "forms": []
+    },
+    "civil": {
+      "pt": "civil",
+      "forms": []
+    },
+    "aviation": {
+      "pt": "aviação",
+      "forms": []
+    },
+    "agency": {
+      "pt": "agência",
+      "forms": []
+    },
+    "head": {
+      "pt": "liderar",
+      "forms": [
+        "heads"
+      ]
+    },
+    "estimate": {
+      "pt": "estimar",
+      "forms": [
+        "estimates"
+      ]
+    },
+    "roughly": {
+      "pt": "aproximadamente",
+      "forms": []
+    },
+    "travel": {
+      "pt": "viagem",
+      "forms": []
+    },
+    "concern": {
+      "pt": "preocupação",
+      "forms": []
+    },
+    "environmentalist": {
+      "pt": "ambientalista",
+      "forms": [
+        "environmentalists"
+      ]
+    },
+    "link": {
+      "pt": "ligar, conectar",
+      "forms": [
+        "linked"
+      ]
+    },
+    "warm": {
+      "pt": "aquecer",
+      "forms": [
+        "warming"
+      ]
+    },
+    "sea": {
+      "pt": "mar",
+      "forms": [
+        "seas"
+      ]
+    },
+    "ocean": {
+      "pt": "oceano",
+      "forms": []
+    },
+    "pollution": {
+      "pt": "poluição",
+      "forms": []
+    },
+    "chance": {
+      "pt": "chance",
+      "forms": []
+    },
+    "reset": {
+      "pt": "recomeço",
+      "forms": []
+    },
+    "descent": {
+      "pt": "descendência",
+      "forms": []
+    },
+    "reality": {
+      "pt": "realidade",
+      "forms": []
+    },
+    "activist": {
+      "pt": "ativista",
+      "forms": []
+    },
+    "miggie": {
+      "pt": "Miggie, nome próprio",
+      "forms": []
+    },
+    "nerey": {
+      "pt": "Nerey, ativista de Tulum",
+      "forms": []
+    },
+    "citizen": {
+      "pt": "cidadão",
+      "forms": [
+        "citizens"
+      ]
+    },
+    "organise": {
+      "pt": "organizar",
+      "forms": []
+    },
+    "press": {
+      "pt": "pressionar",
+      "forms": []
+    },
+    "authority": {
+      "pt": "autoridade",
+      "forms": [
+        "authorities"
+      ]
+    },
+    "rescue": {
+      "pt": "salvar",
+      "forms": [],
+      "highlight": true
+    },
+    "bbc": {
+      "pt": "BBC, emissora britânica",
+      "forms": []
+    },
+    "mundo": {
+      "pt": "Mundo (BBC Mundo, serviço em espanhol)",
+      "forms": []
+    },
+    "municipal": {
+      "pt": "municipal, da prefeitura",
+      "forms": []
+    },
+    "response": {
+      "pt": "resposta",
+      "forms": []
+    },
+    "receive": {
+      "pt": "receber",
+      "forms": [
+        "received"
+      ]
+    },
+    "reply": {
+      "pt": "resposta",
+      "forms": []
+    },
+    "return": {
+      "pt": "voltar",
+      "forms": [
+        "returning"
+      ]
+    }
+  }
+}

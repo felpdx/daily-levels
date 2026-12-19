@@ -1,0 +1,364 @@
+{
+  "id": "2026-12-19-linux-kernel-flaw-without-mptcp",
+  "date": "2026-12-19",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "publishedAt": "2026-12-19T07:23:54Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A Linux flaw can be reached without MPTCP",
+      "text": "A Google researcher found a new way to reach a serious Linux flaw. His name is Jann Horn. People thought the flaw needed a feature called Multipath TCP. Now we know it does not. Horn did a lab test with one normal connection. A fix has existed since October. Servers need the new kernel, and they must restart. No attacks have been reported."
+    },
+    "2": {
+      "title": "Google researcher shows Linux kernel flaw works without Multipath TCP",
+      "text": "Jann Horn, a researcher at Google Project Zero, showed that a serious Linux kernel flaw can be triggered over one ordinary TCP connection. Until now, many people thought the flaw needed a feature called Multipath TCP, or MPTCP.\n\nThe flaw is tracked as CVE-2026-98432 and has a score of 9.8 out of 10. It has been in the kernel since version 4.4. Horn ran his test on a modified kernel that made the timing easier. His report does not say that real attacks are practical.\n\nA fix has been available since October. Red Hat says that turning off MPTCP is not enough. Administrators should install a kernel with the fix and restart the server. No attacks have been reported."
+    },
+    "3": {
+      "title": "Google researcher shows critical Linux kernel flaw can be triggered without Multipath TCP",
+      "text": "Jann Horn, a Google Project Zero researcher, has shown that a critical flaw in the Linux kernel's TCP code can be triggered over a single ordinary TCP connection. Many people had believed that Multipath TCP, or MPTCP, was the main way to reach the bug.\n\nThe flaw is tracked as CVE-2026-98432 and is rated 9.8 out of 10. It is a race condition in the code that sets up IPv4 connections, and it has existed since kernel version 4.4. In his lab test, Horn used fragmented packets to make two processor cores handle the same connection at once. He used a modified kernel with a 200-millisecond delay, and his report does not claim that attacks are practical.\n\nA fix has been available since October. Red Hat says that Red Hat Enterprise Linux is still vulnerable even with MPTCP off. Administrators should install a patched kernel and reboot. Where that is not possible yet, Red Hat describes a firewall rule that reduces the risk, but it can break some traffic. The kernel project, the distributors and the researchers have not reported any attacks."
+    }
+  },
+  "glossary": {
+    "linux": {
+      "pt": "Linux, sistema operacional",
+      "forms": []
+    },
+    "flaw": {
+      "pt": "falha",
+      "forms": [],
+      "highlight": true
+    },
+    "reach": {
+      "pt": "alcançar",
+      "forms": [
+        "reached"
+      ]
+    },
+    "mptcp": {
+      "pt": "MPTCP, recurso de rede (Multipath TCP)",
+      "forms": []
+    },
+    "google": {
+      "pt": "Google, empresa de tecnologia",
+      "forms": []
+    },
+    "researcher": {
+      "pt": "pesquisador",
+      "forms": [
+        "researchers"
+      ]
+    },
+    "serious": {
+      "pt": "grave",
+      "forms": []
+    },
+    "jann": {
+      "pt": "Jann, nome próprio",
+      "forms": []
+    },
+    "horn": {
+      "pt": "Horn, sobrenome do pesquisador",
+      "forms": []
+    },
+    "feature": {
+      "pt": "recurso",
+      "forms": []
+    },
+    "multipath": {
+      "pt": "de vários caminhos",
+      "forms": []
+    },
+    "tcp": {
+      "pt": "TCP, protocolo de rede",
+      "forms": []
+    },
+    "lab": {
+      "pt": "laboratório",
+      "forms": []
+    },
+    "test": {
+      "pt": "teste",
+      "forms": []
+    },
+    "normal": {
+      "pt": "normal",
+      "forms": []
+    },
+    "connection": {
+      "pt": "conexão",
+      "forms": [
+        "connections"
+      ],
+      "highlight": true
+    },
+    "fix": {
+      "pt": "correção",
+      "forms": [],
+      "highlight": true
+    },
+    "exist": {
+      "pt": "existir",
+      "forms": [
+        "existed"
+      ]
+    },
+    "october": {
+      "pt": "outubro",
+      "forms": []
+    },
+    "server": {
+      "pt": "servidor",
+      "forms": [
+        "servers"
+      ]
+    },
+    "kernel": {
+      "pt": "núcleo do sistema operacional",
+      "forms": [
+        "kernel's"
+      ],
+      "highlight": true
+    },
+    "restart": {
+      "pt": "reiniciar",
+      "forms": []
+    },
+    "attack": {
+      "pt": "ataque",
+      "forms": [
+        "attacks"
+      ]
+    },
+    "report": {
+      "pt": "relatório; relatar",
+      "forms": [
+        "reported"
+      ]
+    },
+    "project": {
+      "pt": "projeto",
+      "forms": []
+    },
+    "zero": {
+      "pt": "zero",
+      "forms": []
+    },
+    "trigger": {
+      "pt": "disparar, ativar",
+      "forms": [
+        "triggered"
+      ]
+    },
+    "ordinary": {
+      "pt": "comum",
+      "forms": []
+    },
+    "track": {
+      "pt": "acompanhar, registrar",
+      "forms": [
+        "tracked"
+      ]
+    },
+    "score": {
+      "pt": "nota",
+      "forms": []
+    },
+    "version": {
+      "pt": "versão",
+      "forms": []
+    },
+    "modify": {
+      "pt": "modificar",
+      "forms": [
+        "modified"
+      ]
+    },
+    "timing": {
+      "pt": "momento certo",
+      "forms": []
+    },
+    "easy": {
+      "pt": "fácil",
+      "forms": [
+        "easier"
+      ]
+    },
+    "practical": {
+      "pt": "prático",
+      "forms": []
+    },
+    "available": {
+      "pt": "disponível",
+      "forms": []
+    },
+    "red": {
+      "pt": "Red (Red Hat, empresa de Linux)",
+      "forms": []
+    },
+    "hat": {
+      "pt": "Hat (Red Hat, empresa de Linux)",
+      "forms": []
+    },
+    "enough": {
+      "pt": "suficiente",
+      "forms": []
+    },
+    "administrator": {
+      "pt": "administrador de sistemas",
+      "forms": [
+        "administrators"
+      ]
+    },
+    "install": {
+      "pt": "instalar",
+      "forms": [
+        "installed"
+      ]
+    },
+    "critical": {
+      "pt": "crítico",
+      "forms": []
+    },
+    "code": {
+      "pt": "código",
+      "forms": []
+    },
+    "single": {
+      "pt": "único",
+      "forms": []
+    },
+    "bug": {
+      "pt": "falha de programa",
+      "forms": []
+    },
+    "rate": {
+      "pt": "taxa; juros",
+      "forms": [
+        "rated",
+        "rates"
+      ]
+    },
+    "race": {
+      "pt": "disputa de tempo entre processos (race condition)",
+      "forms": [],
+      "highlight": true
+    },
+    "condition": {
+      "pt": "condição",
+      "forms": []
+    },
+    "set": {
+      "pt": "montar, configurar",
+      "forms": [
+        "sets"
+      ]
+    },
+    "fragment": {
+      "pt": "fragmentar",
+      "forms": [
+        "fragmented"
+      ]
+    },
+    "packet": {
+      "pt": "pacote de dados",
+      "forms": [
+        "packets"
+      ]
+    },
+    "processor": {
+      "pt": "processador",
+      "forms": []
+    },
+    "core": {
+      "pt": "núcleo do processador",
+      "forms": [
+        "cores"
+      ]
+    },
+    "handle": {
+      "pt": "tratar, lidar com",
+      "forms": []
+    },
+    "millisecond": {
+      "pt": "milissegundo",
+      "forms": []
+    },
+    "delay": {
+      "pt": "atraso",
+      "forms": []
+    },
+    "claim": {
+      "pt": "afirmação",
+      "forms": [
+        "claims"
+      ]
+    },
+    "enterprise": {
+      "pt": "empresarial",
+      "forms": []
+    },
+    "vulnerable": {
+      "pt": "vulnerável",
+      "forms": []
+    },
+    "patch": {
+      "pt": "corrigir (falha)",
+      "forms": [
+        "patched"
+      ],
+      "highlight": true
+    },
+    "reboot": {
+      "pt": "reiniciar",
+      "forms": [],
+      "highlight": true
+    },
+    "possible": {
+      "pt": "possível",
+      "forms": []
+    },
+    "describe": {
+      "pt": "descrever",
+      "forms": [
+        "describes"
+      ]
+    },
+    "firewall": {
+      "pt": "firewall, barreira de proteção da rede",
+      "forms": []
+    },
+    "rule": {
+      "pt": "regra",
+      "forms": []
+    },
+    "reduce": {
+      "pt": "reduzir",
+      "forms": [
+        "reduces"
+      ]
+    },
+    "risk": {
+      "pt": "risco",
+      "forms": [
+        "risks"
+      ]
+    },
+    "break": {
+      "pt": "quebrar, interromper",
+      "forms": []
+    },
+    "traffic": {
+      "pt": "tráfego",
+      "forms": []
+    },
+    "distributor": {
+      "pt": "distribuidora de Linux",
+      "forms": [
+        "distributors"
+      ]
+    }
+  }
+}

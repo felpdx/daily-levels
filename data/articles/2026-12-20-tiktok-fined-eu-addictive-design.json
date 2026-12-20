@@ -1,0 +1,330 @@
+{
+  "id": "2026-12-20-tiktok-fined-eu-addictive-design",
+  "date": "2026-12-20",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-17T14:03:48.000Z"
+  },
+  "levels": {
+    "1": {
+      "title": "TikTok gets a big fine in the EU",
+      "text": "The European Union has fined TikTok €1.91 billion. It is the biggest fine under its tech rules. The EU says TikTok has features that make people use the app too much. One example is infinite scroll.\n\nThe EU wants TikTok to change the app. TikTok does not agree. It says it will appeal."
+    },
+    "2": {
+      "title": "EU fines TikTok €1.91 billion over addictive features",
+      "text": "The European Commission has fined TikTok €1.91 billion and told it to remove \"addictive features\" such as infinite scroll in the European Union. It is the biggest fine so far under the EU rules for big tech companies. The Commission says TikTok did not deal with the risks to its users.\n\nA commissioner, Henna Virkkunen, said TikTok \"functions like a slot machine\". TikTok has 189 million users in the EU. The company says it strongly disagrees and will appeal. It says the decision was political.\n\nTikTok has until May 2027 to send an action plan. The EU also says the app should have night-time limits for young people and screen-time breaks."
+    },
+    "3": {
+      "title": "EU fines TikTok €1.91bn and orders it to drop addictive design",
+      "text": "The European Commission has fined TikTok €1.91 billion, its biggest penalty so far under the Digital Services Act, and told the Chinese-owned platform to remove \"addictive features\" such as infinite scroll. The Commission said TikTok failed to address risks to the wellbeing of its users, and that features such as autoplay and highly personalised feeds encourage compulsive use.\n\nHenna Virkkunen, one of the commissioners responsible for technology, said TikTok \"functions like a slot machine, that even minors can access 24/7\". TikTok, which has 189 million users in the EU, said it strongly disagrees and will appeal. It called the decision political and said the Commission ignored its proposals.\n\nThe company has until May 2027 to submit an action plan. The EU also said it should add night-time curfews for young people and screen-time breaks. Social media expert Matt Navarra said the decision moves responsibility from parents to the platform's product team, and that changes made for Europe could spread to other countries."
+    }
+  },
+  "glossary": {
+    "tiktok": {
+      "pt": "TikTok, rede social"
+    },
+    "fine": {
+      "pt": "multa",
+      "forms": [
+        "fined",
+        "fines"
+      ],
+      "highlight": true
+    },
+    "eu": {
+      "pt": "UE, União Europeia"
+    },
+    "european": {
+      "pt": "europeu"
+    },
+    "union": {
+      "pt": "união"
+    },
+    "tech": {
+      "pt": "tecnologia"
+    },
+    "rule": {
+      "pt": "regra",
+      "forms": [
+        "rules"
+      ]
+    },
+    "feature": {
+      "pt": "recurso, função",
+      "forms": [
+        "features"
+      ]
+    },
+    "app": {
+      "pt": "aplicativo"
+    },
+    "example": {
+      "pt": "exemplo"
+    },
+    "infinite": {
+      "pt": "infinito",
+      "highlight": true
+    },
+    "scroll": {
+      "pt": "rolagem"
+    },
+    "agree": {
+      "pt": "concordar",
+      "forms": [
+        "agrees"
+      ]
+    },
+    "appeal": {
+      "pt": "recorrer na justiça",
+      "highlight": true
+    },
+    "addictive": {
+      "pt": "que vicia",
+      "highlight": true
+    },
+    "commission": {
+      "pt": "comissão"
+    },
+    "remove": {
+      "pt": "remover"
+    },
+    "deal": {
+      "pt": "acordo"
+    },
+    "risks": {
+      "pt": "riscos"
+    },
+    "user": {
+      "pt": "usuário",
+      "forms": [
+        "users"
+      ]
+    },
+    "commissioner": {
+      "pt": "comissário",
+      "forms": [
+        "commissioners"
+      ]
+    },
+    "henna": {
+      "pt": "Henna, nome de mulher"
+    },
+    "virkkunen": {
+      "pt": "Virkkunen, comissária da UE para tecnologia"
+    },
+    "function": {
+      "pt": "função",
+      "forms": [
+        "functions"
+      ]
+    },
+    "slot": {
+      "pt": "caça-níquel"
+    },
+    "machine": {
+      "pt": "máquina"
+    },
+    "strongly": {
+      "pt": "fortemente"
+    },
+    "disagree": {
+      "pt": "discordar",
+      "forms": [
+        "disagrees"
+      ]
+    },
+    "decision": {
+      "pt": "decisão"
+    },
+    "political": {
+      "pt": "político"
+    },
+    "action": {
+      "pt": "ação"
+    },
+    "night": {
+      "pt": "noite"
+    },
+    "limit": {
+      "pt": "limite",
+      "forms": [
+        "limits"
+      ]
+    },
+    "young": {
+      "pt": "jovem"
+    },
+    "screen": {
+      "pt": "tela"
+    },
+    "break": {
+      "pt": "pausa",
+      "forms": [
+        "breaks"
+      ]
+    },
+    "order": {
+      "pt": "ordenar",
+      "forms": [
+        "orders"
+      ]
+    },
+    "drop": {
+      "pt": "deixar cair, colocar",
+      "forms": [
+        "dropped"
+      ]
+    },
+    "design": {
+      "pt": "design, projeto"
+    },
+    "penalty": {
+      "pt": "multa, penalidade",
+      "highlight": true
+    },
+    "digital": {
+      "pt": "digital"
+    },
+    "services": {
+      "pt": "serviços"
+    },
+    "act": {
+      "pt": "lei"
+    },
+    "chinese": {
+      "pt": "chinês"
+    },
+    "owned": {
+      "pt": "que pertence a"
+    },
+    "platform": {
+      "pt": "plataforma",
+      "forms": [
+        "platform's"
+      ],
+      "highlight": true
+    },
+    "fail": {
+      "pt": "falhar",
+      "forms": [
+        "failed"
+      ]
+    },
+    "address": {
+      "pt": "tratar de um problema"
+    },
+    "wellbeing": {
+      "pt": "bem-estar"
+    },
+    "autoplay": {
+      "pt": "reprodução automática"
+    },
+    "highly": {
+      "pt": "muito"
+    },
+    "personalised": {
+      "pt": "personalizado"
+    },
+    "feed": {
+      "pt": "feed, fluxo de conteúdo",
+      "forms": [
+        "feeds"
+      ]
+    },
+    "encourage": {
+      "pt": "incentivar",
+      "highlight": true
+    },
+    "compulsive": {
+      "pt": "compulsivo"
+    },
+    "responsible": {
+      "pt": "responsável"
+    },
+    "technology": {
+      "pt": "tecnologia"
+    },
+    "minor": {
+      "pt": "menor de idade",
+      "forms": [
+        "minors"
+      ]
+    },
+    "access": {
+      "pt": "acesso"
+    },
+    "ignore": {
+      "pt": "ignorar",
+      "forms": [
+        "ignored"
+      ]
+    },
+    "proposal": {
+      "pt": "proposta",
+      "forms": [
+        "proposals"
+      ]
+    },
+    "submit": {
+      "pt": "enviar"
+    },
+    "add": {
+      "pt": "adicionar",
+      "forms": [
+        "added"
+      ]
+    },
+    "curfew": {
+      "pt": "toque de recolher",
+      "forms": [
+        "curfews"
+      ]
+    },
+    "social": {
+      "pt": "social"
+    },
+    "media": {
+      "pt": "mídia"
+    },
+    "expert": {
+      "pt": "especialista",
+      "forms": [
+        "experts"
+      ]
+    },
+    "matt": {
+      "pt": "Matt, nome de homem"
+    },
+    "navarra": {
+      "pt": "Navarra, especialista em redes sociais"
+    },
+    "responsibility": {
+      "pt": "responsabilidade",
+      "highlight": true
+    },
+    "parent": {
+      "pt": "pai ou mãe",
+      "forms": [
+        "parents",
+        "parent's"
+      ]
+    },
+    "product": {
+      "pt": "produto",
+      "forms": [
+        "products"
+      ]
+    },
+    "team": {
+      "pt": "equipe"
+    },
+    "europe": {
+      "pt": "Europa"
+    },
+    "spread": {
+      "pt": "espalhar"
+    }
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "id": "2026-12-20-google-record-ftc-settlement-children-ai",
+  "date": "2026-12-20",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-16T21:15:58.000Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Google will pay $1 billion in a child case",
+      "text": "Google will pay $1 billion to a US agency, the FTC. This is a record. The agency says Google pushed its AI tools on children. Parents could not turn them off.\n\nGoogle will now let schools and parents use search without AI features. This will happen in the coming months."
+    },
+    "2": {
+      "title": "Google pays a record $1 billion over AI tools for children",
+      "text": "Google will pay a record $1 billion to the US Federal Trade Commission. The agency says Google forced children to use its artificial intelligence tools without a parent's permission. It is the largest penalty the FTC has ever set under a child privacy law.\n\nAn FTC official, Christopher Mufarrige, said Google \"had pushed\" its AI tools onto children and that parents could not turn them off. Google will now offer schools a version of search without AI features, and parents will be able to turn them off at home.\n\nLast month, some schools, parents and about 1,000 Google workers criticised the company's plan for schools. Google says the new controls will come in the coming months."
+    },
+    "3": {
+      "title": "Google agrees to record $1bn FTC settlement over AI tools for children",
+      "text": "Google will pay a record $1 billion to the US Federal Trade Commission to settle a case alleging that it forced children to use its artificial intelligence tools without parental consent. It is the largest penalty the FTC has ever imposed under the Children's Online Privacy Protection Act, passed in 1998.\n\nChristopher Mufarrige, director of the FTC's Bureau of Consumer Protection, called the settlement historic. He accused Google of embedding its AI features so deeply in search that parents could not disable them.\n\nAs part of the deal, schools will be able to use a version of Google Search without AI Overviews, AI Mode and Lens, and parents will be able to switch the features off for their children's accounts. Chris Phillips, a Google vice-president, said the controls will arrive in the coming months. The announcement follows an outcry last month from some schools and parents, and a petition signed by roughly 1,000 Google workers, after Google said schools that ban AI would lose access to its search engine."
+    }
+  },
+  "glossary": {
+    "google": {
+      "pt": "Google, empresa de tecnologia dos EUA",
+      "forms": [
+        "google's"
+      ]
+    },
+    "child": {
+      "pt": "criança",
+      "forms": [
+        "children",
+        "children's"
+      ]
+    },
+    "case": {
+      "pt": "caso, processo"
+    },
+    "agency": {
+      "pt": "agência, órgão do governo",
+      "forms": [
+        "agencies"
+      ]
+    },
+    "ftc": {
+      "pt": "FTC, órgão dos EUA que protege consumidores",
+      "forms": [
+        "ftc's"
+      ]
+    },
+    "record": {
+      "pt": "recorde",
+      "forms": [
+        "records",
+        "recorded"
+      ]
+    },
+    "push": {
+      "pt": "empurrar, impor",
+      "forms": [
+        "pushed"
+      ]
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "tools": {
+      "pt": "ferramentas"
+    },
+    "parent": {
+      "pt": "pai ou mãe",
+      "forms": [
+        "parents",
+        "parent's"
+      ]
+    },
+    "let": {
+      "pt": "deixar, permitir"
+    },
+    "school": {
+      "pt": "escola",
+      "forms": [
+        "schools"
+      ]
+    },
+    "search": {
+      "pt": "busca, pesquisa"
+    },
+    "feature": {
+      "pt": "recurso, função",
+      "forms": [
+        "features"
+      ]
+    },
+    "federal": {
+      "pt": "federal, do governo dos EUA"
+    },
+    "trade": {
+      "pt": "comércio"
+    },
+    "commission": {
+      "pt": "comissão"
+    },
+    "force": {
+      "pt": "obrigar",
+      "forms": [
+        "forced"
+      ]
+    },
+    "artificial": {
+      "pt": "artificial"
+    },
+    "intelligence": {
+      "pt": "inteligência"
+    },
+    "permission": {
+      "pt": "permissão"
+    },
+    "penalty": {
+      "pt": "multa, penalidade",
+      "highlight": true
+    },
+    "ever": {
+      "pt": "já, alguma vez"
+    },
+    "set": {
+      "pt": "definir"
+    },
+    "privacy": {
+      "pt": "privacidade",
+      "highlight": true
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "official": {
+      "pt": "autoridade, oficial",
+      "forms": [
+        "officials"
+      ]
+    },
+    "christopher": {
+      "pt": "Christopher, nome de homem"
+    },
+    "mufarrige": {
+      "pt": "Mufarrige, diretor de defesa do consumidor da FTC"
+    },
+    "onto": {
+      "pt": "sobre, em cima de"
+    },
+    "offer": {
+      "pt": "oferecer"
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "able": {
+      "pt": "capaz, que pode"
+    },
+    "home": {
+      "pt": "casa"
+    },
+    "criticise": {
+      "pt": "criticar",
+      "forms": [
+        "criticised"
+      ]
+    },
+    "agree": {
+      "pt": "concordar",
+      "forms": [
+        "agrees"
+      ]
+    },
+    "settlement": {
+      "pt": "acordo (para encerrar um processo)",
+      "highlight": true
+    },
+    "settle": {
+      "pt": "resolver com um acordo"
+    },
+    "alleging": {
+      "pt": "alegando, afirmando sem provar",
+      "forms": [
+        "alleged"
+      ]
+    },
+    "parental": {
+      "pt": "dos pais"
+    },
+    "consent": {
+      "pt": "consentimento",
+      "highlight": true
+    },
+    "impose": {
+      "pt": "impor",
+      "forms": [
+        "imposed"
+      ]
+    },
+    "protection": {
+      "pt": "proteção"
+    },
+    "act": {
+      "pt": "lei"
+    },
+    "pass": {
+      "pt": "aprovar (uma lei)",
+      "forms": [
+        "passed"
+      ]
+    },
+    "director": {
+      "pt": "diretor"
+    },
+    "bureau": {
+      "pt": "departamento"
+    },
+    "consumer": {
+      "pt": "consumidor"
+    },
+    "historic": {
+      "pt": "histórico"
+    },
+    "accuse": {
+      "pt": "acusar",
+      "forms": [
+        "accused",
+        "accuses"
+      ],
+      "highlight": true
+    },
+    "embed": {
+      "pt": "embutir, colocar dentro",
+      "forms": [
+        "embedding"
+      ],
+      "highlight": true
+    },
+    "deeply": {
+      "pt": "profundamente"
+    },
+    "disable": {
+      "pt": "desligar, desativar",
+      "highlight": true
+    },
+    "deal": {
+      "pt": "acordo"
+    },
+    "overviews": {
+      "pt": "resumos (AI Overviews, resumos feitos por IA)",
+      "forms": [
+        "overview"
+      ]
+    },
+    "mode": {
+      "pt": "modo"
+    },
+    "lens": {
+      "pt": "Lens, ferramenta de busca por imagem do Google"
+    },
+    "switch": {
+      "pt": "ligar ou desligar"
+    },
+    "account": {
+      "pt": "conta",
+      "forms": [
+        "accounts"
+      ]
+    },
+    "chris": {
+      "pt": "Chris, nome de homem"
+    },
+    "phillips": {
+      "pt": "Phillips, vice-presidente do Google"
+    },
+    "vice": {
+      "pt": "vice"
+    },
+    "arrive": {
+      "pt": "chegar"
+    },
+    "announcement": {
+      "pt": "anúncio"
+    },
+    "follow": {
+      "pt": "vir depois, seguir",
+      "forms": [
+        "follows"
+      ]
+    },
+    "outcry": {
+      "pt": "protesto, reação forte"
+    },
+    "petition": {
+      "pt": "abaixo-assinado",
+      "highlight": true
+    },
+    "sign": {
+      "pt": "assinar",
+      "forms": [
+        "signed",
+        "signs"
+      ]
+    },
+    "roughly": {
+      "pt": "cerca de"
+    },
+    "ban": {
+      "pt": "proibir"
+    },
+    "access": {
+      "pt": "acesso"
+    },
+    "engine": {
+      "pt": "mecanismo"
+    }
+  }
+}

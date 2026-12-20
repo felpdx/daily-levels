@@ -1,0 +1,466 @@
+{
+  "id": "2026-12-20-iranian-fake-atlantic-council-sites",
+  "date": "2026-12-20",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "publishedAt": "2026-12-18T11:30:00.000Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Fake news sites spread hacker tools",
+      "text": "A security company called Iru found fake web pages. They copy the Atlantic Council and CBS News. Experts think hackers from Iran made them.\n\nThe pages try to trick people into running a bad command. Then the hackers can control the computer. The targets are experts, such as researchers and former officials. It is not clear if anyone was hacked."
+    },
+    "2": {
+      "title": "Suspected Iranian hackers use fake Atlantic Council and CBS pages",
+      "text": "A security company called Iru says a suspected Iranian spy campaign uses fake Atlantic Council and CBS News pages to spread backdoors. The first signs were seen in July 2026. The targets seem to be think-tank fellows, former officials and other outside experts.\n\nThe fake Atlantic Council page shows a false security check. It tells Mac users to paste a command into Terminal. This installs a backdoor that can run commands, download files and upload files. A separate backdoor works in the same way on Windows.\n\nIru links the campaign to Iran because the first site was registered on February 17, 2026, days before the US-Israel attacks on Iran began. But the company says the dates only show when the sites appeared. It is not clear if anyone was really hacked."
+    },
+    "3": {
+      "title": "Suspected Iranian hackers use fake Atlantic Council and CBS News sites to deliver backdoors",
+      "text": "A suspected Iranian cyber espionage campaign has used fake Atlantic Council and CBS News pages to host backdoors for macOS and Windows, according to findings from the security firm Iru. The first activity was recorded in July 2026, and the likely targets are think-tank fellows, former officials and outside experts.\n\nOn the lookalike Atlantic Council meeting portal, a fake verification check tells Mac visitors to paste a command into Terminal. The command downloads an app called RandApp, which opens the way for a backdoor named DotNetAgent. It runs as a hidden background task, contacts a remote server regularly and can run shell commands and move files. Windows visitors get a separate backdoor that performs the same functions.\n\nIru says the lures copy the meeting and guest-booking routines that such experts follow. Its researcher, Cristian Molina, said the infrastructure tracks the war calendar, because news desks and think tanks look for Iran experts during a war. The link to Iran rests on the fact that the July infrastructure was registered on February 17, 2026, days before the US-Israel attacks on Iran began. Iru stresses that dates only show when domains appeared, and it is unclear if the activity led to confirmed compromises."
+    }
+  },
+  "glossary": {
+    "fake": {
+      "pt": "falso",
+      "highlight": true
+    },
+    "site": {
+      "pt": "site",
+      "forms": [
+        "sites"
+      ]
+    },
+    "spread": {
+      "pt": "espalhar"
+    },
+    "hacker": {
+      "pt": "hacker",
+      "forms": [
+        "hackers"
+      ]
+    },
+    "tools": {
+      "pt": "ferramentas"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "iru": {
+      "pt": "Iru, empresa de segurança digital"
+    },
+    "web": {
+      "pt": "web, internet"
+    },
+    "page": {
+      "pt": "página",
+      "forms": [
+        "pages"
+      ]
+    },
+    "copy": {
+      "pt": "copiar"
+    },
+    "atlantic": {
+      "pt": "Atlântico"
+    },
+    "council": {
+      "pt": "conselho"
+    },
+    "cbs": {
+      "pt": "CBS, rede de TV dos EUA"
+    },
+    "expert": {
+      "pt": "especialista",
+      "forms": [
+        "experts"
+      ]
+    },
+    "iran": {
+      "pt": "Irã"
+    },
+    "trick": {
+      "pt": "enganar"
+    },
+    "command": {
+      "pt": "comando",
+      "forms": [
+        "commands"
+      ]
+    },
+    "computer": {
+      "pt": "computador"
+    },
+    "target": {
+      "pt": "alvo",
+      "forms": [
+        "targets"
+      ],
+      "highlight": true
+    },
+    "researcher": {
+      "pt": "pesquisador",
+      "forms": [
+        "researchers"
+      ]
+    },
+    "former": {
+      "pt": "antigo, ex-"
+    },
+    "official": {
+      "pt": "autoridade, oficial",
+      "forms": [
+        "officials"
+      ]
+    },
+    "anyone": {
+      "pt": "alguém"
+    },
+    "hack": {
+      "pt": "invadir computadores",
+      "forms": [
+        "hacked"
+      ]
+    },
+    "suspect": {
+      "pt": "suspeitar",
+      "forms": [
+        "suspected"
+      ]
+    },
+    "iranian": {
+      "pt": "iraniano"
+    },
+    "spy": {
+      "pt": "espionagem, espião"
+    },
+    "campaign": {
+      "pt": "campanha, operação",
+      "highlight": true
+    },
+    "backdoor": {
+      "pt": "porta dos fundos, acesso secreto a um sistema",
+      "forms": [
+        "backdoors"
+      ],
+      "highlight": true
+    },
+    "sign": {
+      "pt": "assinar",
+      "forms": [
+        "signed",
+        "signs"
+      ]
+    },
+    "july": {
+      "pt": "julho"
+    },
+    "seem": {
+      "pt": "parecer",
+      "forms": [
+        "seems"
+      ]
+    },
+    "tank": {
+      "pt": "tanque",
+      "forms": [
+        "tanks"
+      ]
+    },
+    "fellow": {
+      "pt": "pesquisador associado",
+      "forms": [
+        "fellows"
+      ]
+    },
+    "outside": {
+      "pt": "de fora"
+    },
+    "false": {
+      "pt": "falso"
+    },
+    "check": {
+      "pt": "verificação"
+    },
+    "mac": {
+      "pt": "Mac, computador da Apple"
+    },
+    "user": {
+      "pt": "usuário",
+      "forms": [
+        "users"
+      ]
+    },
+    "paste": {
+      "pt": "colar"
+    },
+    "terminal": {
+      "pt": "Terminal, programa de comandos"
+    },
+    "install": {
+      "pt": "instalar",
+      "forms": [
+        "installs"
+      ]
+    },
+    "download": {
+      "pt": "baixar",
+      "forms": [
+        "downloads"
+      ]
+    },
+    "file": {
+      "pt": "arquivo",
+      "forms": [
+        "files"
+      ]
+    },
+    "upload": {
+      "pt": "enviar um arquivo"
+    },
+    "separate": {
+      "pt": "separado"
+    },
+    "windows": {
+      "pt": "Windows, sistema da Microsoft"
+    },
+    "link": {
+      "pt": "ligar, ligação",
+      "forms": [
+        "links"
+      ]
+    },
+    "register": {
+      "pt": "registrar",
+      "forms": [
+        "registered"
+      ]
+    },
+    "february": {
+      "pt": "fevereiro"
+    },
+    "israel": {
+      "pt": "Israel"
+    },
+    "attack": {
+      "pt": "ataque, atacar",
+      "forms": [
+        "attacks",
+        "attacked"
+      ]
+    },
+    "date": {
+      "pt": "data",
+      "forms": [
+        "dates"
+      ]
+    },
+    "appear": {
+      "pt": "aparecer",
+      "forms": [
+        "appeared"
+      ]
+    },
+    "deliver": {
+      "pt": "entregar"
+    },
+    "cyber": {
+      "pt": "digital, de computadores"
+    },
+    "espionage": {
+      "pt": "espionagem",
+      "highlight": true
+    },
+    "host": {
+      "pt": "hospedar"
+    },
+    "macos": {
+      "pt": "macOS, sistema da Apple"
+    },
+    "according": {
+      "pt": "segundo"
+    },
+    "finding": {
+      "pt": "descoberta",
+      "forms": [
+        "findings"
+      ]
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "activity": {
+      "pt": "atividade"
+    },
+    "record": {
+      "pt": "recorde",
+      "forms": [
+        "records",
+        "recorded"
+      ]
+    },
+    "likely": {
+      "pt": "provável"
+    },
+    "lookalike": {
+      "pt": "parecido, imitação"
+    },
+    "portal": {
+      "pt": "portal"
+    },
+    "verification": {
+      "pt": "verificação"
+    },
+    "visitor": {
+      "pt": "visitante",
+      "forms": [
+        "visitors"
+      ]
+    },
+    "app": {
+      "pt": "aplicativo"
+    },
+    "randapp": {
+      "pt": "RandApp, nome de um programa malicioso"
+    },
+    "open": {
+      "pt": "abrir",
+      "forms": [
+        "opens"
+      ]
+    },
+    "dotnetagent": {
+      "pt": "DotNetAgent, nome de um backdoor"
+    },
+    "hidden": {
+      "pt": "escondido"
+    },
+    "background": {
+      "pt": "segundo plano"
+    },
+    "task": {
+      "pt": "tarefa"
+    },
+    "contact": {
+      "pt": "contatar",
+      "forms": [
+        "contacts"
+      ]
+    },
+    "remote": {
+      "pt": "remoto"
+    },
+    "server": {
+      "pt": "servidor"
+    },
+    "regularly": {
+      "pt": "com frequência"
+    },
+    "shell": {
+      "pt": "shell, linha de comando"
+    },
+    "perform": {
+      "pt": "executar",
+      "forms": [
+        "performs"
+      ]
+    },
+    "function": {
+      "pt": "função",
+      "forms": [
+        "functions"
+      ]
+    },
+    "lure": {
+      "pt": "isca",
+      "forms": [
+        "lures"
+      ],
+      "highlight": true
+    },
+    "guest": {
+      "pt": "convidado"
+    },
+    "booking": {
+      "pt": "reserva"
+    },
+    "routine": {
+      "pt": "rotina",
+      "forms": [
+        "routines"
+      ]
+    },
+    "follow": {
+      "pt": "vir depois, seguir",
+      "forms": [
+        "follows"
+      ]
+    },
+    "cristian": {
+      "pt": "Cristian, nome de homem"
+    },
+    "molina": {
+      "pt": "Molina, pesquisador da Iru"
+    },
+    "infrastructure": {
+      "pt": "infraestrutura",
+      "highlight": true
+    },
+    "track": {
+      "pt": "acompanhar",
+      "forms": [
+        "tracks"
+      ]
+    },
+    "war": {
+      "pt": "guerra"
+    },
+    "calendar": {
+      "pt": "calendário"
+    },
+    "desk": {
+      "pt": "mesa, redação",
+      "forms": [
+        "desks"
+      ]
+    },
+    "rest": {
+      "pt": "depender de",
+      "forms": [
+        "rests"
+      ]
+    },
+    "fact": {
+      "pt": "fato"
+    },
+    "stress": {
+      "pt": "destacar",
+      "forms": [
+        "stresses"
+      ]
+    },
+    "domain": {
+      "pt": "domínio de internet",
+      "forms": [
+        "domains"
+      ]
+    },
+    "unclear": {
+      "pt": "pouco claro",
+      "highlight": true
+    },
+    "confirm": {
+      "pt": "confirmar",
+      "forms": [
+        "confirmed"
+      ]
+    },
+    "compromise": {
+      "pt": "invasão, comprometimento",
+      "forms": [
+        "compromises"
+      ]
+    }
+  }
+}

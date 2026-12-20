@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-20-iranian-fake-atlantic-council-sites",
+      "date": "2026-12-20",
+      "topic": "hacking",
+      "title": "Fake news sites spread hacker tools",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-20-mitel-micollab-eight-flaws",
+      "date": "2026-12-20",
+      "topic": "hacking",
+      "title": "Hackers attack Mitel phone software",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-20-google-record-ftc-settlement-children-ai",
+      "date": "2026-12-20",
+      "topic": "bolsa",
+      "title": "Google will pay $1 billion in a child case",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-20-tiktok-fined-eu-addictive-design",
+      "date": "2026-12-20",
+      "topic": "bolsa",
+      "title": "TikTok gets a big fine in the EU",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-20-romania-blames-russia-black-sea-drones",
+      "date": "2026-12-20",
+      "topic": "mundo",
+      "title": "Romania blames Russia for ship attacks",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-19-fake-meta-muse-apps",
       "date": "2026-12-19",
       "topic": "hacking",

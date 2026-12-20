@@ -1,0 +1,372 @@
+{
+  "id": "2026-12-20-romania-blames-russia-black-sea-drones",
+  "date": "2026-12-20",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-19T17:22:40.000Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Romania blames Russia for ship attacks",
+      "text": "Drones hit three cargo ships near Romania on Friday. The president of Romania says Russia is to blame. He says the drones came from Crimea.\n\nA ship captain from Turkey is missing. Russia says it does not attack merchant ships. Many European leaders condemned the attacks."
+    },
+    "2": {
+      "title": "Romania says Russia attacked three cargo ships",
+      "text": "Romania's president, Nicusor Dan, says Russia is to blame for drone attacks on three cargo ships in the Black Sea on Friday. He said there is \"no doubt\" that the drones were launched from Crimea, based on their flight paths. The attacks came in three waves.\n\nThe Turkish captain of the most damaged ship is missing. Eighteen ships have been hit in the region recently. Russia denies it targets merchant ships.\n\nOn Saturday, a Romanian F-16 shot down a drone over the Black Sea. The EU leader, Antonio Costa, condemned the attacks. Nato has watched the area more closely since October."
+    },
+    "3": {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato waters",
+      "text": "Romania's president, Nicusor Dan, said on Saturday that Russia is to blame for Friday's drone attacks on three cargo ships off the Romanian coast. Based on their flight paths, he said, there is \"no doubt\" the drones were launched from Crimea. The attacks came in three waves, and the Turkish captain of the most damaged ship, the Oris Sofi, is reportedly missing. Eighteen commercial ships have been struck in the region recently.\n\nRussia denies targeting merchant shipping. Its foreign ministry said countries giving military aid to Ukraine had \"lost the right to claim neutrality\", and it accused Ukraine of importing military cargo under the cover of agricultural exports, although most ships hit in the past 10 weeks were reported empty.\n\nLater on Saturday, a Romanian F-16 shot down a drone over the Black Sea. EU president Antonio Costa condemned the attacks, and eight countries, including the UK, France and Germany, called for a ceasefire against marine traffic carrying grain. The Kremlin has rejected a naval ceasefire. Nato has increased its surveillance of the western Black Sea since October."
+    }
+  },
+  "glossary": {
+    "romania": {
+      "pt": "Romênia",
+      "forms": [
+        "romania's"
+      ]
+    },
+    "blame": {
+      "pt": "culpa, culpar",
+      "forms": [
+        "blames"
+      ],
+      "highlight": true
+    },
+    "russia": {
+      "pt": "Rússia"
+    },
+    "ship": {
+      "pt": "navio",
+      "forms": [
+        "ships"
+      ]
+    },
+    "attack": {
+      "pt": "ataque, atacar",
+      "forms": [
+        "attacks",
+        "attacked"
+      ]
+    },
+    "drone": {
+      "pt": "drone",
+      "forms": [
+        "drones"
+      ]
+    },
+    "hit": {
+      "pt": "atingir"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "cargo": {
+      "pt": "carga",
+      "highlight": true
+    },
+    "near": {
+      "pt": "perto de"
+    },
+    "friday": {
+      "pt": "sexta-feira"
+    },
+    "crimea": {
+      "pt": "Crimeia, região da Ucrânia ocupada pela Rússia"
+    },
+    "captain": {
+      "pt": "capitão"
+    },
+    "turkey": {
+      "pt": "Turquia"
+    },
+    "missing": {
+      "pt": "desaparecido"
+    },
+    "merchant": {
+      "pt": "mercante, comercial",
+      "highlight": true
+    },
+    "european": {
+      "pt": "europeu"
+    },
+    "leader": {
+      "pt": "líder",
+      "forms": [
+        "leaders"
+      ]
+    },
+    "condemn": {
+      "pt": "condenar",
+      "forms": [
+        "condemned"
+      ],
+      "highlight": true
+    },
+    "attacked": {
+      "pt": "atacou"
+    },
+    "nicusor": {
+      "pt": "Nicusor, nome do presidente da Romênia"
+    },
+    "dan": {
+      "pt": "Dan, sobrenome do presidente da Romênia"
+    },
+    "black": {
+      "pt": "preto"
+    },
+    "sea": {
+      "pt": "mar"
+    },
+    "doubt": {
+      "pt": "dúvida"
+    },
+    "launch": {
+      "pt": "lançar",
+      "forms": [
+        "launched"
+      ]
+    },
+    "base": {
+      "pt": "basear",
+      "forms": [
+        "based"
+      ]
+    },
+    "flight": {
+      "pt": "voo"
+    },
+    "path": {
+      "pt": "caminho, trajetória",
+      "forms": [
+        "paths"
+      ]
+    },
+    "wave": {
+      "pt": "onda",
+      "forms": [
+        "waves"
+      ]
+    },
+    "turkish": {
+      "pt": "turco"
+    },
+    "damaged": {
+      "pt": "danificado"
+    },
+    "eighteen": {
+      "pt": "dezoito"
+    },
+    "region": {
+      "pt": "região"
+    },
+    "recently": {
+      "pt": "recentemente"
+    },
+    "deny": {
+      "pt": "negar",
+      "forms": [
+        "denies"
+      ],
+      "highlight": true
+    },
+    "target": {
+      "pt": "alvo",
+      "forms": [
+        "targets"
+      ]
+    },
+    "saturday": {
+      "pt": "sábado"
+    },
+    "romanian": {
+      "pt": "romeno"
+    },
+    "shoot": {
+      "pt": "abater, atirar",
+      "forms": [
+        "shot"
+      ]
+    },
+    "eu": {
+      "pt": "UE, União Europeia"
+    },
+    "antonio": {
+      "pt": "Antonio, nome de homem"
+    },
+    "costa": {
+      "pt": "Costa, líder da União Europeia"
+    },
+    "nato": {
+      "pt": "Otan, aliança militar do Ocidente"
+    },
+    "watch": {
+      "pt": "vigiar",
+      "forms": [
+        "watched"
+      ]
+    },
+    "area": {
+      "pt": "área"
+    },
+    "closely": {
+      "pt": "de perto"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "accuse": {
+      "pt": "acusar",
+      "forms": [
+        "accused",
+        "accuses"
+      ]
+    },
+    "attacking": {
+      "pt": "atacando"
+    },
+    "waters": {
+      "pt": "águas"
+    },
+    "coast": {
+      "pt": "costa"
+    },
+    "oris": {
+      "pt": "Oris, nome de um navio"
+    },
+    "sofi": {
+      "pt": "Sofi, nome de um navio"
+    },
+    "reportedly": {
+      "pt": "segundo relatos"
+    },
+    "commercial": {
+      "pt": "comercial"
+    },
+    "strike": {
+      "pt": "atingir",
+      "forms": [
+        "struck"
+      ]
+    },
+    "targeting": {
+      "pt": "visando"
+    },
+    "shipping": {
+      "pt": "transporte marítimo"
+    },
+    "foreign": {
+      "pt": "estrangeiro"
+    },
+    "ministry": {
+      "pt": "ministério"
+    },
+    "military": {
+      "pt": "militar"
+    },
+    "aid": {
+      "pt": "ajuda"
+    },
+    "ukraine": {
+      "pt": "Ucrânia"
+    },
+    "claim": {
+      "pt": "alegar"
+    },
+    "neutrality": {
+      "pt": "neutralidade",
+      "highlight": true
+    },
+    "import": {
+      "pt": "importar",
+      "forms": [
+        "importing"
+      ]
+    },
+    "cover": {
+      "pt": "disfarce"
+    },
+    "agricultural": {
+      "pt": "agrícola"
+    },
+    "export": {
+      "pt": "exportação",
+      "forms": [
+        "exports"
+      ]
+    },
+    "past": {
+      "pt": "passado"
+    },
+    "report": {
+      "pt": "relatar",
+      "forms": [
+        "reported"
+      ]
+    },
+    "empty": {
+      "pt": "vazio"
+    },
+    "eight": {
+      "pt": "oito"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "uk": {
+      "pt": "Reino Unido"
+    },
+    "france": {
+      "pt": "França"
+    },
+    "germany": {
+      "pt": "Alemanha"
+    },
+    "ceasefire": {
+      "pt": "cessar-fogo",
+      "highlight": true
+    },
+    "marine": {
+      "pt": "marítimo"
+    },
+    "traffic": {
+      "pt": "tráfego"
+    },
+    "carry": {
+      "pt": "transportar",
+      "forms": [
+        "carrying"
+      ]
+    },
+    "grain": {
+      "pt": "grãos"
+    },
+    "kremlin": {
+      "pt": "Kremlin, governo da Rússia"
+    },
+    "reject": {
+      "pt": "rejeitar",
+      "forms": [
+        "rejected"
+      ]
+    },
+    "naval": {
+      "pt": "naval"
+    },
+    "increase": {
+      "pt": "aumentar",
+      "forms": [
+        "increased"
+      ]
+    },
+    "surveillance": {
+      "pt": "vigilância",
+      "highlight": true
+    },
+    "western": {
+      "pt": "do oeste"
+    }
+  }
+}

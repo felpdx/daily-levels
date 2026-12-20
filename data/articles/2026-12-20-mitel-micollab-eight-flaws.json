@@ -1,0 +1,427 @@
+{
+  "id": "2026-12-20-mitel-micollab-eight-flaws",
+  "date": "2026-12-20",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "publishedAt": "2026-12-18T17:44:35.000Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Hackers attack Mitel phone software",
+      "text": "Mitel makes phone and meeting software. The company says hackers are using eight security flaws in it. The flaws are in two products: MiCollab and MiVoice Business.\n\nMitel asks customers to update now. A US agency, CISA, put all eight flaws on its list of attacked flaws. US government offices must fix them by December 21, 2026."
+    },
+    "2": {
+      "title": "Mitel confirms hackers are using eight flaws",
+      "text": "Mitel said on Thursday that hackers are using eight security flaws in its MiCollab and MiVoice Business products. The company had shared a hardening script a few days before, to help customers lower their risk.\n\nA security company called Lupovis saw one attacker use the flaws to steal passwords and data. Its boss, Xavier Bellekens, said the attacker sent commands hidden in a file name and then placed web shells on the server. Mitel says other flaws it fixed have not been used by hackers.\n\nMitel asks customers to update and to close two network ports. Customers should also look for strange files in one folder. CISA added all eight flaws to its list of attacked flaws on December 18, and US federal agencies must fix them by December 21, 2026."
+    },
+    "3": {
+      "title": "Mitel confirms active exploitation of eight MiCollab and MiVoice flaws",
+      "text": "Mitel confirmed on Thursday that attackers are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance. The confirmation came days after the company released an updated hardening script to help customers reduce their exposure. It also patched other flaws found through internal testing or reported by researchers, and says none of those have been exploited.\n\nThe security firm Lupovis said it spotted one group using the bugs to harvest domain credentials and data. Its chief executive, Xavier Bellekens, said the attackers used command injection and then dropped web shells into a conference slides folder. He added that this is his reading of the attacks, not Mitel's own mapping. Lupovis also saw another operator try command injection against a different component on December 10, but those were attempts against its sensors, and Mitel says that component has not been exploited.\n\nMitel warns that combining the flaws can greatly increase their impact. It urges customers to update, close the web port on both port 80 and 443, and check a slides folder for unexpected files. CISA added all eight flaws to its Known Exploited Vulnerabilities catalog on December 18, 2026, and federal agencies must apply the patches by December 21."
+    }
+  },
+  "glossary": {
+    "hacker": {
+      "pt": "hacker",
+      "forms": [
+        "hackers"
+      ]
+    },
+    "attack": {
+      "pt": "ataque, atacar",
+      "forms": [
+        "attacks",
+        "attacked"
+      ]
+    },
+    "mitel": {
+      "pt": "Mitel, empresa de telefonia e reuniões",
+      "forms": [
+        "mitel's"
+      ]
+    },
+    "phone": {
+      "pt": "telefone"
+    },
+    "software": {
+      "pt": "software, programas"
+    },
+    "eight": {
+      "pt": "oito"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "flaw": {
+      "pt": "falha",
+      "forms": [
+        "flaws"
+      ],
+      "highlight": true
+    },
+    "product": {
+      "pt": "produto",
+      "forms": [
+        "products"
+      ]
+    },
+    "micollab": {
+      "pt": "MiCollab, produto da Mitel"
+    },
+    "mivoice": {
+      "pt": "MiVoice, produto da Mitel"
+    },
+    "customer": {
+      "pt": "cliente",
+      "forms": [
+        "customers"
+      ]
+    },
+    "update": {
+      "pt": "atualizar"
+    },
+    "agency": {
+      "pt": "agência, órgão do governo",
+      "forms": [
+        "agencies"
+      ]
+    },
+    "cisa": {
+      "pt": "CISA, agência de segurança digital dos EUA"
+    },
+    "list": {
+      "pt": "lista"
+    },
+    "attacked": {
+      "pt": "atacou"
+    },
+    "office": {
+      "pt": "escritório, órgão",
+      "forms": [
+        "offices"
+      ]
+    },
+    "fix": {
+      "pt": "corrigir",
+      "forms": [
+        "fixed"
+      ]
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "confirms": {
+      "pt": "confirma"
+    },
+    "thursday": {
+      "pt": "quinta-feira"
+    },
+    "share": {
+      "pt": "compartilhar",
+      "forms": [
+        "shared"
+      ]
+    },
+    "hardening": {
+      "pt": "reforço de segurança",
+      "highlight": true
+    },
+    "script": {
+      "pt": "script, pequeno programa"
+    },
+    "risk": {
+      "pt": "risco"
+    },
+    "lupovis": {
+      "pt": "Lupovis, empresa de segurança digital"
+    },
+    "attacker": {
+      "pt": "atacante",
+      "forms": [
+        "attackers"
+      ]
+    },
+    "steal": {
+      "pt": "roubar"
+    },
+    "password": {
+      "pt": "senha",
+      "forms": [
+        "passwords"
+      ]
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "boss": {
+      "pt": "chefe"
+    },
+    "xavier": {
+      "pt": "Xavier, nome de homem"
+    },
+    "bellekens": {
+      "pt": "Bellekens, chefe da Lupovis"
+    },
+    "command": {
+      "pt": "comando",
+      "forms": [
+        "commands"
+      ]
+    },
+    "hidden": {
+      "pt": "escondido"
+    },
+    "file": {
+      "pt": "arquivo",
+      "forms": [
+        "files"
+      ]
+    },
+    "place": {
+      "pt": "colocar",
+      "forms": [
+        "placed"
+      ]
+    },
+    "web": {
+      "pt": "web, internet"
+    },
+    "shells": {
+      "pt": "shells (acessos por linha de comando)"
+    },
+    "server": {
+      "pt": "servidor"
+    },
+    "network": {
+      "pt": "rede"
+    },
+    "port": {
+      "pt": "porta de rede",
+      "forms": [
+        "ports"
+      ]
+    },
+    "strange": {
+      "pt": "estranho"
+    },
+    "folder": {
+      "pt": "pasta"
+    },
+    "add": {
+      "pt": "adicionar",
+      "forms": [
+        "added"
+      ]
+    },
+    "federal": {
+      "pt": "federal, do governo dos EUA"
+    },
+    "active": {
+      "pt": "ativo"
+    },
+    "exploitation": {
+      "pt": "uso de uma falha para atacar",
+      "highlight": true
+    },
+    "confirm": {
+      "pt": "confirmar",
+      "forms": [
+        "confirmed"
+      ]
+    },
+    "exploit": {
+      "pt": "explorar uma falha",
+      "forms": [
+        "exploited",
+        "exploiting"
+      ]
+    },
+    "vulnerability": {
+      "pt": "falha de segurança",
+      "forms": [
+        "vulnerabilities"
+      ],
+      "highlight": true
+    },
+    "solution": {
+      "pt": "solução"
+    },
+    "virtual": {
+      "pt": "virtual"
+    },
+    "instance": {
+      "pt": "instância"
+    },
+    "confirmation": {
+      "pt": "confirmação"
+    },
+    "release": {
+      "pt": "lançar",
+      "forms": [
+        "released"
+      ]
+    },
+    "updated": {
+      "pt": "atualizado"
+    },
+    "reduce": {
+      "pt": "reduzir",
+      "highlight": true
+    },
+    "exposure": {
+      "pt": "exposição"
+    },
+    "patch": {
+      "pt": "corrigir com atualização",
+      "forms": [
+        "patched",
+        "patches"
+      ],
+      "highlight": true
+    },
+    "internal": {
+      "pt": "interno"
+    },
+    "test": {
+      "pt": "testar",
+      "forms": [
+        "testing"
+      ]
+    },
+    "report": {
+      "pt": "relatar",
+      "forms": [
+        "reported"
+      ]
+    },
+    "researcher": {
+      "pt": "pesquisador",
+      "forms": [
+        "researchers"
+      ]
+    },
+    "none": {
+      "pt": "nenhum"
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "spot": {
+      "pt": "perceber",
+      "forms": [
+        "spotted"
+      ]
+    },
+    "bug": {
+      "pt": "erro, falha",
+      "forms": [
+        "bugs"
+      ]
+    },
+    "harvest": {
+      "pt": "coletar"
+    },
+    "domain": {
+      "pt": "domínio de internet",
+      "forms": [
+        "domains"
+      ]
+    },
+    "credential": {
+      "pt": "credencial, dados de login",
+      "forms": [
+        "credentials"
+      ],
+      "highlight": true
+    },
+    "chief": {
+      "pt": "chefe"
+    },
+    "executive": {
+      "pt": "executivo"
+    },
+    "injection": {
+      "pt": "injeção",
+      "highlight": true
+    },
+    "drop": {
+      "pt": "deixar cair, colocar",
+      "forms": [
+        "dropped"
+      ]
+    },
+    "conference": {
+      "pt": "conferência"
+    },
+    "slide": {
+      "pt": "slide",
+      "forms": [
+        "slides"
+      ]
+    },
+    "mapping": {
+      "pt": "mapeamento"
+    },
+    "operator": {
+      "pt": "operador"
+    },
+    "component": {
+      "pt": "componente"
+    },
+    "attempt": {
+      "pt": "tentativa",
+      "forms": [
+        "attempts"
+      ]
+    },
+    "sensor": {
+      "pt": "sensor",
+      "forms": [
+        "sensors"
+      ]
+    },
+    "warn": {
+      "pt": "avisar",
+      "forms": [
+        "warns"
+      ]
+    },
+    "combine": {
+      "pt": "combinar",
+      "forms": [
+        "combining"
+      ]
+    },
+    "greatly": {
+      "pt": "muito"
+    },
+    "increase": {
+      "pt": "aumentar",
+      "forms": [
+        "increased"
+      ]
+    },
+    "impact": {
+      "pt": "impacto"
+    },
+    "urge": {
+      "pt": "pedir com força",
+      "forms": [
+        "urges"
+      ]
+    },
+    "check": {
+      "pt": "verificação"
+    },
+    "unexpected": {
+      "pt": "inesperado"
+    },
+    "catalog": {
+      "pt": "catálogo"
+    },
+    "apply": {
+      "pt": "aplicar"
+    }
+  }
+}

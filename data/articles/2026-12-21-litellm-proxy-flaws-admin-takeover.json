@@ -1,0 +1,689 @@
+{
+  "id": "2026-12-21-litellm-proxy-flaws-admin-takeover",
+  "date": "2026-12-21",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "publishedAt": "2026-12-18T12:02:23Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Serious flaws in LiteLLM",
+      "text": "LiteLLM is a free tool for AI. It sits between a company's apps and AI services. It keeps secret keys.\n\nThe makers found five security problems. Two are very serious. With one of them, a user with a small key could get the secret keys. The user could then control the whole tool.\n\nThe makers fixed the problems in new versions. Companies should update now. The makers do not say if hackers used them."
+    },
+    "2": {
+      "title": "LiteLLM fixes five flaws that could give hackers full control",
+      "text": "The makers of LiteLLM have shared five security warnings. LiteLLM is a free tool that sits between a company's apps and AI services. It holds the secret keys for those services and gives smaller keys to users.\n\nTwo of the flaws are rated critical, at 9.9 and 9.8 out of 10. In the worst case, a user with any valid key could ask for the secret key of an AI provider. The user could also read private settings, including the master key. With the master key, a person has full admin control.\n\nAnother flaw let a user create a new admin account. Two more problems are rated high. One lets someone fake costs and block all requests.\n\nThe fixed versions are 1.108.33, 1.112.9, 1.113.7 and 1.114.1. The makers do not say whether hackers have used the flaws. None of the five warnings has a CVE number."
+    },
+    "3": {
+      "title": "Critical LiteLLM proxy flaws allow admin takeover and API key theft",
+      "text": "The maintainers of LiteLLM, an open-source AI gateway, have disclosed five security advisories. The gateway sits between a company's applications and its AI model providers, holding the providers' keys and issuing its own limited \"virtual keys\" to callers.\n\nTwo advisories are critical, rated 9.9 and 9.8 out of 10. In the most direct case, a caller with any virtual key could point a request at an address of their choosing and receive the provider's API key. The same caller could read the proxy's environment variables, including the master key and the database URL, which gives full administrative access.\n\nAnother route works through the proxy's spend logs. A crafted value could alter a database query and let a caller create an admin user. The two high-rated flaws involve forged spend records, which can lead the proxy to reject every request, and a weakness in connections to MCP servers.\n\nThe fixes are in releases 1.108.33, 1.112.9, 1.113.7 and 1.114.1. Users of 1.114.0 should still upgrade. The advisories do not say if the flaws were exploited, and none has a CVE identifier."
+    }
+  },
+  "glossary": {
+    "litellm": {
+      "pt": "LiteLLM, ferramenta que conecta apps a serviços de IA"
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "apps": {
+      "pt": "aplicativos"
+    },
+    "app": {
+      "pt": "aplicativo",
+      "forms": [
+        "apps"
+      ]
+    },
+    "key": {
+      "pt": "chave de acesso",
+      "forms": [
+        "keys"
+      ],
+      "highlight": true
+    },
+    "secret": {
+      "pt": "secreto"
+    },
+    "flaw": {
+      "pt": "falha",
+      "forms": [
+        "flaws"
+      ],
+      "highlight": true
+    },
+    "serious": {
+      "pt": "grave"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "makers": {
+      "pt": "criadores"
+    },
+    "maker": {
+      "pt": "criador",
+      "forms": [
+        "makers"
+      ]
+    },
+    "fixed": {
+      "pt": "corrigido"
+    },
+    "fix": {
+      "pt": "corrigir; correção",
+      "forms": [
+        "fixed",
+        "fixes"
+      ],
+      "highlight": true
+    },
+    "version": {
+      "pt": "versão",
+      "forms": [
+        "versions"
+      ]
+    },
+    "hackers": {
+      "pt": "hackers"
+    },
+    "hacker": {
+      "pt": "hacker, invasor de computadores",
+      "forms": [
+        "hackers"
+      ]
+    },
+    "warnings": {
+      "pt": "avisos"
+    },
+    "warning": {
+      "pt": "aviso",
+      "forms": [
+        "warnings"
+      ]
+    },
+    "critical": {
+      "pt": "crítico",
+      "highlight": true
+    },
+    "rated": {
+      "pt": "avaliado com nota"
+    },
+    "rate": {
+      "pt": "avaliar com nota",
+      "forms": [
+        "rated",
+        "rating"
+      ]
+    },
+    "valid": {
+      "pt": "válido"
+    },
+    "provider": {
+      "pt": "provedor, empresa que oferece o serviço",
+      "forms": [
+        "providers"
+      ]
+    },
+    "private": {
+      "pt": "privado"
+    },
+    "settings": {
+      "pt": "configurações"
+    },
+    "master": {
+      "pt": "mestre, principal"
+    },
+    "admin": {
+      "pt": "administrador"
+    },
+    "administrative": {
+      "pt": "de administrador"
+    },
+    "account": {
+      "pt": "conta"
+    },
+    "fake": {
+      "pt": "falsificar; falso"
+    },
+    "internal": {
+      "pt": "interno"
+    },
+    "services": {
+      "pt": "serviços"
+    },
+    "service": {
+      "pt": "serviço",
+      "forms": [
+        "services"
+      ]
+    },
+    "cve": {
+      "pt": "CVE, código público de uma falha de segurança"
+    },
+    "number": {
+      "pt": "número"
+    },
+    "exploited": {
+      "pt": "explorado, usado em ataque"
+    },
+    "exploit": {
+      "pt": "explorar uma falha",
+      "forms": [
+        "exploited"
+      ],
+      "highlight": true
+    },
+    "proxy": {
+      "pt": "proxy, servidor intermediário"
+    },
+    "takeover": {
+      "pt": "tomada de controle",
+      "highlight": true
+    },
+    "api": {
+      "pt": "API, forma de um programa falar com outro"
+    },
+    "theft": {
+      "pt": "roubo"
+    },
+    "maintainers": {
+      "pt": "mantenedores, responsáveis pelo projeto"
+    },
+    "maintainer": {
+      "pt": "mantenedor",
+      "forms": [
+        "maintainers"
+      ]
+    },
+    "open-source": {
+      "pt": "de código aberto"
+    },
+    "open": {
+      "pt": "abrir; aberto"
+    },
+    "source": {
+      "pt": "fonte; código"
+    },
+    "gateway": {
+      "pt": "portal de acesso, intermediário"
+    },
+    "disclosed": {
+      "pt": "divulgou"
+    },
+    "disclose": {
+      "pt": "divulgar",
+      "forms": [
+        "disclosed"
+      ]
+    },
+    "advisories": {
+      "pt": "alertas de segurança"
+    },
+    "advisory": {
+      "pt": "alerta de segurança",
+      "forms": [
+        "advisories"
+      ]
+    },
+    "applications": {
+      "pt": "aplicativos"
+    },
+    "models": {
+      "pt": "modelos"
+    },
+    "model": {
+      "pt": "modelo",
+      "forms": [
+        "models"
+      ]
+    },
+    "issuing": {
+      "pt": "emitindo"
+    },
+    "issue": {
+      "pt": "emitir; problema",
+      "forms": [
+        "issuing"
+      ]
+    },
+    "limited": {
+      "pt": "limitado"
+    },
+    "virtual": {
+      "pt": "virtual"
+    },
+    "callers": {
+      "pt": "quem faz o pedido"
+    },
+    "caller": {
+      "pt": "quem faz o pedido",
+      "forms": [
+        "callers"
+      ]
+    },
+    "direct": {
+      "pt": "direto"
+    },
+    "point": {
+      "pt": "apontar"
+    },
+    "address": {
+      "pt": "endereço"
+    },
+    "choosing": {
+      "pt": "escolha"
+    },
+    "receive": {
+      "pt": "receber"
+    },
+    "environment": {
+      "pt": "ambiente"
+    },
+    "variables": {
+      "pt": "variáveis"
+    },
+    "variable": {
+      "pt": "variável",
+      "forms": [
+        "variables"
+      ]
+    },
+    "database": {
+      "pt": "banco de dados"
+    },
+    "url": {
+      "pt": "endereço de site"
+    },
+    "access": {
+      "pt": "acesso"
+    },
+    "route": {
+      "pt": "caminho"
+    },
+    "spend": {
+      "pt": "gasto"
+    },
+    "logs": {
+      "pt": "registros"
+    },
+    "log": {
+      "pt": "registro",
+      "forms": [
+        "logs"
+      ]
+    },
+    "crafted": {
+      "pt": "feito de propósito para atacar"
+    },
+    "value": {
+      "pt": "valor"
+    },
+    "alter": {
+      "pt": "alterar"
+    },
+    "query": {
+      "pt": "consulta a banco de dados"
+    },
+    "forged": {
+      "pt": "falsificado"
+    },
+    "forge": {
+      "pt": "falsificar",
+      "forms": [
+        "forged"
+      ]
+    },
+    "records": {
+      "pt": "registros"
+    },
+    "record": {
+      "pt": "registro",
+      "forms": [
+        "records"
+      ]
+    },
+    "weakness": {
+      "pt": "fraqueza"
+    },
+    "mcp": {
+      "pt": "MCP, protocolo para conectar ferramentas à IA"
+    },
+    "servers": {
+      "pt": "servidores"
+    },
+    "server": {
+      "pt": "servidor",
+      "forms": [
+        "servers"
+      ]
+    },
+    "releases": {
+      "pt": "versões lançadas"
+    },
+    "release": {
+      "pt": "versão lançada",
+      "forms": [
+        "releases"
+      ]
+    },
+    "upgrade": {
+      "pt": "atualizar para versão nova"
+    },
+    "identifier": {
+      "pt": "identificador"
+    },
+    "costs": {
+      "pt": "custos"
+    },
+    "cost": {
+      "pt": "custo",
+      "forms": [
+        "costs"
+      ]
+    },
+    "block": {
+      "pt": "bloquear"
+    },
+    "requests": {
+      "pt": "pedidos"
+    },
+    "request": {
+      "pt": "pedido",
+      "forms": [
+        "requests"
+      ]
+    },
+    "reach": {
+      "pt": "alcançar, acessar"
+    },
+    "worst": {
+      "pt": "pior"
+    },
+    "case": {
+      "pt": "caso"
+    },
+    "full": {
+      "pt": "total"
+    },
+    "hold": {
+      "pt": "guardar",
+      "forms": [
+        "holds",
+        "holding"
+      ]
+    },
+    "gives": {
+      "pt": "dá"
+    },
+    "sits": {
+      "pt": "fica"
+    },
+    "sit": {
+      "pt": "ficar",
+      "forms": [
+        "sits"
+      ]
+    },
+    "found": {
+      "pt": "encontrou"
+    },
+    "shared": {
+      "pt": "compartilhou"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "control": {
+      "pt": "controle"
+    },
+    "works": {
+      "pt": "funciona"
+    },
+    "user": {
+      "pt": "usuário",
+      "forms": [
+        "users"
+      ]
+    },
+    "tricked": {
+      "pt": "enganou",
+      "forms": [
+        "tricks"
+      ]
+    },
+    "offered": {
+      "pt": "ofereceu"
+    },
+    "jobs": {
+      "pt": "empregos"
+    },
+    "job": {
+      "pt": "emprego",
+      "forms": [
+        "jobs"
+      ]
+    },
+    "test": {
+      "pt": "teste",
+      "forms": [
+        "tests"
+      ]
+    },
+    "computer": {
+      "pt": "computador",
+      "forms": [
+        "computers"
+      ]
+    },
+    "report": {
+      "pt": "relatório; relatar",
+      "forms": [
+        "reported"
+      ]
+    },
+    "created": {
+      "pt": "criou"
+    },
+    "goal": {
+      "pt": "objetivo"
+    },
+    "offers": {
+      "pt": "ofertas"
+    },
+    "sites": {
+      "pt": "sites"
+    },
+    "site": {
+      "pt": "site"
+    },
+    "directly": {
+      "pt": "diretamente"
+    },
+    "systems": {
+      "pt": "sistemas"
+    },
+    "according": {
+      "pt": "segundo"
+    },
+    "software": {
+      "pt": "software, programa"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "least": {
+      "pt": "menos"
+    },
+    "late": {
+      "pt": "final de"
+    },
+    "july": {
+      "pt": "julho"
+    },
+    "x": {
+      "pt": "X, rede social"
+    },
+    "many": {
+      "pt": "muitos"
+    },
+    "allowed": {
+      "pt": "permitiu"
+    },
+    "downloading": {
+      "pt": "baixando"
+    },
+    "appeared": {
+      "pt": "apareceu"
+    },
+    "earlier": {
+      "pt": "antes"
+    },
+    "research": {
+      "pt": "pesquisa"
+    },
+    "free": {
+      "pt": "gratuito"
+    },
+    "five": {
+      "pt": "cinco"
+    },
+    "whole": {
+      "pt": "todo"
+    },
+    "update": {
+      "pt": "atualizar"
+    },
+    "smaller": {
+      "pt": "menor"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "let": {
+      "pt": "permitir",
+      "forms": [
+        "lets"
+      ]
+    },
+    "create": {
+      "pt": "criar"
+    },
+    "someone": {
+      "pt": "alguém"
+    },
+    "whether": {
+      "pt": "se"
+    },
+    "none": {
+      "pt": "nenhum"
+    },
+    "allow": {
+      "pt": "permitir"
+    },
+    "involve": {
+      "pt": "envolver"
+    },
+    "reject": {
+      "pt": "rejeitar"
+    },
+    "connections": {
+      "pt": "conexões"
+    },
+    "sales": {
+      "pt": "vendas"
+    },
+    "yes": {
+      "pt": "sim"
+    },
+    "best": {
+      "pt": "melhor"
+    },
+    "follows": {
+      "pt": "vem depois de"
+    },
+    "decide": {
+      "pt": "decidir"
+    },
+    "approves": {
+      "pt": "aprova"
+    },
+    "sunday": {
+      "pt": "domingo"
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "adds": {
+      "pt": "acrescenta"
+    },
+    "passes": {
+      "pt": "aprova"
+    },
+    "amid": {
+      "pt": "em meio a"
+    },
+    "reaching": {
+      "pt": "chegando a"
+    },
+    "ability": {
+      "pt": "capacidade"
+    },
+    "acted": {
+      "pt": "agiu"
+    },
+    "pass": {
+      "pt": "aprovar"
+    },
+    "based": {
+      "pt": "com sede"
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "stood": {
+      "pt": "ficou"
+    },
+    "near": {
+      "pt": "perto de"
+    },
+    "building": {
+      "pt": "prédio"
+    },
+    "carried": {
+      "pt": "carregou"
+    },
+    "died": {
+      "pt": "morreu"
+    },
+    "protect": {
+      "pt": "proteger"
+    },
+    "stay": {
+      "pt": "ficar"
+    },
+    "nearly": {
+      "pt": "quase"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "forces": {
+      "pt": "forças"
+    },
+    "office": {
+      "pt": "gabinete"
+    },
+    "joined": {
+      "pt": "participou de"
+    },
+    "half": {
+      "pt": "metade"
+    },
+    "special": {
+      "pt": "especial"
+    }
+  }
+}

@@ -1,0 +1,593 @@
+{
+  "id": "2026-12-21-fbi-fake-company-binance-heist",
+  "date": "2026-12-21",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "publishedAt": "2026-12-21T07:27:23Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A fake company tricked workers",
+      "text": "The FBI says hackers from North Korea made a fake company. It was called CITA Lab. The hackers wanted to steal digital money.\n\nThey offered jobs to workers at crypto companies. Then came a test. The worker had to open some code. The code put a bad program on the computer.\n\nA report says it tricked a worker at Binance. Later, $6.3 billion was stolen from Binance. North Korea says it did not do it."
+    },
+    "2": {
+      "title": "FBI exposes a fake company linked to the Binance theft",
+      "text": "The FBI has warned about a fake company called CITA Lab. The FBI says hackers from North Korea, known as TraderTraitor, created it. Their goal was to steal digital money from crypto companies.\n\nThe company posted job offers on sites like LinkedIn. Its fake recruiters also wrote directly to engineers who work on company systems. Then they asked people to do a skills test or to review some code. To do this, the person had to download code from a site run by the hackers. That code installed a bad program on the computer.\n\nAccording to Bloomberg, CITA Lab tricked a software engineer at Binance during a fake job interview. After that, $6.3 billion was stolen from the exchange in October 2026. North Korea says it was not behind the theft. The FBI says the company's sites were taken offline as of October."
+    },
+    "3": {
+      "title": "FBI exposes North Korean front company tied to $6.3bn Binance heist",
+      "text": "The FBI has warned that North Korea-linked hackers, tracked as TraderTraitor, ran a fictitious company named CITA Lab to target DevOps staff at blockchain and cryptocurrency firms. The FBI said the group used fake job interviews and \"code review tests\" to install malware on victims' computers. Infrastructure tied to the company has been offline since October 2026.\n\nThe front company has been active since at least late July 2026. It advertised jobs on LinkedIn, X and many job sites, and its recruiters approached engineers directly. Targets were told to clone a repository hosted on the company's own domains, which allowed credential theft, privilege escalation and the theft of cryptocurrency.\n\nBloomberg reported that CITA Lab lured a Binance software engineer into downloading malware, which led to the $6.3 billion theft in October 2026. North Korea has denied involvement. The firm also appeared at the TOKEN2049 conference in Singapore weeks earlier.\n\nThe research group Security Alliance said TraderTraitor is more selective than another campaign, Contagious Interview, and mainly targets backend, cloud and DevOps engineers."
+    }
+  },
+  "glossary": {
+    "fbi": {
+      "pt": "FBI, a polícia federal dos EUA"
+    },
+    "north": {
+      "pt": "norte"
+    },
+    "korea": {
+      "pt": "Coreia"
+    },
+    "korean": {
+      "pt": "coreano"
+    },
+    "cita": {
+      "pt": "CITA, nome da empresa falsa"
+    },
+    "lab": {
+      "pt": "Lab, laboratório (parte do nome da empresa)"
+    },
+    "fake": {
+      "pt": "falso",
+      "highlight": true
+    },
+    "crypto": {
+      "pt": "cripto, moeda digital"
+    },
+    "cryptocurrency": {
+      "pt": "criptomoeda"
+    },
+    "binance": {
+      "pt": "Binance, grande corretora de criptomoedas"
+    },
+    "hacker": {
+      "pt": "hacker, invasor de computadores",
+      "forms": [
+        "hackers"
+      ],
+      "highlight": true
+    },
+    "steal": {
+      "pt": "roubar",
+      "forms": [
+        "steals",
+        "stole",
+        "stolen"
+      ],
+      "highlight": true
+    },
+    "code": {
+      "pt": "código de programação"
+    },
+    "program": {
+      "pt": "programa de computador"
+    },
+    "bad": {
+      "pt": "mau, malicioso"
+    },
+    "traders": {
+      "pt": "Trader (parte do nome do grupo)"
+    },
+    "tradertraitor": {
+      "pt": "TraderTraitor, grupo de hackers ligado à Coreia do Norte"
+    },
+    "linkedin": {
+      "pt": "LinkedIn, rede social de empregos"
+    },
+    "recruiter": {
+      "pt": "recrutador",
+      "forms": [
+        "recruiters"
+      ]
+    },
+    "engineer": {
+      "pt": "engenheiro",
+      "forms": [
+        "engineers"
+      ]
+    },
+    "download": {
+      "pt": "baixar um arquivo da internet"
+    },
+    "installed": {
+      "pt": "instalou"
+    },
+    "install": {
+      "pt": "instalar",
+      "forms": [
+        "installed"
+      ],
+      "highlight": true
+    },
+    "bloomberg": {
+      "pt": "Bloomberg, agência de notícias"
+    },
+    "exchange": {
+      "pt": "corretora, plataforma onde se compram moedas digitais"
+    },
+    "theft": {
+      "pt": "roubo",
+      "highlight": true
+    },
+    "offline": {
+      "pt": "fora do ar"
+    },
+    "warned": {
+      "pt": "avisou"
+    },
+    "warn": {
+      "pt": "avisar",
+      "forms": [
+        "warned",
+        "warns"
+      ]
+    },
+    "skill": {
+      "pt": "habilidade",
+      "forms": [
+        "skills"
+      ]
+    },
+    "review": {
+      "pt": "revisar, examinar"
+    },
+    "devops": {
+      "pt": "DevOps, equipe que cuida dos sistemas de uma empresa"
+    },
+    "blockchain": {
+      "pt": "blockchain, tecnologia por trás das criptomoedas"
+    },
+    "fictitious": {
+      "pt": "inventado, falso"
+    },
+    "malware": {
+      "pt": "malware, programa feito para causar dano",
+      "highlight": true
+    },
+    "victim": {
+      "pt": "vítima",
+      "forms": [
+        "victims"
+      ]
+    },
+    "infrastructure": {
+      "pt": "infraestrutura, sistemas e servidores"
+    },
+    "front": {
+      "pt": "de fachada"
+    },
+    "heist": {
+      "pt": "grande roubo",
+      "highlight": true
+    },
+    "bn": {
+      "pt": "bilhões"
+    },
+    "tied": {
+      "pt": "ligado"
+    },
+    "expose": {
+      "pt": "expor, revelar",
+      "forms": [
+        "exposes",
+        "exposed"
+      ]
+    },
+    "linked": {
+      "pt": "ligado"
+    },
+    "link": {
+      "pt": "ligar, relacionar",
+      "forms": [
+        "linked"
+      ]
+    },
+    "tracked": {
+      "pt": "identificado, monitorado"
+    },
+    "track": {
+      "pt": "monitorar",
+      "forms": [
+        "tracked"
+      ]
+    },
+    "credential": {
+      "pt": "credencial, login e senha",
+      "forms": [
+        "credentials"
+      ]
+    },
+    "privilege": {
+      "pt": "privilégio, nível de acesso"
+    },
+    "escalation": {
+      "pt": "escalada, aumento de acesso"
+    },
+    "repository": {
+      "pt": "repositório, pasta de código online"
+    },
+    "clone": {
+      "pt": "copiar um repositório de código"
+    },
+    "domain": {
+      "pt": "domínio, endereço de site",
+      "forms": [
+        "domains"
+      ]
+    },
+    "lured": {
+      "pt": "atraiu"
+    },
+    "lure": {
+      "pt": "atrair, enganar",
+      "forms": [
+        "lured"
+      ]
+    },
+    "denied": {
+      "pt": "negou"
+    },
+    "deny": {
+      "pt": "negar",
+      "forms": [
+        "denied"
+      ]
+    },
+    "involvement": {
+      "pt": "envolvimento"
+    },
+    "token2049": {
+      "pt": "TOKEN2049, conferência de criptomoedas"
+    },
+    "singapore": {
+      "pt": "Singapura"
+    },
+    "conference": {
+      "pt": "conferência"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "alliance": {
+      "pt": "aliança"
+    },
+    "selective": {
+      "pt": "seletivo"
+    },
+    "mainly": {
+      "pt": "principalmente"
+    },
+    "backend": {
+      "pt": "parte do sistema que o usuário não vê"
+    },
+    "cloud": {
+      "pt": "nuvem"
+    },
+    "campaign": {
+      "pt": "campanha, série de ataques"
+    },
+    "contagious": {
+      "pt": "Contagious (parte do nome da campanha)"
+    },
+    "interview": {
+      "pt": "entrevista",
+      "forms": [
+        "interviews"
+      ]
+    },
+    "firms": {
+      "pt": "empresas"
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "advertised": {
+      "pt": "anunciou"
+    },
+    "advertise": {
+      "pt": "anunciar",
+      "forms": [
+        "advertised"
+      ]
+    },
+    "approached": {
+      "pt": "abordou"
+    },
+    "approach": {
+      "pt": "abordar",
+      "forms": [
+        "approached"
+      ]
+    },
+    "target": {
+      "pt": "alvo; ter como alvo",
+      "forms": [
+        "targets",
+        "targeted"
+      ]
+    },
+    "hosted": {
+      "pt": "hospedado"
+    },
+    "host": {
+      "pt": "hospedar",
+      "forms": [
+        "hosted"
+      ]
+    },
+    "staff": {
+      "pt": "funcionários"
+    },
+    "posted": {
+      "pt": "publicou"
+    },
+    "post": {
+      "pt": "publicar",
+      "forms": [
+        "posted"
+      ]
+    },
+    "active": {
+      "pt": "ativo"
+    },
+    "digital": {
+      "pt": "digital"
+    },
+    "dollars": {
+      "pt": "dólares"
+    },
+    "tricked": {
+      "pt": "enganou",
+      "forms": [
+        "tricks"
+      ]
+    },
+    "offered": {
+      "pt": "ofereceu"
+    },
+    "jobs": {
+      "pt": "empregos"
+    },
+    "job": {
+      "pt": "emprego",
+      "forms": [
+        "jobs"
+      ]
+    },
+    "test": {
+      "pt": "teste",
+      "forms": [
+        "tests"
+      ]
+    },
+    "open": {
+      "pt": "abrir; aberto"
+    },
+    "computer": {
+      "pt": "computador",
+      "forms": [
+        "computers"
+      ]
+    },
+    "report": {
+      "pt": "relatório; relatar",
+      "forms": [
+        "reported"
+      ]
+    },
+    "created": {
+      "pt": "criou"
+    },
+    "goal": {
+      "pt": "objetivo"
+    },
+    "offers": {
+      "pt": "ofertas"
+    },
+    "sites": {
+      "pt": "sites"
+    },
+    "site": {
+      "pt": "site"
+    },
+    "directly": {
+      "pt": "diretamente"
+    },
+    "systems": {
+      "pt": "sistemas"
+    },
+    "according": {
+      "pt": "segundo"
+    },
+    "software": {
+      "pt": "software, programa"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "least": {
+      "pt": "menos"
+    },
+    "late": {
+      "pt": "final de"
+    },
+    "july": {
+      "pt": "julho"
+    },
+    "x": {
+      "pt": "X, rede social"
+    },
+    "many": {
+      "pt": "muitos"
+    },
+    "allowed": {
+      "pt": "permitiu"
+    },
+    "downloading": {
+      "pt": "baixando"
+    },
+    "appeared": {
+      "pt": "apareceu"
+    },
+    "earlier": {
+      "pt": "antes"
+    },
+    "research": {
+      "pt": "pesquisa"
+    },
+    "free": {
+      "pt": "gratuito"
+    },
+    "five": {
+      "pt": "cinco"
+    },
+    "whole": {
+      "pt": "todo"
+    },
+    "update": {
+      "pt": "atualizar"
+    },
+    "smaller": {
+      "pt": "menor"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "let": {
+      "pt": "permitir",
+      "forms": [
+        "lets"
+      ]
+    },
+    "create": {
+      "pt": "criar"
+    },
+    "someone": {
+      "pt": "alguém"
+    },
+    "whether": {
+      "pt": "se"
+    },
+    "none": {
+      "pt": "nenhum"
+    },
+    "allow": {
+      "pt": "permitir"
+    },
+    "involve": {
+      "pt": "envolver"
+    },
+    "reject": {
+      "pt": "rejeitar"
+    },
+    "connections": {
+      "pt": "conexões"
+    },
+    "sales": {
+      "pt": "vendas"
+    },
+    "yes": {
+      "pt": "sim"
+    },
+    "best": {
+      "pt": "melhor"
+    },
+    "follows": {
+      "pt": "vem depois de"
+    },
+    "decide": {
+      "pt": "decidir"
+    },
+    "approves": {
+      "pt": "aprova"
+    },
+    "sunday": {
+      "pt": "domingo"
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "adds": {
+      "pt": "acrescenta"
+    },
+    "passes": {
+      "pt": "aprova"
+    },
+    "amid": {
+      "pt": "em meio a"
+    },
+    "reaching": {
+      "pt": "chegando a"
+    },
+    "ability": {
+      "pt": "capacidade"
+    },
+    "acted": {
+      "pt": "agiu"
+    },
+    "pass": {
+      "pt": "aprovar"
+    },
+    "case": {
+      "pt": "caso"
+    },
+    "based": {
+      "pt": "com sede"
+    },
+    "stood": {
+      "pt": "ficou"
+    },
+    "near": {
+      "pt": "perto de"
+    },
+    "building": {
+      "pt": "prédio"
+    },
+    "carried": {
+      "pt": "carregou"
+    },
+    "died": {
+      "pt": "morreu"
+    },
+    "protect": {
+      "pt": "proteger"
+    },
+    "stay": {
+      "pt": "ficar"
+    },
+    "nearly": {
+      "pt": "quase"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "forces": {
+      "pt": "forças"
+    },
+    "office": {
+      "pt": "gabinete"
+    },
+    "joined": {
+      "pt": "participou de"
+    },
+    "half": {
+      "pt": "metade"
+    },
+    "special": {
+      "pt": "especial"
+    }
+  }
+}

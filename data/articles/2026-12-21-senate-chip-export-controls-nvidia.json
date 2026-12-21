@@ -1,0 +1,635 @@
+{
+  "id": "2026-12-21-senate-chip-export-controls-nvidia",
+  "date": "2026-12-21",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-21T03:09:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "The US wants to control chip sales",
+      "text": "The US Senate voted for new rules on AI chips. All senators voted yes. The rules try to stop China from getting the best chips.\n\nThis follows a scandal with Nvidia. Officials think some Nvidia chips were sent to China.\n\nNow the House of Representatives must vote. After that, President Donald Trump must decide."
+    },
+    "2": {
+      "title": "US Senate approves new AI chip export controls",
+      "text": "The US Senate has approved new rules on exports of AI chips. Every senator voted in favor. The vote came early on Sunday, during a scandal over Nvidia chips that may have gone to China.\n\nThe law tries to make it harder for China and other countries to get advanced AI technology and the machines that make chips. It also adds stricter rules for the American companies that produce them.\n\nSenator Elizabeth Warren and Senator Tom Cotton support the measure. Warren said it is important to keep American technology away from countries of concern. The text now goes to the House of Representatives. After that, it goes to President Donald Trump."
+    },
+    "3": {
+      "title": "US Senate unanimously passes new AI chip export controls",
+      "text": "The US Senate has unanimously approved new export controls on artificial intelligence chips, amid controversy over the alleged diversion of Nvidia processors to China. The text now goes to the House of Representatives before reaching President Donald Trump.\n\nThe legislation aims to limit the ability of China and other actors to obtain advanced AI technology and chipmaking equipment, and tightens controls on the American companies that produce them. According to El Pais, the Senate acted urgently after the annual defence bill, which was meant to carry the measure, failed to pass.\n\nDemocrat Elizabeth Warren, who will chair the Senate Banking Committee from January, and Republican Tom Cotton back the bills. Warren said they would ensure that advanced technology does not end up with countries of concern.\n\nThe case has also drawn criticism of the White House. This week the Banking Committee questioned Commerce Secretary Howard Lutnick. Megaspeed, a Singapore-based firm that rented out data centre components, is being investigated in the United States and Singapore."
+    }
+  },
+  "glossary": {
+    "senate": {
+      "pt": "Senado dos EUA"
+    },
+    "senator": {
+      "pt": "senador",
+      "forms": [
+        "senators"
+      ]
+    },
+    "chip": {
+      "pt": "chip, componente eletrônico",
+      "forms": [
+        "chips"
+      ],
+      "highlight": true
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "china": {
+      "pt": "China"
+    },
+    "nvidia": {
+      "pt": "Nvidia, grande fabricante de chips"
+    },
+    "scandal": {
+      "pt": "escândalo",
+      "highlight": true
+    },
+    "house": {
+      "pt": "Câmara dos Deputados dos EUA (House of Representatives)"
+    },
+    "representatives": {
+      "pt": "deputados"
+    },
+    "donald": {
+      "pt": "Donald"
+    },
+    "trump": {
+      "pt": "Trump, presidente dos EUA"
+    },
+    "export": {
+      "pt": "exportação; exportar",
+      "forms": [
+        "exports"
+      ],
+      "highlight": true
+    },
+    "controls": {
+      "pt": "controles, restrições"
+    },
+    "control": {
+      "pt": "controle, restrição",
+      "forms": [
+        "controls"
+      ]
+    },
+    "approved": {
+      "pt": "aprovou"
+    },
+    "approve": {
+      "pt": "aprovar",
+      "forms": [
+        "approved"
+      ]
+    },
+    "favor": {
+      "pt": "favor"
+    },
+    "early": {
+      "pt": "cedo"
+    },
+    "advanced": {
+      "pt": "avançado"
+    },
+    "technology": {
+      "pt": "tecnologia"
+    },
+    "machines": {
+      "pt": "máquinas"
+    },
+    "stricter": {
+      "pt": "mais rígido"
+    },
+    "american": {
+      "pt": "americano"
+    },
+    "elizabeth": {
+      "pt": "Elizabeth"
+    },
+    "warren": {
+      "pt": "Warren, senadora democrata"
+    },
+    "tom": {
+      "pt": "Tom"
+    },
+    "cotton": {
+      "pt": "Cotton, senador republicano"
+    },
+    "measure": {
+      "pt": "medida"
+    },
+    "concern": {
+      "pt": "preocupação"
+    },
+    "unanimously": {
+      "pt": "por unanimidade",
+      "highlight": true
+    },
+    "artificial": {
+      "pt": "artificial"
+    },
+    "intelligence": {
+      "pt": "inteligência"
+    },
+    "controversy": {
+      "pt": "polêmica"
+    },
+    "alleged": {
+      "pt": "suposto",
+      "highlight": true
+    },
+    "diversion": {
+      "pt": "desvio"
+    },
+    "processors": {
+      "pt": "processadores"
+    },
+    "text": {
+      "pt": "texto"
+    },
+    "legislation": {
+      "pt": "legislação, lei"
+    },
+    "aims": {
+      "pt": "tem como objetivo"
+    },
+    "aim": {
+      "pt": "ter como objetivo",
+      "forms": [
+        "aims"
+      ]
+    },
+    "limit": {
+      "pt": "limitar"
+    },
+    "actors": {
+      "pt": "agentes, países ou grupos"
+    },
+    "obtain": {
+      "pt": "obter",
+      "highlight": true
+    },
+    "chipmaking": {
+      "pt": "fabricação de chips"
+    },
+    "equipment": {
+      "pt": "equipamento"
+    },
+    "tightens": {
+      "pt": "torna mais rígido"
+    },
+    "tighten": {
+      "pt": "tornar mais rígido",
+      "forms": [
+        "tightens"
+      ]
+    },
+    "according": {
+      "pt": "segundo"
+    },
+    "el": {
+      "pt": "El (parte do nome do jornal)"
+    },
+    "pais": {
+      "pt": "País, jornal espanhol"
+    },
+    "urgently": {
+      "pt": "com urgência"
+    },
+    "annual": {
+      "pt": "anual"
+    },
+    "defence": {
+      "pt": "defesa"
+    },
+    "bill": {
+      "pt": "projeto de lei",
+      "forms": [
+        "bills"
+      ]
+    },
+    "carry": {
+      "pt": "levar, incluir"
+    },
+    "failed": {
+      "pt": "fracassou"
+    },
+    "fail": {
+      "pt": "fracassar",
+      "forms": [
+        "failed"
+      ]
+    },
+    "democrat": {
+      "pt": "democrata"
+    },
+    "chair": {
+      "pt": "presidir"
+    },
+    "banking": {
+      "pt": "bancário"
+    },
+    "committee": {
+      "pt": "comissão"
+    },
+    "january": {
+      "pt": "janeiro"
+    },
+    "republican": {
+      "pt": "republicano"
+    },
+    "back": {
+      "pt": "apoiar"
+    },
+    "ensure": {
+      "pt": "garantir"
+    },
+    "countries": {
+      "pt": "países"
+    },
+    "drawn": {
+      "pt": "atraiu"
+    },
+    "draw": {
+      "pt": "atrair",
+      "forms": [
+        "drawn"
+      ]
+    },
+    "criticism": {
+      "pt": "crítica"
+    },
+    "white": {
+      "pt": "branco"
+    },
+    "questioned": {
+      "pt": "questionou"
+    },
+    "question": {
+      "pt": "questionar",
+      "forms": [
+        "questioned"
+      ]
+    },
+    "commerce": {
+      "pt": "comércio"
+    },
+    "secretary": {
+      "pt": "secretário, ministro"
+    },
+    "howard": {
+      "pt": "Howard"
+    },
+    "lutnick": {
+      "pt": "Lutnick, secretário de Comércio dos EUA"
+    },
+    "megaspeed": {
+      "pt": "Megaspeed, empresa de Singapura investigada"
+    },
+    "singapore-based": {
+      "pt": "com sede em Singapura"
+    },
+    "singapore": {
+      "pt": "Singapura"
+    },
+    "rented": {
+      "pt": "alugou"
+    },
+    "rent": {
+      "pt": "alugar",
+      "forms": [
+        "rented"
+      ]
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "centre": {
+      "pt": "centro"
+    },
+    "components": {
+      "pt": "componentes"
+    },
+    "investigated": {
+      "pt": "investigada"
+    },
+    "investigate": {
+      "pt": "investigar",
+      "forms": [
+        "investigated"
+      ]
+    },
+    "allegations": {
+      "pt": "acusações"
+    },
+    "allegation": {
+      "pt": "acusação",
+      "forms": [
+        "allegations"
+      ]
+    },
+    "denies": {
+      "pt": "nega"
+    },
+    "deny": {
+      "pt": "negar",
+      "forms": [
+        "denies"
+      ]
+    },
+    "united": {
+      "pt": "Unidos"
+    },
+    "states": {
+      "pt": "Estados"
+    },
+    "voted": {
+      "pt": "votou"
+    },
+    "vote": {
+      "pt": "votar; voto",
+      "forms": [
+        "voted"
+      ]
+    },
+    "rules": {
+      "pt": "regras"
+    },
+    "officials": {
+      "pt": "autoridades"
+    },
+    "official": {
+      "pt": "autoridade",
+      "forms": [
+        "officials"
+      ]
+    },
+    "sent": {
+      "pt": "enviados"
+    },
+    "produce": {
+      "pt": "produzir"
+    },
+    "harder": {
+      "pt": "mais difícil"
+    },
+    "keep": {
+      "pt": "manter"
+    },
+    "president": {
+      "pt": "presidente"
+    },
+    "allowing": {
+      "pt": "permitindo"
+    },
+    "support": {
+      "pt": "apoiar"
+    },
+    "tricked": {
+      "pt": "enganou",
+      "forms": [
+        "tricks"
+      ]
+    },
+    "offered": {
+      "pt": "ofereceu"
+    },
+    "jobs": {
+      "pt": "empregos"
+    },
+    "job": {
+      "pt": "emprego",
+      "forms": [
+        "jobs"
+      ]
+    },
+    "test": {
+      "pt": "teste",
+      "forms": [
+        "tests"
+      ]
+    },
+    "open": {
+      "pt": "abrir; aberto"
+    },
+    "computer": {
+      "pt": "computador",
+      "forms": [
+        "computers"
+      ]
+    },
+    "report": {
+      "pt": "relatório; relatar",
+      "forms": [
+        "reported"
+      ]
+    },
+    "created": {
+      "pt": "criou"
+    },
+    "goal": {
+      "pt": "objetivo"
+    },
+    "offers": {
+      "pt": "ofertas"
+    },
+    "sites": {
+      "pt": "sites"
+    },
+    "site": {
+      "pt": "site"
+    },
+    "directly": {
+      "pt": "diretamente"
+    },
+    "systems": {
+      "pt": "sistemas"
+    },
+    "software": {
+      "pt": "software, programa"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "least": {
+      "pt": "menos"
+    },
+    "late": {
+      "pt": "final de"
+    },
+    "july": {
+      "pt": "julho"
+    },
+    "x": {
+      "pt": "X, rede social"
+    },
+    "many": {
+      "pt": "muitos"
+    },
+    "allowed": {
+      "pt": "permitiu"
+    },
+    "downloading": {
+      "pt": "baixando"
+    },
+    "appeared": {
+      "pt": "apareceu"
+    },
+    "earlier": {
+      "pt": "antes"
+    },
+    "research": {
+      "pt": "pesquisa"
+    },
+    "free": {
+      "pt": "gratuito"
+    },
+    "five": {
+      "pt": "cinco"
+    },
+    "whole": {
+      "pt": "todo"
+    },
+    "update": {
+      "pt": "atualizar"
+    },
+    "smaller": {
+      "pt": "menor"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "let": {
+      "pt": "permitir",
+      "forms": [
+        "lets"
+      ]
+    },
+    "create": {
+      "pt": "criar"
+    },
+    "someone": {
+      "pt": "alguém"
+    },
+    "whether": {
+      "pt": "se"
+    },
+    "none": {
+      "pt": "nenhum"
+    },
+    "allow": {
+      "pt": "permitir"
+    },
+    "involve": {
+      "pt": "envolver"
+    },
+    "reject": {
+      "pt": "rejeitar"
+    },
+    "connections": {
+      "pt": "conexões"
+    },
+    "sales": {
+      "pt": "vendas"
+    },
+    "yes": {
+      "pt": "sim"
+    },
+    "best": {
+      "pt": "melhor"
+    },
+    "follows": {
+      "pt": "vem depois de"
+    },
+    "decide": {
+      "pt": "decidir"
+    },
+    "approves": {
+      "pt": "aprova"
+    },
+    "sunday": {
+      "pt": "domingo"
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "adds": {
+      "pt": "acrescenta"
+    },
+    "passes": {
+      "pt": "aprova"
+    },
+    "amid": {
+      "pt": "em meio a"
+    },
+    "reaching": {
+      "pt": "chegando a"
+    },
+    "ability": {
+      "pt": "capacidade"
+    },
+    "acted": {
+      "pt": "agiu"
+    },
+    "pass": {
+      "pt": "aprovar"
+    },
+    "case": {
+      "pt": "caso"
+    },
+    "based": {
+      "pt": "com sede"
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "stood": {
+      "pt": "ficou"
+    },
+    "near": {
+      "pt": "perto de"
+    },
+    "building": {
+      "pt": "prédio"
+    },
+    "carried": {
+      "pt": "carregou"
+    },
+    "died": {
+      "pt": "morreu"
+    },
+    "protect": {
+      "pt": "proteger"
+    },
+    "stay": {
+      "pt": "ficar"
+    },
+    "nearly": {
+      "pt": "quase"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "forces": {
+      "pt": "forças"
+    },
+    "office": {
+      "pt": "gabinete"
+    },
+    "joined": {
+      "pt": "participou de"
+    },
+    "half": {
+      "pt": "metade"
+    },
+    "special": {
+      "pt": "especial"
+    }
+  }
+}

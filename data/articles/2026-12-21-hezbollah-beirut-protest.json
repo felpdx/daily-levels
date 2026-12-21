@@ -1,0 +1,472 @@
+{
+  "id": "2026-12-21-hezbollah-beirut-protest",
+  "date": "2026-12-21",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-21T03:20:39Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Big protest by Hezbollah in Beirut",
+      "text": "On Sunday, many Hezbollah supporters marched in Beirut. They stood near the government building. They carried yellow flags.\n\nThe government wants Hezbollah to give up its weapons. Hezbollah wants to keep them. At least one person died after shots were fired when people left the protest.\n\nThe leader of Hezbollah gave a speech. He said the group will do what is needed to protect Lebanon. The prime minister asked people to stay united."
+    },
+    "2": {
+      "title": "Tens of thousands protest for Hezbollah in Beirut",
+      "text": "Tens of thousands of Hezbollah supporters protested in central Beirut on Sunday. They waved the group's yellow flag and held pictures of fighters killed in wars with Israel. At least one person was killed when shots were fired as people left the rally. AFP news agency, citing a security source, said more than 150,000 people took part.\n\nThe protest comes as the government tries to disarm Hezbollah. For nearly three weeks, the group has organized protests. The prime minister says more than 150 security forces and soldiers have been wounded.\n\nHezbollah leader Naim Qassem asked for the US ambassador to be expelled. He also said there are no limits to the mobilisation. Prime Minister Nawaf Salam asked for unity and said nothing can justify Lebanese people using weapons against each other. The president's office rejected Hezbollah's claim that he acts for foreign powers."
+    },
+    "3": {
+      "title": "Tens of thousands of Hezbollah supporters rally in Beirut amid standoff with government",
+      "text": "Tens of thousands of supporters of Hezbollah joined a protest in central Beirut on Sunday, as the group's standoff with the Lebanese government intensifies. AFP, citing an unnamed security source, put the turnout at more than 150,000. At least one person was killed when shots were fired as crowds left the rally.\n\nThe protest follows the government's decision to disarm the group, the worst confrontation between Hezbollah and the state in almost two decades. It also came after the government referred a seizure of half a tonne of explosives to a special criminal court. Prosecutors have charged 13 people, including Hezbollah members. Hezbollah says the explosives were meant for the fight against Israel.\n\nHezbollah leader Naim Qassem called for the expulsion of the US ambassador, Michel Issa, and said there were \"no limits\" to the mobilisation. Prime Minister Nawaf Salam appealed for unity and said that nothing can justify Lebanese citizens using weapons against one another. He said more than 150 security personnel have been wounded in nearly three weeks of protests.\n\nPresident Joseph Aoun's office rejected Hezbollah's claim that he acts on foreign orders, calling it baseless."
+    }
+  },
+  "glossary": {
+    "hezbollah": {
+      "pt": "Hezbollah, grupo armado xiita do Líbano"
+    },
+    "beirut": {
+      "pt": "Beirute, capital do Líbano"
+    },
+    "lebanon": {
+      "pt": "Líbano"
+    },
+    "lebanese": {
+      "pt": "libanês"
+    },
+    "protest": {
+      "pt": "protesto; protestar",
+      "forms": [
+        "protests",
+        "protested",
+        "protesters"
+      ],
+      "highlight": true
+    },
+    "supporters": {
+      "pt": "apoiadores"
+    },
+    "supporter": {
+      "pt": "apoiador",
+      "forms": [
+        "supporters"
+      ]
+    },
+    "marched": {
+      "pt": "marchou"
+    },
+    "march": {
+      "pt": "marchar",
+      "forms": [
+        "marched"
+      ]
+    },
+    "flag": {
+      "pt": "bandeira",
+      "forms": [
+        "flags"
+      ]
+    },
+    "yellow": {
+      "pt": "amarelo"
+    },
+    "weapons": {
+      "pt": "armas"
+    },
+    "weapon": {
+      "pt": "arma",
+      "forms": [
+        "weapons"
+      ],
+      "highlight": true
+    },
+    "speech": {
+      "pt": "discurso"
+    },
+    "prime": {
+      "pt": "primeiro"
+    },
+    "minister": {
+      "pt": "ministro"
+    },
+    "united": {
+      "pt": "unido"
+    },
+    "unity": {
+      "pt": "união"
+    },
+    "rally": {
+      "pt": "manifestação; fazer manifestação",
+      "highlight": true
+    },
+    "waved": {
+      "pt": "balançou"
+    },
+    "wave": {
+      "pt": "balançar",
+      "forms": [
+        "waved"
+      ]
+    },
+    "fighters": {
+      "pt": "combatentes"
+    },
+    "fighter": {
+      "pt": "combatente",
+      "forms": [
+        "fighters"
+      ]
+    },
+    "israel": {
+      "pt": "Israel"
+    },
+    "afp": {
+      "pt": "AFP, agência de notícias francesa"
+    },
+    "agency": {
+      "pt": "agência"
+    },
+    "citing": {
+      "pt": "citando"
+    },
+    "cite": {
+      "pt": "citar",
+      "forms": [
+        "citing"
+      ]
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "source": {
+      "pt": "fonte"
+    },
+    "disarm": {
+      "pt": "desarmar"
+    },
+    "organized": {
+      "pt": "organizou"
+    },
+    "organize": {
+      "pt": "organizar",
+      "forms": [
+        "organized"
+      ]
+    },
+    "soldiers": {
+      "pt": "soldados"
+    },
+    "wounded": {
+      "pt": "ferido",
+      "highlight": true
+    },
+    "naim": {
+      "pt": "Naim"
+    },
+    "qassem": {
+      "pt": "Qassem, líder do Hezbollah"
+    },
+    "ambassador": {
+      "pt": "embaixador"
+    },
+    "expelled": {
+      "pt": "expulso"
+    },
+    "expel": {
+      "pt": "expulsar",
+      "forms": [
+        "expelled"
+      ]
+    },
+    "limits": {
+      "pt": "limites"
+    },
+    "limit": {
+      "pt": "limite",
+      "forms": [
+        "limits"
+      ]
+    },
+    "mobilisation": {
+      "pt": "mobilização"
+    },
+    "nawaf": {
+      "pt": "Nawaf"
+    },
+    "salam": {
+      "pt": "Salam, primeiro-ministro do Líbano"
+    },
+    "justify": {
+      "pt": "justificar"
+    },
+    "rejected": {
+      "pt": "rejeitou"
+    },
+    "reject": {
+      "pt": "rejeitar",
+      "forms": [
+        "rejected"
+      ]
+    },
+    "foreign": {
+      "pt": "estrangeiro"
+    },
+    "powers": {
+      "pt": "potências"
+    },
+    "claim": {
+      "pt": "acusação; afirmação"
+    },
+    "acts": {
+      "pt": "age"
+    },
+    "act": {
+      "pt": "agir",
+      "forms": [
+        "acts"
+      ]
+    },
+    "standoff": {
+      "pt": "impasse",
+      "highlight": true
+    },
+    "intensifies": {
+      "pt": "se intensifica"
+    },
+    "intensify": {
+      "pt": "intensificar",
+      "forms": [
+        "intensifies"
+      ]
+    },
+    "turnout": {
+      "pt": "número de participantes"
+    },
+    "unnamed": {
+      "pt": "sem nome divulgado"
+    },
+    "crowds": {
+      "pt": "multidões"
+    },
+    "crowd": {
+      "pt": "multidão",
+      "forms": [
+        "crowds"
+      ]
+    },
+    "confrontation": {
+      "pt": "confronto"
+    },
+    "decades": {
+      "pt": "décadas"
+    },
+    "decade": {
+      "pt": "década",
+      "forms": [
+        "decades"
+      ]
+    },
+    "referred": {
+      "pt": "encaminhou"
+    },
+    "refer": {
+      "pt": "encaminhar",
+      "forms": [
+        "referred"
+      ]
+    },
+    "seizure": {
+      "pt": "apreensão"
+    },
+    "tonne": {
+      "pt": "tonelada"
+    },
+    "explosives": {
+      "pt": "explosivos"
+    },
+    "criminal": {
+      "pt": "criminal"
+    },
+    "court": {
+      "pt": "tribunal"
+    },
+    "prosecutors": {
+      "pt": "promotores"
+    },
+    "charged": {
+      "pt": "acusou formalmente"
+    },
+    "charge": {
+      "pt": "acusar formalmente",
+      "forms": [
+        "charged"
+      ]
+    },
+    "members": {
+      "pt": "membros"
+    },
+    "expulsion": {
+      "pt": "expulsão"
+    },
+    "michel": {
+      "pt": "Michel"
+    },
+    "issa": {
+      "pt": "Issa, embaixador dos EUA no Líbano"
+    },
+    "appealed": {
+      "pt": "pediu, apelou"
+    },
+    "appeal": {
+      "pt": "apelar, pedir",
+      "forms": [
+        "appealed"
+      ]
+    },
+    "citizens": {
+      "pt": "cidadãos"
+    },
+    "personnel": {
+      "pt": "pessoal, funcionários"
+    },
+    "joseph": {
+      "pt": "Joseph"
+    },
+    "aoun": {
+      "pt": "Aoun, presidente do Líbano"
+    },
+    "baseless": {
+      "pt": "sem base",
+      "highlight": true
+    },
+    "orders": {
+      "pt": "ordens"
+    },
+    "calling": {
+      "pt": "chamando"
+    },
+    "killed": {
+      "pt": "morto"
+    },
+    "shots": {
+      "pt": "tiros"
+    },
+    "fired": {
+      "pt": "disparados"
+    },
+    "left": {
+      "pt": "saíram"
+    },
+    "wars": {
+      "pt": "guerras"
+    },
+    "pictures": {
+      "pt": "fotos"
+    },
+    "held": {
+      "pt": "segurou"
+    },
+    "central": {
+      "pt": "central"
+    },
+    "decision": {
+      "pt": "decisão"
+    },
+    "worst": {
+      "pt": "pior"
+    },
+    "state": {
+      "pt": "Estado"
+    },
+    "fight": {
+      "pt": "luta"
+    },
+    "meant": {
+      "pt": "destinados"
+    },
+    "leader": {
+      "pt": "líder"
+    },
+    "government": {
+      "pt": "governo"
+    },
+    "president": {
+      "pt": "presidente"
+    },
+    "group": {
+      "pt": "grupo"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "nothing": {
+      "pt": "nada"
+    },
+    "claims": {
+      "pt": "acusações"
+    },
+    "tens": {
+      "pt": "dezenas"
+    },
+    "thousands": {
+      "pt": "milhares"
+    },
+    "president's": {
+      "pt": "do presidente"
+    },
+    "sunday": {
+      "pt": "domingo"
+    },
+    "stood": {
+      "pt": "ficou"
+    },
+    "near": {
+      "pt": "perto de"
+    },
+    "building": {
+      "pt": "prédio"
+    },
+    "carried": {
+      "pt": "carregou"
+    },
+    "least": {
+      "pt": "menos"
+    },
+    "died": {
+      "pt": "morreu"
+    },
+    "protect": {
+      "pt": "proteger"
+    },
+    "stay": {
+      "pt": "ficar"
+    },
+    "nearly": {
+      "pt": "quase"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "forces": {
+      "pt": "forças"
+    },
+    "office": {
+      "pt": "gabinete"
+    },
+    "amid": {
+      "pt": "em meio a"
+    },
+    "joined": {
+      "pt": "participou de"
+    },
+    "follows": {
+      "pt": "vem depois de"
+    },
+    "half": {
+      "pt": "metade"
+    },
+    "special": {
+      "pt": "especial"
+    }
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "id": "2026-12-22-uk-borrows-less-november",
+  "date": "2026-12-22",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-22T08:59:14Z"
+  },
+  "levels": {
+    "1": {
+      "title": "UK government borrowed less money",
+      "text": "The UK government borrowed less money in November than experts expected. It borrowed £8.7bn.\n\nBut this is not all good news. Part of the reason is a change in how the government counts student loans. The government also paid £8.1bn in interest on its debt. This is a record for November.\n\nThe economy also grew a little less than first thought in the summer."
+    },
+    "2": {
+      "title": "UK borrows less than expected in November",
+      "text": "The UK government borrowed £8.7bn in November, official figures show. This is less than the same month last year. The Office for Budget Responsibility had expected £9.2bn, and economists had expected more than £10bn.\n\nHowever, the good number is mostly because of a change in how student loans are counted. This change made the figure look £5.9bn better. Paul Dales, an economist at Capital Economics, said the news is not as good as it looks. The government also paid a record £8.1bn in interest on its debt for a November.\n\nThe Office for National Statistics also said that growth between July and September was 0.6%, not 0.7%. The main reason was weaker activity in construction."
+    },
+    "3": {
+      "title": "UK government borrows less than forecast in November",
+      "text": "The UK government borrowed £8.7bn in November, less than forecast and lower than in the same month last year, the Office for National Statistics said. The Office for Budget Responsibility had predicted £9.2bn, while economists had expected more than £10bn.\n\nThe figure is flattered by an accounting change linked to student loans, which cut net borrowing by £5.9bn. \"The smaller-than-expected rise in public borrowing in November isn't as good an early Christmas present for the chancellor as it looks,\" said Paul Dales, chief UK economist at Capital Economics. Debt interest payments reached £8.1bn, a record for November.\n\nPantheon Macroeconomics said public finances have held up well despite higher interest rates and prices since the war in Iran began, but warned of challenges around next year's Spending Review.\n\nSeparately, the ONS revised growth for July to September down from 0.7% to 0.6%, mainly because of weaker construction. Its director, Liz McKeown, said AI and cloud computing investment had supported the services sector."
+    }
+  },
+  "glossary": {
+    "accounting": {
+      "pt": "contabilidade"
+    },
+    "activity": {
+      "pt": "atividade"
+    },
+    "ai": {
+      "pt": "inteligência artificial"
+    },
+    "borrowed": {
+      "pt": "pegou emprestado",
+      "highlight": true
+    },
+    "borrowing": {
+      "pt": "endividamento, empréstimos"
+    },
+    "borrows": {
+      "pt": "pega emprestado"
+    },
+    "budget": {
+      "pt": "orçamento"
+    },
+    "capital": {
+      "pt": "capital (nome da empresa Capital Economics)"
+    },
+    "challenges": {
+      "pt": "desafios"
+    },
+    "chancellor": {
+      "pt": "ministro das Finanças do Reino Unido"
+    },
+    "chief": {
+      "pt": "chefe"
+    },
+    "christmas": {
+      "pt": "Natal"
+    },
+    "cloud": {
+      "pt": "nuvem"
+    },
+    "computing": {
+      "pt": "computação"
+    },
+    "construction": {
+      "pt": "construção civil",
+      "highlight": true
+    },
+    "counted": {
+      "pt": "contado"
+    },
+    "counts": {
+      "pt": "conta"
+    },
+    "cut": {
+      "pt": "cortou"
+    },
+    "dales": {
+      "pt": "Dales (Paul Dales, economista)"
+    },
+    "debt": {
+      "pt": "dívida",
+      "highlight": true
+    },
+    "despite": {
+      "pt": "apesar de"
+    },
+    "director": {
+      "pt": "diretora"
+    },
+    "economics": {
+      "pt": "economia"
+    },
+    "economist": {
+      "pt": "economista"
+    },
+    "economists": {
+      "pt": "economistas",
+      "highlight": true
+    },
+    "economy": {
+      "pt": "economia"
+    },
+    "expected": {
+      "pt": "esperado"
+    },
+    "experts": {
+      "pt": "especialistas"
+    },
+    "figure": {
+      "pt": "número"
+    },
+    "figures": {
+      "pt": "números"
+    },
+    "finances": {
+      "pt": "finanças"
+    },
+    "flattered": {
+      "pt": "deixou melhor do que é"
+    },
+    "forecast": {
+      "pt": "previsão",
+      "highlight": true
+    },
+    "growth": {
+      "pt": "crescimento",
+      "highlight": true
+    },
+    "held": {
+      "pt": "aguentaram"
+    },
+    "interest": {
+      "pt": "juros",
+      "highlight": true
+    },
+    "investment": {
+      "pt": "investimento"
+    },
+    "iran": {
+      "pt": "Irã"
+    },
+    "july": {
+      "pt": "julho"
+    },
+    "linked": {
+      "pt": "ligado"
+    },
+    "liz": {
+      "pt": "Liz (Liz McKeown, diretora do órgão de estatísticas)"
+    },
+    "loans": {
+      "pt": "empréstimos"
+    },
+    "macroeconomics": {
+      "pt": "macroeconomia"
+    },
+    "mckeown": {
+      "pt": "McKeown (Liz McKeown, diretora do órgão de estatísticas)"
+    },
+    "mostly": {
+      "pt": "principalmente"
+    },
+    "national": {
+      "pt": "nacional"
+    },
+    "net": {
+      "pt": "líquido"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "office": {
+      "pt": "escritório, órgão"
+    },
+    "official": {
+      "pt": "oficial"
+    },
+    "ons": {
+      "pt": "ONS, órgão de estatísticas do Reino Unido"
+    },
+    "pantheon": {
+      "pt": "Pantheon (empresa de análise econômica)"
+    },
+    "paul": {
+      "pt": "Paul (Paul Dales, economista)"
+    },
+    "payments": {
+      "pt": "pagamentos"
+    },
+    "predicted": {
+      "pt": "previu"
+    },
+    "present": {
+      "pt": "presente"
+    },
+    "rates": {
+      "pt": "taxas"
+    },
+    "reached": {
+      "pt": "chegou a"
+    },
+    "record": {
+      "pt": "recorde",
+      "highlight": true
+    },
+    "responsibility": {
+      "pt": "responsabilidade"
+    },
+    "review": {
+      "pt": "revisão"
+    },
+    "revised": {
+      "pt": "revisou"
+    },
+    "rise": {
+      "pt": "aumento"
+    },
+    "sector": {
+      "pt": "setor"
+    },
+    "separately": {
+      "pt": "separadamente"
+    },
+    "september": {
+      "pt": "setembro"
+    },
+    "services": {
+      "pt": "serviços"
+    },
+    "smaller": {
+      "pt": "menor"
+    },
+    "spending": {
+      "pt": "gastos"
+    },
+    "statistics": {
+      "pt": "estatísticas"
+    },
+    "student": {
+      "pt": "estudantil"
+    },
+    "summer": {
+      "pt": "verão"
+    },
+    "supported": {
+      "pt": "ajudou"
+    },
+    "uk": {
+      "pt": "Reino Unido"
+    },
+    "war": {
+      "pt": "guerra"
+    },
+    "warned": {
+      "pt": "alertou"
+    },
+    "weaker": {
+      "pt": "mais fraco"
+    },
+    "public": {
+      "pt": "público"
+    }
+  }
+}

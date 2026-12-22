@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-22-apple-patches-iphone-zero-day",
+      "date": "2026-12-22",
+      "topic": "hacking",
+      "title": "Apple fixes a serious iPhone problem",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-22-shinyhunters-indictment-unsealed",
+      "date": "2026-12-22",
+      "topic": "hacking",
+      "title": "Two hackers named by the US",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-22-uk-borrows-less-november",
+      "date": "2026-12-22",
+      "topic": "bolsa",
+      "title": "UK government borrowed less money",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-22-us-congress-prediction-market-death-bets",
+      "date": "2026-12-22",
+      "topic": "bolsa",
+      "title": "US bill stops bets on deaths and war",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-22-india-bans-foreigners-protests",
+      "date": "2026-12-22",
+      "topic": "mundo",
+      "title": "India stops foreigners from joining protests",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-21-fbi-fake-company-binance-heist",
       "date": "2026-12-21",
       "topic": "hacking",

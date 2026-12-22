@@ -1,0 +1,349 @@
+{
+  "id": "2026-12-22-us-congress-prediction-market-death-bets",
+  "date": "2026-12-22",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-22T02:55:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "US bill stops bets on deaths and war",
+      "text": "On Monday, the US Congress passed a new bill. It stops some websites from letting people bet on death or war. These websites are called prediction markets. Kalshi and Polymarket are two of them.\n\nSome people made money from bets about the war in Iran. Some leaders asked for a check on these bets.\n\nPresident Trump must sign the bill before it becomes law."
+    },
+    "2": {
+      "title": "US Congress passes bill against bets on war and death",
+      "text": "On Monday, the US Congress approved the Death Bets Act. The bill would stop prediction markets that are regulated in the US, like Kalshi and Polymarket, from letting users bet on deaths, wars and similar events. President Trump must sign it before it becomes law.\n\nThe Senate passed the bill in November with support from both parties. Senator Adam Schiff, who wrote it with Republican John Curtis, said there is no reason to gamble on lives.\n\nThese websites are getting more attention after some users seemed to win money from bets linked to the capture of Maduro. This month, a soldier was found guilty of wire fraud for using secret information to win more than $400,000 on Polymarket."
+    },
+    "3": {
+      "title": "Congress passes bill to ban prediction market bets on death and war",
+      "text": "The US Congress on Monday approved a bill to stop federally regulated prediction markets, such as Kalshi and Polymarket, from letting users bet on deaths, wars and other events that could depend on someone's death. The Death Bets Act now needs President Donald Trump's signature. It applies to firms regulated by the Commodity Futures Trading Commission.\n\nThe bill passed the Senate unanimously in November. Democratic Senator Adam Schiff, a co-sponsor with Republican Senator John Curtis, said there is \"no justification for gambling on lives\". The commission already had power to block bets it considers contrary to the public interest, but the law would ban specific kinds of contracts outright.\n\nPrediction markets face growing scrutiny after suspicious trades, including bets linked to the US operation that captured Maduro. This month an Army soldier, Gannon Ken Van Dyke, was convicted of wire fraud after prosecutors said he used secret information from the raid to win over $400,000 on Polymarket. Kalshi says it already bans violent markets. The BBC has asked the White House and the platforms for comment."
+    }
+  },
+  "glossary": {
+    "act": {
+      "pt": "lei"
+    },
+    "adam": {
+      "pt": "Adam (Adam Schiff, senador dos EUA)"
+    },
+    "applies": {
+      "pt": "vale para"
+    },
+    "approved": {
+      "pt": "aprovou"
+    },
+    "army": {
+      "pt": "exército"
+    },
+    "attention": {
+      "pt": "atenção"
+    },
+    "ban": {
+      "pt": "proibição; proibir",
+      "highlight": true
+    },
+    "bans": {
+      "pt": "proíbe"
+    },
+    "bbc": {
+      "pt": "BBC, emissora britânica"
+    },
+    "bet": {
+      "pt": "apostar; aposta",
+      "highlight": true
+    },
+    "bets": {
+      "pt": "apostas"
+    },
+    "bill": {
+      "pt": "projeto de lei",
+      "highlight": true
+    },
+    "block": {
+      "pt": "bloquear"
+    },
+    "capture": {
+      "pt": "captura"
+    },
+    "captured": {
+      "pt": "capturou"
+    },
+    "check": {
+      "pt": "investigar"
+    },
+    "co": {
+      "pt": "co (junto)"
+    },
+    "comment": {
+      "pt": "comentar"
+    },
+    "commission": {
+      "pt": "comissão"
+    },
+    "commodity": {
+      "pt": "commodities, mercadorias"
+    },
+    "congress": {
+      "pt": "Congresso dos EUA"
+    },
+    "considers": {
+      "pt": "considera"
+    },
+    "contracts": {
+      "pt": "contratos"
+    },
+    "contrary": {
+      "pt": "contrário"
+    },
+    "convicted": {
+      "pt": "condenado",
+      "highlight": true
+    },
+    "curtis": {
+      "pt": "Curtis (John Curtis, senador dos EUA)"
+    },
+    "death": {
+      "pt": "morte"
+    },
+    "deaths": {
+      "pt": "mortes"
+    },
+    "democratic": {
+      "pt": "do Partido Democrata"
+    },
+    "depend": {
+      "pt": "depender"
+    },
+    "donald": {
+      "pt": "Donald (Donald Trump, presidente dos EUA)"
+    },
+    "dyke": {
+      "pt": "Dyke (Gannon Ken Van Dyke, soldado)"
+    },
+    "events": {
+      "pt": "eventos"
+    },
+    "face": {
+      "pt": "enfrentar"
+    },
+    "federally": {
+      "pt": "pelo governo federal"
+    },
+    "firms": {
+      "pt": "empresas"
+    },
+    "fraud": {
+      "pt": "fraude"
+    },
+    "futures": {
+      "pt": "futuros (tipo de contrato)"
+    },
+    "gamble": {
+      "pt": "apostar"
+    },
+    "gambling": {
+      "pt": "jogo de azar"
+    },
+    "gannon": {
+      "pt": "Gannon (Gannon Ken Van Dyke, soldado)"
+    },
+    "guilty": {
+      "pt": "culpado"
+    },
+    "house": {
+      "pt": "casa (White House: Casa Branca)"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "information": {
+      "pt": "informação"
+    },
+    "interest": {
+      "pt": "juros"
+    },
+    "iran": {
+      "pt": "Irã"
+    },
+    "john": {
+      "pt": "John (John Curtis, senador dos EUA)"
+    },
+    "justification": {
+      "pt": "justificativa"
+    },
+    "kalshi": {
+      "pt": "Kalshi, site de apostas sobre eventos"
+    },
+    "ken": {
+      "pt": "Ken (Gannon Ken Van Dyke, soldado)"
+    },
+    "kinds": {
+      "pt": "tipos"
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "leaders": {
+      "pt": "líderes"
+    },
+    "letting": {
+      "pt": "deixando"
+    },
+    "linked": {
+      "pt": "ligado"
+    },
+    "lives": {
+      "pt": "vidas"
+    },
+    "maduro": {
+      "pt": "Maduro, ex-presidente da Venezuela"
+    },
+    "market": {
+      "pt": "mercado"
+    },
+    "markets": {
+      "pt": "mercados"
+    },
+    "monday": {
+      "pt": "segunda-feira"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "operation": {
+      "pt": "operação"
+    },
+    "outright": {
+      "pt": "de uma vez"
+    },
+    "parties": {
+      "pt": "partidos"
+    },
+    "passed": {
+      "pt": "aprovou"
+    },
+    "passes": {
+      "pt": "aprova"
+    },
+    "platforms": {
+      "pt": "plataformas"
+    },
+    "polymarket": {
+      "pt": "Polymarket, site de apostas sobre eventos"
+    },
+    "power": {
+      "pt": "poder"
+    },
+    "prediction": {
+      "pt": "previsão"
+    },
+    "prosecutors": {
+      "pt": "promotores"
+    },
+    "raid": {
+      "pt": "operação militar"
+    },
+    "regulated": {
+      "pt": "regulado",
+      "highlight": true
+    },
+    "republican": {
+      "pt": "do Partido Republicano"
+    },
+    "schiff": {
+      "pt": "Schiff (Adam Schiff, senador dos EUA)"
+    },
+    "scrutiny": {
+      "pt": "exame rigoroso",
+      "highlight": true
+    },
+    "secret": {
+      "pt": "secreto"
+    },
+    "seemed": {
+      "pt": "pareceram"
+    },
+    "senate": {
+      "pt": "Senado"
+    },
+    "senator": {
+      "pt": "senador"
+    },
+    "sign": {
+      "pt": "assinar"
+    },
+    "signature": {
+      "pt": "assinatura",
+      "highlight": true
+    },
+    "similar": {
+      "pt": "parecidos"
+    },
+    "soldier": {
+      "pt": "soldado"
+    },
+    "someone's": {
+      "pt": "de alguém"
+    },
+    "specific": {
+      "pt": "específico"
+    },
+    "sponsor": {
+      "pt": "autor do projeto"
+    },
+    "support": {
+      "pt": "apoio"
+    },
+    "suspicious": {
+      "pt": "suspeito"
+    },
+    "trades": {
+      "pt": "negociações"
+    },
+    "trading": {
+      "pt": "negociação"
+    },
+    "trump": {
+      "pt": "Trump, presidente dos EUA"
+    },
+    "trump's": {
+      "pt": "de Trump"
+    },
+    "unanimously": {
+      "pt": "por unanimidade",
+      "highlight": true
+    },
+    "users": {
+      "pt": "usuários"
+    },
+    "van": {
+      "pt": "van (parte de um nome holandês)"
+    },
+    "violent": {
+      "pt": "violento"
+    },
+    "war": {
+      "pt": "guerra"
+    },
+    "wars": {
+      "pt": "guerras"
+    },
+    "websites": {
+      "pt": "sites"
+    },
+    "white": {
+      "pt": "branca"
+    },
+    "win": {
+      "pt": "ganhar"
+    },
+    "wire": {
+      "pt": "eletrônica (wire fraud: fraude eletrônica)"
+    },
+    "public": {
+      "pt": "público"
+    }
+  }
+}

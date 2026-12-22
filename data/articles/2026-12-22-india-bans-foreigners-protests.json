@@ -1,0 +1,307 @@
+{
+  "id": "2026-12-22-india-bans-foreigners-protests",
+  "date": "2026-12-22",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-22T07:46:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "India stops foreigners from joining protests",
+      "text": "India has a new rule. Foreigners can no longer join protests against the government. People who break the rule may have to leave the country.\n\nThe rule came on Monday. It came weeks after an actor, Imran Khan, was told to leave India. He had joined a protest.\n\nSome opposition leaders do not like the rule. A government minister says foreigners must not get into India's own affairs."
+    },
+    "2": {
+      "title": "India bans foreigners from anti-government protests",
+      "text": "India has banned foreigners and overseas citizens from joining protests and strikes against the government or its development projects. The Home Ministry issued the rule on Monday, and it started immediately. People who break it may be refused entry or not be allowed to stay.\n\nThe order comes weeks after the actor Imran Khan, an American citizen, was told to leave India because he joined a protest in Mumbai. A court later stopped the notice after he said sorry and promised not to join protests again.\n\nOpposition politician Manish Tewari said the ban shows the government is insecure. Minister Giriraj Singh defended it and said no foreigner has the right to interfere in India's internal affairs."
+    },
+    "3": {
+      "title": "India bars foreigners from joining anti-government protests",
+      "text": "India has barred foreigners and overseas citizens from taking part in strikes and protests against the government or its development projects. Anyone who breaks the rule could be refused entry to India or denied permission to stay. The Home Ministry issued the order on Monday, and it took immediate effect.\n\nVisas usually do not explicitly ban protests, although political activity can be treated as grounds for removal. The new order removes that grey area.\n\nIt follows the case of the Bollywood actor Imran Khan, an American citizen with an Overseas Citizen of India card, who was told to leave after joining an October protest in Mumbai against the election chief. The Bombay High Court later granted him interim relief after he apologised and promised not to protest again. The Election Commission has denied any wrongdoing.\n\nOpposition MP Manish Tewari called the ban the \"surest indicator\" of the government's insecurity. Federal minister Giriraj Singh defended it, saying \"no foreigner has the right to interfere in India's internal affairs\"."
+    }
+  },
+  "glossary": {
+    "activity": {
+      "pt": "atividade"
+    },
+    "actor": {
+      "pt": "ator"
+    },
+    "affairs": {
+      "pt": "assuntos"
+    },
+    "allowed": {
+      "pt": "permitido"
+    },
+    "american": {
+      "pt": "americano"
+    },
+    "anti": {
+      "pt": "contra"
+    },
+    "anyone": {
+      "pt": "qualquer pessoa"
+    },
+    "apologised": {
+      "pt": "pediu desculpas"
+    },
+    "area": {
+      "pt": "área"
+    },
+    "ban": {
+      "pt": "proibição; proibir",
+      "highlight": true
+    },
+    "banned": {
+      "pt": "proibiu"
+    },
+    "bans": {
+      "pt": "proíbe"
+    },
+    "barred": {
+      "pt": "impediu"
+    },
+    "bars": {
+      "pt": "impede"
+    },
+    "bollywood": {
+      "pt": "Bollywood, cinema indiano"
+    },
+    "bombay": {
+      "pt": "Bombaim (tribunal de Mumbai)"
+    },
+    "break": {
+      "pt": "quebrar (uma regra)"
+    },
+    "breaks": {
+      "pt": "quebra (uma regra)"
+    },
+    "card": {
+      "pt": "cartão"
+    },
+    "case": {
+      "pt": "caso"
+    },
+    "chief": {
+      "pt": "chefe"
+    },
+    "citizen": {
+      "pt": "cidadão; The Citizen Lab é um grupo de pesquisa"
+    },
+    "citizens": {
+      "pt": "cidadãos",
+      "highlight": true
+    },
+    "commission": {
+      "pt": "comissão"
+    },
+    "defended": {
+      "pt": "defendeu",
+      "highlight": true
+    },
+    "denied": {
+      "pt": "negou, recusou"
+    },
+    "development": {
+      "pt": "desenvolvimento"
+    },
+    "effect": {
+      "pt": "efeito"
+    },
+    "election": {
+      "pt": "eleição"
+    },
+    "entry": {
+      "pt": "entrada"
+    },
+    "explicitly": {
+      "pt": "de forma clara"
+    },
+    "federal": {
+      "pt": "federal"
+    },
+    "follows": {
+      "pt": "vem depois de"
+    },
+    "foreigner": {
+      "pt": "estrangeiro"
+    },
+    "foreigners": {
+      "pt": "estrangeiros"
+    },
+    "giriraj": {
+      "pt": "Giriraj (Giriraj Singh, ministro indiano)"
+    },
+    "granted": {
+      "pt": "concedeu"
+    },
+    "grey": {
+      "pt": "cinzento, pouco claro"
+    },
+    "grounds": {
+      "pt": "motivos"
+    },
+    "home": {
+      "pt": "interno (Home Ministry: ministério do Interior)"
+    },
+    "immediate": {
+      "pt": "imediato"
+    },
+    "immediately": {
+      "pt": "imediatamente"
+    },
+    "imran": {
+      "pt": "Imran (Imran Khan, ator)"
+    },
+    "india": {
+      "pt": "Índia"
+    },
+    "india's": {
+      "pt": "da Índia"
+    },
+    "indicator": {
+      "pt": "sinal"
+    },
+    "insecure": {
+      "pt": "inseguro"
+    },
+    "insecurity": {
+      "pt": "insegurança"
+    },
+    "interfere": {
+      "pt": "interferir",
+      "highlight": true
+    },
+    "interim": {
+      "pt": "provisório"
+    },
+    "internal": {
+      "pt": "interno"
+    },
+    "issued": {
+      "pt": "emitiu"
+    },
+    "join": {
+      "pt": "participar de"
+    },
+    "joined": {
+      "pt": "participou de"
+    },
+    "joining": {
+      "pt": "participar de"
+    },
+    "khan": {
+      "pt": "Khan (Imran Khan, ator)"
+    },
+    "leaders": {
+      "pt": "líderes"
+    },
+    "manish": {
+      "pt": "Manish (Manish Tewari, político indiano)"
+    },
+    "minister": {
+      "pt": "ministro"
+    },
+    "ministry": {
+      "pt": "ministério"
+    },
+    "monday": {
+      "pt": "segunda-feira"
+    },
+    "mp": {
+      "pt": "deputado"
+    },
+    "mumbai": {
+      "pt": "Mumbai, cidade da Índia"
+    },
+    "notice": {
+      "pt": "aviso"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "opposition": {
+      "pt": "oposição",
+      "highlight": true
+    },
+    "order": {
+      "pt": "ordem, decreto"
+    },
+    "overseas": {
+      "pt": "no exterior",
+      "highlight": true
+    },
+    "permission": {
+      "pt": "permissão"
+    },
+    "political": {
+      "pt": "político"
+    },
+    "politician": {
+      "pt": "político"
+    },
+    "projects": {
+      "pt": "projetos"
+    },
+    "promised": {
+      "pt": "prometeu"
+    },
+    "protest": {
+      "pt": "protesto"
+    },
+    "protests": {
+      "pt": "protestos",
+      "highlight": true
+    },
+    "refused": {
+      "pt": "recusado",
+      "highlight": true
+    },
+    "relief": {
+      "pt": "alívio"
+    },
+    "removal": {
+      "pt": "expulsão"
+    },
+    "removes": {
+      "pt": "remove"
+    },
+    "rule": {
+      "pt": "regra"
+    },
+    "singh": {
+      "pt": "Singh (Giriraj Singh, ministro indiano)"
+    },
+    "sorry": {
+      "pt": "desculpa"
+    },
+    "stay": {
+      "pt": "ficar"
+    },
+    "strikes": {
+      "pt": "greves"
+    },
+    "surest": {
+      "pt": "mais seguro"
+    },
+    "tewari": {
+      "pt": "Tewari (Manish Tewari, político indiano)"
+    },
+    "treated": {
+      "pt": "tratado"
+    },
+    "usually": {
+      "pt": "geralmente"
+    },
+    "visas": {
+      "pt": "vistos"
+    },
+    "wrongdoing": {
+      "pt": "irregularidade"
+    },
+    "court": {
+      "pt": "tribunal"
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "id": "2026-12-22-shinyhunters-indictment-unsealed",
+  "date": "2026-12-22",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "publishedAt": "2026-12-22T07:33:08Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Two hackers named by the US",
+      "text": "On Monday, the US government shared a secret court paper. It names two men from France. They are accused of being in a hacker group called ShinyHunters.\n\nThe group is said to have stolen data from more than 60 companies. Then it asked for money to keep the data private. One man is also accused of getting more than $6.9 million.\n\nBoth men were arrested in France in 2025."
+    },
+    "2": {
+      "title": "US names two alleged ShinyHunters hackers",
+      "text": "On Monday, the US Department of Justice made public an indictment against two men from France. They are Adel Zohair El Mainy, 23, and Rafael Lenoir, 27. The paper was written in December 2025, but it was kept secret until now.\n\nProsecutors say both men helped the ShinyHunters group steal data from more than 60 companies in 2020 and 2021. They say El Mainy later asked at least 30 victims for more than $30 million, and that he was paid over $6.9 million.\n\nThe two men are also accused of running BreachForums, a website where stolen data was sold. They were arrested in France in June and September 2025. They have not been shown to be guilty yet."
+    },
+    "3": {
+      "title": "US unseals indictment naming two alleged ShinyHunters members",
+      "text": "The US Department of Justice on Monday unsealed an indictment that identifies two alleged members of the ShinyHunters hacking and extortion group. Adel Zohair El Mainy, 23, and Rafael Lenoir, 27, both from France, face charges of conspiracy and wire fraud. The indictment was returned in December 2025.\n\nProsecutors say the pair broke into more than 60 companies in 2020 and 2021 and stole sensitive data. They also say El Mainy extorted at least 30 victims between 2023 and 2025, demanding more than $30 million, and was allegedly paid over $6.9 million. According to the Justice Department, he sometimes did not delete the data even after the ransom was paid. He is also accused of lying to other hackers about how much money he received.\n\nThe two men allegedly ran the BreachForums cybercrime website from 2023 to 2025. French and US authorities arrested them in June and September 2025.\n\nSeparately, a suspected group member in the Netherlands, Pepijn van der Stap, faces charges over an alleged murder-for-hire plot. In court on Monday, he denied it and said the threats were not meant to be taken seriously."
+    }
+  },
+  "glossary": {
+    "according": {
+      "pt": "de acordo com"
+    },
+    "accused": {
+      "pt": "acusado"
+    },
+    "adel": {
+      "pt": "Adel (Adel Zohair El Mainy, acusado francês)"
+    },
+    "alleged": {
+      "pt": "suposto"
+    },
+    "allegedly": {
+      "pt": "supostamente"
+    },
+    "arrested": {
+      "pt": "preso",
+      "highlight": true
+    },
+    "authorities": {
+      "pt": "autoridades"
+    },
+    "breachforums": {
+      "pt": "BreachForums, site de venda de dados roubados"
+    },
+    "broke": {
+      "pt": "invadiu"
+    },
+    "charges": {
+      "pt": "acusações formais"
+    },
+    "conspiracy": {
+      "pt": "conspiração"
+    },
+    "cybercrime": {
+      "pt": "crime digital"
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "delete": {
+      "pt": "apagar"
+    },
+    "demanding": {
+      "pt": "exigindo"
+    },
+    "denied": {
+      "pt": "negou, recusou"
+    },
+    "department": {
+      "pt": "departamento"
+    },
+    "der": {
+      "pt": "der (parte de um nome holandês)"
+    },
+    "el": {
+      "pt": "El (parte do nome El Mainy)"
+    },
+    "extorted": {
+      "pt": "extorquiu"
+    },
+    "extortion": {
+      "pt": "extorsão",
+      "highlight": true
+    },
+    "face": {
+      "pt": "enfrentar"
+    },
+    "faces": {
+      "pt": "enfrenta"
+    },
+    "france": {
+      "pt": "França"
+    },
+    "fraud": {
+      "pt": "fraude",
+      "highlight": true
+    },
+    "french": {
+      "pt": "francês"
+    },
+    "guilty": {
+      "pt": "culpado"
+    },
+    "hacker": {
+      "pt": "hacker"
+    },
+    "hackers": {
+      "pt": "hackers"
+    },
+    "hacking": {
+      "pt": "invasão de sistemas"
+    },
+    "hire": {
+      "pt": "aluguel (murder-for-hire: assassinato por encomenda)"
+    },
+    "identifies": {
+      "pt": "identifica"
+    },
+    "indictment": {
+      "pt": "acusação formal da Justiça",
+      "highlight": true
+    },
+    "june": {
+      "pt": "junho"
+    },
+    "justice": {
+      "pt": "Justiça"
+    },
+    "least": {
+      "pt": "menos"
+    },
+    "lenoir": {
+      "pt": "Lenoir (Rafael Lenoir, acusado francês)"
+    },
+    "lying": {
+      "pt": "mentindo"
+    },
+    "mainy": {
+      "pt": "Mainy (Adel Zohair El Mainy, acusado francês)"
+    },
+    "monday": {
+      "pt": "segunda-feira"
+    },
+    "murder": {
+      "pt": "assassinato"
+    },
+    "naming": {
+      "pt": "nomeando"
+    },
+    "netherlands": {
+      "pt": "Países Baixos"
+    },
+    "pair": {
+      "pt": "dupla"
+    },
+    "paper": {
+      "pt": "documento"
+    },
+    "pepijn": {
+      "pt": "Pepijn (Pepijn van der Stap, suspeito)"
+    },
+    "plot": {
+      "pt": "plano"
+    },
+    "private": {
+      "pt": "privado"
+    },
+    "prosecutors": {
+      "pt": "promotores",
+      "highlight": true
+    },
+    "rafael": {
+      "pt": "Rafael (Rafael Lenoir, acusado francês)"
+    },
+    "ransom": {
+      "pt": "resgate",
+      "highlight": true
+    },
+    "received": {
+      "pt": "recebeu"
+    },
+    "returned": {
+      "pt": "emitida"
+    },
+    "secret": {
+      "pt": "secreto"
+    },
+    "sensitive": {
+      "pt": "sensível"
+    },
+    "separately": {
+      "pt": "separadamente"
+    },
+    "september": {
+      "pt": "setembro"
+    },
+    "seriously": {
+      "pt": "a sério"
+    },
+    "shared": {
+      "pt": "compartilhou"
+    },
+    "shinyhunters": {
+      "pt": "ShinyHunters, grupo de hackers"
+    },
+    "sometimes": {
+      "pt": "às vezes"
+    },
+    "stap": {
+      "pt": "Stap (Pepijn van der Stap, suspeito)"
+    },
+    "steal": {
+      "pt": "roubar",
+      "highlight": true
+    },
+    "stole": {
+      "pt": "roubou"
+    },
+    "stolen": {
+      "pt": "roubado"
+    },
+    "suspected": {
+      "pt": "suspeito"
+    },
+    "threats": {
+      "pt": "ameaças"
+    },
+    "unsealed": {
+      "pt": "tornou público"
+    },
+    "unseals": {
+      "pt": "torna público"
+    },
+    "van": {
+      "pt": "van (parte de um nome holandês)"
+    },
+    "victims": {
+      "pt": "vítimas",
+      "highlight": true
+    },
+    "website": {
+      "pt": "site"
+    },
+    "wire": {
+      "pt": "eletrônica (wire fraud: fraude eletrônica)"
+    },
+    "zohair": {
+      "pt": "Zohair (Adel Zohair El Mainy, acusado francês)"
+    },
+    "court": {
+      "pt": "tribunal"
+    },
+    "public": {
+      "pt": "público"
+    }
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "id": "2026-12-22-apple-patches-iphone-zero-day",
+  "date": "2026-12-22",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "publishedAt": "2026-12-22T02:39:40Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Apple fixes a serious iPhone problem",
+      "text": "On Monday, Apple released a new update for the iPhone and iPad. The update fixes a security problem. Apple says hackers may have used this problem in a very advanced attack.\n\nThe attack was against a few chosen people. Apple did not say who they are.\n\nTwo researchers found the problem and told Apple. Apple says people should install the new update."
+    },
+    "2": {
+      "title": "Apple patches iPhone flaw that may have been used in attacks",
+      "text": "On Monday, Apple released iOS 27.3.1 and iPadOS 27.3.1 to fix a security flaw. The flaw is in a part of the system that makes backups. A bad database file could let an attacker run code on the device.\n\nApple said it knows of a report that the flaw may have been used in an \"extremely sophisticated attack\" against specific people. It did not give more details. Two researchers, Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab, found the flaw.\n\nThe update also fixes two other problems. One could show a user's IP address even when Private Relay was on. The other is a certificate problem that could let an attacker watch network traffic. Users should update their devices."
+    },
+    "3": {
+      "title": "Apple patches iPhone zero-day suspected of use in targeted attacks",
+      "text": "Apple on Monday released iOS 27.3.1 and iPadOS 27.3.1 to fix a vulnerability that it said may have been exploited in an extremely sophisticated attack against specific targeted individuals. The flaw, tracked as CVE-2026-145459, affects the MobileBackup component and could allow arbitrary code execution when the system processes a maliciously crafted SQLite database. Apple restricted the folders where such databases are processed.\n\nMaddie Stone of OpenAI and Bill Marczak of The Citizen Lab were credited with reporting it. Apple gave no details about the attacks, but the involvement of The Citizen Lab suggests the flaw may have been used in spyware attacks against civil society members.\n\nThe update also repairs a WebKit flaw that could let a website learn a user's IP address with Private Relay turned on, and a BoringSSL certificate validation bug that could let an attacker in a privileged network position intercept traffic. Researcher Alex Radocea said the BoringSSL bug is as critical as the 2014 flaw known as Goto Fail. Users are advised to install the updates."
+    }
+  },
+  "glossary": {
+    "address": {
+      "pt": "endereço"
+    },
+    "advanced": {
+      "pt": "avançado"
+    },
+    "advised": {
+      "pt": "aconselhado"
+    },
+    "affects": {
+      "pt": "afeta"
+    },
+    "alex": {
+      "pt": "Alex (Alex Radocea, pesquisador de segurança)"
+    },
+    "allow": {
+      "pt": "permitir"
+    },
+    "apple": {
+      "pt": "Apple, fabricante do iPhone"
+    },
+    "arbitrary": {
+      "pt": "qualquer, arbitrário"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "attacker": {
+      "pt": "atacante",
+      "highlight": true
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "backups": {
+      "pt": "cópias de segurança"
+    },
+    "bill": {
+      "pt": "projeto de lei"
+    },
+    "boringssl": {
+      "pt": "BoringSSL, biblioteca de segurança de internet"
+    },
+    "bug": {
+      "pt": "erro"
+    },
+    "certificate": {
+      "pt": "certificado digital"
+    },
+    "chosen": {
+      "pt": "escolhidas"
+    },
+    "citizen": {
+      "pt": "cidadão; The Citizen Lab é um grupo de pesquisa"
+    },
+    "civil": {
+      "pt": "civil"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "component": {
+      "pt": "componente, parte"
+    },
+    "crafted": {
+      "pt": "feito de propósito"
+    },
+    "credited": {
+      "pt": "creditado"
+    },
+    "critical": {
+      "pt": "crítico"
+    },
+    "database": {
+      "pt": "banco de dados"
+    },
+    "databases": {
+      "pt": "bancos de dados"
+    },
+    "details": {
+      "pt": "detalhes"
+    },
+    "device": {
+      "pt": "aparelho"
+    },
+    "devices": {
+      "pt": "aparelhos"
+    },
+    "execution": {
+      "pt": "execução"
+    },
+    "exploited": {
+      "pt": "explorado",
+      "highlight": true
+    },
+    "extremely": {
+      "pt": "extremamente"
+    },
+    "fail": {
+      "pt": "falha (Goto Fail, nome de um erro antigo)"
+    },
+    "file": {
+      "pt": "arquivo"
+    },
+    "fix": {
+      "pt": "corrigir"
+    },
+    "fixes": {
+      "pt": "corrige"
+    },
+    "flaw": {
+      "pt": "falha",
+      "highlight": true
+    },
+    "folders": {
+      "pt": "pastas"
+    },
+    "goto": {
+      "pt": "Goto (Goto Fail, nome de um erro antigo)"
+    },
+    "hackers": {
+      "pt": "hackers"
+    },
+    "individuals": {
+      "pt": "pessoas"
+    },
+    "install": {
+      "pt": "instalar"
+    },
+    "intercept": {
+      "pt": "interceptar",
+      "highlight": true
+    },
+    "involvement": {
+      "pt": "participação"
+    },
+    "ios": {
+      "pt": "iOS, sistema do iPhone"
+    },
+    "ip": {
+      "pt": "IP (número que identifica um aparelho na internet)"
+    },
+    "ipad": {
+      "pt": "iPad"
+    },
+    "ipados": {
+      "pt": "iPadOS, sistema do iPad"
+    },
+    "iphone": {
+      "pt": "iPhone"
+    },
+    "lab": {
+      "pt": "Lab (The Citizen Lab, grupo de pesquisa)"
+    },
+    "learn": {
+      "pt": "descobrir"
+    },
+    "let": {
+      "pt": "deixar"
+    },
+    "maddie": {
+      "pt": "Maddie (Maddie Stone, pesquisadora)"
+    },
+    "maliciously": {
+      "pt": "com má intenção"
+    },
+    "marczak": {
+      "pt": "Marczak (Bill Marczak, pesquisador)"
+    },
+    "mobilebackup": {
+      "pt": "MobileBackup, parte do iPhone que faz cópias de segurança"
+    },
+    "monday": {
+      "pt": "segunda-feira"
+    },
+    "network": {
+      "pt": "rede"
+    },
+    "openai": {
+      "pt": "OpenAI, empresa de inteligência artificial"
+    },
+    "patches": {
+      "pt": "corrige falhas"
+    },
+    "position": {
+      "pt": "posição"
+    },
+    "private": {
+      "pt": "privado"
+    },
+    "privileged": {
+      "pt": "privilegiada"
+    },
+    "processed": {
+      "pt": "processados"
+    },
+    "processes": {
+      "pt": "processa"
+    },
+    "radocea": {
+      "pt": "Radocea (Alex Radocea, pesquisador de segurança)"
+    },
+    "relay": {
+      "pt": "relay (Private Relay, recurso de privacidade da Apple)"
+    },
+    "released": {
+      "pt": "lançou"
+    },
+    "repairs": {
+      "pt": "conserta"
+    },
+    "report": {
+      "pt": "relato"
+    },
+    "reporting": {
+      "pt": "relatar"
+    },
+    "researcher": {
+      "pt": "pesquisador"
+    },
+    "researchers": {
+      "pt": "pesquisadores"
+    },
+    "restricted": {
+      "pt": "restringiu"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "serious": {
+      "pt": "grave"
+    },
+    "society": {
+      "pt": "sociedade"
+    },
+    "sophisticated": {
+      "pt": "sofisticado",
+      "highlight": true
+    },
+    "specific": {
+      "pt": "específico"
+    },
+    "spyware": {
+      "pt": "programa espião",
+      "highlight": true
+    },
+    "sqlite": {
+      "pt": "SQLite, tipo de banco de dados"
+    },
+    "stone": {
+      "pt": "Stone (Maddie Stone, pesquisadora)"
+    },
+    "suggests": {
+      "pt": "sugere"
+    },
+    "suspected": {
+      "pt": "suspeito"
+    },
+    "system": {
+      "pt": "sistema"
+    },
+    "targeted": {
+      "pt": "alvo de ataque"
+    },
+    "tracked": {
+      "pt": "catalogado"
+    },
+    "traffic": {
+      "pt": "tráfego"
+    },
+    "update": {
+      "pt": "atualização",
+      "highlight": true
+    },
+    "updates": {
+      "pt": "atualizações"
+    },
+    "user's": {
+      "pt": "do usuário"
+    },
+    "users": {
+      "pt": "usuários"
+    },
+    "validation": {
+      "pt": "validação"
+    },
+    "vulnerability": {
+      "pt": "vulnerabilidade",
+      "highlight": true
+    },
+    "watch": {
+      "pt": "observar"
+    },
+    "webkit": {
+      "pt": "WebKit, motor de navegação da Apple"
+    },
+    "website": {
+      "pt": "site"
+    },
+    "zero": {
+      "pt": "zero (zero-day: falha desconhecida)"
+    }
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "id": "2026-12-23-china-eu-criticise-us-ai-chip-law",
+  "date": "2026-12-23",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-22T14:00:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "China and the EU dislike a US law",
+      "text": "The US passed a new law on AI chips. The law limits sales of the best chips to other countries. China and the EU do not like it.\n\nChina said it will take action. The EU said it will take the steps it needs to protect itself.\n\nA big European company, ASML, also has worries."
+    },
+    "2": {
+      "title": "China and the EU criticise a new US chip law",
+      "text": "China and the European Union have criticised a new US law that limits sales of the most advanced AI chips abroad. The House of Representatives passed it on Monday, 331 votes to 0, one day after the Senate. President Donald Trump has not said if he will sign it.\n\nThe law asks companies to track their chips, so that they do not reach countries such as China. China said it will take countermeasures. The EU said it will take necessary steps.\n\nASML, a European maker of chip machines, said the law could disrupt the global supply of chips. The head of the European Commission said there is still time for the EU and the US to find common ground."
+    },
+    "3": {
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "text": "China and the European Union have criticised new US legislation that restricts overseas sales of the most advanced AI chips. The House of Representatives passed the package on Monday by 331 votes to 0, a day after the Senate approved it unanimously. President Donald Trump has not said whether he will sign it.\n\nThe law requires businesses to track their chips to stop smuggling, and asks US allies to restrict more sales of chipmaking equipment to China. China called the rules \"egregious in nature\" and promised countermeasures, while the EU said it would take \"necessary steps\".\n\nThe EU objects mainly to a part that pushes allies to align their equipment controls with the US. That would particularly affect ASML, Europe's most valuable company, which warned it could further disrupt global supply chains. European Commission President Ursula von der Leyen said a window of opportunity remains for the EU and the US to find common ground before the act enters into force.\n\nThe bill follows the Nvidia scandal involving chief executive Jensen Huang."
+    }
+  },
+  "glossary": {
+    "china": {
+      "pt": "China"
+    },
+    "eu": {
+      "pt": "UE (União Europeia)"
+    },
+    "dislike": {
+      "pt": "não gostar de"
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "passed": {
+      "pt": "aprovou"
+    },
+    "ai": {
+      "pt": "inteligência artificial"
+    },
+    "chips": {
+      "pt": "chips"
+    },
+    "limits": {
+      "pt": "limita"
+    },
+    "sales": {
+      "pt": "vendas"
+    },
+    "best": {
+      "pt": "melhores"
+    },
+    "action": {
+      "pt": "ação"
+    },
+    "steps": {
+      "pt": "medidas"
+    },
+    "protect": {
+      "pt": "proteger"
+    },
+    "european": {
+      "pt": "europeu"
+    },
+    "asml": {
+      "pt": "ASML (empresa europeia de máquinas para chips)"
+    },
+    "worries": {
+      "pt": "preocupações"
+    },
+    "criticise": {
+      "pt": "criticar",
+      "highlight": true
+    },
+    "chip": {
+      "pt": "chip"
+    },
+    "union": {
+      "pt": "união"
+    },
+    "criticised": {
+      "pt": "criticou"
+    },
+    "advanced": {
+      "pt": "avançados"
+    },
+    "abroad": {
+      "pt": "no exterior"
+    },
+    "house": {
+      "pt": "Câmara dos Representantes dos EUA"
+    },
+    "representatives": {
+      "pt": "representantes"
+    },
+    "monday": {
+      "pt": "segunda-feira"
+    },
+    "votes": {
+      "pt": "votos"
+    },
+    "senate": {
+      "pt": "Senado"
+    },
+    "donald": {
+      "pt": "Donald (Donald Trump, presidente dos EUA)"
+    },
+    "trump": {
+      "pt": "Trump (presidente dos EUA)"
+    },
+    "sign": {
+      "pt": "assinar"
+    },
+    "track": {
+      "pt": "rastrear"
+    },
+    "reach": {
+      "pt": "chegar a"
+    },
+    "countermeasures": {
+      "pt": "contramedidas",
+      "highlight": true
+    },
+    "necessary": {
+      "pt": "necessárias"
+    },
+    "maker": {
+      "pt": "fabricante"
+    },
+    "machines": {
+      "pt": "máquinas"
+    },
+    "disrupt": {
+      "pt": "atrapalhar"
+    },
+    "global": {
+      "pt": "global"
+    },
+    "supply": {
+      "pt": "fornecimento",
+      "highlight": true
+    },
+    "head": {
+      "pt": "chefe"
+    },
+    "commission": {
+      "pt": "Comissão"
+    },
+    "common": {
+      "pt": "comum"
+    },
+    "ground": {
+      "pt": "terreno"
+    },
+    "restrict": {
+      "pt": "restringir",
+      "highlight": true
+    },
+    "exports": {
+      "pt": "exportações"
+    },
+    "legislation": {
+      "pt": "legislação"
+    },
+    "restricts": {
+      "pt": "restringe"
+    },
+    "overseas": {
+      "pt": "no exterior"
+    },
+    "package": {
+      "pt": "pacote"
+    },
+    "approved": {
+      "pt": "aprovou"
+    },
+    "unanimously": {
+      "pt": "por unanimidade"
+    },
+    "whether": {
+      "pt": "se"
+    },
+    "requires": {
+      "pt": "exige"
+    },
+    "businesses": {
+      "pt": "empresas"
+    },
+    "smuggling": {
+      "pt": "contrabando",
+      "highlight": true
+    },
+    "allies": {
+      "pt": "aliados",
+      "highlight": true
+    },
+    "chipmaking": {
+      "pt": "fabricação de chips"
+    },
+    "equipment": {
+      "pt": "equipamento"
+    },
+    "rules": {
+      "pt": "regras"
+    },
+    "egregious": {
+      "pt": "escandalosas"
+    },
+    "nature": {
+      "pt": "natureza"
+    },
+    "promised": {
+      "pt": "prometeu"
+    },
+    "objects": {
+      "pt": "se opõe"
+    },
+    "pushes": {
+      "pt": "pressiona"
+    },
+    "align": {
+      "pt": "alinhar"
+    },
+    "particularly": {
+      "pt": "especialmente"
+    },
+    "affect": {
+      "pt": "afetar"
+    },
+    "europe's": {
+      "pt": "da Europa"
+    },
+    "valuable": {
+      "pt": "valiosa"
+    },
+    "warned": {
+      "pt": "alertou"
+    },
+    "further": {
+      "pt": "ainda mais"
+    },
+    "chains": {
+      "pt": "cadeias",
+      "highlight": true
+    },
+    "ursula": {
+      "pt": "Ursula (Ursula von der Leyen, presidente da Comissão Europeia)"
+    },
+    "von": {
+      "pt": "von"
+    },
+    "der": {
+      "pt": "der"
+    },
+    "leyen": {
+      "pt": "Leyen"
+    },
+    "window": {
+      "pt": "janela"
+    },
+    "opportunity": {
+      "pt": "oportunidade"
+    },
+    "remains": {
+      "pt": "continua"
+    },
+    "act": {
+      "pt": "lei"
+    },
+    "enters": {
+      "pt": "entra"
+    },
+    "force": {
+      "pt": "vigor"
+    },
+    "bill": {
+      "pt": "projeto de lei"
+    },
+    "follows": {
+      "pt": "segue"
+    },
+    "nvidia": {
+      "pt": "Nvidia (empresa de chips)"
+    },
+    "scandal": {
+      "pt": "escândalo",
+      "highlight": true
+    },
+    "involving": {
+      "pt": "envolvendo"
+    },
+    "chief": {
+      "pt": "chefe"
+    },
+    "executive": {
+      "pt": "executivo"
+    },
+    "jensen": {
+      "pt": "Jensen (Jensen Huang, chefe da Nvidia)"
+    },
+    "huang": {
+      "pt": "Huang (Jensen Huang, chefe da Nvidia)"
+    }
+  }
+}

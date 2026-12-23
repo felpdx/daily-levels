@@ -1,0 +1,301 @@
+{
+  "id": "2026-12-23-lula-names-faleiro-foreign-minister",
+  "date": "2026-12-23",
+  "topic": "mundo",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/22/lula-names-audo-faleiro-foreign-minister-for-fourth-term-replacing-mauro-vieira?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-22T15:00:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Brazil has a new foreign minister",
+      "text": "President Lula chose a new foreign minister for Brazil. His name is Audo Faleiro. He is a diplomat.\n\nHe will take the job from Mauro Vieira. Lula starts his fourth term on 5 January 2027.\n\nFaleiro is 61 years old. He has worked as a diplomat since 1996."
+    },
+    "2": {
+      "title": "Lula chooses Audo Faleiro as foreign minister",
+      "text": "President Lula said on Sunday that diplomat Audo Faleiro will be Brazil's foreign minister in his fourth term. The term starts on 5 January 2027. Faleiro will replace Mauro Vieira, who has held the job since January 2023.\n\nFaleiro is 61 and has been a diplomat since 1996. Since 2023 he has worked in the president's office with Celso Amorim, a former foreign minister.\n\nThe change came a few days after a G20 summit in Florida. Brazil did not sign the final text, because it did not say enough about climate change. A Brazilian press report said the two men disagreed on this, but diplomatic sources said Vieira did not oppose the decision. Lula did not link the change to the summit."
+    },
+    "3": {
+      "title": "Lula names Audo Faleiro foreign minister for fourth term",
+      "text": "President Luiz Inácio Lula da Silva confirmed on Sunday that diplomat Audo Araújo Faleiro will be foreign minister in his fourth term, which begins on 5 January 2027. He will replace Mauro Vieira, who took over the ministry in January 2023.\n\nFaleiro, 61, has been a career diplomat since 1996. He has served in Venezuela and Ecuador and at the Brazilian embassy in Paris. Since 2023 he has been deputy head of the presidency's special advisory office, working with former foreign minister Celso Amorim.\n\nThe announcement came days after the G20 summit in Doral, Florida, where Brazil did not sign the final declaration promoted by the Trump administration. Lula objected that the text lacked explicit commitments on climate change. A Brazilian press investigation cited by the agency Uypress said Vieira had argued for backing the text, while Faleiro helped draft the president's position. Diplomatic sources quoted by UOL rejected that account. Lula did not publicly link the change to the summit.\n\nThe new minister's agenda will include relations with Washington, the BRICS and Mercosur negotiations."
+    }
+  },
+  "glossary": {
+    "brazil": {
+      "pt": "Brasil"
+    },
+    "foreign": {
+      "pt": "exterior"
+    },
+    "minister": {
+      "pt": "ministro",
+      "highlight": true
+    },
+    "lula": {
+      "pt": "Lula, presidente do Brasil"
+    },
+    "chose": {
+      "pt": "escolheu"
+    },
+    "audo": {
+      "pt": "Audo (Audo Faleiro, diplomata brasileiro)"
+    },
+    "faleiro": {
+      "pt": "Faleiro (Audo Faleiro, diplomata brasileiro)"
+    },
+    "diplomat": {
+      "pt": "diplomata",
+      "highlight": true
+    },
+    "job": {
+      "pt": "cargo"
+    },
+    "mauro": {
+      "pt": "Mauro (Mauro Vieira, atual ministro das Relações Exteriores)"
+    },
+    "vieira": {
+      "pt": "Vieira (Mauro Vieira, atual ministro das Relações Exteriores)"
+    },
+    "fourth": {
+      "pt": "quarto"
+    },
+    "term": {
+      "pt": "mandato",
+      "highlight": true
+    },
+    "january": {
+      "pt": "janeiro"
+    },
+    "chooses": {
+      "pt": "escolhe"
+    },
+    "sunday": {
+      "pt": "domingo"
+    },
+    "brazil's": {
+      "pt": "do Brasil"
+    },
+    "replace": {
+      "pt": "substituir",
+      "highlight": true
+    },
+    "held": {
+      "pt": "ocupou"
+    },
+    "office": {
+      "pt": "gabinete"
+    },
+    "celso": {
+      "pt": "Celso (Celso Amorim, ex-ministro)"
+    },
+    "amorim": {
+      "pt": "Amorim (Celso Amorim, ex-ministro das Relações Exteriores)"
+    },
+    "former": {
+      "pt": "ex-"
+    },
+    "summit": {
+      "pt": "cúpula",
+      "highlight": true
+    },
+    "florida": {
+      "pt": "Flórida"
+    },
+    "sign": {
+      "pt": "assinar"
+    },
+    "final": {
+      "pt": "final"
+    },
+    "text": {
+      "pt": "texto"
+    },
+    "enough": {
+      "pt": "suficiente"
+    },
+    "climate": {
+      "pt": "clima",
+      "highlight": true
+    },
+    "brazilian": {
+      "pt": "brasileiro"
+    },
+    "press": {
+      "pt": "imprensa"
+    },
+    "report": {
+      "pt": "relatório"
+    },
+    "disagreed": {
+      "pt": "discordaram"
+    },
+    "diplomatic": {
+      "pt": "diplomáticas"
+    },
+    "sources": {
+      "pt": "fontes"
+    },
+    "oppose": {
+      "pt": "se opor a"
+    },
+    "decision": {
+      "pt": "decisão"
+    },
+    "link": {
+      "pt": "ligar"
+    },
+    "luiz": {
+      "pt": "Luiz (Luiz Inácio Lula da Silva)"
+    },
+    "cio": {
+      "pt": "cio"
+    },
+    "da": {
+      "pt": "da"
+    },
+    "silva": {
+      "pt": "Silva (Lula da Silva)"
+    },
+    "confirmed": {
+      "pt": "confirmou"
+    },
+    "ara": {
+      "pt": "Ara"
+    },
+    "jo": {
+      "pt": "jo"
+    },
+    "ministry": {
+      "pt": "ministério"
+    },
+    "career": {
+      "pt": "de carreira"
+    },
+    "served": {
+      "pt": "trabalhou"
+    },
+    "venezuela": {
+      "pt": "Venezuela"
+    },
+    "ecuador": {
+      "pt": "Equador"
+    },
+    "embassy": {
+      "pt": "embaixada"
+    },
+    "paris": {
+      "pt": "Paris"
+    },
+    "deputy": {
+      "pt": "vice"
+    },
+    "head": {
+      "pt": "chefe"
+    },
+    "presidency's": {
+      "pt": "da Presidência"
+    },
+    "special": {
+      "pt": "especial"
+    },
+    "advisory": {
+      "pt": "de assessoria"
+    },
+    "announcement": {
+      "pt": "anúncio"
+    },
+    "doral": {
+      "pt": "Doral (cidade da Flórida)"
+    },
+    "declaration": {
+      "pt": "declaração"
+    },
+    "promoted": {
+      "pt": "defendida"
+    },
+    "trump": {
+      "pt": "Trump (presidente dos EUA)"
+    },
+    "administration": {
+      "pt": "governo"
+    },
+    "objected": {
+      "pt": "se opôs"
+    },
+    "lacked": {
+      "pt": "não tinha"
+    },
+    "explicit": {
+      "pt": "explícitos"
+    },
+    "commitments": {
+      "pt": "compromissos"
+    },
+    "investigation": {
+      "pt": "investigação"
+    },
+    "cited": {
+      "pt": "citada"
+    },
+    "agency": {
+      "pt": "agência"
+    },
+    "uypress": {
+      "pt": "Uypress (agência de notícias do Uruguai)"
+    },
+    "argued": {
+      "pt": "defendeu"
+    },
+    "backing": {
+      "pt": "apoiar"
+    },
+    "draft": {
+      "pt": "redigir"
+    },
+    "position": {
+      "pt": "posição"
+    },
+    "quoted": {
+      "pt": "citadas"
+    },
+    "uol": {
+      "pt": "UOL (portal de notícias brasileiro)"
+    },
+    "rejected": {
+      "pt": "rejeitaram"
+    },
+    "account": {
+      "pt": "conta"
+    },
+    "publicly": {
+      "pt": "publicamente"
+    },
+    "minister's": {
+      "pt": "do ministro"
+    },
+    "agenda": {
+      "pt": "agenda",
+      "highlight": true
+    },
+    "include": {
+      "pt": "incluir"
+    },
+    "relations": {
+      "pt": "relações"
+    },
+    "washington": {
+      "pt": "Washington (governo dos EUA)"
+    },
+    "brics": {
+      "pt": "BRICS (grupo de países emergentes)"
+    },
+    "mercosur": {
+      "pt": "Mercosul"
+    },
+    "negotiations": {
+      "pt": "negociações",
+      "highlight": true
+    }
+  }
+}

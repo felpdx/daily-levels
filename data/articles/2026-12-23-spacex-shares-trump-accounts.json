@@ -1,0 +1,253 @@
+{
+  "id": "2026-12-23-spacex-shares-trump-accounts",
+  "date": "2026-12-23",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-22T03:00:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "SpaceX gives shares to children",
+      "text": "SpaceX gave two shares to more than 9 million children. Each share is worth about $150. The shares went into new US savings accounts called Trump Accounts.\n\nElon Musk and his company each gave one share. The US government says gifts to these accounts are now $13bn."
+    },
+    "2": {
+      "title": "SpaceX gives shares to millions of children",
+      "text": "SpaceX has put two shares, worth about $300 together, into more than 9 million Trump Accounts for children. The company gave one share per account, and its boss Elon Musk gave another. The US government says the total gifts since July are now $13bn.\n\nTrump Accounts are savings accounts for children under 18. The US Treasury began creating them in October. More than 70 million exist, but parents have claimed only about nine million.\n\nAn expert from the Cato Institute said the law did not plan for single company shares in these accounts. He said cash would have been a cleaner way to give."
+    },
+    "3": {
+      "title": "SpaceX gives shares to millions of Trump Accounts",
+      "text": "SpaceX has deposited two shares, together worth about $300, into more than 9 million Trump Accounts for children. The company donated one share per account and its chief executive, Elon Musk, matched the gift. The Trump administration says total deposits since July have reached $13bn.\n\nThe tax-advantaged accounts, launched this year, are meant to help children under 18 build wealth. The Treasury began creating them automatically in October. More than 70 million accounts exist, but Treasury Secretary Scott Bessent said only about nine million have been claimed by parents.\n\nBessent praised the gift. However, Adam Michel, director of tax policy studies at the Cato Institute, said Congress did not intend the accounts to hold shares of specific companies, as they were supposed to be invested mostly in index funds. He argued that a cleaner path would have been cash.\n\nMore than 100 companies, foundations, individuals and states have announced contributions, according to an independent tracker."
+    }
+  },
+  "glossary": {
+    "spacex": {
+      "pt": "SpaceX (empresa espacial de Elon Musk)"
+    },
+    "shares": {
+      "pt": "ações",
+      "highlight": true
+    },
+    "children": {
+      "pt": "crianças"
+    },
+    "share": {
+      "pt": "ação"
+    },
+    "worth": {
+      "pt": "valendo"
+    },
+    "savings": {
+      "pt": "poupança",
+      "highlight": true
+    },
+    "accounts": {
+      "pt": "contas"
+    },
+    "trump": {
+      "pt": "Trump (presidente dos EUA)"
+    },
+    "elon": {
+      "pt": "Elon (Elon Musk, bilionário)"
+    },
+    "musk": {
+      "pt": "Musk (Elon Musk, bilionário)"
+    },
+    "gifts": {
+      "pt": "presentes"
+    },
+    "per": {
+      "pt": "por"
+    },
+    "account": {
+      "pt": "conta"
+    },
+    "boss": {
+      "pt": "chefe"
+    },
+    "total": {
+      "pt": "total"
+    },
+    "july": {
+      "pt": "julho"
+    },
+    "treasury": {
+      "pt": "Tesouro dos EUA"
+    },
+    "creating": {
+      "pt": "criando"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "exist": {
+      "pt": "existem"
+    },
+    "parents": {
+      "pt": "pais"
+    },
+    "claimed": {
+      "pt": "reivindicadas",
+      "highlight": true
+    },
+    "nine": {
+      "pt": "nove"
+    },
+    "expert": {
+      "pt": "especialista"
+    },
+    "cato": {
+      "pt": "Cato (centro de estudos dos EUA)"
+    },
+    "institute": {
+      "pt": "instituto"
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "single": {
+      "pt": "uma só"
+    },
+    "cash": {
+      "pt": "dinheiro",
+      "highlight": true
+    },
+    "cleaner": {
+      "pt": "mais limpo"
+    },
+    "deposited": {
+      "pt": "depositou",
+      "highlight": true
+    },
+    "donated": {
+      "pt": "doou",
+      "highlight": true
+    },
+    "chief": {
+      "pt": "chefe"
+    },
+    "executive": {
+      "pt": "executivo"
+    },
+    "matched": {
+      "pt": "igualou"
+    },
+    "gift": {
+      "pt": "presente"
+    },
+    "administration": {
+      "pt": "governo"
+    },
+    "deposits": {
+      "pt": "depósitos"
+    },
+    "reached": {
+      "pt": "chegou a"
+    },
+    "tax": {
+      "pt": "imposto"
+    },
+    "advantaged": {
+      "pt": "com vantagem"
+    },
+    "launched": {
+      "pt": "lançadas"
+    },
+    "build": {
+      "pt": "construir"
+    },
+    "wealth": {
+      "pt": "riqueza",
+      "highlight": true
+    },
+    "automatically": {
+      "pt": "automaticamente"
+    },
+    "secretary": {
+      "pt": "secretário"
+    },
+    "scott": {
+      "pt": "Scott (Scott Bessent, secretário do Tesouro dos EUA)"
+    },
+    "bessent": {
+      "pt": "Bessent (Scott Bessent, secretário do Tesouro dos EUA)"
+    },
+    "adam": {
+      "pt": "Adam (Adam Michel, especialista)"
+    },
+    "michel": {
+      "pt": "Michel (Adam Michel, especialista do Cato Institute)"
+    },
+    "director": {
+      "pt": "diretor"
+    },
+    "policy": {
+      "pt": "política"
+    },
+    "studies": {
+      "pt": "estudos"
+    },
+    "congress": {
+      "pt": "Congresso"
+    },
+    "intend": {
+      "pt": "pretender"
+    },
+    "hold": {
+      "pt": "guardar"
+    },
+    "specific": {
+      "pt": "específicas"
+    },
+    "supposed": {
+      "pt": "deviam"
+    },
+    "invested": {
+      "pt": "investidas"
+    },
+    "mostly": {
+      "pt": "principalmente"
+    },
+    "index": {
+      "pt": "índice"
+    },
+    "funds": {
+      "pt": "fundos"
+    },
+    "argued": {
+      "pt": "defendeu"
+    },
+    "path": {
+      "pt": "caminho"
+    },
+    "foundations": {
+      "pt": "fundações"
+    },
+    "individuals": {
+      "pt": "pessoas"
+    },
+    "states": {
+      "pt": "estados"
+    },
+    "announced": {
+      "pt": "anunciaram"
+    },
+    "contributions": {
+      "pt": "contribuições"
+    },
+    "according": {
+      "pt": "de acordo com"
+    },
+    "independent": {
+      "pt": "independente",
+      "highlight": true
+    },
+    "tracker": {
+      "pt": "monitor"
+    },
+    "praised": {
+      "pt": "elogiou"
+    }
+  }
+}

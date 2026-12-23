@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-23-ivanti-breach-microsoft-app-secrets",
+      "date": "2026-12-23",
+      "topic": "hacking",
+      "title": "Hackers made their own keys",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-23-whatsapp-post-quantum-encryption",
+      "date": "2026-12-23",
+      "topic": "hacking",
+      "title": "WhatsApp adds new protection",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-23-china-eu-criticise-us-ai-chip-law",
+      "date": "2026-12-23",
+      "topic": "bolsa",
+      "title": "China and the EU dislike a US law",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-23-spacex-shares-trump-accounts",
+      "date": "2026-12-23",
+      "topic": "bolsa",
+      "title": "SpaceX gives shares to children",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-23-lula-names-faleiro-foreign-minister",
+      "date": "2026-12-23",
+      "topic": "mundo",
+      "title": "Brazil has a new foreign minister",
+      "source": "MercoPress"
+    },
+    {
       "id": "2026-12-22-apple-patches-iphone-zero-day",
       "date": "2026-12-22",
       "topic": "hacking",

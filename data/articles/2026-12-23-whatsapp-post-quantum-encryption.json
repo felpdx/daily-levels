@@ -1,0 +1,289 @@
+{
+  "id": "2026-12-23-whatsapp-post-quantum-encryption",
+  "date": "2026-12-23",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "publishedAt": "2026-12-23T08:21:46Z"
+  },
+  "levels": {
+    "1": {
+      "title": "WhatsApp adds new protection",
+      "text": "WhatsApp is adding a new kind of protection to private chats. Meta, the company that owns WhatsApp, said this on Monday.\n\nToday, hackers can save secret chats. Years later, a quantum computer could open them. The new protection helps stop this.\n\nUsers do not need to do anything. There is no new setting."
+    },
+    "2": {
+      "title": "WhatsApp starts new quantum protection for chats",
+      "text": "Meta said on Monday that WhatsApp has started to add a new kind of protection to one-on-one chats on phones and the web. It is called hybrid post-quantum protection.\n\nThe reason is simple. Someone can record encrypted chats today and try to open them years later, when a strong quantum computer exists. The new method works together with the old one, so an attacker has to break both.\n\nUsers do not need to change any setting. However, Meta did not say how many chats already have the protection, and users cannot check if a chat is covered. More parts of the service will get it in the first half of 2027."
+    },
+    "3": {
+      "title": "WhatsApp begins rolling out hybrid post-quantum encryption",
+      "text": "Meta said on Monday that WhatsApp has begun rolling out hybrid post-quantum protection for end-to-end encryption in one-on-one chats on mobile and the web. More of the service and more platforms are expected to follow in the first half of 2027.\n\nThe upgrade is meant to deal with a simple risk: traffic recorded now could be decrypted years later by a capable quantum computer. A hybrid design layers a newer, quantum-resistant algorithm on top of a proven older one, so an attacker would have to break both.\n\nMeta linked its faster schedule to advances in artificial intelligence. It said recent AI-assisted research has reduced the estimated security margins of today's standards, but added that this does not mean encryption can be broken now. The company aims to finish its planned protections by the end of 2027.\n\nUsers do not have to turn anything on. But the announcement does not say how many chats are covered or which app versions include the change. WhatsApp is not the first: Signal and Apple's iMessage made similar moves in 2023 and 2024."
+    }
+  },
+  "glossary": {
+    "whatsapp": {
+      "pt": "WhatsApp (aplicativo de mensagens)"
+    },
+    "adds": {
+      "pt": "adiciona"
+    },
+    "protection": {
+      "pt": "proteção",
+      "highlight": true
+    },
+    "adding": {
+      "pt": "adicionando"
+    },
+    "kind": {
+      "pt": "tipo"
+    },
+    "private": {
+      "pt": "privados"
+    },
+    "chats": {
+      "pt": "conversas"
+    },
+    "meta": {
+      "pt": "Meta (dona do WhatsApp)"
+    },
+    "owns": {
+      "pt": "é dona de"
+    },
+    "monday": {
+      "pt": "segunda-feira"
+    },
+    "hackers": {
+      "pt": "hackers"
+    },
+    "save": {
+      "pt": "guardar"
+    },
+    "secret": {
+      "pt": "secreta"
+    },
+    "quantum": {
+      "pt": "quântico",
+      "highlight": true
+    },
+    "computer": {
+      "pt": "computador"
+    },
+    "open": {
+      "pt": "abrir"
+    },
+    "users": {
+      "pt": "usuários"
+    },
+    "anything": {
+      "pt": "nada"
+    },
+    "setting": {
+      "pt": "configuração"
+    },
+    "add": {
+      "pt": "adicionar"
+    },
+    "phones": {
+      "pt": "celulares"
+    },
+    "web": {
+      "pt": "web"
+    },
+    "hybrid": {
+      "pt": "híbrida",
+      "highlight": true
+    },
+    "post": {
+      "pt": "pós-"
+    },
+    "simple": {
+      "pt": "simples"
+    },
+    "someone": {
+      "pt": "alguém"
+    },
+    "record": {
+      "pt": "gravar"
+    },
+    "encrypted": {
+      "pt": "criptografadas"
+    },
+    "exists": {
+      "pt": "existe"
+    },
+    "method": {
+      "pt": "método"
+    },
+    "attacker": {
+      "pt": "atacante"
+    },
+    "break": {
+      "pt": "quebrar",
+      "highlight": true
+    },
+    "check": {
+      "pt": "verificar"
+    },
+    "chat": {
+      "pt": "conversa"
+    },
+    "covered": {
+      "pt": "coberta"
+    },
+    "service": {
+      "pt": "serviço"
+    },
+    "half": {
+      "pt": "metade"
+    },
+    "rolling": {
+      "pt": "lançando"
+    },
+    "encryption": {
+      "pt": "criptografia",
+      "highlight": true
+    },
+    "mobile": {
+      "pt": "celular"
+    },
+    "platforms": {
+      "pt": "plataformas"
+    },
+    "expected": {
+      "pt": "esperado"
+    },
+    "follow": {
+      "pt": "seguir"
+    },
+    "upgrade": {
+      "pt": "atualização"
+    },
+    "deal": {
+      "pt": "lidar com"
+    },
+    "risk": {
+      "pt": "risco",
+      "highlight": true
+    },
+    "traffic": {
+      "pt": "tráfego de dados"
+    },
+    "recorded": {
+      "pt": "gravado"
+    },
+    "decrypted": {
+      "pt": "descriptografado",
+      "highlight": true
+    },
+    "capable": {
+      "pt": "capaz"
+    },
+    "design": {
+      "pt": "projeto"
+    },
+    "layers": {
+      "pt": "coloca em camadas"
+    },
+    "newer": {
+      "pt": "mais nova"
+    },
+    "resistant": {
+      "pt": "resistente"
+    },
+    "algorithm": {
+      "pt": "algoritmo",
+      "highlight": true
+    },
+    "top": {
+      "pt": "em cima"
+    },
+    "proven": {
+      "pt": "comprovado"
+    },
+    "linked": {
+      "pt": "ligou"
+    },
+    "faster": {
+      "pt": "mais rápido"
+    },
+    "schedule": {
+      "pt": "cronograma"
+    },
+    "advances": {
+      "pt": "avanços"
+    },
+    "artificial": {
+      "pt": "artificial"
+    },
+    "intelligence": {
+      "pt": "inteligência"
+    },
+    "recent": {
+      "pt": "recente"
+    },
+    "ai": {
+      "pt": "inteligência artificial"
+    },
+    "assisted": {
+      "pt": "assistida"
+    },
+    "research": {
+      "pt": "pesquisa"
+    },
+    "reduced": {
+      "pt": "reduziu"
+    },
+    "estimated": {
+      "pt": "estimadas"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "margins": {
+      "pt": "margens"
+    },
+    "standards": {
+      "pt": "padrões"
+    },
+    "added": {
+      "pt": "adicionou"
+    },
+    "broken": {
+      "pt": "quebrada"
+    },
+    "aims": {
+      "pt": "pretende"
+    },
+    "finish": {
+      "pt": "terminar"
+    },
+    "protections": {
+      "pt": "proteções"
+    },
+    "announcement": {
+      "pt": "anúncio"
+    },
+    "app": {
+      "pt": "aplicativo"
+    },
+    "versions": {
+      "pt": "versões"
+    },
+    "include": {
+      "pt": "incluir"
+    },
+    "signal": {
+      "pt": "Signal (aplicativo de mensagens)"
+    },
+    "apple's": {
+      "pt": "da Apple"
+    },
+    "imessage": {
+      "pt": "iMessage (mensagens da Apple)"
+    },
+    "similar": {
+      "pt": "parecidas"
+    }
+  }
+}

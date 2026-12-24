@@ -1,0 +1,240 @@
+{
+  "id": "2026-12-24-dunesday-box-office-10bn",
+  "date": "2026-12-24",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-23T03:03:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Movie tickets pass $10bn",
+      "text": "Movie tickets in the US and Canada passed $10bn this year. This is the first time since 2019.\n\nTwo big films opened on 18 December. They made $465m in one weekend. That is a record.\n\nBefore the pandemic, people went to the cinema more often. Sales are growing again now."
+    },
+    "2": {
+      "title": "Movie ticket sales pass $10bn again",
+      "text": "Movie ticket sales in the US and Canada have passed $10bn this year. It is the first time since 2019, before the pandemic. Two big films, Avengers: Doomsday and Dune: Part Three, opened together on 18 December. Fans called it Dunesday.\n\nThe two films made $465m in their first weekend, a record. Avengers made $365m and Dune made $78m. Sales are still lower than in 2018, the best year, with almost $11.9bn. Special big screens help to bring people back to the cinema, and some small horror films also did well."
+    },
+    "3": {
+      "title": "Hollywood box office passes $10bn for first time since pandemic",
+      "text": "Ticket sales in the US and Canada have passed $10bn this year for the first time since 2019, according to figures shared by Paul Dergarabedian of the analytics firm Rentrak. The milestone came on Tuesday, and it shows that people are again choosing the cinema over their sofas and streaming services.\n\nAvengers: Doomsday and Dune: Part Three opened together on 18 December and took a combined $465m, the biggest opening weekend ever. Avengers earned $365m and Dune $78m. Fans called the clash Dunesday, echoing the Barbenheimer craze of 2023.\n\nOther hits this year include The Odyssey, Toy Story 5 and Spider-Man: Brand New Day, the top earner so far. Premium screens such as Imax have also helped, and two small horror films, Obsession and Backrooms, were surprise hits. Sales have slowly recovered since the pandemic, but they are still below the nearly $11.9bn of 2018, the best year on record, according to Box Office Mojo."
+    }
+  },
+  "glossary": {
+    "according": {
+      "pt": "segundo"
+    },
+    "analytics": {
+      "pt": "análise de dados"
+    },
+    "avengers": {
+      "pt": "Avengers (filme de super-heróis)"
+    },
+    "backrooms": {
+      "pt": "Backrooms (filme de terror)"
+    },
+    "barbenheimer": {
+      "pt": "Barbenheimer (fenômeno de bilheteria de 2023)"
+    },
+    "below": {
+      "pt": "abaixo"
+    },
+    "best": {
+      "pt": "melhor"
+    },
+    "box": {
+      "pt": "bilheteria"
+    },
+    "brand": {
+      "pt": "novo"
+    },
+    "bring": {
+      "pt": "trazer"
+    },
+    "canada": {
+      "pt": "Canadá"
+    },
+    "choosing": {
+      "pt": "escolhendo"
+    },
+    "cinema": {
+      "pt": "cinema"
+    },
+    "clash": {
+      "pt": "choque, disputa"
+    },
+    "combined": {
+      "pt": "somado"
+    },
+    "craze": {
+      "pt": "moda, febre"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "dergarabedian": {
+      "pt": "Paul Dergarabedian, analista de cinema"
+    },
+    "doomsday": {
+      "pt": "Doomsday (filme de super-heróis)"
+    },
+    "dune": {
+      "pt": "Dune (filme de ficção científica)"
+    },
+    "dunesday": {
+      "pt": "Dunesday (apelido da estreia de Avengers e Dune)"
+    },
+    "earned": {
+      "pt": "ganhou"
+    },
+    "earner": {
+      "pt": "o que mais ganha"
+    },
+    "echoing": {
+      "pt": "lembrando"
+    },
+    "ever": {
+      "pt": "já"
+    },
+    "fans": {
+      "pt": "fãs"
+    },
+    "figures": {
+      "pt": "números"
+    },
+    "films": {
+      "pt": "filmes"
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "hits": {
+      "pt": "sucessos"
+    },
+    "hollywood": {
+      "pt": "Hollywood"
+    },
+    "horror": {
+      "pt": "terror"
+    },
+    "imax": {
+      "pt": "Imax (tela grande de cinema)"
+    },
+    "include": {
+      "pt": "incluir"
+    },
+    "milestone": {
+      "pt": "marco",
+      "highlight": true
+    },
+    "mojo": {
+      "pt": "Mojo"
+    },
+    "movie": {
+      "pt": "filme"
+    },
+    "nearly": {
+      "pt": "quase"
+    },
+    "obsession": {
+      "pt": "Obsession (filme de terror)"
+    },
+    "odyssey": {
+      "pt": "Odyssey (filme de Christopher Nolan)"
+    },
+    "office": {
+      "pt": "escritório"
+    },
+    "opened": {
+      "pt": "estreou"
+    },
+    "opening": {
+      "pt": "de estreia"
+    },
+    "pandemic": {
+      "pt": "pandemia",
+      "highlight": true
+    },
+    "pass": {
+      "pt": "passar"
+    },
+    "passed": {
+      "pt": "passou"
+    },
+    "passes": {
+      "pt": "passa"
+    },
+    "paul": {
+      "pt": "Paul (nome de Dergarabedian)"
+    },
+    "premium": {
+      "pt": "premium, de luxo"
+    },
+    "record": {
+      "pt": "recorde",
+      "highlight": true
+    },
+    "recovered": {
+      "pt": "se recuperaram",
+      "highlight": true
+    },
+    "rentrak": {
+      "pt": "Rentrak (empresa de dados de cinema)"
+    },
+    "sales": {
+      "pt": "vendas",
+      "highlight": true
+    },
+    "screens": {
+      "pt": "telas",
+      "highlight": true
+    },
+    "services": {
+      "pt": "serviços"
+    },
+    "shared": {
+      "pt": "compartilhou"
+    },
+    "slowly": {
+      "pt": "devagar"
+    },
+    "sofas": {
+      "pt": "sofás"
+    },
+    "special": {
+      "pt": "especial"
+    },
+    "spider": {
+      "pt": "Spider (de Spider-Man)"
+    },
+    "streaming": {
+      "pt": "streaming"
+    },
+    "surprise": {
+      "pt": "surpresa"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "ticket": {
+      "pt": "ingresso"
+    },
+    "tickets": {
+      "pt": "ingressos",
+      "highlight": true
+    },
+    "top": {
+      "pt": "maior"
+    },
+    "toy": {
+      "pt": "Toy (de Toy Story)"
+    },
+    "tuesday": {
+      "pt": "terça-feira"
+    },
+    "weekend": {
+      "pt": "fim de semana"
+    }
+  }
+}

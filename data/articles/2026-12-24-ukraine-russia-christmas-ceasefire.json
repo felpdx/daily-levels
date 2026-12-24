@@ -1,0 +1,261 @@
+{
+  "id": "2026-12-24-ukraine-russia-christmas-ceasefire",
+  "date": "2026-12-24",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-24T08:44:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A Christmas ceasefire in Ukraine",
+      "text": "Ukraine and Russia began a two-day ceasefire on Wednesday night. It seems to be working.\n\nBefore it began, Russian strikes killed at least 16 people. Many people in Ukraine are happy, but they do not trust it. They think the guns will start again soon."
+    },
+    "2": {
+      "title": "Christmas ceasefire holds in Ukraine",
+      "text": "A two-day Christmas ceasefire between Ukraine and Russia seems to be holding. It began at 23:00 on Wednesday. Before it started, Russian strikes killed at least 16 people, and heavy attacks hit Kyiv, Zaporizhzhia and Dnipro.\n\nIt is the first of three 48-hour ceasefires. The next ones are for New Year and Orthodox Christmas. President Zelensky wanted a two-week truce and says the ceasefire should become permanent. Many Ukrainians feel relief, but they doubt it will last. Both sides say they will answer any violation. People in the city of Sumy enjoyed the quiet, and many people slept."
+    },
+    "3": {
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
+      "text": "A two-day Christmas ceasefire between Ukraine and Russia appears to be holding after a barrage of Russian strikes killed at least 16 people, according to authorities. The truce began at 23:00 on Wednesday, after heavy bombardment of Kyiv, Zaporizhzhia and Dnipro. Russia launched more than 80 missiles and 200 drones beforehand.\n\nIt is the first of three 48-hour ceasefires both countries have committed to, with the next over New Year and Orthodox Christmas. US President Donald Trump backed the deal. President Zelensky had pushed for a continuous two-week truce and now wants the ceasefire made permanent.\n\nUkrainians greeted it with relief and scepticism. One woman near Kyiv said she did not believe the calm would last. Both defence ministries say they will respect the truce, while promising to respond to violations. Earlier ceasefires saw hundreds of violations reported by each side. Even so, a large exchange of prisoners of war is expected in the coming days, which many see as a source of relief."
+    }
+  },
+  "glossary": {
+    "according": {
+      "pt": "segundo"
+    },
+    "answer": {
+      "pt": "responder"
+    },
+    "appears": {
+      "pt": "parece"
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "authorities": {
+      "pt": "autoridades"
+    },
+    "backed": {
+      "pt": "apoiou"
+    },
+    "barrage": {
+      "pt": "bombardeio intenso"
+    },
+    "beforehand": {
+      "pt": "antes"
+    },
+    "bombardment": {
+      "pt": "bombardeio"
+    },
+    "calm": {
+      "pt": "calma"
+    },
+    "ceasefire": {
+      "pt": "cessar-fogo",
+      "highlight": true
+    },
+    "ceasefires": {
+      "pt": "cessar-fogos"
+    },
+    "christmas": {
+      "pt": "Natal"
+    },
+    "committed": {
+      "pt": "se comprometeram"
+    },
+    "continuous": {
+      "pt": "contínuo"
+    },
+    "deal": {
+      "pt": "acordo"
+    },
+    "defence": {
+      "pt": "defesa"
+    },
+    "dnipro": {
+      "pt": "Dnipro (cidade da Ucrânia)"
+    },
+    "donald": {
+      "pt": "Donald (nome de Trump)"
+    },
+    "doubt": {
+      "pt": "dúvida"
+    },
+    "drones": {
+      "pt": "drones"
+    },
+    "earlier": {
+      "pt": "anteriores"
+    },
+    "enjoyed": {
+      "pt": "aproveitaram"
+    },
+    "exchange": {
+      "pt": "troca"
+    },
+    "expected": {
+      "pt": "esperado"
+    },
+    "feel": {
+      "pt": "sentem"
+    },
+    "greeted": {
+      "pt": "receberam"
+    },
+    "guns": {
+      "pt": "armas"
+    },
+    "happy": {
+      "pt": "felizes"
+    },
+    "heavy": {
+      "pt": "pesado"
+    },
+    "hit": {
+      "pt": "atingiu"
+    },
+    "hold": {
+      "pt": "aguentar, continuar"
+    },
+    "holding": {
+      "pt": "aguentando"
+    },
+    "holds": {
+      "pt": "aguenta"
+    },
+    "hour": {
+      "pt": "hora"
+    },
+    "hundreds": {
+      "pt": "centenas"
+    },
+    "killed": {
+      "pt": "matou"
+    },
+    "kyiv": {
+      "pt": "Kiev, capital da Ucrânia"
+    },
+    "launched": {
+      "pt": "lançou"
+    },
+    "least": {
+      "pt": "pelo menos"
+    },
+    "ministries": {
+      "pt": "ministérios"
+    },
+    "missiles": {
+      "pt": "mísseis"
+    },
+    "near": {
+      "pt": "perto"
+    },
+    "night": {
+      "pt": "noite"
+    },
+    "orthodox": {
+      "pt": "ortodoxo"
+    },
+    "permanent": {
+      "pt": "permanente",
+      "highlight": true
+    },
+    "prisoners": {
+      "pt": "prisioneiros"
+    },
+    "promising": {
+      "pt": "prometendo"
+    },
+    "pushed": {
+      "pt": "pediu com força"
+    },
+    "quiet": {
+      "pt": "silêncio"
+    },
+    "relief": {
+      "pt": "alívio",
+      "highlight": true
+    },
+    "reported": {
+      "pt": "relatadas"
+    },
+    "respect": {
+      "pt": "respeitar"
+    },
+    "respond": {
+      "pt": "responder"
+    },
+    "russia": {
+      "pt": "Rússia"
+    },
+    "russian": {
+      "pt": "russo"
+    },
+    "scepticism": {
+      "pt": "ceticismo",
+      "highlight": true
+    },
+    "seems": {
+      "pt": "parece"
+    },
+    "side": {
+      "pt": "lado"
+    },
+    "sides": {
+      "pt": "lados"
+    },
+    "slept": {
+      "pt": "dormiram"
+    },
+    "source": {
+      "pt": "fonte"
+    },
+    "strikes": {
+      "pt": "ataques",
+      "highlight": true
+    },
+    "sumy": {
+      "pt": "Sumy (cidade da Ucrânia)"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "truce": {
+      "pt": "trégua",
+      "highlight": true
+    },
+    "trump": {
+      "pt": "Trump (presidente dos EUA)"
+    },
+    "trust": {
+      "pt": "confiar"
+    },
+    "ukraine": {
+      "pt": "Ucrânia"
+    },
+    "ukrainians": {
+      "pt": "ucranianos"
+    },
+    "violation": {
+      "pt": "violação",
+      "highlight": true
+    },
+    "violations": {
+      "pt": "violações"
+    },
+    "war": {
+      "pt": "guerra"
+    },
+    "wednesday": {
+      "pt": "quarta-feira"
+    },
+    "zaporizhzhia": {
+      "pt": "Zaporíjia (cidade da Ucrânia)"
+    },
+    "zelensky": {
+      "pt": "Zelensky, presidente da Ucrânia"
+    }
+  }
+}

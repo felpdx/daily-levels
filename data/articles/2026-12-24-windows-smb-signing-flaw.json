@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-24-windows-smb-signing-flaw",
+  "date": "2026-12-24",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "publishedAt": "2026-12-24T06:32:03Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Windows has a file-sharing flaw",
+      "text": "Microsoft says Windows 11 and Windows Server have a flaw. The flaw is in SMB signing. SMB signing protects files that move on a network.\n\nA hacker who can watch the network could change or delete files. Microsoft has no fix yet. It says it is making one. It says no attacks have happened."
+    },
+    "2": {
+      "title": "Microsoft warns of unfixed Windows file-sharing flaw",
+      "text": "Microsoft has warned that Windows 11 and Windows Server have an unfixed flaw in SMB signing. This feature is meant to stop people from changing file-sharing data while it travels on a network.\n\nA hacker who can watch a session that uses the AES-GMAC method could fake traffic. The hacker could then read, change or delete any file the user can reach. Microsoft says the flaw is already public, but it has not seen any attacks. It is making a fix and gives no date. Until then, administrators can use three temporary options."
+    },
+    "3": {
+      "title": "Microsoft warns of unpatched flaw in Windows file-sharing protection",
+      "text": "Microsoft has warned that Windows 11 and Windows Server contain an unpatched flaw in SMB signing, the protection that stops file-sharing traffic from being tampered with. The flaw is tracked as CVE-2026-126983 and scores 7.4 on the CVSS scale.\n\nAccording to the report, the problem lies in how the AES-GMAC method builds a one-time value for each signature. Under SMB Multichannel, the same value can be used twice with the same key. A hacker who intercepts a session could then forge traffic, and read, change or delete any file the signed-in user can reach.\n\nMicrosoft says the flaw is public but has not been exploited. The Samba project fixed the same weakness on December 10 and removed AES-GMAC. Microsoft is still developing an update and gives no release date. Meanwhile, administrators are told to list their systems and to choose one of three temporary options. They can also limit SMB traffic on port 445 to trusted parts of the network."
+    }
+  },
+  "glossary": {
+    "according": {
+      "pt": "segundo"
+    },
+    "administrators": {
+      "pt": "administradores de sistemas"
+    },
+    "aes": {
+      "pt": "AES (tipo de criptografia)"
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "builds": {
+      "pt": "versões"
+    },
+    "choose": {
+      "pt": "escolher"
+    },
+    "contain": {
+      "pt": "contêm"
+    },
+    "cvss": {
+      "pt": "CVSS (escala de gravidade de falhas)"
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "date": {
+      "pt": "data"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "delete": {
+      "pt": "apagar",
+      "highlight": true
+    },
+    "developing": {
+      "pt": "desenvolvendo"
+    },
+    "exploited": {
+      "pt": "explorada por ataques"
+    },
+    "fake": {
+      "pt": "falsificar"
+    },
+    "feature": {
+      "pt": "recurso"
+    },
+    "file": {
+      "pt": "arquivo"
+    },
+    "files": {
+      "pt": "arquivos"
+    },
+    "fix": {
+      "pt": "correção",
+      "highlight": true
+    },
+    "fixed": {
+      "pt": "corrigiu"
+    },
+    "flaw": {
+      "pt": "falha",
+      "highlight": true
+    },
+    "forge": {
+      "pt": "falsificar"
+    },
+    "gmac": {
+      "pt": "GMAC (método de assinatura)"
+    },
+    "hacker": {
+      "pt": "hacker",
+      "highlight": true
+    },
+    "intercepts": {
+      "pt": "intercepta"
+    },
+    "key": {
+      "pt": "chave"
+    },
+    "lies": {
+      "pt": "está"
+    },
+    "limit": {
+      "pt": "limitar"
+    },
+    "list": {
+      "pt": "listar"
+    },
+    "meanwhile": {
+      "pt": "enquanto isso"
+    },
+    "method": {
+      "pt": "método"
+    },
+    "microsoft": {
+      "pt": "Microsoft (empresa de software)"
+    },
+    "multichannel": {
+      "pt": "Multichannel (uso de várias conexões)"
+    },
+    "network": {
+      "pt": "rede"
+    },
+    "options": {
+      "pt": "opções"
+    },
+    "port": {
+      "pt": "porta de rede"
+    },
+    "project": {
+      "pt": "projeto"
+    },
+    "protection": {
+      "pt": "proteção"
+    },
+    "protects": {
+      "pt": "protege"
+    },
+    "public": {
+      "pt": "público"
+    },
+    "reach": {
+      "pt": "alcançar"
+    },
+    "release": {
+      "pt": "lançamento"
+    },
+    "removed": {
+      "pt": "removeu"
+    },
+    "report": {
+      "pt": "relatório"
+    },
+    "samba": {
+      "pt": "Samba (software de código aberto)"
+    },
+    "scale": {
+      "pt": "escala"
+    },
+    "scores": {
+      "pt": "tem nota"
+    },
+    "server": {
+      "pt": "servidor"
+    },
+    "session": {
+      "pt": "sessão"
+    },
+    "sharing": {
+      "pt": "compartilhamento"
+    },
+    "signature": {
+      "pt": "assinatura"
+    },
+    "signed": {
+      "pt": "assinado"
+    },
+    "signing": {
+      "pt": "assinatura"
+    },
+    "smb": {
+      "pt": "SMB (protocolo de compartilhamento de arquivos)"
+    },
+    "systems": {
+      "pt": "sistemas"
+    },
+    "tampered": {
+      "pt": "adulterado",
+      "highlight": true
+    },
+    "temporary": {
+      "pt": "temporário",
+      "highlight": true
+    },
+    "three": {
+      "pt": "três"
+    },
+    "tracked": {
+      "pt": "identificada como"
+    },
+    "traffic": {
+      "pt": "tráfego",
+      "highlight": true
+    },
+    "travels": {
+      "pt": "viaja"
+    },
+    "trusted": {
+      "pt": "confiável"
+    },
+    "twice": {
+      "pt": "duas vezes"
+    },
+    "unfixed": {
+      "pt": "sem correção"
+    },
+    "unpatched": {
+      "pt": "sem correção"
+    },
+    "update": {
+      "pt": "atualizar"
+    },
+    "user": {
+      "pt": "usuário"
+    },
+    "value": {
+      "pt": "valor"
+    },
+    "warned": {
+      "pt": "avisou"
+    },
+    "warns": {
+      "pt": "avisa"
+    },
+    "watch": {
+      "pt": "observar"
+    },
+    "weakness": {
+      "pt": "fraqueza"
+    },
+    "windows": {
+      "pt": "Windows (sistema da Microsoft)"
+    }
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "id": "2026-12-24-us-china-trade-truce-extended",
+  "date": "2026-12-24",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-24T04:50:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "US and China extend trade truce",
+      "text": "The US and China agreed to keep their trade truce for six more months. The old truce was going to end on 10 January.\n\nThe truce stops big new taxes on goods. China also agreed to buy more US farm goods. Now the truce will last until at least 10 July."
+    },
+    "2": {
+      "title": "US and China agree to extend trade truce",
+      "text": "The US and China have agreed to extend their trade truce by six months. Treasury Secretary Scott Bessent and trade chief Jamieson Greer announced it on Wednesday. The old truce was going to end on 10 January. Now it will last until at least 10 July.\n\nThe truce paused high tariffs between the two countries. China also agreed to buy more US farm goods and to pause limits on rare earths. President Donald Trump has not yet decided if he will sign a new law on AI chip sales, which China dislikes."
+    },
+    "3": {
+      "title": "US and China extend trade truce by six months",
+      "text": "The United States and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and trade representative Jamieson Greer announced on Wednesday. China's Commerce Ministry confirmed the deal. The truce, which was due to end on 10 January, will now stay in place until at least 10 July.\n\nThe original deal, reached in South Korea in October 2025, cut tariffs between the two biggest economies. China also promised to buy more US farm products and to suspend limits on rare earths, of which it refines 90% of the world's supply.\n\nThe news comes as President Donald Trump decides whether to sign a bipartisan law that would restrict sales of advanced AI chips abroad. Beijing has threatened to respond. Jeff Moon, a former US trade official, told the BBC that Trump needs time to work out an arrangement with China, while Beijing may hope to weaken the tougher rules through weak enforcement."
+    }
+  },
+  "glossary": {
+    "abroad": {
+      "pt": "no exterior"
+    },
+    "advanced": {
+      "pt": "avançado"
+    },
+    "agree": {
+      "pt": "concordar"
+    },
+    "agreed": {
+      "pt": "concordou"
+    },
+    "ai": {
+      "pt": "IA, inteligência artificial"
+    },
+    "announced": {
+      "pt": "anunciou"
+    },
+    "arrangement": {
+      "pt": "acordo, arranjo"
+    },
+    "bbc": {
+      "pt": "BBC (empresa de notícias britânica)"
+    },
+    "beijing": {
+      "pt": "Pequim, governo da China"
+    },
+    "bessent": {
+      "pt": "Scott Bessent, secretário do Tesouro dos EUA"
+    },
+    "bipartisan": {
+      "pt": "apoiado pelos dois partidos"
+    },
+    "chief": {
+      "pt": "chefe"
+    },
+    "china": {
+      "pt": "China"
+    },
+    "china's": {
+      "pt": "da China"
+    },
+    "chip": {
+      "pt": "chip, microprocessador"
+    },
+    "chips": {
+      "pt": "chips, microprocessadores"
+    },
+    "commerce": {
+      "pt": "comércio"
+    },
+    "confirmed": {
+      "pt": "confirmou"
+    },
+    "cut": {
+      "pt": "cortou"
+    },
+    "deal": {
+      "pt": "acordo"
+    },
+    "decided": {
+      "pt": "decidiu"
+    },
+    "decides": {
+      "pt": "decide"
+    },
+    "dislikes": {
+      "pt": "não gosta de"
+    },
+    "donald": {
+      "pt": "Donald (nome de Trump)"
+    },
+    "due": {
+      "pt": "previsto"
+    },
+    "earths": {
+      "pt": "terras (terras-raras)"
+    },
+    "economies": {
+      "pt": "economias"
+    },
+    "enforcement": {
+      "pt": "aplicação das regras",
+      "highlight": true
+    },
+    "extend": {
+      "pt": "estender",
+      "highlight": true
+    },
+    "farm": {
+      "pt": "agrícola",
+      "highlight": true
+    },
+    "former": {
+      "pt": "ex-"
+    },
+    "goods": {
+      "pt": "mercadorias"
+    },
+    "greer": {
+      "pt": "Jamieson Greer, chefe de comércio dos EUA"
+    },
+    "hope": {
+      "pt": "esperança"
+    },
+    "jamieson": {
+      "pt": "Jamieson (nome de Greer)"
+    },
+    "january": {
+      "pt": "janeiro"
+    },
+    "jeff": {
+      "pt": "Jeff (nome de Moon)"
+    },
+    "july": {
+      "pt": "julho"
+    },
+    "korea": {
+      "pt": "Coreia"
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "least": {
+      "pt": "pelo menos"
+    },
+    "limits": {
+      "pt": "limites"
+    },
+    "ministry": {
+      "pt": "ministério"
+    },
+    "moon": {
+      "pt": "Jeff Moon, ex-autoridade comercial dos EUA"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "official": {
+      "pt": "autoridade"
+    },
+    "original": {
+      "pt": "original"
+    },
+    "pause": {
+      "pt": "pausar"
+    },
+    "paused": {
+      "pt": "pausou"
+    },
+    "place": {
+      "pt": "lugar"
+    },
+    "products": {
+      "pt": "produtos"
+    },
+    "promised": {
+      "pt": "prometeu"
+    },
+    "rare": {
+      "pt": "raro"
+    },
+    "reached": {
+      "pt": "alcançou"
+    },
+    "refines": {
+      "pt": "refina"
+    },
+    "representative": {
+      "pt": "representante"
+    },
+    "respond": {
+      "pt": "responder"
+    },
+    "restrict": {
+      "pt": "restringir",
+      "highlight": true
+    },
+    "rules": {
+      "pt": "regras"
+    },
+    "sales": {
+      "pt": "vendas"
+    },
+    "scott": {
+      "pt": "Scott (nome de Bessent)"
+    },
+    "secretary": {
+      "pt": "secretário"
+    },
+    "sign": {
+      "pt": "assinar"
+    },
+    "six": {
+      "pt": "seis"
+    },
+    "south": {
+      "pt": "sul"
+    },
+    "states": {
+      "pt": "Estados"
+    },
+    "stay": {
+      "pt": "ficar"
+    },
+    "supply": {
+      "pt": "fornecimento"
+    },
+    "suspend": {
+      "pt": "suspender"
+    },
+    "tariffs": {
+      "pt": "tarifas",
+      "highlight": true
+    },
+    "taxes": {
+      "pt": "impostos"
+    },
+    "threatened": {
+      "pt": "ameaçou"
+    },
+    "tougher": {
+      "pt": "mais duras"
+    },
+    "trade": {
+      "pt": "comércio",
+      "highlight": true
+    },
+    "treasury": {
+      "pt": "Tesouro"
+    },
+    "truce": {
+      "pt": "trégua",
+      "highlight": true
+    },
+    "trump": {
+      "pt": "Trump (presidente dos EUA)"
+    },
+    "united": {
+      "pt": "Unidos"
+    },
+    "weak": {
+      "pt": "fraco"
+    },
+    "weaken": {
+      "pt": "enfraquecer"
+    },
+    "wednesday": {
+      "pt": "quarta-feira"
+    },
+    "whether": {
+      "pt": "se"
+    }
+  }
+}

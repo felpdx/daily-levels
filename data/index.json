@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-24-mongodb-ops-manager-flaw",
+      "date": "2026-12-24",
+      "topic": "hacking",
+      "title": "A serious flaw in MongoDB software",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-24-windows-smb-signing-flaw",
+      "date": "2026-12-24",
+      "topic": "hacking",
+      "title": "Windows has a file-sharing flaw",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-24-dunesday-box-office-10bn",
+      "date": "2026-12-24",
+      "topic": "bolsa",
+      "title": "Movie tickets pass $10bn",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-24-us-china-trade-truce-extended",
+      "date": "2026-12-24",
+      "topic": "bolsa",
+      "title": "US and China extend trade truce",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-24-ukraine-russia-christmas-ceasefire",
+      "date": "2026-12-24",
+      "topic": "mundo",
+      "title": "A Christmas ceasefire in Ukraine",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-23-ivanti-breach-microsoft-app-secrets",
       "date": "2026-12-23",
       "topic": "hacking",

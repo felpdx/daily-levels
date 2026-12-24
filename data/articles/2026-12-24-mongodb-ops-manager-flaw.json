@@ -1,0 +1,259 @@
+{
+  "id": "2026-12-24-mongodb-ops-manager-flaw",
+  "date": "2026-12-24",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "publishedAt": "2026-12-23T16:09:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A serious flaw in MongoDB software",
+      "text": "MongoDB found a serious flaw in its Ops Manager software. A person with no login can set a new password for another user. This includes the most powerful user, the Global Owner.\n\nMongoDB has a fix. Users should update to version 8.0.29 or 9.0.3 soon."
+    },
+    "2": {
+      "title": "Serious MongoDB flaw lets strangers reset passwords",
+      "text": "MongoDB has told users about a serious flaw in Ops Manager. This is software that companies run to watch and back up their MongoDB servers. A person with no account can set a new password for another user, even the Global Owner, the most powerful account.\n\nThe flaw affects systems where new users can register on their own. MongoDB found it and has a fix in versions 8.0.29 and 9.0.3. The US cyber agency CISA has seen no attacks so far. Test code for the flaw is now public, so administrators should update quickly."
+    },
+    "3": {
+      "title": "Critical MongoDB Ops Manager flaw allows password reset by outsiders",
+      "text": "MongoDB has disclosed a critical flaw in Ops Manager, the software that organizations run on their own systems to monitor and back up MongoDB servers. The flaw, CVE-2026-155101, lets an attacker with no login set the password of another local account, including the Global Owner, the most privileged one.\n\nThe company links the problem to how uppercase and lowercase Unicode characters are handled when passwords are reset. It affects installations that let new users register themselves, which MongoDB calls the default setting. A takeover could give full control, let the attacker read and change data in every project, and lock the real owner out.\n\nMongoDB says it found the flaw itself. It scored 9.3 under CVSS 4.0. CISA recorded no known attacks, but public test code has since appeared. Administrators should install version 8.0.29 or 9.0.3 right now, check the sign-up setting, and review the audit log for unexpected resets."
+    }
+  },
+  "glossary": {
+    "account": {
+      "pt": "conta"
+    },
+    "administrators": {
+      "pt": "administradores de sistemas"
+    },
+    "affects": {
+      "pt": "afeta"
+    },
+    "agency": {
+      "pt": "agência"
+    },
+    "allows": {
+      "pt": "permite"
+    },
+    "appeared": {
+      "pt": "apareceu"
+    },
+    "attacker": {
+      "pt": "atacante",
+      "highlight": true
+    },
+    "attacks": {
+      "pt": "ataques"
+    },
+    "audit": {
+      "pt": "auditoria",
+      "highlight": true
+    },
+    "characters": {
+      "pt": "caracteres"
+    },
+    "check": {
+      "pt": "verificar"
+    },
+    "cisa": {
+      "pt": "CISA (agência de cibersegurança dos EUA)"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "critical": {
+      "pt": "crítico"
+    },
+    "cvss": {
+      "pt": "CVSS (escala de gravidade de falhas)"
+    },
+    "cyber": {
+      "pt": "cibernético"
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "default": {
+      "pt": "padrão"
+    },
+    "disclosed": {
+      "pt": "divulgou"
+    },
+    "fix": {
+      "pt": "correção"
+    },
+    "flaw": {
+      "pt": "falha",
+      "highlight": true
+    },
+    "full": {
+      "pt": "total"
+    },
+    "global": {
+      "pt": "global"
+    },
+    "handled": {
+      "pt": "tratados"
+    },
+    "includes": {
+      "pt": "inclui"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "install": {
+      "pt": "instalar",
+      "highlight": true
+    },
+    "installations": {
+      "pt": "instalações"
+    },
+    "let": {
+      "pt": "deixar"
+    },
+    "lets": {
+      "pt": "deixa"
+    },
+    "links": {
+      "pt": "liga"
+    },
+    "local": {
+      "pt": "local"
+    },
+    "lock": {
+      "pt": "trancar",
+      "highlight": true
+    },
+    "log": {
+      "pt": "registro"
+    },
+    "login": {
+      "pt": "acesso com senha"
+    },
+    "lowercase": {
+      "pt": "minúsculas"
+    },
+    "manager": {
+      "pt": "gerente"
+    },
+    "mongodb": {
+      "pt": "MongoDB (banco de dados)"
+    },
+    "monitor": {
+      "pt": "monitorar"
+    },
+    "ops": {
+      "pt": "Ops (de operações)"
+    },
+    "organizations": {
+      "pt": "organizações"
+    },
+    "outsiders": {
+      "pt": "pessoas de fora"
+    },
+    "owner": {
+      "pt": "dono"
+    },
+    "password": {
+      "pt": "senha",
+      "highlight": true
+    },
+    "passwords": {
+      "pt": "senhas"
+    },
+    "powerful": {
+      "pt": "poderoso"
+    },
+    "privileged": {
+      "pt": "com mais poderes"
+    },
+    "project": {
+      "pt": "projeto"
+    },
+    "public": {
+      "pt": "público"
+    },
+    "quickly": {
+      "pt": "rápido"
+    },
+    "recorded": {
+      "pt": "registrou"
+    },
+    "register": {
+      "pt": "se cadastrar"
+    },
+    "reset": {
+      "pt": "redefinir",
+      "highlight": true
+    },
+    "resets": {
+      "pt": "redefinições"
+    },
+    "review": {
+      "pt": "revisar"
+    },
+    "scored": {
+      "pt": "teve nota"
+    },
+    "serious": {
+      "pt": "grave"
+    },
+    "servers": {
+      "pt": "servidores"
+    },
+    "set": {
+      "pt": "definir"
+    },
+    "setting": {
+      "pt": "configuração"
+    },
+    "sign": {
+      "pt": "assinar"
+    },
+    "software": {
+      "pt": "programa de computador"
+    },
+    "strangers": {
+      "pt": "estranhos"
+    },
+    "systems": {
+      "pt": "sistemas"
+    },
+    "takeover": {
+      "pt": "tomada de controle",
+      "highlight": true
+    },
+    "test": {
+      "pt": "teste"
+    },
+    "unexpected": {
+      "pt": "inesperado"
+    },
+    "unicode": {
+      "pt": "Unicode (padrão de caracteres)"
+    },
+    "update": {
+      "pt": "atualizar"
+    },
+    "uppercase": {
+      "pt": "maiúsculas"
+    },
+    "user": {
+      "pt": "usuário"
+    },
+    "users": {
+      "pt": "usuários"
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "versions": {
+      "pt": "versões"
+    },
+    "watch": {
+      "pt": "observar"
+    }
+  }
+}

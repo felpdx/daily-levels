@@ -1,0 +1,268 @@
+{
+  "id": "2026-12-25-netherlands-meta-glasses-ban",
+  "date": "2026-12-25",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-24T16:40:54Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A court stops Meta glasses sales in the Netherlands",
+      "text": "A court in the Netherlands has ordered Meta to stop selling its smart glasses there. The glasses have a camera. The court says Meta did not protect the privacy of other people well enough. Meta says the decision is wrong and will appeal. Meta may pay fines from 18 January."
+    },
+    "2": {
+      "title": "Dutch court bans sales of Meta smart glasses",
+      "text": "A court in Amsterdam has ruled that Meta must immediately stop selling its smart glasses in the Netherlands. The judges said the company offered the glasses without strong enough safeguards to protect the privacy of other people. The glasses have a built-in camera and AI.\n\nThe ruling also bans Meta from using videos of people who live in the Netherlands to train AI. Meta says the decision is wrong and it will appeal.\n\nReports say Meta could pay fines of 100,000 euros a day from 18 January, up to 10 million euros. The ban does not seem to stop people from using glasses they already bought."
+    },
+    "3": {
+      "title": "Dutch court orders Meta to stop selling smart glasses over privacy concerns",
+      "text": "Amsterdam District Court has ruled that Meta must immediately stop selling its camera-equipped smart glasses in the Netherlands, saying the company offered them without sufficiently effective safeguards to protect the privacy of others. The interim decision also bars Meta from using videos of people living in the Netherlands to train AI.\n\nMeta said it would appeal, arguing that the decision rests on an incorrect assessment of how its products work and that the glasses comply with regulations, including the EU privacy law GDPR. The case was brought by the consumer group Consumentenbond and the rights groups Offlimits and The Firewall. A spokeswoman for Consumentenbond called the ruling fantastic news.\n\nReuters reported that from 18 January Meta could face fines of 100,000 euros a day, capped at 10 million euros. Sales have stopped, but using glasses already bought is not thought to be illegal.\n\nAnalyst Tom Ffiske said the ruling reflects growing public concern about privacy. In November, the Dutch privacy watchdog advised people not to buy AI smart glasses, without naming Meta."
+    }
+  },
+  "glossary": {
+    "court": {
+      "pt": "tribunal",
+      "highlight": true
+    },
+    "meta": {
+      "pt": "Meta, dona do Facebook"
+    },
+    "glasses": {
+      "pt": "óculos"
+    },
+    "sales": {
+      "pt": "vendas"
+    },
+    "netherlands": {
+      "pt": "Países Baixos, Holanda"
+    },
+    "ordered": {
+      "pt": "ordenou"
+    },
+    "smart": {
+      "pt": "inteligentes"
+    },
+    "camera": {
+      "pt": "câmera"
+    },
+    "protect": {
+      "pt": "proteger"
+    },
+    "privacy": {
+      "pt": "privacidade",
+      "highlight": true
+    },
+    "enough": {
+      "pt": "suficiente"
+    },
+    "decision": {
+      "pt": "decisão"
+    },
+    "wrong": {
+      "pt": "errada"
+    },
+    "appeal": {
+      "pt": "recorrer",
+      "highlight": true
+    },
+    "fines": {
+      "pt": "multas",
+      "highlight": true
+    },
+    "january": {
+      "pt": "janeiro"
+    },
+    "dutch": {
+      "pt": "holandês"
+    },
+    "bans": {
+      "pt": "proíbe"
+    },
+    "amsterdam": {
+      "pt": "Amsterdã, cidade da Holanda"
+    },
+    "ruled": {
+      "pt": "decidiu (a justiça)"
+    },
+    "immediately": {
+      "pt": "imediatamente"
+    },
+    "judges": {
+      "pt": "juízes"
+    },
+    "offered": {
+      "pt": "ofereceu"
+    },
+    "safeguards": {
+      "pt": "proteções",
+      "highlight": true
+    },
+    "built": {
+      "pt": "construído"
+    },
+    "ai": {
+      "pt": "inteligência artificial"
+    },
+    "ruling": {
+      "pt": "decisão judicial",
+      "highlight": true
+    },
+    "videos": {
+      "pt": "vídeos"
+    },
+    "live": {
+      "pt": "vivem"
+    },
+    "train": {
+      "pt": "treinar"
+    },
+    "reports": {
+      "pt": "relatos"
+    },
+    "euros": {
+      "pt": "euros"
+    },
+    "ban": {
+      "pt": "proibição",
+      "highlight": true
+    },
+    "seem": {
+      "pt": "parecer"
+    },
+    "orders": {
+      "pt": "ordena"
+    },
+    "concerns": {
+      "pt": "preocupações"
+    },
+    "district": {
+      "pt": "distrito"
+    },
+    "equipped": {
+      "pt": "equipado"
+    },
+    "sufficiently": {
+      "pt": "suficientemente"
+    },
+    "effective": {
+      "pt": "eficaz"
+    },
+    "interim": {
+      "pt": "provisória"
+    },
+    "bars": {
+      "pt": "proíbe"
+    },
+    "living": {
+      "pt": "que vivem"
+    },
+    "arguing": {
+      "pt": "argumentando"
+    },
+    "rests": {
+      "pt": "se baseia"
+    },
+    "incorrect": {
+      "pt": "incorreta"
+    },
+    "assessment": {
+      "pt": "avaliação"
+    },
+    "products": {
+      "pt": "produtos"
+    },
+    "comply": {
+      "pt": "cumprir as regras"
+    },
+    "regulations": {
+      "pt": "regras"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "eu": {
+      "pt": "União Europeia"
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "gdpr": {
+      "pt": "GDPR, lei de privacidade da Europa"
+    },
+    "case": {
+      "pt": "caso"
+    },
+    "brought": {
+      "pt": "trazido (ao tribunal)"
+    },
+    "consumer": {
+      "pt": "consumidor"
+    },
+    "consumentenbond": {
+      "pt": "Consumentenbond, associação holandesa de consumidores"
+    },
+    "rights": {
+      "pt": "direitos"
+    },
+    "offlimits": {
+      "pt": "Offlimits, grupo de direitos digitais"
+    },
+    "firewall": {
+      "pt": "The Firewall, grupo de direitos digitais"
+    },
+    "spokeswoman": {
+      "pt": "porta-voz"
+    },
+    "fantastic": {
+      "pt": "fantástica"
+    },
+    "reuters": {
+      "pt": "Reuters, agência de notícias"
+    },
+    "reported": {
+      "pt": "informou"
+    },
+    "face": {
+      "pt": "enfrentar"
+    },
+    "capped": {
+      "pt": "limitado"
+    },
+    "illegal": {
+      "pt": "ilegal"
+    },
+    "analyst": {
+      "pt": "analista"
+    },
+    "tom": {
+      "pt": "Tom (nome próprio)"
+    },
+    "ffiske": {
+      "pt": "Ffiske (sobrenome)"
+    },
+    "reflects": {
+      "pt": "reflete"
+    },
+    "public": {
+      "pt": "público"
+    },
+    "concern": {
+      "pt": "preocupação"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "watchdog": {
+      "pt": "órgão fiscalizador",
+      "highlight": true
+    },
+    "advised": {
+      "pt": "aconselhou"
+    },
+    "naming": {
+      "pt": "citando o nome"
+    }
+  }
+}

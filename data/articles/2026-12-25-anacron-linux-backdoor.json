@@ -1,0 +1,265 @@
+{
+  "id": "2026-12-25-anacron-linux-backdoor",
+  "date": "2026-12-25",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "publishedAt": "2026-12-25T05:46:28Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Google finds a hidden backdoor in Linux",
+      "text": "Google found a hidden backdoor in a Linux tool called anacron. Anacron runs jobs on a schedule. The bad code was added in December 2025. It was in Debian versions 2.3-46 to 2.3-53. The backdoor could run a small secret program as root. Debian has removed the code. Nobody knows who made it."
+    },
+    "2": {
+      "title": "Researcher finds backdoor in Linux scheduling tool",
+      "text": "A Google security researcher has found a backdoor in anacron, a Linux tool that runs jobs on a schedule. It was added to Debian in December 2025 and affects versions 2.3-46 to 2.3-53.\n\nThe backdoor can run a small secret program with root power, the highest level of control. It looks for a special file in the /tmp folder and checks it. If the file matches, the program runs.\n\nThe code was added as a fix for a bug. Debian has now removed it. Nobody knows who put it there, or what the secret program does. Attackers need local access to use it."
+    },
+    "3": {
+      "title": "Google uncovers backdoor hidden in Debian scheduling tool",
+      "text": "A Google security researcher has disclosed a backdoor in anacron, a Linux tool that runs recurring jobs even if a computer was turned off at the scheduled time. Charlie Schaezlein reported that versions 2.3-46 through 2.3-53 of the Debian package are affected.\n\nThe code was added on December 16, 2025, in a change that was presented as a bug fix. It looked like a way to check file hashes, but it hid a backdoor. If a file in /tmp has exactly the right size and matches a hidden hash, the backdoor runs it as a command with root privileges. The exact payload is unknown, and researchers think it may load more code.\n\nThe problem is tracked as CVE-2026-159651 and has a severity score of 7.0. Debian has reverted the change in version 2.3-53.1. Ubuntu 26.10 also shipped an affected version. Exploitation generally needs local access, and only the author may know the content that matches the hash.\n\nThe case reminds experts of the XZ Utils backdoor in 2024. Researcher Lukasz Olejnik said nobody knows who is behind it or whether it was used."
+    }
+  },
+  "glossary": {
+    "google": {
+      "pt": "Google"
+    },
+    "hidden": {
+      "pt": "escondido",
+      "highlight": true
+    },
+    "backdoor": {
+      "pt": "porta dos fundos, acesso secreto",
+      "highlight": true
+    },
+    "linux": {
+      "pt": "Linux, sistema operacional"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "anacron": {
+      "pt": "Anacron, programa do Linux que roda tarefas agendadas"
+    },
+    "jobs": {
+      "pt": "tarefas"
+    },
+    "schedule": {
+      "pt": "agenda, horário marcado"
+    },
+    "code": {
+      "pt": "código"
+    },
+    "added": {
+      "pt": "adicionado"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "debian": {
+      "pt": "Debian, versão do Linux"
+    },
+    "versions": {
+      "pt": "versões"
+    },
+    "secret": {
+      "pt": "secreto"
+    },
+    "program": {
+      "pt": "programa"
+    },
+    "root": {
+      "pt": "usuário com poder total no sistema",
+      "highlight": true
+    },
+    "removed": {
+      "pt": "removeu"
+    },
+    "researcher": {
+      "pt": "pesquisador"
+    },
+    "scheduling": {
+      "pt": "de agendamento",
+      "highlight": true
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "affects": {
+      "pt": "afeta"
+    },
+    "power": {
+      "pt": "poder"
+    },
+    "level": {
+      "pt": "nível"
+    },
+    "special": {
+      "pt": "especial"
+    },
+    "file": {
+      "pt": "arquivo"
+    },
+    "tmp": {
+      "pt": "/tmp, pasta temporária"
+    },
+    "folder": {
+      "pt": "pasta"
+    },
+    "checks": {
+      "pt": "verifica"
+    },
+    "matches": {
+      "pt": "combina"
+    },
+    "fix": {
+      "pt": "correção"
+    },
+    "bug": {
+      "pt": "erro de programa"
+    },
+    "attackers": {
+      "pt": "atacantes"
+    },
+    "local": {
+      "pt": "local"
+    },
+    "access": {
+      "pt": "acesso"
+    },
+    "uncovers": {
+      "pt": "descobre"
+    },
+    "disclosed": {
+      "pt": "revelou"
+    },
+    "recurring": {
+      "pt": "repetidas"
+    },
+    "computer": {
+      "pt": "computador"
+    },
+    "scheduled": {
+      "pt": "agendado"
+    },
+    "charlie": {
+      "pt": "Charlie (nome próprio)"
+    },
+    "schaezlein": {
+      "pt": "Schaezlein (sobrenome)"
+    },
+    "reported": {
+      "pt": "informou"
+    },
+    "package": {
+      "pt": "pacote de programa"
+    },
+    "affected": {
+      "pt": "afetados",
+      "highlight": true
+    },
+    "presented": {
+      "pt": "apresentado"
+    },
+    "check": {
+      "pt": "verificar"
+    },
+    "hashes": {
+      "pt": "códigos de verificação de arquivos"
+    },
+    "hid": {
+      "pt": "escondeu"
+    },
+    "exactly": {
+      "pt": "exatamente"
+    },
+    "size": {
+      "pt": "tamanho"
+    },
+    "hash": {
+      "pt": "código de verificação de um arquivo",
+      "highlight": true
+    },
+    "command": {
+      "pt": "comando"
+    },
+    "privileges": {
+      "pt": "permissões"
+    },
+    "exact": {
+      "pt": "exato"
+    },
+    "payload": {
+      "pt": "programa que o ataque executa",
+      "highlight": true
+    },
+    "unknown": {
+      "pt": "desconhecido"
+    },
+    "researchers": {
+      "pt": "pesquisadores"
+    },
+    "load": {
+      "pt": "carregar"
+    },
+    "tracked": {
+      "pt": "identificada como"
+    },
+    "severity": {
+      "pt": "gravidade"
+    },
+    "score": {
+      "pt": "nota"
+    },
+    "reverted": {
+      "pt": "desfeito",
+      "highlight": true
+    },
+    "version": {
+      "pt": "versão"
+    },
+    "ubuntu": {
+      "pt": "Ubuntu, versão do Linux"
+    },
+    "shipped": {
+      "pt": "enviado com o produto"
+    },
+    "exploitation": {
+      "pt": "exploração (de uma falha)"
+    },
+    "generally": {
+      "pt": "em geral"
+    },
+    "author": {
+      "pt": "autor"
+    },
+    "content": {
+      "pt": "conteúdo"
+    },
+    "case": {
+      "pt": "caso"
+    },
+    "reminds": {
+      "pt": "lembra"
+    },
+    "experts": {
+      "pt": "especialistas"
+    },
+    "xz": {
+      "pt": "XZ (nome de um programa)"
+    },
+    "utils": {
+      "pt": "Utils (parte de um nome)"
+    },
+    "lukasz": {
+      "pt": "Lukasz (nome próprio)"
+    },
+    "olejnik": {
+      "pt": "Olejnik (sobrenome)"
+    },
+    "whether": {
+      "pt": "se"
+    }
+  }
+}

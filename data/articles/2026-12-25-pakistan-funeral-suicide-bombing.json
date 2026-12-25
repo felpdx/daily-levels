@@ -1,0 +1,337 @@
+{
+  "id": "2026-12-25-pakistan-funeral-suicide-bombing",
+  "date": "2026-12-25",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-24T15:00:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A bomb kills people at a funeral in Pakistan",
+      "text": "A suicide bomber attacked a funeral in northwest Pakistan on Thursday. At least 19 people died. More than 50 were hurt. The funeral was for two men who were shot the day before. Police blame the Pakistani Taliban. The group says it had nothing to do with it."
+    },
+    "2": {
+      "title": "Suicide bombing at a funeral in Pakistan kills at least 19",
+      "text": "A suicide bombing at a funeral in northwest Pakistan has killed at least 19 people and wounded more than 50, officials say. It happened on Thursday in the Bara area of Khyber Pakhtunkhwa province. The funeral was for two people who were shot the day before.\n\nA witness told AFP the blast came just after the funeral prayer. \"Bodies and injured people lay everywhere,\" he said. Police blame a group they call Fitna al Khawarij, a name used for the Pakistani Taliban. The group denies it was involved, and no one has claimed the attack.\n\nPresident Asif Ali Zardari condemned the attack. Prime Minister Shehbaz Sharif ordered the best medical care for the injured and a full investigation."
+    },
+    "3": {
+      "title": "Suicide bomber kills at least 19 at funeral in northwest Pakistan",
+      "text": "A suicide bombing at a funeral in northwest Pakistan has killed at least 19 people and wounded more than 50, officials say, and reports suggest the toll could rise. The attack on Thursday hit the Bara area of Khyber Pakhtunkhwa province, during a funeral for two people who had been shot the previous day.\n\n\"Just as we finished the funeral prayer... there was a sudden explosion,\" a witness told AFP, adding that bodies and injured people lay everywhere. A bomb disposal squad searched the scene, and an emergency was declared at local health facilities.\n\nNo group has claimed responsibility. Local police blamed Fitna al Khawarij, a term authorities use for the Pakistani Taliban, which has denied any involvement.\n\nPresident Asif Ali Zardari condemned the attack and said those who target civilians do not deserve leniency. Prime Minister Shehbaz Sharif, according to state-run Radio Pakistan, ordered the best possible treatment for the injured and a detailed probe.\n\nThe province lies near the border with Afghanistan. Pakistan accuses the Afghan Taliban of harbouring militant groups that attack it, a claim the Afghan Taliban deny."
+    }
+  },
+  "glossary": {
+    "bomb": {
+      "pt": "bomba"
+    },
+    "kills": {
+      "pt": "mata"
+    },
+    "funeral": {
+      "pt": "funeral",
+      "highlight": true
+    },
+    "pakistan": {
+      "pt": "Paquistão"
+    },
+    "suicide": {
+      "pt": "suicida"
+    },
+    "bomber": {
+      "pt": "homem-bomba"
+    },
+    "attacked": {
+      "pt": "atacou"
+    },
+    "northwest": {
+      "pt": "noroeste"
+    },
+    "thursday": {
+      "pt": "quinta-feira"
+    },
+    "least": {
+      "pt": "pelo menos"
+    },
+    "died": {
+      "pt": "morreram"
+    },
+    "hurt": {
+      "pt": "feridas"
+    },
+    "shot": {
+      "pt": "baleados"
+    },
+    "blame": {
+      "pt": "culpar",
+      "highlight": true
+    },
+    "pakistani": {
+      "pt": "paquistanês"
+    },
+    "taliban": {
+      "pt": "Talibã"
+    },
+    "nothing": {
+      "pt": "nada"
+    },
+    "bombing": {
+      "pt": "atentado a bomba",
+      "highlight": true
+    },
+    "killed": {
+      "pt": "matou"
+    },
+    "wounded": {
+      "pt": "feridos",
+      "highlight": true
+    },
+    "officials": {
+      "pt": "autoridades"
+    },
+    "bara": {
+      "pt": "Bara, área do Paquistão"
+    },
+    "area": {
+      "pt": "área, região"
+    },
+    "khyber": {
+      "pt": "Khyber (parte de um nome)"
+    },
+    "pakhtunkhwa": {
+      "pt": "Pakhtunkhwa (parte de um nome)"
+    },
+    "province": {
+      "pt": "província"
+    },
+    "witness": {
+      "pt": "testemunha"
+    },
+    "afp": {
+      "pt": "AFP, agência de notícias francesa"
+    },
+    "blast": {
+      "pt": "explosão"
+    },
+    "prayer": {
+      "pt": "oração"
+    },
+    "bodies": {
+      "pt": "corpos"
+    },
+    "injured": {
+      "pt": "feridos"
+    },
+    "lay": {
+      "pt": "jaziam"
+    },
+    "everywhere": {
+      "pt": "por toda parte"
+    },
+    "fitna": {
+      "pt": "Fitna (parte de um nome)"
+    },
+    "al": {
+      "pt": "al (parte de um nome)"
+    },
+    "khawarij": {
+      "pt": "Khawarij (parte de um nome)"
+    },
+    "denies": {
+      "pt": "nega",
+      "highlight": true
+    },
+    "involved": {
+      "pt": "envolvido"
+    },
+    "claimed": {
+      "pt": "assumiu",
+      "highlight": true
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "asif": {
+      "pt": "Asif (nome próprio)"
+    },
+    "ali": {
+      "pt": "Ali (nome próprio)"
+    },
+    "zardari": {
+      "pt": "Zardari (sobrenome)"
+    },
+    "condemned": {
+      "pt": "condenou",
+      "highlight": true
+    },
+    "prime": {
+      "pt": "primeiro (ministro)"
+    },
+    "minister": {
+      "pt": "ministro"
+    },
+    "shehbaz": {
+      "pt": "Shehbaz (nome próprio)"
+    },
+    "sharif": {
+      "pt": "Sharif (sobrenome)"
+    },
+    "ordered": {
+      "pt": "ordenou"
+    },
+    "best": {
+      "pt": "melhor"
+    },
+    "medical": {
+      "pt": "médico"
+    },
+    "care": {
+      "pt": "cuidado, tratamento"
+    },
+    "full": {
+      "pt": "completa"
+    },
+    "investigation": {
+      "pt": "investigação"
+    },
+    "reports": {
+      "pt": "relatos"
+    },
+    "suggest": {
+      "pt": "sugerir"
+    },
+    "toll": {
+      "pt": "número de mortos"
+    },
+    "rise": {
+      "pt": "subir"
+    },
+    "hit": {
+      "pt": "atingiu"
+    },
+    "previous": {
+      "pt": "anterior"
+    },
+    "finished": {
+      "pt": "terminaram"
+    },
+    "sudden": {
+      "pt": "repentina"
+    },
+    "explosion": {
+      "pt": "explosão"
+    },
+    "adding": {
+      "pt": "acrescentando"
+    },
+    "disposal": {
+      "pt": "desativação"
+    },
+    "squad": {
+      "pt": "equipe"
+    },
+    "searched": {
+      "pt": "vasculhou"
+    },
+    "scene": {
+      "pt": "local do ataque"
+    },
+    "emergency": {
+      "pt": "emergência"
+    },
+    "declared": {
+      "pt": "declarado"
+    },
+    "local": {
+      "pt": "local"
+    },
+    "health": {
+      "pt": "saúde"
+    },
+    "facilities": {
+      "pt": "unidades"
+    },
+    "responsibility": {
+      "pt": "responsabilidade"
+    },
+    "blamed": {
+      "pt": "culpou"
+    },
+    "term": {
+      "pt": "termo"
+    },
+    "authorities": {
+      "pt": "autoridades"
+    },
+    "denied": {
+      "pt": "negou"
+    },
+    "involvement": {
+      "pt": "envolvimento"
+    },
+    "target": {
+      "pt": "ter como alvo"
+    },
+    "civilians": {
+      "pt": "civis"
+    },
+    "deserve": {
+      "pt": "merecer"
+    },
+    "leniency": {
+      "pt": "brandura"
+    },
+    "according": {
+      "pt": "segundo"
+    },
+    "state": {
+      "pt": "estatal"
+    },
+    "radio": {
+      "pt": "rádio"
+    },
+    "possible": {
+      "pt": "possível"
+    },
+    "treatment": {
+      "pt": "tratamento"
+    },
+    "detailed": {
+      "pt": "detalhada"
+    },
+    "probe": {
+      "pt": "investigação",
+      "highlight": true
+    },
+    "lies": {
+      "pt": "está"
+    },
+    "near": {
+      "pt": "perto"
+    },
+    "border": {
+      "pt": "fronteira"
+    },
+    "afghanistan": {
+      "pt": "Afeganistão"
+    },
+    "accuses": {
+      "pt": "acusa"
+    },
+    "afghan": {
+      "pt": "afegão"
+    },
+    "harbouring": {
+      "pt": "abrigando"
+    },
+    "militant": {
+      "pt": "militante"
+    },
+    "claim": {
+      "pt": "alegação"
+    },
+    "deny": {
+      "pt": "negar"
+    }
+  }
+}

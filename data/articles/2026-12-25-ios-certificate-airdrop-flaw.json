@@ -1,0 +1,337 @@
+{
+  "id": "2026-12-25-ios-certificate-airdrop-flaw",
+  "date": "2026-12-25",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "publishedAt": "2026-12-25T06:53:34Z"
+  },
+  "levels": {
+    "1": {
+      "title": "An iPhone flaw let attackers send files",
+      "text": "A flaw in iOS let a person nearby send a file to an iPhone with AirDrop. The phone opened the file with no tap. The attacker pretended to be the phone owner. Apple fixed the flaw on Monday in iOS 27.3.1. Experts say you should update every device on your Apple Account."
+    },
+    "2": {
+      "title": "iPhone flaw let nearby attackers open AirDrop files",
+      "text": "Security firm Calif says a flaw in iOS let a nearby attacker pretend to be an iPhone owner and send a file by AirDrop. The phone opened the file without a tap, even when it accepted files only from contacts.\n\nApple fixed the flaw on Monday in iOS 27.3.1, but its notice only talked about a risk of traffic interception. The problem was a certificate that failed to read. The system ignored it and trusted the next one.\n\nCalif says an update does not close every route. If an attacker already controls one device on the same Apple Account, they can copy a key. The firm advises people to update all their devices and to turn AirDrop to Receiving Off if a device cannot be updated."
+    },
+    "3": {
+      "title": "Researchers show iOS certificate flaw could force AirDrop files open",
+      "text": "Security firm Calif reported that a certificate flaw in iOS let a nearby attacker pose as an iPhone's owner over AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1, although its notice described only a risk of traffic interception.\n\nThe bug lies in Apple's build of BoringSSL, a TLS library. A certificate that failed to parse was silently dropped, and the next one was treated as genuine, so a broken certificate followed by the owner's real records passed the identity check. The attacker needed to be nearby and to hold two records tied to the owner's Apple Account, but not the private key. The upstream library is not affected.\n\nCalif demonstrated the attack with a PDF on an iPhone 18 Pro. The firm says three further exploits then took control of the test phone, but it has withheld them and the takeover has not been independently verified.\n\nInstalling the update does not close every route: a stolen key from another device on the account still works. Calif recommends updating all devices on the account, setting AirDrop to Receiving Off where that is not possible, and declining unexpected requests."
+    }
+  },
+  "glossary": {
+    "iphone": {
+      "pt": "iPhone"
+    },
+    "flaw": {
+      "pt": "falha",
+      "highlight": true
+    },
+    "let": {
+      "pt": "deixou"
+    },
+    "attackers": {
+      "pt": "atacantes"
+    },
+    "files": {
+      "pt": "arquivos"
+    },
+    "ios": {
+      "pt": "iOS, sistema do iPhone"
+    },
+    "nearby": {
+      "pt": "por perto",
+      "highlight": true
+    },
+    "file": {
+      "pt": "arquivo"
+    },
+    "airdrop": {
+      "pt": "AirDrop, função da Apple para enviar arquivos por perto"
+    },
+    "phone": {
+      "pt": "celular"
+    },
+    "opened": {
+      "pt": "abriu"
+    },
+    "tap": {
+      "pt": "toque"
+    },
+    "attacker": {
+      "pt": "atacante",
+      "highlight": true
+    },
+    "pretended": {
+      "pt": "fingiu"
+    },
+    "owner": {
+      "pt": "dono"
+    },
+    "apple": {
+      "pt": "Apple, empresa do iPhone"
+    },
+    "fixed": {
+      "pt": "corrigiu"
+    },
+    "monday": {
+      "pt": "segunda-feira"
+    },
+    "experts": {
+      "pt": "especialistas"
+    },
+    "update": {
+      "pt": "atualização",
+      "highlight": true
+    },
+    "device": {
+      "pt": "aparelho"
+    },
+    "account": {
+      "pt": "conta"
+    },
+    "open": {
+      "pt": "abrir"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "firm": {
+      "pt": "empresa"
+    },
+    "calif": {
+      "pt": "Calif, empresa de segurança"
+    },
+    "pretend": {
+      "pt": "fingir"
+    },
+    "accepted": {
+      "pt": "aceitou"
+    },
+    "contacts": {
+      "pt": "contatos"
+    },
+    "notice": {
+      "pt": "aviso"
+    },
+    "risk": {
+      "pt": "risco"
+    },
+    "traffic": {
+      "pt": "tráfego de dados"
+    },
+    "interception": {
+      "pt": "interceptação"
+    },
+    "certificate": {
+      "pt": "certificado digital",
+      "highlight": true
+    },
+    "failed": {
+      "pt": "falhou"
+    },
+    "system": {
+      "pt": "sistema"
+    },
+    "ignored": {
+      "pt": "ignorado"
+    },
+    "trusted": {
+      "pt": "confiado"
+    },
+    "route": {
+      "pt": "caminho"
+    },
+    "copy": {
+      "pt": "copiar"
+    },
+    "key": {
+      "pt": "chave"
+    },
+    "advises": {
+      "pt": "aconselha"
+    },
+    "devices": {
+      "pt": "aparelhos"
+    },
+    "receiving": {
+      "pt": "recebendo"
+    },
+    "updated": {
+      "pt": "atualizados"
+    },
+    "researchers": {
+      "pt": "pesquisadores"
+    },
+    "force": {
+      "pt": "forçar"
+    },
+    "reported": {
+      "pt": "informou"
+    },
+    "pose": {
+      "pt": "fingir ser",
+      "highlight": true
+    },
+    "iphone's": {
+      "pt": "do iPhone"
+    },
+    "push": {
+      "pt": "enviar"
+    },
+    "phones": {
+      "pt": "celulares"
+    },
+    "set": {
+      "pt": "configurado"
+    },
+    "receive": {
+      "pt": "receber"
+    },
+    "tracked": {
+      "pt": "identificada como"
+    },
+    "described": {
+      "pt": "descreveu"
+    },
+    "bug": {
+      "pt": "erro de programa"
+    },
+    "lies": {
+      "pt": "está"
+    },
+    "apple's": {
+      "pt": "da Apple"
+    },
+    "build": {
+      "pt": "versão, montagem"
+    },
+    "boringssl": {
+      "pt": "BoringSSL, biblioteca de segurança de dados"
+    },
+    "tls": {
+      "pt": "TLS, protocolo de segurança"
+    },
+    "library": {
+      "pt": "biblioteca de programas"
+    },
+    "parse": {
+      "pt": "ler e interpretar"
+    },
+    "silently": {
+      "pt": "em silêncio"
+    },
+    "dropped": {
+      "pt": "descartado"
+    },
+    "treated": {
+      "pt": "tratado"
+    },
+    "genuine": {
+      "pt": "verdadeiro"
+    },
+    "broken": {
+      "pt": "quebrado"
+    },
+    "followed": {
+      "pt": "seguido"
+    },
+    "owner's": {
+      "pt": "do dono"
+    },
+    "records": {
+      "pt": "registros"
+    },
+    "passed": {
+      "pt": "passou"
+    },
+    "identity": {
+      "pt": "identidade"
+    },
+    "check": {
+      "pt": "verificar"
+    },
+    "hold": {
+      "pt": "manter"
+    },
+    "tied": {
+      "pt": "ligados"
+    },
+    "private": {
+      "pt": "privada"
+    },
+    "upstream": {
+      "pt": "original, de origem"
+    },
+    "affected": {
+      "pt": "afetados"
+    },
+    "demonstrated": {
+      "pt": "demonstrou"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "pdf": {
+      "pt": "PDF, tipo de arquivo"
+    },
+    "pro": {
+      "pt": "Pro (modelo de iPhone)"
+    },
+    "three": {
+      "pt": "três"
+    },
+    "further": {
+      "pt": "outros"
+    },
+    "exploits": {
+      "pt": "ataques que usam falhas"
+    },
+    "test": {
+      "pt": "teste"
+    },
+    "withheld": {
+      "pt": "escondeu, não divulgou",
+      "highlight": true
+    },
+    "takeover": {
+      "pt": "compra de uma empresa"
+    },
+    "independently": {
+      "pt": "de forma independente"
+    },
+    "verified": {
+      "pt": "confirmado",
+      "highlight": true
+    },
+    "installing": {
+      "pt": "instalar"
+    },
+    "stolen": {
+      "pt": "roubada"
+    },
+    "recommends": {
+      "pt": "recomenda"
+    },
+    "updating": {
+      "pt": "atualizando"
+    },
+    "setting": {
+      "pt": "configurando"
+    },
+    "possible": {
+      "pt": "possível"
+    },
+    "declining": {
+      "pt": "recusando"
+    },
+    "unexpected": {
+      "pt": "inesperados"
+    },
+    "requests": {
+      "pt": "pedidos"
+    }
+  }
+}

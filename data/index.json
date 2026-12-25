@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "2026-12-25-anacron-linux-backdoor",
+      "date": "2026-12-25",
+      "topic": "hacking",
+      "title": "Google finds a hidden backdoor in Linux",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-25-ios-certificate-airdrop-flaw",
+      "date": "2026-12-25",
+      "topic": "hacking",
+      "title": "An iPhone flaw let attackers send files",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-25-imperial-brands-takeover-offer",
+      "date": "2026-12-25",
+      "topic": "bolsa",
+      "title": "Imperial Brands may accept a big offer",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-25-netherlands-meta-glasses-ban",
+      "date": "2026-12-25",
+      "topic": "bolsa",
+      "title": "A court stops Meta glasses sales in the Netherlands",
+      "source": "BBC News"
+    },
+    {
+      "id": "2026-12-25-pakistan-funeral-suicide-bombing",
+      "date": "2026-12-25",
+      "topic": "mundo",
+      "title": "A bomb kills people at a funeral in Pakistan",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-24-mongodb-ops-manager-flaw",
       "date": "2026-12-24",
       "topic": "hacking",

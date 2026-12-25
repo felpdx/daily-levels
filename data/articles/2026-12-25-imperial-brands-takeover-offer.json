@@ -1,0 +1,301 @@
+{
+  "id": "2026-12-25-imperial-brands-takeover-offer",
+  "date": "2026-12-25",
+  "topic": "bolsa",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-24T15:28:06Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Imperial Brands may accept a big offer",
+      "text": "Imperial Brands is a big British tobacco company. It owns Davidoff and Blu Vapes. Two firms, Altria from the US and Japan Tobacco, want to buy it. They offer 30 billion pounds, or 40 pounds a share. The board of Imperial says it is likely to accept. A final decision will come by 15 January."
+    },
+    "2": {
+      "title": "Tobacco company Imperial Brands leans toward a takeover",
+      "text": "The board of Imperial Brands, a large British tobacco company, says it is \"minded\" to accept a takeover offer worth 30 billion pounds. The offer comes from Altria in the US and Japan Tobacco, and it is 40 pounds a share. Imperial rejected four earlier offers.\n\nThe company will make a final decision by 15 January. Its share price rose about 5% on Thursday. If the deal goes ahead, Imperial will leave the London stock market, after other big firms such as easyJet and Schroders were bought this year.\n\nThe two buyers say the deal would make a bigger company. Fewer people smoke in many countries, so tobacco firms are focusing on vapes and nicotine pouches."
+    },
+    "3": {
+      "title": "Imperial Brands leans toward £30bn takeover by Altria and Japan Tobacco",
+      "text": "The board of Imperial Brands, one of the UK's largest tobacco companies, says it is \"minded\" to accept a £30bn takeover offer from a US and Japanese consortium. The bid, from Altria and Japan Tobacco, values the company at £40 per share, and Imperial rejected four earlier offers. A final decision is expected by 15 January, which leaves time for more talks.\n\nChair John Rishton said any deal would have to meet criteria on deliverability, including what happens to Imperial's roughly 25,000 employees. Imperial's share price rose about 5% on Thursday. Analyst Andrei Andon-Ionita of Jefferies believes shareholders will support the deal, but some analysts say the board should hold out.\n\nThe deal would add to a string of foreign takeovers in the UK this year, including easyJet and Schroders. Susannah Streeter of Wealth Club called the possible loss \"another blow to London's fortunes\".\n\nThe buyers say a larger group could compete better as smoking rates fall. Altria, which is only in the US, would reach more than 100 countries, while Japan Tobacco would get Imperial's North America business."
+    }
+  },
+  "glossary": {
+    "imperial": {
+      "pt": "Imperial (nome da empresa)"
+    },
+    "brands": {
+      "pt": "marcas"
+    },
+    "accept": {
+      "pt": "aceitar"
+    },
+    "offer": {
+      "pt": "oferta",
+      "highlight": true
+    },
+    "british": {
+      "pt": "britânico"
+    },
+    "tobacco": {
+      "pt": "tabaco",
+      "highlight": true
+    },
+    "owns": {
+      "pt": "é dona de"
+    },
+    "davidoff": {
+      "pt": "Davidoff (marca de cigarro)"
+    },
+    "blu": {
+      "pt": "Blu (marca de cigarro eletrônico)"
+    },
+    "vapes": {
+      "pt": "cigarros eletrônicos"
+    },
+    "firms": {
+      "pt": "empresas"
+    },
+    "altria": {
+      "pt": "Altria, empresa de tabaco dos EUA"
+    },
+    "japan": {
+      "pt": "Japão"
+    },
+    "pounds": {
+      "pt": "libras (dinheiro)"
+    },
+    "share": {
+      "pt": "ação (de empresa)",
+      "highlight": true
+    },
+    "board": {
+      "pt": "conselho de administração",
+      "highlight": true
+    },
+    "likely": {
+      "pt": "provável"
+    },
+    "final": {
+      "pt": "final"
+    },
+    "decision": {
+      "pt": "decisão"
+    },
+    "january": {
+      "pt": "janeiro"
+    },
+    "leans": {
+      "pt": "tende a"
+    },
+    "toward": {
+      "pt": "em direção a"
+    },
+    "takeover": {
+      "pt": "compra de uma empresa",
+      "highlight": true
+    },
+    "minded": {
+      "pt": "inclinado"
+    },
+    "worth": {
+      "pt": "no valor de"
+    },
+    "rejected": {
+      "pt": "rejeitou",
+      "highlight": true
+    },
+    "four": {
+      "pt": "quatro"
+    },
+    "earlier": {
+      "pt": "anteriores"
+    },
+    "offers": {
+      "pt": "ofertas"
+    },
+    "rose": {
+      "pt": "subiu"
+    },
+    "thursday": {
+      "pt": "quinta-feira"
+    },
+    "deal": {
+      "pt": "acordo"
+    },
+    "ahead": {
+      "pt": "à frente"
+    },
+    "london": {
+      "pt": "Londres"
+    },
+    "stock": {
+      "pt": "bolsa de valores"
+    },
+    "market": {
+      "pt": "mercado"
+    },
+    "easyjet": {
+      "pt": "easyJet, companhia aérea"
+    },
+    "schroders": {
+      "pt": "Schroders, empresa de investimentos"
+    },
+    "buyers": {
+      "pt": "compradores"
+    },
+    "fewer": {
+      "pt": "menos"
+    },
+    "smoke": {
+      "pt": "fumar"
+    },
+    "focusing": {
+      "pt": "focando"
+    },
+    "nicotine": {
+      "pt": "nicotina"
+    },
+    "pouches": {
+      "pt": "saquinhos de nicotina"
+    },
+    "uk's": {
+      "pt": "do Reino Unido"
+    },
+    "japanese": {
+      "pt": "japonês"
+    },
+    "consortium": {
+      "pt": "grupo de empresas"
+    },
+    "bid": {
+      "pt": "oferta de compra",
+      "highlight": true
+    },
+    "values": {
+      "pt": "avalia em"
+    },
+    "per": {
+      "pt": "por"
+    },
+    "expected": {
+      "pt": "esperada"
+    },
+    "chair": {
+      "pt": "presidente do conselho"
+    },
+    "john": {
+      "pt": "John (nome próprio)"
+    },
+    "rishton": {
+      "pt": "Rishton (sobrenome)"
+    },
+    "criteria": {
+      "pt": "critérios"
+    },
+    "deliverability": {
+      "pt": "capacidade de concluir o acordo"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "imperial's": {
+      "pt": "da Imperial"
+    },
+    "roughly": {
+      "pt": "cerca de"
+    },
+    "employees": {
+      "pt": "funcionários"
+    },
+    "analyst": {
+      "pt": "analista"
+    },
+    "andrei": {
+      "pt": "Andrei (nome próprio)"
+    },
+    "andon": {
+      "pt": "Andon (parte de um nome)"
+    },
+    "ionita": {
+      "pt": "Ionita (parte de um nome)"
+    },
+    "jefferies": {
+      "pt": "Jefferies, banco de investimento"
+    },
+    "shareholders": {
+      "pt": "acionistas",
+      "highlight": true
+    },
+    "support": {
+      "pt": "apoiar"
+    },
+    "analysts": {
+      "pt": "analistas"
+    },
+    "hold": {
+      "pt": "manter"
+    },
+    "add": {
+      "pt": "somar a"
+    },
+    "string": {
+      "pt": "série"
+    },
+    "foreign": {
+      "pt": "estrangeiras"
+    },
+    "takeovers": {
+      "pt": "compras de empresas"
+    },
+    "uk": {
+      "pt": "Reino Unido"
+    },
+    "susannah": {
+      "pt": "Susannah (nome próprio)"
+    },
+    "streeter": {
+      "pt": "Streeter (sobrenome)"
+    },
+    "wealth": {
+      "pt": "riqueza"
+    },
+    "club": {
+      "pt": "clube"
+    },
+    "possible": {
+      "pt": "possível"
+    },
+    "loss": {
+      "pt": "perda"
+    },
+    "blow": {
+      "pt": "golpe"
+    },
+    "london's": {
+      "pt": "de Londres"
+    },
+    "fortunes": {
+      "pt": "sorte, destino"
+    },
+    "compete": {
+      "pt": "competir"
+    },
+    "smoking": {
+      "pt": "tabagismo"
+    },
+    "rates": {
+      "pt": "taxas"
+    },
+    "reach": {
+      "pt": "alcançar"
+    },
+    "north": {
+      "pt": "norte"
+    },
+    "america": {
+      "pt": "América"
+    }
+  }
+}

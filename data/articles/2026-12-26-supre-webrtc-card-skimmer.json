@@ -167,7 +167,8 @@
       "pt": "por trás"
     },
     "attack": {
-      "pt": "ataque"
+      "pt": "ataque",
+      "highlight": true
     },
     "attackers": {
       "pt": "atacantes"

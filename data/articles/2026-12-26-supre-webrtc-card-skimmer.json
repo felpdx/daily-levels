@@ -1,0 +1,386 @@
+{
+  "id": "2026-12-26-supre-webrtc-card-skimmer",
+  "date": "2026-12-26",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "publishedAt": "2026-12-26T06:46:11Z"
+  },
+  "levels": {
+    "1": {
+      "title": "A store website steals card data",
+      "text": "Supré is a store in Australia. Its website had bad code on the payment page. The code was there from 10 November to 24 December 2026. It may have stolen card data from more than 32,000 customers. The store says the code is gone now. Experts say a hacker group used a video call tool to hide the theft."
+    },
+    "2": {
+      "title": "A hidden card thief hit the Supré website",
+      "text": "The Australian clothes store Supré says more than 32,000 customers may have had their card data stolen. A small piece of bad code, called a skimmer, was on the payment page from 10 November until 24 December 2026. A company spokesperson said it has been removed.\n\nTwo security groups, Ohey and Sansec, say a hacker group called KghRtc is behind the attack. The skimmer used WebRTC, a tool that websites use for video calls. This helps hide the stolen data, because it does not appear in the normal website records.\n\nAnother Australian company, Electrolux, turned off online payments on its sites after it found a different skimmer."
+    },
+    "3": {
+      "title": "WebRTC card skimmer may have stolen data from 32,000 Supré customers",
+      "text": "The Australian fashion retailer Supré has said that more than 32,000 customers may have had their credit card details stolen in a skimming attack. According to ABC News, the skimmer was on the checkout page from 10 November until 24 December 2026, and a company spokesperson said it has since been removed.\n\nThe security firms Ohey and Sansec link the attack to a threat actor known as KghRtc, or QuickFetch. Researcher Matt Kirkland explained that the group uses WebRTC, the browser feature behind video calls, so stolen cards never appear in ordinary web logs. Attackers often reach shops by changing third-party scripts, such as accessibility widgets and analytics tools, rather than by breaking into the shops directly.\n\nThe case follows a similar one involving Electrolux, which disabled online payments on its Australian websites after a different skimmer, called RTCGnaw, was found. Researcher Scott Helme estimated it had been there for about four months."
+    }
+  },
+  "glossary": {
+    "supre": {
+      "pt": "Supré, loja de roupas da Austrália"
+    },
+    "supré": {
+      "pt": "Supré, loja de roupas da Austrália"
+    },
+    "store": {
+      "pt": "loja"
+    },
+    "website": {
+      "pt": "site"
+    },
+    "websites": {
+      "pt": "sites"
+    },
+    "card": {
+      "pt": "cartão",
+      "highlight": true
+    },
+    "cards": {
+      "pt": "cartões"
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "steal": {
+      "pt": "roubar",
+      "forms": [
+        "steals",
+        "stole",
+        "stolen",
+        "stealing"
+      ],
+      "highlight": true
+    },
+    "theft": {
+      "pt": "roubo"
+    },
+    "australia": {
+      "pt": "Austrália"
+    },
+    "australian": {
+      "pt": "australiano"
+    },
+    "bad": {
+      "pt": "mau, malicioso"
+    },
+    "code": {
+      "pt": "código",
+      "highlight": true
+    },
+    "payment": {
+      "pt": "pagamento"
+    },
+    "customers": {
+      "pt": "clientes"
+    },
+    "customer": {
+      "pt": "cliente"
+    },
+    "experts": {
+      "pt": "especialistas"
+    },
+    "hacker": {
+      "pt": "hacker"
+    },
+    "group": {
+      "pt": "grupo"
+    },
+    "video": {
+      "pt": "vídeo"
+    },
+    "call": {
+      "pt": "chamada"
+    },
+    "calls": {
+      "pt": "chamadas"
+    },
+    "tool": {
+      "pt": "ferramenta"
+    },
+    "hide": {
+      "pt": "esconder",
+      "forms": [
+        "hidden",
+        "hides"
+      ],
+      "highlight": true
+    },
+    "hit": {
+      "pt": "atingiu"
+    },
+    "thief": {
+      "pt": "ladrão"
+    },
+    "clothes": {
+      "pt": "roupas"
+    },
+    "details": {
+      "pt": "detalhes"
+    },
+    "skimmer": {
+      "pt": "programa que copia dados de cartão em sites de compra",
+      "highlight": true
+    },
+    "skimmers": {
+      "pt": "programas que copiam dados de cartão"
+    },
+    "skimming": {
+      "pt": "cópia de dados de cartão"
+    },
+    "piece": {
+      "pt": "pedaço"
+    },
+    "spokesperson": {
+      "pt": "porta-voz"
+    },
+    "removed": {
+      "pt": "removido"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "groups": {
+      "pt": "grupos"
+    },
+    "ohey": {
+      "pt": "Ohey, empresa de segurança"
+    },
+    "sansec": {
+      "pt": "Sansec, empresa de segurança"
+    },
+    "kghrtc": {
+      "pt": "KghRtc, grupo de hackers"
+    },
+    "quickfetch": {
+      "pt": "QuickFetch, outro nome do grupo KghRtc"
+    },
+    "webrtc": {
+      "pt": "WebRTC, tecnologia de navegador usada em chamadas de vídeo"
+    },
+    "behind": {
+      "pt": "por trás"
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "attackers": {
+      "pt": "atacantes"
+    },
+    "records": {
+      "pt": "registros"
+    },
+    "stolen": {
+      "pt": "roubado"
+    },
+    "another": {
+      "pt": "outro"
+    },
+    "electrolux": {
+      "pt": "Electrolux, fabricante de eletrodomésticos"
+    },
+    "turned": {
+      "pt": "desligou"
+    },
+    "online": {
+      "pt": "pela internet"
+    },
+    "different": {
+      "pt": "diferente"
+    },
+    "found": {
+      "pt": "encontrou"
+    },
+    "retailer": {
+      "pt": "varejista, loja"
+    },
+    "fashion": {
+      "pt": "moda"
+    },
+    "credit": {
+      "pt": "crédito"
+    },
+    "checkout": {
+      "pt": "página de pagamento da compra"
+    },
+    "abc": {
+      "pt": "ABC, emissora de notícias da Austrália"
+    },
+    "news": {
+      "pt": "notícias"
+    },
+    "since": {
+      "pt": "desde"
+    },
+    "firms": {
+      "pt": "empresas"
+    },
+    "link": {
+      "pt": "ligar, relacionar"
+    },
+    "threat": {
+      "pt": "ameaça"
+    },
+    "actor": {
+      "pt": "agente, autor"
+    },
+    "known": {
+      "pt": "conhecido"
+    },
+    "researcher": {
+      "pt": "pesquisador"
+    },
+    "matt": {
+      "pt": "Matt, nome próprio"
+    },
+    "kirkland": {
+      "pt": "Kirkland, pesquisador de segurança"
+    },
+    "explained": {
+      "pt": "explicou"
+    },
+    "browser": {
+      "pt": "navegador de internet"
+    },
+    "feature": {
+      "pt": "recurso"
+    },
+    "ordinary": {
+      "pt": "comum"
+    },
+    "web": {
+      "pt": "internet"
+    },
+    "logs": {
+      "pt": "registros"
+    },
+    "reach": {
+      "pt": "chegar a"
+    },
+    "shops": {
+      "pt": "lojas"
+    },
+    "changing": {
+      "pt": "mudando"
+    },
+    "third-party": {
+      "pt": "de terceiros"
+    },
+    "scripts": {
+      "pt": "programas pequenos em sites"
+    },
+    "accessibility": {
+      "pt": "acessibilidade"
+    },
+    "widgets": {
+      "pt": "pequenos programas em páginas"
+    },
+    "analytics": {
+      "pt": "análise de dados de uso"
+    },
+    "tools": {
+      "pt": "ferramentas"
+    },
+    "rather": {
+      "pt": "em vez disso"
+    },
+    "breaking": {
+      "pt": "invadindo"
+    },
+    "directly": {
+      "pt": "diretamente"
+    },
+    "case": {
+      "pt": "caso"
+    },
+    "follows": {
+      "pt": "segue"
+    },
+    "similar": {
+      "pt": "parecido"
+    },
+    "involving": {
+      "pt": "envolvendo"
+    },
+    "disabled": {
+      "pt": "desativou"
+    },
+    "rtcgnaw": {
+      "pt": "RTCGnaw, nome de um programa que copia cartões"
+    },
+    "scott": {
+      "pt": "Scott, nome próprio"
+    },
+    "helme": {
+      "pt": "Helme, pesquisador de segurança"
+    },
+    "estimated": {
+      "pt": "estimou"
+    },
+    "four": {
+      "pt": "quatro"
+    },
+    "months": {
+      "pt": "meses"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "hidden": {
+      "pt": "escondido"
+    },
+    "says": {
+      "pt": "diz"
+    },
+    "gone": {
+      "pt": "ido embora"
+    },
+    "use": {
+      "pt": "usar"
+    },
+    "used": {
+      "pt": "usou"
+    },
+    "uses": {
+      "pt": "usa"
+    },
+    "helps": {
+      "pt": "ajuda"
+    },
+    "appear": {
+      "pt": "aparecer"
+    },
+    "stores": {
+      "pt": "lojas"
+    },
+    "supr": {
+      "pt": "Supré, loja de roupas da Austrália"
+    },
+    "page": {
+      "pt": "página"
+    },
+    "normal": {
+      "pt": "normal"
+    },
+    "payments": {
+      "pt": "pagamentos"
+    },
+    "sites": {
+      "pt": "sites"
+    },
+    "according": {
+      "pt": "de acordo"
+    },
+    "party": {
+      "pt": "terceiro, parte envolvida"
+    }
+  }
+}

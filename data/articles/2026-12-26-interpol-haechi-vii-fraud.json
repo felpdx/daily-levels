@@ -1,0 +1,380 @@
+{
+  "id": "2026-12-26-interpol-haechi-vii-fraud",
+  "date": "2026-12-26",
+  "topic": "hacking",
+  "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "publishedAt": "2026-12-25T22:10:54Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Police catch thousands of online fraud suspects",
+      "text": "Police from many countries worked together against online fraud. The group is called INTERPOL. The work lasted five months, from July to November 2026. Police found 5,760 suspects. They also took about $142 million. They blocked about 163,000 bank accounts. Many victims lost money to fake love stories and fake investments."
+    },
+    "2": {
+      "title": "INTERPOL operation seizes $142 million from online fraud",
+      "text": "A police operation led by INTERPOL has identified 5,760 suspects and seized about $142 million. The operation, called HAECHI-VII, ran from July to November 2026 and involved 48 countries and regions.\n\nPolice targeted many kinds of online fraud, such as phone scams, romance scams and investment fraud. They blocked about 163,000 bank accounts and froze 50 digital wallets. Most of the money was normal currency, about $132 million, and about $8 million was in digital assets.\n\nMeta also helped. The company closed more than 222,000 user accounts and 11,000 ad accounts linked to scams."
+    },
+    "3": {
+      "title": "INTERPOL-led operation identifies 5,760 fraud suspects and seizes $142 million",
+      "text": "A global law enforcement operation coordinated by INTERPOL has identified 5,760 suspects and seized about $142 million in assets, the agency said. The operation, named HAECHI-VII, took place over five months, between July and November 2026, and involved 48 jurisdictions. It was funded by the Korean National Police Agency.\n\nInvestigators targeted several kinds of cyber-enabled financial crime, including voice phishing, romance scams, online sextortion, investment fraud and money laundering linked to illegal online gambling. Authorities blocked about 163,000 bank accounts and froze 50 virtual asset wallets. Of the total seized, about $132 million was government-backed currency, $8 million was virtual assets and $2 million was physical property such as houses and cars.\n\nPrivate partners helped as well. Meta said it disabled more than 222,000 user accounts and 11,000 ad accounts that promoted scams or supported scam networks. An INTERPOL official said that coordinated police action is important for recovering the proceeds of fraud."
+    }
+  },
+  "glossary": {
+    "interpol": {
+      "pt": "INTERPOL, organização de cooperação entre polícias de vários países"
+    },
+    "police": {
+      "pt": "polícia"
+    },
+    "catch": {
+      "pt": "pegar, capturar"
+    },
+    "thousands": {
+      "pt": "milhares"
+    },
+    "online": {
+      "pt": "pela internet"
+    },
+    "fraud": {
+      "pt": "fraude, golpe",
+      "highlight": true
+    },
+    "suspects": {
+      "pt": "suspeitos",
+      "highlight": true
+    },
+    "suspect": {
+      "pt": "suspeito"
+    },
+    "operation": {
+      "pt": "operação",
+      "highlight": true
+    },
+    "seize": {
+      "pt": "apreender, confiscar",
+      "forms": [
+        "seized",
+        "seizes"
+      ],
+      "highlight": true
+    },
+    "haechi": {
+      "pt": "HAECHI, nome da operação"
+    },
+    "vii": {
+      "pt": "VII, sete em números romanos"
+    },
+    "countries": {
+      "pt": "países"
+    },
+    "regions": {
+      "pt": "regiões"
+    },
+    "jurisdictions": {
+      "pt": "jurisdições, áreas com autoridade legal própria"
+    },
+    "scam": {
+      "pt": "golpe",
+      "forms": [
+        "scams"
+      ],
+      "highlight": true
+    },
+    "romance": {
+      "pt": "romântico"
+    },
+    "phishing": {
+      "pt": "golpe para roubar dados por mensagem ou ligação"
+    },
+    "voice": {
+      "pt": "voz"
+    },
+    "sextortion": {
+      "pt": "extorsão sexual online"
+    },
+    "laundering": {
+      "pt": "lavagem de dinheiro"
+    },
+    "gambling": {
+      "pt": "jogo de azar, apostas"
+    },
+    "illegal": {
+      "pt": "ilegal"
+    },
+    "cyber": {
+      "pt": "digital, da internet"
+    },
+    "enabled": {
+      "pt": "tornado possível"
+    },
+    "crime": {
+      "pt": "crime"
+    },
+    "investigators": {
+      "pt": "investigadores"
+    },
+    "law": {
+      "pt": "lei"
+    },
+    "enforcement": {
+      "pt": "aplicação da lei"
+    },
+    "global": {
+      "pt": "mundial"
+    },
+    "coordinated": {
+      "pt": "coordenado"
+    },
+    "identified": {
+      "pt": "identificado"
+    },
+    "agency": {
+      "pt": "agência"
+    },
+    "funded": {
+      "pt": "financiado"
+    },
+    "korean": {
+      "pt": "coreano"
+    },
+    "national": {
+      "pt": "nacional"
+    },
+    "assets": {
+      "pt": "bens, patrimônio"
+    },
+    "asset": {
+      "pt": "bem"
+    },
+    "virtual": {
+      "pt": "digital, virtual"
+    },
+    "wallets": {
+      "pt": "carteiras digitais"
+    },
+    "wallet": {
+      "pt": "carteira digital"
+    },
+    "froze": {
+      "pt": "congelou"
+    },
+    "freeze": {
+      "pt": "congelar"
+    },
+    "frozen": {
+      "pt": "congelado"
+    },
+    "block": {
+      "pt": "bloquear",
+      "forms": [
+        "blocked",
+        "blocks"
+      ]
+    },
+    "accounts": {
+      "pt": "contas"
+    },
+    "account": {
+      "pt": "conta"
+    },
+    "victims": {
+      "pt": "vítimas"
+    },
+    "victim": {
+      "pt": "vítima"
+    },
+    "fake": {
+      "pt": "falso"
+    },
+    "investment": {
+      "pt": "investimento"
+    },
+    "investments": {
+      "pt": "investimentos"
+    },
+    "currency": {
+      "pt": "moeda",
+      "highlight": true
+    },
+    "government-backed": {
+      "pt": "emitida por um governo"
+    },
+    "physical": {
+      "pt": "físico"
+    },
+    "property": {
+      "pt": "bens, imóveis"
+    },
+    "houses": {
+      "pt": "casas"
+    },
+    "cars": {
+      "pt": "carros"
+    },
+    "partners": {
+      "pt": "parceiros"
+    },
+    "private": {
+      "pt": "privado"
+    },
+    "meta": {
+      "pt": "Meta, empresa dona do Facebook e Instagram"
+    },
+    "disabled": {
+      "pt": "desativou"
+    },
+    "ads": {
+      "pt": "anúncios"
+    },
+    "ad": {
+      "pt": "anúncio"
+    },
+    "promoted": {
+      "pt": "promoveram, divulgaram"
+    },
+    "network": {
+      "pt": "rede"
+    },
+    "networks": {
+      "pt": "redes"
+    },
+    "proceeds": {
+      "pt": "lucros do crime, dinheiro obtido"
+    },
+    "recovering": {
+      "pt": "recuperar"
+    },
+    "official": {
+      "pt": "funcionário, autoridade"
+    },
+    "linked": {
+      "pt": "ligado"
+    },
+    "digital": {
+      "pt": "digital"
+    },
+    "closed": {
+      "pt": "fechou"
+    },
+    "targeted": {
+      "pt": "teve como alvo",
+      "highlight": true
+    },
+    "ran": {
+      "pt": "durou, funcionou"
+    },
+    "lasted": {
+      "pt": "durou"
+    },
+    "lost": {
+      "pt": "perdeu"
+    },
+    "took": {
+      "pt": "tomou, apreendeu"
+    },
+    "worked": {
+      "pt": "trabalhou"
+    },
+    "together": {
+      "pt": "juntos"
+    },
+    "against": {
+      "pt": "contra"
+    },
+    "payments": {
+      "pt": "pagamentos"
+    },
+    "phone": {
+      "pt": "telefone"
+    },
+    "money": {
+      "pt": "dinheiro"
+    },
+    "kinds": {
+      "pt": "tipos"
+    },
+    "normal": {
+      "pt": "normal"
+    },
+    "important": {
+      "pt": "importante"
+    },
+    "included": {
+      "pt": "incluíram"
+    },
+    "including": {
+      "pt": "incluindo"
+    },
+    "between": {
+      "pt": "entre"
+    },
+    "many": {
+      "pt": "muitos"
+    },
+    "bank": {
+      "pt": "banco"
+    },
+    "stories": {
+      "pt": "histórias"
+    },
+    "love": {
+      "pt": "amor"
+    },
+    "five": {
+      "pt": "cinco"
+    },
+    "months": {
+      "pt": "meses"
+    },
+    "july": {
+      "pt": "julho"
+    },
+    "november": {
+      "pt": "novembro"
+    },
+    "about": {
+      "pt": "cerca de"
+    },
+    "million": {
+      "pt": "milhão"
+    },
+    "billion": {
+      "pt": "bilhão"
+    },
+    "involved": {
+      "pt": "envolveu"
+    },
+    "user": {
+      "pt": "usuário"
+    },
+    "identifies": {
+      "pt": "identifica"
+    },
+    "place": {
+      "pt": "aconteceu, ocorreu"
+    },
+    "several": {
+      "pt": "vários"
+    },
+    "financial": {
+      "pt": "financeiro"
+    },
+    "authorities": {
+      "pt": "autoridades"
+    },
+    "total": {
+      "pt": "total"
+    },
+    "backed": {
+      "pt": "apoiado, garantido"
+    },
+    "supported": {
+      "pt": "apoiaram"
+    },
+    "action": {
+      "pt": "ação"
+    }
+  }
+}

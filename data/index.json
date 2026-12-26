@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "2026-12-26-interpol-haechi-vii-fraud",
+      "date": "2026-12-26",
+      "topic": "hacking",
+      "title": "Police catch thousands of online fraud suspects",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-26-supre-webrtc-card-skimmer",
+      "date": "2026-12-26",
+      "topic": "hacking",
+      "title": "A store website steals card data",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-12-26-milei-acknowledges-recession",
+      "date": "2026-12-26",
+      "topic": "bolsa",
+      "title": "Argentina's president speaks about the recession",
+      "source": "MercoPress"
+    },
+    {
+      "id": "2026-12-26-us-cuba-military-action-talk",
+      "date": "2026-12-26",
+      "topic": "mundo",
+      "title": "Tension grows between the US and Cuba",
+      "source": "BBC News"
+    },
+    {
       "id": "2026-12-25-anacron-linux-backdoor",
       "date": "2026-12-25",
       "topic": "hacking",

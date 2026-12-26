@@ -1,0 +1,393 @@
+{
+  "id": "2026-12-26-milei-acknowledges-recession",
+  "date": "2026-12-26",
+  "topic": "bolsa",
+  "source": {
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/2026/12/26/milei-acknowledges-recession-and-softens-tone-ahead-of-2027-campaign?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "publishedAt": "2026-12-26T09:01:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Argentina's president speaks about the recession",
+      "text": "Javier Milei is the president of Argentina. This week he said the economy is in a hard time. He thanked people for 18 difficult months. Official data say Argentina has been in recession since the third quarter. Prices still rise about 30% a year. Many people do not approve of his government. An election will be held in October 2027."
+    },
+    "2": {
+      "title": "Milei admits Argentina is in a recession",
+      "text": "Argentine President Javier Milei has admitted that the economy is in trouble. In his end-of-year message on Tuesday, he thanked Argentines for 18 difficult months. He blamed two shocks: attempts by the opposition to cause problems, and the effect of wars on fuel prices.\n\nOfficial data show a technical recession since the third quarter. Inflation is still around 30% a year. A survey by the University of San Andrés found that 61% of people disapprove of the government, and 35% approve.\n\nMilei said he will keep his economic plan. Analyst Lucas Romero said the change in his words comes more from necessity than from belief. The next presidential election is in October 2027."
+    },
+    "3": {
+      "title": "Milei acknowledges recession and softens his tone ahead of the 2027 campaign",
+      "text": "Argentine President Javier Milei has publicly recognised the country's economic difficulties after the toughest year of his term. In his end-of-year message on Tuesday, he thanked Argentines for enduring 18 difficult months and blamed two shocks: the opposition's attempts to destabilise the government and the effect of wars on fuel prices.\n\nOfficial data show the country has been in technical recession since the third quarter, while inflation remains around 30% a year. A December survey by the University of San Andrés puts approval at 35% and disapproval at 61%. Milei said he would keep fiscal adjustment, deregulation and openness to imports and foreign investment.\n\nPolitical analysts disagreed on the meaning of the change. Lucas Romero of the consultancy Synopsis said the new tone comes more from necessity than from conviction. Julio Burdman noted that the difference lies in the word \"recession\", which Milei had disputed until now. The government also failed to get enough senators to vote on a trade agreement with the United States, which opposition leaders say would weaken national sovereignty. The presidential election is in October 2027."
+    }
+  },
+  "glossary": {
+    "argentina": {
+      "pt": "Argentina"
+    },
+    "argentine": {
+      "pt": "argentino"
+    },
+    "argentines": {
+      "pt": "argentinos"
+    },
+    "president": {
+      "pt": "presidente"
+    },
+    "javier": {
+      "pt": "Javier, nome próprio"
+    },
+    "milei": {
+      "pt": "Milei, presidente da Argentina"
+    },
+    "recession": {
+      "pt": "recessão",
+      "highlight": true
+    },
+    "economy": {
+      "pt": "economia"
+    },
+    "hard": {
+      "pt": "difícil"
+    },
+    "time": {
+      "pt": "tempo"
+    },
+    "thanked": {
+      "pt": "agradeceu"
+    },
+    "difficult": {
+      "pt": "difícil"
+    },
+    "months": {
+      "pt": "meses"
+    },
+    "official": {
+      "pt": "oficial"
+    },
+    "data": {
+      "pt": "dados"
+    },
+    "third": {
+      "pt": "terceiro"
+    },
+    "quarter": {
+      "pt": "trimestre",
+      "highlight": true
+    },
+    "prices": {
+      "pt": "preços"
+    },
+    "rise": {
+      "pt": "subir"
+    },
+    "approve": {
+      "pt": "aprovar"
+    },
+    "election": {
+      "pt": "eleição"
+    },
+    "held": {
+      "pt": "realizado"
+    },
+    "october": {
+      "pt": "outubro"
+    },
+    "admits": {
+      "pt": "admite, reconhece",
+      "highlight": true
+    },
+    "admitted": {
+      "pt": "admitiu"
+    },
+    "trouble": {
+      "pt": "problema"
+    },
+    "end-of-year": {
+      "pt": "de fim de ano"
+    },
+    "message": {
+      "pt": "mensagem"
+    },
+    "tuesday": {
+      "pt": "terça-feira"
+    },
+    "blamed": {
+      "pt": "culpou",
+      "highlight": true
+    },
+    "shocks": {
+      "pt": "choques"
+    },
+    "shock": {
+      "pt": "choque"
+    },
+    "attempts": {
+      "pt": "tentativas"
+    },
+    "opposition": {
+      "pt": "oposição",
+      "highlight": true
+    },
+    "cause": {
+      "pt": "causar"
+    },
+    "effect": {
+      "pt": "efeito"
+    },
+    "wars": {
+      "pt": "guerras"
+    },
+    "fuel": {
+      "pt": "combustível"
+    },
+    "technical": {
+      "pt": "técnico"
+    },
+    "inflation": {
+      "pt": "inflação",
+      "highlight": true
+    },
+    "survey": {
+      "pt": "pesquisa"
+    },
+    "university": {
+      "pt": "universidade"
+    },
+    "san": {
+      "pt": "San, parte do nome de uma universidade"
+    },
+    "andrés": {
+      "pt": "Andrés, nome próprio"
+    },
+    "andres": {
+      "pt": "Andrés, nome próprio"
+    },
+    "disapprove": {
+      "pt": "desaprovar"
+    },
+    "government": {
+      "pt": "governo"
+    },
+    "keep": {
+      "pt": "manter"
+    },
+    "economic": {
+      "pt": "econômico"
+    },
+    "plan": {
+      "pt": "plano"
+    },
+    "analyst": {
+      "pt": "analista"
+    },
+    "lucas": {
+      "pt": "Lucas, nome próprio"
+    },
+    "romero": {
+      "pt": "Romero, analista político argentino"
+    },
+    "change": {
+      "pt": "mudança"
+    },
+    "words": {
+      "pt": "palavras"
+    },
+    "necessity": {
+      "pt": "necessidade"
+    },
+    "belief": {
+      "pt": "crença"
+    },
+    "presidential": {
+      "pt": "presidencial"
+    },
+    "next": {
+      "pt": "próximo"
+    },
+    "acknowledges": {
+      "pt": "reconhece",
+      "highlight": true
+    },
+    "softens": {
+      "pt": "suaviza",
+      "highlight": true
+    },
+    "tone": {
+      "pt": "tom"
+    },
+    "ahead": {
+      "pt": "antes de, rumo a"
+    },
+    "campaign": {
+      "pt": "campanha"
+    },
+    "publicly": {
+      "pt": "publicamente"
+    },
+    "recognised": {
+      "pt": "reconheceu"
+    },
+    "country": {
+      "pt": "país"
+    },
+    "difficulties": {
+      "pt": "dificuldades"
+    },
+    "toughest": {
+      "pt": "mais difícil"
+    },
+    "term": {
+      "pt": "mandato"
+    },
+    "enduring": {
+      "pt": "suportando"
+    },
+    "destabilise": {
+      "pt": "desestabilizar"
+    },
+    "remains": {
+      "pt": "continua"
+    },
+    "approval": {
+      "pt": "aprovação"
+    },
+    "disapproval": {
+      "pt": "desaprovação"
+    },
+    "fiscal": {
+      "pt": "fiscal",
+      "highlight": true
+    },
+    "adjustment": {
+      "pt": "ajuste"
+    },
+    "deregulation": {
+      "pt": "desregulamentação"
+    },
+    "openness": {
+      "pt": "abertura"
+    },
+    "imports": {
+      "pt": "importações"
+    },
+    "foreign": {
+      "pt": "estrangeiro"
+    },
+    "investment": {
+      "pt": "investimento"
+    },
+    "political": {
+      "pt": "político"
+    },
+    "analysts": {
+      "pt": "analistas"
+    },
+    "disagreed": {
+      "pt": "discordaram"
+    },
+    "meaning": {
+      "pt": "significado"
+    },
+    "julio": {
+      "pt": "Julio, nome próprio"
+    },
+    "burdman": {
+      "pt": "Burdman, analista político argentino"
+    },
+    "consultancy": {
+      "pt": "consultoria"
+    },
+    "synopsis": {
+      "pt": "Synopsis, empresa de consultoria"
+    },
+    "conviction": {
+      "pt": "convicção"
+    },
+    "noted": {
+      "pt": "observou"
+    },
+    "difference": {
+      "pt": "diferença"
+    },
+    "lies": {
+      "pt": "está"
+    },
+    "disputed": {
+      "pt": "contestou"
+    },
+    "failed": {
+      "pt": "não conseguiu"
+    },
+    "senators": {
+      "pt": "senadores"
+    },
+    "vote": {
+      "pt": "votar"
+    },
+    "trade": {
+      "pt": "comércio"
+    },
+    "agreement": {
+      "pt": "acordo"
+    },
+    "united": {
+      "pt": "Unidos"
+    },
+    "states": {
+      "pt": "Estados"
+    },
+    "leaders": {
+      "pt": "líderes"
+    },
+    "weaken": {
+      "pt": "enfraquecer"
+    },
+    "national": {
+      "pt": "nacional"
+    },
+    "sovereignty": {
+      "pt": "soberania",
+      "highlight": true
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "comes": {
+      "pt": "vem"
+    },
+    "enough": {
+      "pt": "suficiente"
+    },
+    "still": {
+      "pt": "ainda"
+    },
+    "people": {
+      "pt": "pessoas"
+    },
+    "year": {
+      "pt": "ano"
+    },
+    "years": {
+      "pt": "anos"
+    },
+    "speaks": {
+      "pt": "fala"
+    },
+    "about": {
+      "pt": "sobre"
+    },
+    "kept": {
+      "pt": "manteve"
+    },
+    "troubles": {
+      "pt": "problemas"
+    },
+    "andr": {
+      "pt": "Andrés, parte do nome de uma universidade"
+    },
+    "s": {
+      "pt": "parte de \"Andrés\""
+    }
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "id": "2026-12-26-us-cuba-military-action-talk",
+  "date": "2026-12-26",
+  "topic": "mundo",
+  "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-25T14:55:00Z"
+  },
+  "levels": {
+    "1": {
+      "title": "Tension grows between the US and Cuba",
+      "text": "Donald Trump is the US president. He says the US may use force against Cuba. He says he will decide in a few weeks. The US says Cuba is a danger. Since January, the US has stopped oil from going to Cuba. Cuba's economy is in crisis. Cuba's president says Cubans will fight back."
+    },
+    "2": {
+      "title": "Why talk of US military action against Cuba is growing",
+      "text": "US President Donald Trump has said many times that the US could use military force to change the government of Cuba. On 22 December he said there was no immediate need for action, but two days later he said he would decide \"over the next couple of weeks\".\n\nSince January, the US has blocked oil from reaching Cuba and added new sanctions. This has hurt the Cuban economy. A US military spokesperson said US forces were doing training exercises near Cuban waters.\n\nCuba's President Miguel Díaz-Canel says the US wants to suffocate the economy. He promised strong resistance to any attack."
+    },
+    "3": {
+      "title": "Why US military action against Cuba is a growing possibility",
+      "text": "US President Donald Trump has repeatedly suggested he could take military action to topple Cuba's communist government, which his administration describes as a national security threat. On 22 December he told Politico there was no \"immediate situation\" requiring action, but two days later he told NBC News he would decide \"over the next couple of weeks\".\n\nWashington's \"maximum pressure\" campaign includes an oil blockade imposed in January and further sanctions, which have deepened the island's economic crisis. Speculation has grown after reports of US training exercises near Cuban waters. A Southern Command spokesperson confirmed the exercises, although their scale was unclear. The New York Times and CNN, citing sources, reported that military planning was under way. BBC Verify found no obvious build-up of US ships or aircraft on public tracking sites.\n\nThe tension also follows the seizure of Venezuela's President Nicolás Maduro in January. Senator Jack Reed warned that an invasion would be an \"invitation to disaster\". Cuban President Miguel Díaz-Canel accuses Washington of trying to suffocate the economy and has promised fierce resistance to any attack."
+    }
+  },
+  "glossary": {
+    "tension": {
+      "pt": "tensão"
+    },
+    "grows": {
+      "pt": "cresce"
+    },
+    "growing": {
+      "pt": "crescente"
+    },
+    "cuba": {
+      "pt": "Cuba"
+    },
+    "cuban": {
+      "pt": "cubano"
+    },
+    "cubans": {
+      "pt": "cubanos"
+    },
+    "donald": {
+      "pt": "Donald, nome próprio"
+    },
+    "trump": {
+      "pt": "Trump, presidente dos EUA"
+    },
+    "president": {
+      "pt": "presidente"
+    },
+    "force": {
+      "pt": "força"
+    },
+    "decide": {
+      "pt": "decidir"
+    },
+    "weeks": {
+      "pt": "semanas"
+    },
+    "danger": {
+      "pt": "perigo"
+    },
+    "since": {
+      "pt": "desde"
+    },
+    "january": {
+      "pt": "janeiro"
+    },
+    "stopped": {
+      "pt": "impediu"
+    },
+    "oil": {
+      "pt": "petróleo"
+    },
+    "going": {
+      "pt": "indo"
+    },
+    "economy": {
+      "pt": "economia"
+    },
+    "crisis": {
+      "pt": "crise"
+    },
+    "fight": {
+      "pt": "lutar"
+    },
+    "back": {
+      "pt": "de volta"
+    },
+    "talk": {
+      "pt": "conversa, discussão"
+    },
+    "military": {
+      "pt": "militar",
+      "highlight": true
+    },
+    "action": {
+      "pt": "ação"
+    },
+    "times": {
+      "pt": "vezes"
+    },
+    "change": {
+      "pt": "mudar"
+    },
+    "government": {
+      "pt": "governo"
+    },
+    "december": {
+      "pt": "dezembro"
+    },
+    "immediate": {
+      "pt": "imediato"
+    },
+    "need": {
+      "pt": "necessidade"
+    },
+    "couple": {
+      "pt": "par, alguns"
+    },
+    "blocked": {
+      "pt": "bloqueou"
+    },
+    "reaching": {
+      "pt": "chegando a"
+    },
+    "sanctions": {
+      "pt": "sanções",
+      "highlight": true
+    },
+    "hurt": {
+      "pt": "prejudicou"
+    },
+    "spokesperson": {
+      "pt": "porta-voz"
+    },
+    "forces": {
+      "pt": "forças"
+    },
+    "training": {
+      "pt": "treinamento"
+    },
+    "exercises": {
+      "pt": "exercícios"
+    },
+    "waters": {
+      "pt": "águas"
+    },
+    "miguel": {
+      "pt": "Miguel, nome próprio"
+    },
+    "díaz-canel": {
+      "pt": "Díaz-Canel, presidente de Cuba"
+    },
+    "suffocate": {
+      "pt": "sufocar",
+      "highlight": true
+    },
+    "promised": {
+      "pt": "prometeu"
+    },
+    "strong": {
+      "pt": "forte"
+    },
+    "resistance": {
+      "pt": "resistência",
+      "highlight": true
+    },
+    "attack": {
+      "pt": "ataque"
+    },
+    "possibility": {
+      "pt": "possibilidade"
+    },
+    "repeatedly": {
+      "pt": "repetidamente"
+    },
+    "suggested": {
+      "pt": "sugeriu"
+    },
+    "topple": {
+      "pt": "derrubar",
+      "highlight": true
+    },
+    "communist": {
+      "pt": "comunista"
+    },
+    "administration": {
+      "pt": "governo, administração"
+    },
+    "describes": {
+      "pt": "descreve"
+    },
+    "national": {
+      "pt": "nacional"
+    },
+    "security": {
+      "pt": "segurança"
+    },
+    "threat": {
+      "pt": "ameaça"
+    },
+    "politico": {
+      "pt": "Politico, site de notícias dos EUA"
+    },
+    "requiring": {
+      "pt": "exigindo"
+    },
+    "nbc": {
+      "pt": "NBC, emissora de TV dos EUA"
+    },
+    "news": {
+      "pt": "notícias"
+    },
+    "washington": {
+      "pt": "Washington, o governo dos EUA"
+    },
+    "maximum": {
+      "pt": "máxima"
+    },
+    "pressure": {
+      "pt": "pressão"
+    },
+    "campaign": {
+      "pt": "campanha"
+    },
+    "includes": {
+      "pt": "inclui"
+    },
+    "blockade": {
+      "pt": "bloqueio",
+      "highlight": true
+    },
+    "imposed": {
+      "pt": "imposto"
+    },
+    "further": {
+      "pt": "adicionais"
+    },
+    "deepened": {
+      "pt": "aprofundou"
+    },
+    "island": {
+      "pt": "ilha"
+    },
+    "economic": {
+      "pt": "econômico"
+    },
+    "speculation": {
+      "pt": "especulação"
+    },
+    "reports": {
+      "pt": "relatos"
+    },
+    "southern": {
+      "pt": "Sul"
+    },
+    "command": {
+      "pt": "Comando"
+    },
+    "confirmed": {
+      "pt": "confirmou"
+    },
+    "scale": {
+      "pt": "escala, tamanho"
+    },
+    "unclear": {
+      "pt": "pouco claro"
+    },
+    "york": {
+      "pt": "York, cidade dos EUA"
+    },
+    "cnn": {
+      "pt": "CNN, emissora de TV dos EUA"
+    },
+    "citing": {
+      "pt": "citando"
+    },
+    "sources": {
+      "pt": "fontes"
+    },
+    "reported": {
+      "pt": "informou"
+    },
+    "planning": {
+      "pt": "planejamento"
+    },
+    "under": {
+      "pt": "em"
+    },
+    "way": {
+      "pt": "andamento"
+    },
+    "bbc": {
+      "pt": "BBC, empresa britânica de notícias"
+    },
+    "verify": {
+      "pt": "Verify, equipe de checagem da BBC"
+    },
+    "found": {
+      "pt": "encontrou"
+    },
+    "obvious": {
+      "pt": "óbvio"
+    },
+    "build-up": {
+      "pt": "aumento de tropas e equipamentos"
+    },
+    "ships": {
+      "pt": "navios"
+    },
+    "aircraft": {
+      "pt": "aviões"
+    },
+    "public": {
+      "pt": "público"
+    },
+    "tracking": {
+      "pt": "rastreamento"
+    },
+    "sites": {
+      "pt": "sites"
+    },
+    "follows": {
+      "pt": "segue"
+    },
+    "seizure": {
+      "pt": "captura"
+    },
+    "venezuela": {
+      "pt": "Venezuela"
+    },
+    "nicolás": {
+      "pt": "Nicolás, nome próprio"
+    },
+    "maduro": {
+      "pt": "Maduro, ex-presidente da Venezuela"
+    },
+    "senator": {
+      "pt": "senador"
+    },
+    "jack": {
+      "pt": "Jack, nome próprio"
+    },
+    "reed": {
+      "pt": "Reed, senador dos EUA"
+    },
+    "warned": {
+      "pt": "alertou"
+    },
+    "invasion": {
+      "pt": "invasão"
+    },
+    "invitation": {
+      "pt": "convite"
+    },
+    "disaster": {
+      "pt": "desastre"
+    },
+    "accuses": {
+      "pt": "acusa"
+    },
+    "trying": {
+      "pt": "tentando"
+    },
+    "fierce": {
+      "pt": "feroz"
+    },
+    "never": {
+      "pt": "nunca"
+    },
+    "wants": {
+      "pt": "quer"
+    },
+    "says": {
+      "pt": "diz"
+    },
+    "said": {
+      "pt": "disse"
+    },
+    "use": {
+      "pt": "usar"
+    },
+    "may": {
+      "pt": "pode"
+    },
+    "stop": {
+      "pt": "parar"
+    },
+    "stops": {
+      "pt": "para"
+    },
+    "hard": {
+      "pt": "difícil"
+    },
+    "added": {
+      "pt": "adicionou"
+    },
+    "near": {
+      "pt": "perto de"
+    },
+    "d": {
+      "pt": "parte de \"Díaz-Canel\""
+    },
+    "az": {
+      "pt": "parte de \"Díaz-Canel\""
+    },
+    "canel": {
+      "pt": "Díaz-Canel, presidente de Cuba"
+    },
+    "situation": {
+      "pt": "situação"
+    },
+    "build": {
+      "pt": "construção, aumento"
+    },
+    "nicol": {
+      "pt": "Nicolás, nome próprio"
+    },
+    "s": {
+      "pt": "parte de \"Nicolás\""
+    }
+  }
+}
